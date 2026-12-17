@@ -61,6 +61,36 @@ header h1{margin:0 0 6px;font-size:27px;letter-spacing:.3px}
 .order ol{margin:0;padding-left:22px}.order li{margin:5px 0}
 footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:30px}
 code{background:#f1f5f9;border-radius:4px;padding:1px 5px;font-size:12.5px}
+
+/* ================= 视觉升级 v2 ================= */
+:root{--brand-grad:linear-gradient(135deg,#5b6cf5,#4350c9);--shadow-lift:0 2px 6px rgba(20,28,45,.08),0 14px 34px rgba(20,28,45,.10)}
+body{background:radial-gradient(1000px 500px at 8% -8%,#eef2ff 0%,transparent 60%),radial-gradient(900px 460px at 100% 0%,#fff1f2 0%,transparent 55%),var(--bg)}
+header h1{display:flex;align-items:center;gap:10px}
+header h1::before{content:"📚";font-size:24px}
+.tab{transition:.18s}
+.tab:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.tab.on{box-shadow:0 6px 18px rgba(29,78,216,.18)}
+.stat{transition:.18s;position:relative;overflow:hidden}
+.stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--line);transition:.18s}
+.stat:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.stat:hover::before{background:var(--web)}
+.ch{transition:.18s}
+.ch:hover{box-shadow:var(--shadow-lift)}
+.ch summary{transition:.15s}
+.ch[open]{box-shadow:var(--shadow-lift)}
+.ch[open] summary{background:#fafbff}
+.lnk{transition:.16s}
+.lnk:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.tools h3{display:flex;align-items:center;gap:8px}
+@media(max-width:640px){
+  .wrap{padding:20px 14px 44px}
+  header h1{font-size:21px}
+  .tab{padding:11px;font-size:14px}
+  .ch summary{padding:13px 13px;gap:8px}
+  .body{padding:0 13px 13px}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -72,8 +102,8 @@ code{background:#f1f5f9;border-radius:4px;padding:1px 5px;font-size:12.5px}
 
 <div class="stats">
   <div class="stat"><b>2</b><span>学科</span></div>
-  <div class="stat"><b>16</b><span>课件 PPT</span></div>
-  <div class="stat"><b>427</b><span>幻灯片页</span></div>
+  <div class="stat"><b>17</b><span>课件 PPT</span></div>
+  <div class="stat"><b>463</b><span>幻灯片页</span></div>
   <div class="stat"><b>583</b><span>题库总题数</span></div>
   <div class="stat"><b>5</b><span>题型</span></div>
   <div class="stat"><b>7</b><span>考试场次</span></div>
