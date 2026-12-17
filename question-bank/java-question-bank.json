@@ -48,6 +48,9 @@
       "answer": [
         "C"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "C"
@@ -74,6 +77,9 @@
       "answer": [
         "C"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "C"
@@ -98,6 +104,9 @@
       "answer": [
         "A"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "A"
@@ -124,6 +133,9 @@
       "answer": [
         "B"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "B"
@@ -150,6 +162,9 @@
       "answer": [
         "A"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "A"
@@ -174,6 +189,9 @@
       "answer": [
         "B"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "B"
@@ -200,6 +218,9 @@
       "answer": [
         "D"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "D"
@@ -226,6 +247,9 @@
       "answer": [
         "D"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "D"
@@ -252,6 +276,9 @@
       "answer": [
         "C"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "C"
@@ -278,6 +305,9 @@
       "answer": [
         "B"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "B"
@@ -304,6 +334,9 @@
       "answer": [
         "D"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "D"
@@ -330,6 +363,9 @@
       "answer": [
         "A"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "A"
@@ -356,6 +392,9 @@
       "answer": [
         "A"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "A"
@@ -380,6 +419,9 @@
       "answer": [
         "A"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "A"
@@ -406,6 +448,9 @@
       "answer": [
         "C"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "C"
@@ -432,6 +477,9 @@
       "answer": [
         "D"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "D"
@@ -458,6 +506,9 @@
       "answer": [
         "D"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "D"
@@ -484,6 +535,9 @@
       "answer": [
         "B"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "B"
@@ -510,6 +564,9 @@
       "answer": [
         "D"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "D"
@@ -536,6 +593,9 @@
       "answer": [
         "B"
       ],
+      "refAnswer": [],
+      "refWhy": "",
+      "answerSource": "official",
       "userAnswers": {
         "4643": [
           "B"
@@ -560,6 +620,11 @@
         "D": "index"
       },
       "answer": [],
+      "refAnswer": [
+        "B"
+      ],
+      "refWhy": "数组适用于元素个数已知且同类型的场景（PPT 原文：when the number of values is known）；声明时即固定长度。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "B"
@@ -582,6 +647,11 @@
         "D": "marks.length < 40"
       },
       "answer": [],
+      "refAnswer": [
+        "B"
+      ],
+      "refWhy": "第二科 = 下标 1（下标从 0 开始）：marks[1] = 38 < 40。marks[4] 会越界。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "B"
@@ -604,6 +674,11 @@
         "D": "90"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "二维数组先行后列：marks[1] 是第 2 行 {80, 90}，再取 [0] 得 80。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "A"
@@ -626,6 +701,11 @@
         "D": "switch statement"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "数组长度已知时用 for 循环按下标遍历最合适（PPT：for loop when number of repetitions is known）。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "C"
@@ -648,6 +728,11 @@
         "D": "The original order is preserved"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "Arrays.sort 升序后最大值在末尾 marks[marks.length - 1]；marks[marks.length] 越界。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "A"
@@ -670,6 +755,11 @@
         "D": "department.length() == 3"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "去首尾空格 + 忽略大小写比较：department.trim().equalsIgnoreCase(\"CSE\")。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "C"
@@ -692,6 +782,11 @@
         "D": "Boolean.parseBoolean(\"82.5\")"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "文本转 double 用 Double.parseDouble(\"82.5\")；Integer.parseInt 不接受小数、Boolean 也不对。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "C"
@@ -714,6 +809,11 @@
         "D": "super"
       },
       "answer": [],
+      "refAnswer": [
+        "D"
+      ],
+      "refWhy": "super 用于调用父类构造器/访问父类成员；this 指当前对象，extends 只是声明继承。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "D"
@@ -736,6 +836,11 @@
         "D": "yyyy-MM-dd"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "2026-07-15 → 15-Jul-2026 即 两位日-英文月缩写-四位年 = dd-MMM-yyyy。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "A"
@@ -758,6 +863,11 @@
         "D": "Text block"
       },
       "answer": [],
+      "refAnswer": [
+        "D"
+      ],
+      "refWhy": "多行 SQL/JSON 文本用 Text Block（\"\"\" … \"\"\"）。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "D"
@@ -780,6 +890,11 @@
         "D": "append()"
       },
       "answer": [],
+      "refAnswer": [
+        "B"
+      ],
+      "refWhy": "String.matches(regex) 判断整个字符串是否匹配正则。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "B"
@@ -800,6 +915,11 @@
         "B": "True"
       },
       "answer": [],
+      "refAnswer": [
+        "B"
+      ],
+      "refWhy": "「类是创建对象的结构/模板」表述正确 → True。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "B"
@@ -822,6 +942,11 @@
         "D": "Constructor overloading"
       },
       "answer": [],
+      "refAnswer": [
+        "D"
+      ],
+      "refWhy": "同一个类中多个同名、参数列表不同的构造器 = 构造器重载（Constructor overloading）。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "D"
@@ -844,6 +969,11 @@
         "D": "Inheritance"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "把数据与操作数据的方法放在一起并控制访问 = 封装（Encapsulation）。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "C"
@@ -866,6 +996,11 @@
         "D": "Constructor Overriding"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "同名、参数列表不同 → 方法重载（Method Overloading），不是重写。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "C"
@@ -888,6 +1023,11 @@
         "D": "The array sorts the objects before calling the method."
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "多态：父类引用指向子类对象，运行时调用被重写的方法，输出随实际对象类型而变。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "C"
@@ -910,6 +1050,11 @@
         "D": "extends"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "new 运算符用于创建对象。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "C"
@@ -932,6 +1077,11 @@
         "D": "protected"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "private 仅本类可见；default 同包、protected 同包+子类、public 全局。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "A"
@@ -954,6 +1104,11 @@
         "D": "implements"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "extends 继承类；implements 用于实现接口。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "A"
@@ -976,6 +1131,11 @@
         "D": "Use the new keyword inside the field name."
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "跨包读取另一类的 private 字段应通过 public getter，而不是破坏封装改可见性。",
+      "answerSource": "reference",
       "userAnswers": {
         "4705": [
           "A"
@@ -998,6 +1158,11 @@
         "D": "module"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "固定一组常量值（APPROVED/REJECTED/UNDER_REVIEW）用 enum 最合适。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "A"
@@ -1020,6 +1185,11 @@
         "D": "To make every field public"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "sealed class 的作用是限制哪些类可以继承它。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "C"
@@ -1042,6 +1212,11 @@
         "D": "A local variable only"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "多个字段聚合成一个不可变结果对象 → record 最简洁。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "A"
@@ -1064,6 +1239,11 @@
         "D": "Widening primitive casting"
       },
       "answer": [],
+      "refAnswer": [
+        "D"
+      ],
+      "refWhy": "int → double 属于宽化基本类型转换（widening primitive conversion），无需显式强转。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "D"
@@ -1086,6 +1266,11 @@
         "D": "Static nested class"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "声明在方法体内的类叫局部类（Local class）。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "A"
@@ -1108,6 +1293,11 @@
         "D": "false, false"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "A 说 enum 是 flexible set 错（enum 是 fixed set）；B「值来自已知列表」对 → false, true。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "A"
@@ -1130,6 +1320,11 @@
         "D": "It replaces all catch blocks."
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "finally 放清理代码，无论是否发生异常都会执行（除 System.exit 等特例）。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "A"
@@ -1152,6 +1347,11 @@
         "D": "Data Transfer Object"
       },
       "answer": [],
+      "refAnswer": [
+        "D"
+      ],
+      "refWhy": "在层/组件之间传递数据的对象 = Data Transfer Object（DTO）。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "D"
@@ -1174,6 +1374,11 @@
         "D": "Use one String variable for every request"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "sealed class + permits 精确列出允许的子类。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "A"
@@ -1196,6 +1401,11 @@
         "D": "value instanceof StudentSummary summary"
       },
       "answer": [],
+      "refAnswer": [
+        "D"
+      ],
+      "refWhy": "instanceof 模式匹配：value instanceof StudentSummary summary，判断并绑定变量。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "D"
@@ -1218,6 +1428,11 @@
         "D": "Change the superclass into a record"
       },
       "answer": [],
+      "refAnswer": [
+        "B"
+      ],
+      "refWhy": "先用 instanceof 判断类型再调用子类方法，避免 ClassCastException。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "B"
@@ -1240,6 +1455,11 @@
         "D": "The program may throw a NumberFormatException."
       },
       "answer": [],
+      "refAnswer": [
+        "D"
+      ],
+      "refWhy": "文本含字母时 parseInt 会抛 NumberFormatException。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "D"
@@ -1262,6 +1482,11 @@
         "D": "import"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "try 块包含可能抛出异常的代码；catch 负责处理。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "C"
@@ -1284,6 +1509,11 @@
         "D": "throws"
       },
       "answer": [],
+      "refAnswer": [
+        "B"
+      ],
+      "refWhy": "throw 手动抛出异常对象；throws 只用于方法声明的异常列表。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "B"
@@ -1306,6 +1536,11 @@
         "D": "It creates enum constants"
       },
       "answer": [],
+      "refAnswer": [
+        "B"
+      ],
+      "refWhy": "try-with-resources 会自动关闭声明的资源。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "B"
@@ -1328,6 +1563,11 @@
         "D": "StringBuilder only"
       },
       "answer": [],
+      "refAnswer": [
+        "A"
+      ],
+      "refWhy": "Optional 表示一个值可能存在也可能缺失。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "A"
@@ -1350,6 +1590,11 @@
         "D": "assertEquals"
       },
       "answer": [],
+      "refAnswer": [
+        "D"
+      ],
+      "refWhy": "JUnit 5 用 assertEquals 断言两个值相等。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "D"
@@ -1372,6 +1617,11 @@
         "D": "assertEquals(\"Approved\", decision)"
       },
       "answer": [],
+      "refAnswer": [
+        "D"
+      ],
+      "refWhy": "78.8 ≥ 50 应返回 \"Approved\"，最直接断言 assertEquals(\"Approved\", decision)。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "D"
@@ -1394,6 +1644,11 @@
         "D": "int"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "可能查不到 → 返回 Optional<String> 明确表示值可能缺失。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "C"
@@ -1416,6 +1671,11 @@
         "D": "Only a switch statement"
       },
       "answer": [],
+      "refAnswer": [
+        "C"
+      ],
+      "refWhy": "BufferedReader 需关闭 → 用 try-with-resources 自动 close。",
+      "answerSource": "reference",
       "userAnswers": {
         "4803": [
           "C"

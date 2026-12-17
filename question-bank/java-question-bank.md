@@ -9,9 +9,9 @@
 | SHZU-JAVA-MCPT-OCT26-B1B2 | 2026-11-06 | 未公布 | 未公布 |
 | SHZU-JAVA-MCPT-NOV26-B1B2 | 2026-12-04 | 未公布 | 未公布 |
 
-共 **60** 道题（已跨场次去重），其中 **20** 道有官方答案。
+共 **60** 道题（已跨场次去重），其中 **20** 道有官方答案、**40** 道为参考答案（官方未公布，已核对）。
 
-> 说明：`answers` 为官方标准答案；`我的作答` 仅在本人参加过该场考试时有值（选项顺序各场可能不同，字母以本卷展示的选项顺序为准）。
+> 说明：`answers` 为官方标准答案，`refAnswers` 为官方未公布时补的参考答案（非官方，附理由）；`我的作答` 仅在本人参加过该场考试时有值（选项顺序各场可能不同，字母以本卷展示的选项顺序为准）。
 
 ---
 
@@ -296,7 +296,8 @@
 - **C.** length
 - **D.** index
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`B`（Number of values）
+**理由**：数组适用于元素个数已知且同类型的场景（PPT 原文：when the number of values is known）；声明时即固定长度。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`B`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58676
@@ -310,7 +311,8 @@
 - **C.** marks[2] < 40
 - **D.** marks.length < 40
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`B`（marks[1] < 40）
+**理由**：第二科 = 下标 1（下标从 0 开始）：marks[1] = 38 < 40。marks[4] 会越界。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`B`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58677
@@ -324,7 +326,8 @@
 - **C.** 70
 - **D.** 90
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（80）
+**理由**：二维数组先行后列：marks[1] 是第 2 行 {80, 90}，再取 [0] 得 80。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58678
@@ -338,7 +341,8 @@
 - **C.** for loop
 - **D.** switch statement
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（for loop）
+**理由**：数组长度已知时用 for 循环按下标遍历最合适（PPT：for loop when number of repetitions is known）。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58679
@@ -352,7 +356,8 @@
 - **C.** marks[marks.length] stores the highest mark
 - **D.** The original order is preserved
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（marks[marks.length - 1] stores the highest mark）
+**理由**：Arrays.sort 升序后最大值在末尾 marks[marks.length - 1]；marks[marks.length] 越界。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58680
@@ -366,7 +371,8 @@
 - **C.** department.trim().equalsIgnoreCase("CSE")
 - **D.** department.length() == 3
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（department.trim().equalsIgnoreCase("CSE")）
+**理由**：去首尾空格 + 忽略大小写比较：department.trim().equalsIgnoreCase("CSE")。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58681
@@ -380,7 +386,8 @@
 - **C.** Double.parseDouble("82.5")
 - **D.** Boolean.parseBoolean("82.5")
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（Double.parseDouble("82.5")）
+**理由**：文本转 double 用 Double.parseDouble("82.5")；Integer.parseInt 不接受小数、Boolean 也不对。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58682
@@ -394,7 +401,8 @@
 - **C.** this
 - **D.** super
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`D`（super）
+**理由**：super 用于调用父类构造器/访问父类成员；this 指当前对象，extends 只是声明继承。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`D`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58695
@@ -408,7 +416,8 @@
 - **C.** MM/dd/yyyy
 - **D.** yyyy-MM-dd
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（dd-MMM-yyyy）
+**理由**：2026-07-15 → 15-Jul-2026 即 两位日-英文月缩写-四位年 = dd-MMM-yyyy。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58683
@@ -422,7 +431,8 @@
 - **C.** LocalTime
 - **D.** Text block
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`D`（Text block）
+**理由**：多行 SQL/JSON 文本用 Text Block（""" … """）。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`D`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58684
@@ -436,7 +446,8 @@
 - **C.** equals()
 - **D.** append()
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`B`（matches()）
+**理由**：String.matches(regex) 判断整个字符串是否匹配正则。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`B`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58685
@@ -448,7 +459,8 @@
 - **A.** False
 - **B.** True
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`B`（True）
+**理由**：「类是创建对象的结构/模板」表述正确 → True。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`B`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58686
@@ -462,7 +474,8 @@
 - **C.** Package importing
 - **D.** Constructor overloading
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`D`（Constructor overloading）
+**理由**：同一个类中多个同名、参数列表不同的构造器 = 构造器重载（Constructor overloading）。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`D`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58687
@@ -476,7 +489,8 @@
 - **C.** Encapsulation
 - **D.** Inheritance
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（Encapsulation）
+**理由**：把数据与操作数据的方法放在一起并控制访问 = 封装（Encapsulation）。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58688
@@ -490,7 +504,8 @@
 - **C.** Method Overloading
 - **D.** Constructor Overriding
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（Method Overloading）
+**理由**：同名、参数列表不同 → 方法重载（Method Overloading），不是重写。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58689
@@ -504,7 +519,8 @@
 - **C.** The same reference type points to objects whose overridden methods run at runtime.
 - **D.** The array sorts the objects before calling the method.
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（The same reference type points to objects whose overridden methods run at runtime.）
+**理由**：多态：父类引用指向子类对象，运行时调用被重写的方法，输出随实际对象类型而变。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58690
@@ -518,7 +534,8 @@
 - **C.** new
 - **D.** extends
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（new）
+**理由**：new 运算符用于创建对象。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58691
@@ -532,7 +549,8 @@
 - **C.** public
 - **D.** protected
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（private）
+**理由**：private 仅本类可见；default 同包、protected 同包+子类、public 全局。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58692
@@ -546,7 +564,8 @@
 - **C.** package
 - **D.** implements
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（extends）
+**理由**：extends 继承类；implements 用于实现接口。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58693
@@ -560,7 +579,8 @@
 - **C.** Remove the package declaration.
 - **D.** Use the new keyword inside the field name.
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（Use a public getter method provided by the model class.）
+**理由**：跨包读取另一类的 private 字段应通过 public getter，而不是破坏封装改可见性。
 **我的作答**：SHZU-JAVA-MCPT-OCT26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-OCT26-B1B2（2026-11-06）
 **题目 ID**：58694
@@ -574,7 +594,8 @@
 - **C.** local class
 - **D.** module
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（enum）
+**理由**：固定一组常量值（APPROVED/REJECTED/UNDER_REVIEW）用 enum 最合适。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60189
@@ -588,7 +609,8 @@
 - **C.** To restrict which classes can extend it
 - **D.** To make every field public
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（To restrict which classes can extend it）
+**理由**：sealed class 的作用是限制哪些类可以继承它。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60190
@@ -602,7 +624,8 @@
 - **C.** A package statement
 - **D.** A local variable only
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（A record）
+**理由**：多个字段聚合成一个不可变结果对象 → record 最简洁。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60191
@@ -616,7 +639,8 @@
 - **C.** Downcasting without checking
 - **D.** Widening primitive casting
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`D`（Widening primitive casting）
+**理由**：int → double 属于宽化基本类型转换（widening primitive conversion），无需显式强转。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`D`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60192
@@ -630,7 +654,8 @@
 - **C.** Sealed class
 - **D.** Static nested class
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（Local class）
+**理由**：声明在方法体内的类叫局部类（Local class）。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60193
@@ -644,7 +669,8 @@
 - **C.** true, false
 - **D.** false, false
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（false, true）
+**理由**：A 说 enum 是 flexible set 错（enum 是 fixed set）；B「值来自已知列表」对 → false, true。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60194
@@ -658,7 +684,8 @@
 - **C.** It changes checked exceptions into unchecked exceptions.
 - **D.** It replaces all catch blocks.
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（It is mainly used for cleanup actions that should run after the try-catch flow.）
+**理由**：finally 放清理代码，无论是否发生异常都会执行（除 System.exit 等特例）。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60208
@@ -672,7 +699,8 @@
 - **C.** Data Translate Object
 - **D.** Data Transfer Object
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`D`（Data Transfer Object）
+**理由**：在层/组件之间传递数据的对象 = Data Transfer Object（DTO）。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`D`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60195
@@ -686,7 +714,8 @@
 - **C.** Use only public fields
 - **D.** Use one String variable for every request
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（Make PortalRequest a sealed class with permitted subclasses）
+**理由**：sealed class + permits 精确列出允许的子类。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60196
@@ -700,7 +729,8 @@
 - **C.** value == StudentSummary
 - **D.** value instanceof StudentSummary summary
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`D`（value instanceof StudentSummary summary）
+**理由**：instanceof 模式匹配：value instanceof StudentSummary summary，判断并绑定变量。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`D`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60197
@@ -714,7 +744,8 @@
 - **C.** Convert the object into an int
 - **D.** Change the superclass into a record
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`B`（Use instanceof pattern matching before calling the method）
+**理由**：先用 instanceof 判断类型再调用子类方法，避免 ClassCastException。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`B`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60198
@@ -728,7 +759,8 @@
 - **C.** The JVM automatically changes the letters into zero.
 - **D.** The program may throw a NumberFormatException.
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`D`（The program may throw a NumberFormatException.）
+**理由**：文本含字母时 parseInt 会抛 NumberFormatException。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`D`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60199
@@ -742,7 +774,8 @@
 - **C.** try
 - **D.** import
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（try）
+**理由**：try 块包含可能抛出异常的代码；catch 负责处理。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60200
@@ -756,7 +789,8 @@
 - **C.** exports
 - **D.** throws
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`B`（throw）
+**理由**：throw 手动抛出异常对象；throws 只用于方法声明的异常列表。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`B`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60201
@@ -770,7 +804,8 @@
 - **C.** It removes all checked exceptions
 - **D.** It creates enum constants
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`B`（It automatically closes declared resources）
+**理由**：try-with-resources 会自动关闭声明的资源。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`B`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60202
@@ -784,7 +819,8 @@
 - **C.** System
 - **D.** StringBuilder only
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`A`（Optional）
+**理由**：Optional 表示一个值可能存在也可能缺失。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`A`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60203
@@ -798,7 +834,8 @@
 - **C.** assertFalse only
 - **D.** assertEquals
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`D`（assertEquals）
+**理由**：JUnit 5 用 assertEquals 断言两个值相等。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`D`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60204
@@ -812,7 +849,8 @@
 - **C.** Delete the test method
 - **D.** assertEquals("Approved", decision)
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`D`（assertEquals("Approved", decision)）
+**理由**：78.8 ≥ 50 应返回 "Approved"，最直接断言 assertEquals("Approved", decision)。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`D`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60205
@@ -826,7 +864,8 @@
 - **C.** Optional<String>
 - **D.** int
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（Optional<String>）
+**理由**：可能查不到 → 返回 Optional<String> 明确表示值可能缺失。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60206
@@ -840,7 +879,8 @@
 - **C.** try-with-resources
 - **D.** Only a switch statement
 
-**正确答案**：*该场考试未公布成绩，暂无官方答案*
+**参考答案（官方未公布）**：`C`（try-with-resources）
+**理由**：BufferedReader 需关闭 → 用 try-with-resources 自动 close。
 **我的作答**：SHZU-JAVA-MCPT-NOV26-B1B2：`C`
 **来源**：SHZU-JAVA-MCPT-NOV26-B1B2（2026-12-04）
 **题目 ID**：60207

@@ -48,12 +48,23 @@ def q_to_bank(q, idx, flag):
     if q.get("L"): item["left"] = q["L"]
     if q.get("R"): item["right"] = q["R"]
     if q.get("sub"): item["sub"] = q["sub"]
+    if not q["a"] and q.get("refAnswers"):
+        item["refAnswer"] = q["refAnswers"]
+        item["refWhy"] = q.get("refWhy", "")
     item[flag] = True
     return item
 
 
 def answer_line(q):
     ty = q["ty"]
+    if not q["a"] and q.get("refAnswers"):
+        det = []
+        for a in q["refAnswers"]:
+            i = L.index(a) if a in L else -1
+            if i >= 0 and i < len(q.get("o", [])):
+                det.append(q["o"][i])
+        return ("**参考答案（官方未公布）**：`" + "、".join(q["refAnswers"]) + "`"
+                + ("（" + " / ".join(det) + "）" if det else "") + "\n**理由**：" + q.get("refWhy", ""))
     if ty == "blank":
         return "**正确答案**：" + " / ".join(q["a"])
     if ty == "multi":

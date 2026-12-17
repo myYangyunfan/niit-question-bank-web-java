@@ -62,10 +62,20 @@ def merge_group(records):
         if eid not in ex_ids:
             ex_ids.append(eid)
     qids = [q.get("questionId") for _, q in records]
+    # 官方未公布答案时，取人工智能核对过的参考答案（add_ref_answers.py 写入）
+    ref_ans, ref_why = [], ""
+    if not ans:
+        for _eid, _q in records:
+            if _q.get("refAnswers"):
+                ref_ans = [x.strip().upper() for x in _q["refAnswers"] if x and x.strip()]
+                ref_why = (_q.get("refWhy") or "").strip()
+                break
     return {
         "title": norm(base.get("title")),
         "options": opts,
         "answers": ans,
+        "refAnswers": ref_ans,
+        "refWhy": ref_why,
         "userAnswers": mine,
         "examIds": ex_ids,
         "questionIds": qids,
@@ -97,8 +107,9 @@ def markdown(subject, items, exam_ids):
         L.append(f"| {m['name']} | {m['date']} | {m['score']} | {'已公布' if m['publish'] else '未公布'} |")
     L.append("")
     known = sum(1 for i in items if i["answers"])
-    L.append(f"共 **{len(items)}** 道题（已跨场次去重），其中 **{known}** 道有官方答案。\n")
-    L.append("> 说明：`answers` 为官方标准答案；`我的作答` 仅在本人参加过该场考试时有值（选项顺序各场可能不同，字母以本卷展示的选项顺序为准）。\n")
+    refn = sum(1 for i in items if not i["answers"] and i.get("refAnswers"))
+    L.append(f"共 **{len(items)}** 道题（已跨场次去重），其中 **{known}** 道有官方答案" + (f"、**{refn}** 道为参考答案（官方未公布，已核对）" if refn else "") + "。\n")
+    L.append("> 说明：`answers` 为官方标准答案，`refAnswers` 为官方未公布时补的参考答案（非官方，附理由）；`我的作答` 仅在本人参加过该场考试时有值（选项顺序各场可能不同，字母以本卷展示的选项顺序为准）。\n")
     L.append("---\n")
     for idx, it in enumerate(items, 1):
         L.append(f"## {idx}. {it['title']}\n")
@@ -113,6 +124,16 @@ def markdown(subject, items, exam_ids):
                     if pos < len(it["options"]):
                         detail.append(it["options"][pos])
             L.append(f"**正确答案**：`{'、'.join(it['answers'])}`" + (f"（{'; '.join(detail)}）" if detail else ""))
+        elif it.get("refAnswers"):
+            detail = []
+            for a in it["refAnswers"]:
+                if a and a[0] in LETTERS:
+                    pos = LETTERS.index(a[0])
+                    if pos < len(it["options"]):
+                        detail.append(it["options"][pos])
+            L.append(f"**参考答案（官方未公布）**：`{'、'.join(it['refAnswers'])}`" + (f"（{'; '.join(detail)}）" if detail else ""))
+            if it.get("refWhy"):
+                L.append(f"**理由**：{it['refWhy']}")
         else:
             L.append("**正确答案**：*该场考试未公布成绩，暂无官方答案*")
         mine_parts = []
@@ -154,6 +175,9 @@ def main():
                     "title": it["title"],
                     "options": {LETTERS[k]: o for k, o in enumerate(it["options"])},
                     "answer": it["answers"],
+                    "refAnswer": it.get("refAnswers") or [],
+                    "refWhy": it.get("refWhy") or "",
+                    "answerSource": "official" if it["answers"] else ("reference" if it.get("refAnswers") else "none"),
                     "userAnswers": {str(k): v for k, v in it["userAnswers"].items() if v},
                     "examIds": it["examIds"],
                     "questionIds": it["questionIds"],
@@ -166,6 +190,7 @@ def main():
 
         out[subject] = {"exams": len(exam_ids), "unique": len(items),
                         "answered": sum(1 for i in items if i["answers"]),
+                        "ref": sum(1 for i in items if not i["answers"] and i.get("refAnswers")),
                         "items": items}
 
     # ---- HTML data ----
@@ -175,15 +200,21 @@ def main():
         items = out[subject]["items"]
         arr = []
         for i, it in enumerate(items, 1):
-            arr.append({
+            ref = (not it["answers"]) and bool(it.get("refAnswers"))
+            item = {
                 "id": i,
                 "t": it["title"],
                 "o": it["options"],
-                "a": it["answers"],
+                "a": it["answers"] or (it.get("refAnswers") or []),
                 "mine": {str(k): v for k, v in it["userAnswers"].items() if v},
                 "src": [EXAMS[e]["name"] for e in it["examIds"]],
                 "qid": it["qid"],
-            })
+            }
+            if ref:
+                item["ref"] = 1
+                if it.get("refWhy"):
+                    item["refwhy"] = it["refWhy"]
+            arr.append(item)
         # ---- 合并预测题 + 教师题（多题型）----
         def merge_extra(path, prefix, default_src):
             extra = []
@@ -208,6 +239,11 @@ def main():
                     if q.get("L"): extra[-1]["L"] = q["L"]   # 配对题左列
                     if q.get("R"): extra[-1]["R"] = q["R"]   # 配对题右列
                     if q.get("sub"): extra[-1]["sub"] = q["sub"]  # descriptive/essay/long
+                    if not extra[-1]["a"] and q.get("refAnswers"):
+                        extra[-1]["a"] = q["refAnswers"]
+                        extra[-1]["ref"] = 1
+                        if q.get("refWhy"):
+                            extra[-1]["refwhy"] = q["refWhy"]
             return extra
 
         arr.extend(merge_extra(PREDICTED, "pred", "预测题"))
@@ -219,7 +255,8 @@ def main():
             "label": meta["label"],
             "desc": meta["desc"],
             "count": len(arr),
-            "answered": sum(1 for x in arr if x["a"]),
+            "answered": sum(1 for x in arr if x["a"] and not x.get("ref")),
+            "refCount": sum(1 for x in arr if x.get("ref")),
             "items": arr,
         })
 

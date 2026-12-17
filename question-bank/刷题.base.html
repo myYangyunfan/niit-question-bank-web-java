@@ -632,7 +632,8 @@ function renderTabs(){
     box.appendChild(b);
   });
   $("subDesc").textContent = subj().desc + " · 共 " + subj().count + " 题"
-    + (subj().answers < subj().count ? " · 其中 " + (subj().count - subj().answers) + " 题官方未公布答案" : "");
+    + (subj().answers < subj().count ? " · 其中 " + (subj().count - subj().answers) + " 题官方未公布答案" : "")
+    + (subj().refCount ? "（" + subj().refCount + " 题已补参考答案）" : "");
 }
 
 function renderChips(){
@@ -731,6 +732,7 @@ function renderQuestion(){
 
   const badges = [];
   if(!graded) badges.push('<span class="badge warn">官方未公布答案</span>');
+  if(q.ref) badges.push('<span class="badge warn">参考答案 · 官方未公布</span>');
   if(qtype(q) === "essay") badges.push('<span class="badge essay">✎ 简答题 · 自评</span>');
   if(qtype(q) === "match") badges.push('<span class="badge match">⇄ 配对题</span>');
   if(q.sub === "descriptive") badges.push('<span class="badge essay">描述题</span>');
@@ -911,10 +913,10 @@ function renderQuestion(){
       fb.innerHTML = "你选了 <b>" + pick + "</b>。该场考试未公布成绩，平台没有回传标准答案，本题不计入正确率。";
     }else if(isRight(q, pick)){
       fb.className = "feedback ok show";
-      fb.innerHTML = "回答正确 ✅ 正确答案：<b>" + esc(answerText(q)) + "</b>";
+      fb.innerHTML = (q.ref ? "回答正确 ✅ 参考答案（非官方）：<b>" : "回答正确 ✅ 正确答案：<b>") + esc(answerText(q)) + "</b>";
     }else{
       fb.className = "feedback bad show";
-      fb.innerHTML = "回答错误 ❌ 你的作答：<b>" + esc(userText(q, pick)) + "</b>，正确答案是 <b>" + esc(answerText(q)) + "</b>";
+      fb.innerHTML = "回答错误 ❌ 你的作答：<b>" + esc(userText(q, pick)) + "</b>，" + (q.ref ? "参考答案（非官方）是 <b>" : "正确答案是 <b>") + esc(answerText(q)) + "</b>";
     }
     if(!inExam){
       const redo = document.createElement("button");
@@ -931,7 +933,8 @@ function renderQuestion(){
 
   const mine = Object.values(q.mine || {}).flat();
   $("src").innerHTML = (mine.length && !inExam ? "考试时我的作答：" + mine.join("、") + "　·　" : "")
-    + "题目 ID：" + (q.qid != null ? q.qid : "—");
+    + "题目 ID：" + (q.qid != null ? q.qid : "—")
+    + (q.refwhy ? '<br><span style="color:var(--ink-2)">💡 参考答案理由：' + esc(q.refwhy) + "</span>" : "");
 
   const list = currentList();
   $("prev").disabled = app.pos <= 0;

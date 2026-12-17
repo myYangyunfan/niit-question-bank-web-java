@@ -1,1 +1,2902 @@
-{"4643":[{"examId":4643,"questionId":57502,"questionType":1,"title":" Which feature of Java allows the same compiled bytecode to run on different operating systems where a compatible JVM is available","options":[" Multithreading"," Manual compilation"," Platform independence"," File naming"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57503,"questionType":1,"title":" Which file is created after successfully compiling HelloWorld.java?","options":[" HelloWorld.txt"," HelloWorld.exe"," HelloWorld.class"," HelloWorld.git"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57504,"questionType":1,"title":" The JVM is a runtime environment, not a text editor or source-code compiler. It executes bytecode after the Java compiler has created the .class file.<br/>   State whether the given statement is true or false.","options":[" True"," False"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57521,"questionType":1,"title":" Which loop is guaranteed to execute its body at least once?","options":[" switch"," do...while"," while"," for"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57505,"questionType":1,"title":" Which among the following JVM process automatically removes unused objects from heap memory.","options":[" Garbage Collector"," Heap Memory"," Stack Memory"," JVM"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57506,"questionType":1,"title":" An IDE simplifies development, but it does not replace the Java compiler or JVM.<br/>   State whether the given statement is true or false.","options":[" False"," True"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57507,"questionType":1,"title":" ________________ is an interactive Java tool included with the JDK. It is a quick experiment tool.","options":[" Command Line"," IntelliJ IDEA"," VS Code"," JShell"],"answers":["D"],"userAnswers":["D"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57508,"questionType":1,"title":" A Java project folder initialized using git init which is tracked by Git. Which term among the following suits this condition.","options":[" Commit"," Push"," Remote"," Repository"],"answers":["D"],"userAnswers":["D"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57509,"questionType":1,"title":" Which command is used to compile a Java source file from the command line?","options":[" jshell"," java"," javac"," git"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57510,"questionType":1,"title":" Which component executes Java bytecode?","options":[" Git"," JVM"," JDK"," Maven"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57511,"questionType":1,"title":" Which one of the following options is the correct extension of a Java source file?","options":[" .jav"," .JAVA"," .class"," .java"],"answers":["D"],"userAnswers":["D"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57512,"questionType":1,"title":" A reserved word, also called keyword, has a predefined meaning in the Java language. Which among the following is correct.","options":[" int"," constant"," method"," variable"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57513,"questionType":1,"title":" Which one of the following is a valid Java identifier?","options":[" studentName"," student-name"," class"," 2studentName"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57514,"questionType":1,"title":" A variable declared with final must be assigned only once. After assignment, Java does not allow the program to change its value.<br/>    State whether the given statement is true or false.","options":[" True"," False"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57515,"questionType":1,"title":" What is autoboxing in Java?","options":[" Converting a class into an object"," Converting bytecode into machine code"," Converting a primitive value into a wrapper object automatically"," Converting a string into a package"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57516,"questionType":1,"title":" Which operator is used to check whether two values are equal in Java?","options":[" ="," !="," <="," =="],"answers":["D"],"userAnswers":["D"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57517,"questionType":1,"title":" In Java, _____________ is commonly used to display output on the console and the _____________ class can be used to read input from the keyboard.","options":[" System.out.display(), Reader"," None of the above"," Both A and B"," System.out.println(), Scanner"],"answers":["D"],"userAnswers":["D"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57518,"questionType":1,"title":" Which Scanner method is commonly used to read a complete line of text?","options":[" nextDouble()"," nextLine()"," nextInt()"," nextBoolean()"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57519,"questionType":1,"title":" What happens when the double value 89.75 is cast to int?","options":[" It becomes 89.75"," It causes a compiler error always"," It becomes 90"," It becomes 89"],"answers":["D"],"userAnswers":["D"],"score":1,"userScore":1,"type":2},{"examId":4643,"questionId":57520,"questionType":1,"title":" Which part of a switch statement runs when no case value matches?","options":[" break"," default"," return"," continue"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2}],"4668":[{"examId":4668,"questionId":57630,"questionType":1,"title":" Which one of the attribute used to insert image source in &amp;lt; IMG&amp;gt; tag? ","options":[" src"," alt"," name"," href"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57642,"questionType":1,"title":"What is the extension of HTML file? ","options":[" .html"," .htm"," Only A"," A &amp; B Both"],"answers":["D"],"userAnswers":["D"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57625,"questionType":1,"title":"\tWhich one of the following tags is used in an HTML document to set title of web page?","options":[" &amp;lt; BODY&amp;gt;"," &amp;lt; HEAD&amp;gt;"," &amp;lt; TITLE&amp;gt;"," &amp;lt; HTML&amp;gt; "],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57633,"questionType":1,"title":"Which one of the following tag is used in an HTML document to Add inline CSS? ","options":[" &amp;lt; SCRIPT&amp;gt;"," &amp;lt; STYLE&amp;gt;"," &amp;lt; LINK&amp;gt;"," &amp;lt; BODY &amp;gt;"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57631,"questionType":1,"title":" Which one of the attribute used to set size of image? ","options":[" &amp;lt; IMG&amp;gt;"," HEIGHT &amp; WIDTH"," SRC"," ALT"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57627,"questionType":1,"title":"\tYou need to embed an mp4 file in your HTML document. Which one of the following tags will you use for this purpose? ","options":[" &amp;lt; AUDIO&amp;gt;"," &amp;lt; VIDEO&amp;gt;"," &amp;lt; STYLE&amp;gt;"," &amp;lt; SCRIPT&amp;gt;"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57629,"questionType":1,"title":" Which one of the following tags can be used to insert a single line break? ","options":[" &amp;lt; HR&amp;gt;"," &amp;lt; BR&amp;gt;"," &amp;lt; B&amp;gt;"," &amp;lt; U&amp;gt;"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57646,"questionType":1,"title":" Which one of the following tag is used to make the text boldface? ","options":[" &amp;lt; I&amp;gt;"," &amp;lt; B&amp;gt;"," &amp;lt; U&amp;gt;"," None"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57624,"questionType":1,"title":"\tWhich one of the following tags is used in an HTML document to instruct the browser about the version of HTML? ","options":["&amp;lt; HTML&amp;gt;","&amp;lt; !DOCTYPE HTML&amp;gt;","&amp;lt; TITLE&amp;gt;","&amp;lt; BODY&amp;gt;"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57653,"questionType":1,"title":"What is the image format we can use in HTML &amp;lt; IMG&amp;gt; tag?","options":[" GIF"," JPEG"," PNG"," All of the above"],"answers":["D"],"userAnswers":["D"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57641,"questionType":1,"title":" Which one of the following tag is used to specifies a base URL or address for all the related links on a page? ","options":[" &amp;lt; BASE&amp;gt;"," &amp;lt; A&amp;gt;"," &amp;lt; BODY&amp;gt;"," &amp;lt; HEAD&amp;gt;"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57652,"questionType":1,"title":" Which of the following tags is used to measuring data and displaying progress bar? ","options":[" &amp;lt; METER&amp;gt;"," &amp;lt; PROGRESS&amp;gt;"," BOTH"," None"],"answers":["C"],"userAnswers":["A"],"score":1,"userScore":0,"type":2},{"examId":4668,"questionId":57650,"questionType":1,"title":" What is the shortcut of VS Code to Comment the line?","options":[" CTRL+/"," CTRL+\\"," BOTH"," None"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57637,"questionType":1,"title":" Which one of the following tag is used to create menu in HTML? ","options":[" &amp;lt; NAV &amp;gt;"," &amp;lt; MENU&amp;gt;"," &amp;lt; BODY&amp;gt;"," &amp;lt; HR&amp;gt;"],"answers":["A"],"userAnswers":["B"],"score":1,"userScore":0,"type":2},{"examId":4668,"questionId":57648,"questionType":1,"title":" Which one of the following tag is used to navigate the Web Pages? ","options":[" &amp;lt; A&amp;gt;"," &amp;lt; LINK&amp;gt;"," &amp;lt; STYLE&amp;gt;"," &amp;lt; SCRIPT&amp;gt;"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57645,"questionType":1,"title":" How many tags are present for heading in HTML? ","options":[" 1"," 4"," 6"," None"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57635,"questionType":1,"title":" In HTML which tag is using for display content on the Web Page? ","options":[" &amp;lt; HEAD&amp;gt;"," &amp;lt; HTML&amp;gt;"," &amp;lt; BODY&amp;gt;"," &amp;lt; TITLE&amp;gt;"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57651,"questionType":1,"title":" Which of the attribute used to specifies the URL of the document that opens on clicking the hyperlink? ","options":[" &amp;lt; A&amp;gt;"," href"," src"," None"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57643,"questionType":1,"title":" Which one of the following tag is used to define section in a document? ","options":[" &amp;lt; ASIDE&amp;gt;"," &amp;lt; DIV&amp;gt;"," &amp;lt; P&amp;gt;"," &amp;lt; H1&amp;gt;"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4668,"questionId":57638,"questionType":1,"title":" Which one of the following tag is used to insert photo in HTML? ","options":[" &amp;lt; AUDIO &amp;gt;"," &amp;lt; IMG&amp;gt;"," &amp;lt; BODY&amp;gt;"," &amp;lt; VIDEO&amp;gt;"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2}],"4676":[{"examId":4676,"questionId":57754,"questionType":1,"title":" Which feature of Java allows the same compiled bytecode to run on different operating systems where a compatible JVM is available","options":[" Multithreading"," File naming"," Platform independence"," Manual compilation"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57755,"questionType":1,"title":" Which file is created after successfully compiling HelloWorld.java?","options":[" HelloWorld.txt"," HelloWorld.git"," HelloWorld.exe"," HelloWorld.class"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57756,"questionType":1,"title":" The JVM is a runtime environment, not a text editor or source-code compiler. It executes bytecode after the Java compiler has created the .class file.<br/>   State whether the given statement is true or false.","options":[" True"," False"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57757,"questionType":1,"title":" Which among the following JVM process automatically removes unused objects from heap memory.","options":[" Garbage Collector"," Heap Memory"," Stack Memory"," JVM"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57758,"questionType":1,"title":" An IDE simplifies development, but it does not replace the Java compiler or JVM.<br/>   State whether the given statement is true or false.","options":[" True"," False"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57759,"questionType":1,"title":" ________________ is an interactive Java tool included with the JDK. It is a quick experiment tool.","options":[" JShell"," IntelliJ IDEA"," Command Line"," VS Code"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57760,"questionType":1,"title":" A Java project folder initialized using git init which is tracked by Git. Which term among the following suits this condition.","options":[" Remote"," Repository"," Commit"," Push"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57761,"questionType":1,"title":" Which command is used to compile a Java source file from the command line?","options":[" java"," jshell"," git"," javac"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57762,"questionType":1,"title":" Which component executes Java bytecode?","options":[" JDK"," Git"," Maven"," JVM"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57763,"questionType":1,"title":" Which one of the following options is the correct extension of a Java source file?","options":[" .jav"," .java"," .class"," .JAVA"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57764,"questionType":1,"title":" A reserved word, also called keyword, has a predefined meaning in the Java language. Which among the following is correct.","options":[" variable"," int"," method"," constant"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57765,"questionType":1,"title":" Which one of the following is a valid Java identifier?","options":[" 2studentName"," class"," student-name"," studentName"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57773,"questionType":1,"title":" Which loop is guaranteed to execute its body at least once?","options":[" while"," for"," do...while"," switch"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57766,"questionType":1,"title":" A variable declared with final must be assigned only once. After assignment, Java does not allow the program to change its value.<br/>    State whether the given statement is true or false.","options":[" False"," True"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57767,"questionType":1,"title":" What is autoboxing in Java?","options":[" Converting a string into a package"," Converting a primitive value into a wrapper object automatically"," Converting a class into an object"," Converting bytecode into machine code"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57768,"questionType":1,"title":" Which operator is used to check whether two values are equal in Java?","options":[" ="," !="," <="," =="],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57769,"questionType":1,"title":" In Java, _____________ is commonly used to display output on the console and the _____________ class can be used to read input from the keyboard.","options":[" None of the above"," Both A and B"," System.out.display(), Reader"," System.out.println(), Scanner"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57770,"questionType":1,"title":" Which Scanner method is commonly used to read a complete line of text?","options":[" nextInt()"," nextLine()"," nextDouble()"," nextBoolean()"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57771,"questionType":1,"title":" What happens when the double value 89.75 is cast to int?","options":[" It becomes 89"," It becomes 89.75"," It causes a compiler error always"," It becomes 90"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4676,"questionId":57772,"questionType":1,"title":" Which part of a switch statement runs when no case value matches?","options":[" return"," continue"," break"," default"],"answers":[],"userAnswers":[],"score":1,"userScore":0,"type":2}],"4705":[{"examId":4705,"questionId":58676,"questionType":1,"title":" An array is useful when the ______________ is known and the values belong to the same category.","options":[" Data Type"," Number of values"," length"," index"],"answers":[],"userAnswers":["B"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58677,"questionType":1,"title":" A program stores marks in int[] marks = 72, 38, 81, 67. Which expression correctly checks whether the second subject needs improvement?","options":[" marks[4] < 40"," marks[1] < 40"," marks[2] < 40"," marks.length < 40"],"answers":[],"userAnswers":["B"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58678,"questionType":1,"title":" In int[][] marks = {{60, 70}, {80, 90}}, which value is returned by marks[1][0]?","options":[" 80"," 60"," 70"," 90"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58679,"questionType":1,"title":" In a array traversal a _____________ is commonly used because the array length is known.","options":[" if statement"," while loop"," for loop"," switch statement"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58680,"questionType":1,"title":" A marks array is sorted using Arrays.sort(marks). Which statement is reliable after sorting in ascending order?","options":[" marks[marks.length - 1] stores the highest mark"," marks[0] stores the highest mark"," marks[marks.length] stores the highest mark"," The original order is preserved"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58681,"questionType":1,"title":" A user enters \"cse\" as a department value. Which expression is most suitable for checking whether it represents CSE regardless of spaces and case?","options":[" department == \"CSE\""," department.contains(\"c\")"," department.trim().equalsIgnoreCase(\"CSE\")"," department.length() == 3"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58682,"questionType":1,"title":" A portal receives attendance as the text value \"82.5\" from a form. Which method should be used before comparing it with 75.0?","options":[" Math.round(\"82.5\")"," Integer.parseInt(\"82.5\")"," Double.parseDouble(\"82.5\")"," Boolean.parseBoolean(\"82.5\")"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58695,"questionType":1,"title":" The ____________ keyword calls a superclass constructor or accesses superclass behavior. It should be used when subclass initialization depends on superclass initialization.","options":[" extends"," public"," this"," super"],"answers":[],"userAnswers":["D"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58683,"questionType":1,"title":" A report must display 2026-07-15 as 15-Jul-2026. Which formatter pattern is most suitable?","options":[" dd-MMM-yyyy"," HH:mm:ss"," MM/dd/yyyy"," yyyy-MM-dd"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58684,"questionType":1,"title":" Which feature is suitable for writing multi-line SQL or JSON text in Java source code?","options":[" Wrapper class"," Two-dimensional array"," LocalTime"," Text block"],"answers":[],"userAnswers":["D"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58685,"questionType":1,"title":" Which method can check whether a String matches a regex pattern?","options":[" format()"," matches()"," equals()"," append()"],"answers":[],"userAnswers":["B"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58686,"questionType":1,"title":" A class defines the structure from which objects are created. State whether the given statement is true or false.","options":[" False"," True"],"answers":[],"userAnswers":["B"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58687,"questionType":1,"title":" A class has three constructors: one with no parameter, one with two String parameters, and one with two String parameters plus one int parameter. What concept is demonstrated?","options":[" Method overriding"," Polymorphic reference only"," Package importing"," Constructor overloading"],"answers":[],"userAnswers":["D"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58688,"questionType":1,"title":" ______________ means keeping data and the methods that operate on that data together while controlling access to the internal state of an object.","options":[" Class"," polymorphism"," Encapsulation"," Inheritance"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58689,"questionType":1,"title":" ______________ means defining multiple methods with the same name but different parameter lists in the same class.","options":[" Constructor Overloading"," Method Overriding"," Method Overloading"," Constructor Overriding"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58690,"questionType":1,"title":" A loop calls showDashboard() on an array of PortalMember references. The output differs for student, faculty, and admin objects. What makes this possible?","options":[" The compiler removes all subclasses."," Every object must have exactly the same field values."," The same reference type points to objects whose overridden methods run at runtime."," The array sorts the objects before calling the method."],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58691,"questionType":1,"title":" Which operator is used to create an object?","options":[" this"," super"," new"," extends"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58692,"questionType":1,"title":" Which access modifier restricts access to the same class only?","options":[" private"," default"," public"," protected"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58693,"questionType":1,"title":" Which keyword is used to inherit from a class?","options":[" extends"," import"," package"," implements"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4705,"questionId":58694,"questionType":1,"title":" A class in package \"eduserve.app\" must read a private field from a class in package \"eduserve.model\". Which design is most appropriate?","options":[" Use a public getter method provided by the model class."," Change the private field to public."," Remove the package declaration."," Use the new keyword inside the field name."],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2}],"4724":[{"examId":4724,"questionId":59020,"questionType":1,"title":"\tWhich one of the following tag can be used for data on table header? ","options":[" &amp;lt; td&amp;gt;"," &amp;lt; tr&amp;gt;"," &amp;lt; th&amp;gt;"," &amp;lt; thead&amp;gt;"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59024,"questionType":1,"title":"\tWhich one of the following order we need to follow for hyperlink state?","options":[" a:link -&gt; a:visited -&gt; a:hover -&gt; a:active"," a:visited -&gt; a:link -&gt; a:hover -&gt; a:active"," a:active -&gt; a:visited -&gt; a:link -&gt; a:hover "," a:hover -&gt; a:active -&gt; a:visited -&gt; a:link"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59014,"questionType":1,"title":"\tWhich one of the following properties to specify the location or the URL of the Web page to be embedded inside the frame? ","options":[" name"," srcdoc"," src"," none"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":58999,"questionType":1,"title":"\tHow many ways to implement CSS in HTML? ","options":[" 2"," 3"," 1"," None"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59003,"questionType":1,"title":"\tWhich one of the following attribute to implement class selector in HTML tag? ","options":[" id"," name"," class"," type"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59019,"questionType":1,"title":"\tWhich one of the following tag can be used for table header? ","options":[" &amp;lt; table&amp;gt;"," &amp;lt; head&amp;gt;"," &amp;lt; body&amp;gt;"," &amp;lt; thead&amp;gt;"],"answers":["D"],"userAnswers":["D"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59000,"questionType":1,"title":"\tWhich one of the following tags can be used to implement internal CSS? ","options":[" &amp;lt; link&amp;gt;"," &amp;lt; style&amp;gt;"," &amp;lt; head&amp;gt;"," None"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":58998,"questionType":1,"title":"\tWhich one of the following CSS properties is used to control the capitalization of the text? ","options":[" text-transform"," text-decoration"," text-align"," text-indent"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59009,"questionType":1,"title":"\tWhich one of the following tags can be used to specifies the content of the columns? ","options":[" &amp;lt; tbody&amp;gt;"," &amp;lt; tr&amp;gt;"," &amp;lt; td&amp;gt;"," &amp;lt; thead&amp;gt;"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59022,"questionType":1,"title":"\tWhich one of the following properties is used to control the space between the table and the content in the table? ","options":[" colspan "," border "," padding "," text-align "],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":58997,"questionType":1,"title":"\tWhich one of the following CSS properties is used to specify some text in italics by using CSS? ","options":[" font-weight"," font-style"," text-decoration "," text-transform"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59004,"questionType":1,"title":"\tWhich one of the following properties is used to set font-type? ","options":[" font-size"," font-family"," font-weight"," All"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59001,"questionType":1,"title":"\tWhich one of the following CSS has highest priority? ","options":[" External CSS"," Internal CSS"," Inline CSS;"," All of the above"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59017,"questionType":1,"title":"\tWhich one of the following CSS properties can be used to change type of the list? ","options":[" list-style"," list-style-type"," list-style-image"," None"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59012,"questionType":1,"title":"\tWhich one of the following tags can be used to set table title? ","options":[" &amp;lt; title&amp;gt;"," &amp;lt; caption&amp;gt;"," &amp;lt; table&amp;gt;"," &amp;lt; thead&amp;gt;"],"answers":["B"],"userAnswers":["B"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59011,"questionType":1,"title":"\tIn table we have total 4 rows, we want to merge all rows as single cell what is the value do we need to used in rowspan properties? ","options":[" 4"," 5"," 3"," None"],"answers":["B"],"userAnswers":["A"],"score":1,"userScore":0,"type":2},{"examId":4724,"questionId":59002,"questionType":1,"title":"\tWhich one of the following symbol do we need to use for ID selector? ","options":[" #"," *"," ."," $"],"answers":["A"],"userAnswers":["A"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59005,"questionType":1,"title":"\tWhich one of the following properties is used to set text color? ","options":[" font-color"," text-color"," color"," All"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2},{"examId":4724,"questionId":59013,"questionType":1,"title":"\tWhich one of the following CSS properties is used to set the color of the border and text in a table? ","options":[" border-color"," color"," background-color"," text-color"],"answers":["B"],"userAnswers":["A"],"score":1,"userScore":0,"type":2},{"examId":4724,"questionId":59018,"questionType":1,"title":"\tWhich one of the following symbol is used for grouping of selector? ","options":[" #"," $"," ,"," *"],"answers":["C"],"userAnswers":["C"],"score":1,"userScore":1,"type":2}],"4803":[{"examId":4803,"questionId":60189,"questionType":1,"title":" Which Java feature is most suitable when a variable must store one value from a fixed set such as APPROVED, REJECTED, and UNDER_REVIEW?","options":[" enum"," record"," local class"," module"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60190,"questionType":1,"title":" What is the main purpose of a sealed class?","options":[" To delete subclasses automatically"," To replace all interfaces"," To restrict which classes can extend it"," To make every field public"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60191,"questionType":1,"title":" A service method must return registration number, student name, average marks, and status as one stable result object. Which Java feature gives the most concise design?","options":[" A record"," An enum only"," A package statement"," A local variable only"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60192,"questionType":1,"title":" Which casting converts an int value into a double value without an explicit cast?","options":[" Module casting"," Anonymous class casting"," Downcasting without checking"," Widening primitive casting"],"answers":[],"userAnswers":["D"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60193,"questionType":1,"title":" Which inner class type is declared inside a method?","options":[" Local class"," Top-level public class"," Sealed class"," Static nested class"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60194,"questionType":1,"title":" Which of these two statements are true?<br/>   A. An enum is a special Java type used to define a flexible set of named constants. <br/>   B. Enums are useful when a value must be selected from a known list.","options":[" false, true"," true, true"," true, false"," false, false"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60208,"questionType":1,"title":" A finally block is used after a try-catch structure. Which statement is most accurate?","options":[" It is mainly used for cleanup actions that should run after the try-catch flow."," It runs only when the program has no exception."," It changes checked exceptions into unchecked exceptions."," It replaces all catch blocks."],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60195,"questionType":1,"title":" A __________ carries data between different layers or components of an application.","options":[" Data Travel Object"," Data Track Object"," Data Translate Object"," Data Transfer Object"],"answers":[],"userAnswers":["D"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60196,"questionType":1,"title":" A portal design should allow only LoginRequest, PaymentRequest, and ReportRequest to extend PortalRequest. Which design best communicates this restriction?","options":[" Make PortalRequest a sealed class with permitted subclasses"," Remove all subclasses"," Use only public fields"," Use one String variable for every request"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60197,"questionType":1,"title":" An Object variable may contain a StudentSummary record. The code must check the type and then read the record values. Which expression is most suitable?","options":[" new instanceof StudentSummary"," StudentSummary instanceof value"," value == StudentSummary"," value instanceof StudentSummary summary"],"answers":[],"userAnswers":["D"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60198,"questionType":1,"title":" A PortalUser reference may point to a StudentUser object. Which approach safely calls a StudentUser-specific method?","options":[" Cast without checking every time"," Use instanceof pattern matching before calling the method"," Convert the object into an int"," Change the superclass into a record"],"answers":[],"userAnswers":["B"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60199,"questionType":1,"title":" A portal program converts a text value into an integer. The text contains letters instead of digits. Which statement best explains the result?","options":[" The class becomes abstract at runtime."," The program automatically ignores the invalid value."," The JVM automatically changes the letters into zero."," The program may throw a NumberFormatException."],"answers":[],"userAnswers":["D"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60200,"questionType":1,"title":" Which block contains code that may cause an exception?","options":[" package"," catch"," try"," import"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60201,"questionType":1,"title":" Which keyword is used to manually raise an exception object?","options":[" extends"," throw"," exports"," throws"],"answers":[],"userAnswers":["B"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60202,"questionType":1,"title":" What is the main benefit of try-with-resources?","options":[" It replaces unit tests"," It automatically closes declared resources"," It removes all checked exceptions"," It creates enum constants"],"answers":[],"userAnswers":["B"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60203,"questionType":1,"title":" Which class helps represent a value that may be present or absent?","options":[" Optional"," Scanner only"," System"," StringBuilder only"],"answers":[],"userAnswers":["A"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60204,"questionType":1,"title":" Which JUnit 5 assertion checks whether two values are equal?","options":[" assertPackage"," assertThrows"," assertFalse only"," assertEquals"],"answers":[],"userAnswers":["D"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60205,"questionType":1,"title":" A service method returns \"Approved\" when the average is at least 50. Which test expectation is most direct for average 78.8?","options":[" Use only System.out.println()"," assertThrows(IOException.class, ...)"," Delete the test method"," assertEquals(\"Approved\", decision)"],"answers":[],"userAnswers":["D"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60206,"questionType":1,"title":" A service method may or may not find a student email address. Which return style clearly shows that the value may be absent?","options":[" boolean only"," void only"," Optional<String>"," int"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2},{"examId":4803,"questionId":60207,"questionType":1,"title":" A program reads a report using a BufferedReader. Which structure is most suitable when the reader should be closed automatically?","options":[" Only a record header"," Only an enum"," try-with-resources"," Only a switch statement"],"answers":[],"userAnswers":["C"],"score":1,"userScore":null,"type":2}],"4834":[{"examId":4834,"questionId":57626,"questionType":1,"title":"\tWhich one of the following tags enables you to display the alternate content on the browsers that do not support client-side scripting? ","options":[" &amp;lt; SCRIPT&amp;gt;"," &amp;lt; STYLE&amp;gt;"," &amp;lt; NOSCRIPT&amp;gt;"," &amp;lt; META&amp;gt;"],"answers":["C"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57642,"questionType":1,"title":"What is the extension of HTML file? ","options":[" .html"," .htm"," Only A"," A &amp; B Both"],"answers":["D"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57628,"questionType":1,"title":" Which one of the following tags can be used to create ordered list? ","options":[" &amp;lt; OL&amp;gt;"," &amp;lt; UL&amp;gt;"," &amp;lt; LI&amp;gt;"," &amp;lt; DL&amp;gt;"],"answers":["A"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57646,"questionType":1,"title":" Which one of the following tag is used to make the text boldface? ","options":[" &amp;lt; I&amp;gt;"," &amp;lt; B&amp;gt;"," &amp;lt; U&amp;gt;"," None"],"answers":["B"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57625,"questionType":1,"title":"\tWhich one of the following tags is used in an HTML document to set title of web page?","options":[" &amp;lt; BODY&amp;gt;"," &amp;lt; HEAD&amp;gt;"," &amp;lt; TITLE&amp;gt;"," &amp;lt; HTML&amp;gt; "],"answers":["C"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57650,"questionType":1,"title":" What is the shortcut of VS Code to Comment the line?","options":[" CTRL+/"," CTRL+\\"," BOTH"," None"],"answers":["A"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57624,"questionType":1,"title":"\tWhich one of the following tags is used in an HTML document to instruct the browser about the version of HTML? ","options":["&amp;lt; HTML&amp;gt;","&amp;lt; !DOCTYPE HTML&amp;gt;","&amp;lt; TITLE&amp;gt;","&amp;lt; BODY&amp;gt;"],"answers":["B"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57640,"questionType":1,"title":" Which one of the following attribute is used to add specifies the name or the URL of CSS in LINK tag? ","options":[" SRC"," HREF"," &amp;lt; LINK&amp;gt;"," REL"],"answers":["B"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57630,"questionType":1,"title":" Which one of the attribute used to insert image source in &amp;lt; IMG&amp;gt; tag? ","options":[" src"," alt"," name"," href"],"answers":["A"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57645,"questionType":1,"title":" How many tags are present for heading in HTML? ","options":[" 1"," 4"," 6"," None"],"answers":["C"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57652,"questionType":1,"title":" Which of the following tags is used to measuring data and displaying progress bar? ","options":[" &amp;lt; METER&amp;gt;"," &amp;lt; PROGRESS&amp;gt;"," BOTH"," None"],"answers":["C"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57627,"questionType":1,"title":"\tYou need to embed an mp4 file in your HTML document. Which one of the following tags will you use for this purpose? ","options":[" &amp;lt; AUDIO&amp;gt;"," &amp;lt; VIDEO&amp;gt;"," &amp;lt; STYLE&amp;gt;"," &amp;lt; SCRIPT&amp;gt;"],"answers":["B"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57634,"questionType":1,"title":"Which one of the following tag is used in an HTML document to Add JavaScript? ","options":[" &amp;lt; BODY &amp;gt;"," &amp;lt; STYLE&amp;gt;"," &amp;lt; LINK&amp;gt;"," &amp;lt; SCRIPT&amp;gt;"],"answers":["D"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57651,"questionType":1,"title":" Which of the attribute used to specifies the URL of the document that opens on clicking the hyperlink? ","options":[" &amp;lt; A&amp;gt;"," href"," src"," None"],"answers":["B"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57629,"questionType":1,"title":" Which one of the following tags can be used to insert a single line break? ","options":[" &amp;lt; HR&amp;gt;"," &amp;lt; BR&amp;gt;"," &amp;lt; B&amp;gt;"," &amp;lt; U&amp;gt;"],"answers":["B"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57638,"questionType":1,"title":" Which one of the following tag is used to insert photo in HTML? ","options":[" &amp;lt; AUDIO &amp;gt;"," &amp;lt; IMG&amp;gt;"," &amp;lt; BODY&amp;gt;"," &amp;lt; VIDEO&amp;gt;"],"answers":["B"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57635,"questionType":1,"title":" In HTML which tag is using for display content on the Web Page? ","options":[" &amp;lt; HEAD&amp;gt;"," &amp;lt; HTML&amp;gt;"," &amp;lt; BODY&amp;gt;"," &amp;lt; TITLE&amp;gt;"],"answers":["C"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57647,"questionType":1,"title":" Which one of the attribute is used to specifies the style of the bullet to be used in a list? ","options":[" Start"," Reversed"," Type"," None"],"answers":["C"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57633,"questionType":1,"title":"Which one of the following tag is used in an HTML document to Add inline CSS? ","options":[" &amp;lt; SCRIPT&amp;gt;"," &amp;lt; STYLE&amp;gt;"," &amp;lt; LINK&amp;gt;"," &amp;lt; BODY &amp;gt;"],"answers":["B"],"userAnswers":[],"score":1,"userScore":0,"type":2},{"examId":4834,"questionId":57648,"questionType":1,"title":" Which one of the following tag is used to navigate the Web Pages? ","options":[" &amp;lt; A&amp;gt;"," &amp;lt; LINK&amp;gt;"," &amp;lt; STYLE&amp;gt;"," &amp;lt; SCRIPT&amp;gt;"],"answers":["A"],"userAnswers":[],"score":1,"userScore":0,"type":2}]}
+{
+ "4643": [
+  {
+   "examId": 4643,
+   "questionId": 57502,
+   "questionType": 1,
+   "title": " Which feature of Java allows the same compiled bytecode to run on different operating systems where a compatible JVM is available",
+   "options": [
+    " Multithreading",
+    " Manual compilation",
+    " Platform independence",
+    " File naming"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57503,
+   "questionType": 1,
+   "title": " Which file is created after successfully compiling HelloWorld.java?",
+   "options": [
+    " HelloWorld.txt",
+    " HelloWorld.exe",
+    " HelloWorld.class",
+    " HelloWorld.git"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57504,
+   "questionType": 1,
+   "title": " The JVM is a runtime environment, not a text editor or source-code compiler. It executes bytecode after the Java compiler has created the .class file.<br/>   State whether the given statement is true or false.",
+   "options": [
+    " True",
+    " False"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57521,
+   "questionType": 1,
+   "title": " Which loop is guaranteed to execute its body at least once?",
+   "options": [
+    " switch",
+    " do...while",
+    " while",
+    " for"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57505,
+   "questionType": 1,
+   "title": " Which among the following JVM process automatically removes unused objects from heap memory.",
+   "options": [
+    " Garbage Collector",
+    " Heap Memory",
+    " Stack Memory",
+    " JVM"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57506,
+   "questionType": 1,
+   "title": " An IDE simplifies development, but it does not replace the Java compiler or JVM.<br/>   State whether the given statement is true or false.",
+   "options": [
+    " False",
+    " True"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57507,
+   "questionType": 1,
+   "title": " ________________ is an interactive Java tool included with the JDK. It is a quick experiment tool.",
+   "options": [
+    " Command Line",
+    " IntelliJ IDEA",
+    " VS Code",
+    " JShell"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57508,
+   "questionType": 1,
+   "title": " A Java project folder initialized using git init which is tracked by Git. Which term among the following suits this condition.",
+   "options": [
+    " Commit",
+    " Push",
+    " Remote",
+    " Repository"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57509,
+   "questionType": 1,
+   "title": " Which command is used to compile a Java source file from the command line?",
+   "options": [
+    " jshell",
+    " java",
+    " javac",
+    " git"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57510,
+   "questionType": 1,
+   "title": " Which component executes Java bytecode?",
+   "options": [
+    " Git",
+    " JVM",
+    " JDK",
+    " Maven"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57511,
+   "questionType": 1,
+   "title": " Which one of the following options is the correct extension of a Java source file?",
+   "options": [
+    " .jav",
+    " .JAVA",
+    " .class",
+    " .java"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57512,
+   "questionType": 1,
+   "title": " A reserved word, also called keyword, has a predefined meaning in the Java language. Which among the following is correct.",
+   "options": [
+    " int",
+    " constant",
+    " method",
+    " variable"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57513,
+   "questionType": 1,
+   "title": " Which one of the following is a valid Java identifier?",
+   "options": [
+    " studentName",
+    " student-name",
+    " class",
+    " 2studentName"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57514,
+   "questionType": 1,
+   "title": " A variable declared with final must be assigned only once. After assignment, Java does not allow the program to change its value.<br/>    State whether the given statement is true or false.",
+   "options": [
+    " True",
+    " False"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57515,
+   "questionType": 1,
+   "title": " What is autoboxing in Java?",
+   "options": [
+    " Converting a class into an object",
+    " Converting bytecode into machine code",
+    " Converting a primitive value into a wrapper object automatically",
+    " Converting a string into a package"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57516,
+   "questionType": 1,
+   "title": " Which operator is used to check whether two values are equal in Java?",
+   "options": [
+    " =",
+    " !=",
+    " <=",
+    " =="
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57517,
+   "questionType": 1,
+   "title": " In Java, _____________ is commonly used to display output on the console and the _____________ class can be used to read input from the keyboard.",
+   "options": [
+    " System.out.display(), Reader",
+    " None of the above",
+    " Both A and B",
+    " System.out.println(), Scanner"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57518,
+   "questionType": 1,
+   "title": " Which Scanner method is commonly used to read a complete line of text?",
+   "options": [
+    " nextDouble()",
+    " nextLine()",
+    " nextInt()",
+    " nextBoolean()"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57519,
+   "questionType": 1,
+   "title": " What happens when the double value 89.75 is cast to int?",
+   "options": [
+    " It becomes 89.75",
+    " It causes a compiler error always",
+    " It becomes 90",
+    " It becomes 89"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4643,
+   "questionId": 57520,
+   "questionType": 1,
+   "title": " Which part of a switch statement runs when no case value matches?",
+   "options": [
+    " break",
+    " default",
+    " return",
+    " continue"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  }
+ ],
+ "4668": [
+  {
+   "examId": 4668,
+   "questionId": 57630,
+   "questionType": 1,
+   "title": " Which one of the attribute used to insert image source in &amp;lt; IMG&amp;gt; tag? ",
+   "options": [
+    " src",
+    " alt",
+    " name",
+    " href"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57642,
+   "questionType": 1,
+   "title": "What is the extension of HTML file? ",
+   "options": [
+    " .html",
+    " .htm",
+    " Only A",
+    " A &amp; B Both"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57625,
+   "questionType": 1,
+   "title": "\tWhich one of the following tags is used in an HTML document to set title of web page?",
+   "options": [
+    " &amp;lt; BODY&amp;gt;",
+    " &amp;lt; HEAD&amp;gt;",
+    " &amp;lt; TITLE&amp;gt;",
+    " &amp;lt; HTML&amp;gt; "
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57633,
+   "questionType": 1,
+   "title": "Which one of the following tag is used in an HTML document to Add inline CSS? ",
+   "options": [
+    " &amp;lt; SCRIPT&amp;gt;",
+    " &amp;lt; STYLE&amp;gt;",
+    " &amp;lt; LINK&amp;gt;",
+    " &amp;lt; BODY &amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57631,
+   "questionType": 1,
+   "title": " Which one of the attribute used to set size of image? ",
+   "options": [
+    " &amp;lt; IMG&amp;gt;",
+    " HEIGHT &amp; WIDTH",
+    " SRC",
+    " ALT"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57627,
+   "questionType": 1,
+   "title": "\tYou need to embed an mp4 file in your HTML document. Which one of the following tags will you use for this purpose? ",
+   "options": [
+    " &amp;lt; AUDIO&amp;gt;",
+    " &amp;lt; VIDEO&amp;gt;",
+    " &amp;lt; STYLE&amp;gt;",
+    " &amp;lt; SCRIPT&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57629,
+   "questionType": 1,
+   "title": " Which one of the following tags can be used to insert a single line break? ",
+   "options": [
+    " &amp;lt; HR&amp;gt;",
+    " &amp;lt; BR&amp;gt;",
+    " &amp;lt; B&amp;gt;",
+    " &amp;lt; U&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57646,
+   "questionType": 1,
+   "title": " Which one of the following tag is used to make the text boldface? ",
+   "options": [
+    " &amp;lt; I&amp;gt;",
+    " &amp;lt; B&amp;gt;",
+    " &amp;lt; U&amp;gt;",
+    " None"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57624,
+   "questionType": 1,
+   "title": "\tWhich one of the following tags is used in an HTML document to instruct the browser about the version of HTML? ",
+   "options": [
+    "&amp;lt; HTML&amp;gt;",
+    "&amp;lt; !DOCTYPE HTML&amp;gt;",
+    "&amp;lt; TITLE&amp;gt;",
+    "&amp;lt; BODY&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57653,
+   "questionType": 1,
+   "title": "What is the image format we can use in HTML &amp;lt; IMG&amp;gt; tag?",
+   "options": [
+    " GIF",
+    " JPEG",
+    " PNG",
+    " All of the above"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57641,
+   "questionType": 1,
+   "title": " Which one of the following tag is used to specifies a base URL or address for all the related links on a page? ",
+   "options": [
+    " &amp;lt; BASE&amp;gt;",
+    " &amp;lt; A&amp;gt;",
+    " &amp;lt; BODY&amp;gt;",
+    " &amp;lt; HEAD&amp;gt;"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57652,
+   "questionType": 1,
+   "title": " Which of the following tags is used to measuring data and displaying progress bar? ",
+   "options": [
+    " &amp;lt; METER&amp;gt;",
+    " &amp;lt; PROGRESS&amp;gt;",
+    " BOTH",
+    " None"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57650,
+   "questionType": 1,
+   "title": " What is the shortcut of VS Code to Comment the line?",
+   "options": [
+    " CTRL+/",
+    " CTRL+\\",
+    " BOTH",
+    " None"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57637,
+   "questionType": 1,
+   "title": " Which one of the following tag is used to create menu in HTML? ",
+   "options": [
+    " &amp;lt; NAV &amp;gt;",
+    " &amp;lt; MENU&amp;gt;",
+    " &amp;lt; BODY&amp;gt;",
+    " &amp;lt; HR&amp;gt;"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57648,
+   "questionType": 1,
+   "title": " Which one of the following tag is used to navigate the Web Pages? ",
+   "options": [
+    " &amp;lt; A&amp;gt;",
+    " &amp;lt; LINK&amp;gt;",
+    " &amp;lt; STYLE&amp;gt;",
+    " &amp;lt; SCRIPT&amp;gt;"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57645,
+   "questionType": 1,
+   "title": " How many tags are present for heading in HTML? ",
+   "options": [
+    " 1",
+    " 4",
+    " 6",
+    " None"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57635,
+   "questionType": 1,
+   "title": " In HTML which tag is using for display content on the Web Page? ",
+   "options": [
+    " &amp;lt; HEAD&amp;gt;",
+    " &amp;lt; HTML&amp;gt;",
+    " &amp;lt; BODY&amp;gt;",
+    " &amp;lt; TITLE&amp;gt;"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57651,
+   "questionType": 1,
+   "title": " Which of the attribute used to specifies the URL of the document that opens on clicking the hyperlink? ",
+   "options": [
+    " &amp;lt; A&amp;gt;",
+    " href",
+    " src",
+    " None"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57643,
+   "questionType": 1,
+   "title": " Which one of the following tag is used to define section in a document? ",
+   "options": [
+    " &amp;lt; ASIDE&amp;gt;",
+    " &amp;lt; DIV&amp;gt;",
+    " &amp;lt; P&amp;gt;",
+    " &amp;lt; H1&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4668,
+   "questionId": 57638,
+   "questionType": 1,
+   "title": " Which one of the following tag is used to insert photo in HTML? ",
+   "options": [
+    " &amp;lt; AUDIO &amp;gt;",
+    " &amp;lt; IMG&amp;gt;",
+    " &amp;lt; BODY&amp;gt;",
+    " &amp;lt; VIDEO&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  }
+ ],
+ "4676": [
+  {
+   "examId": 4676,
+   "questionId": 57754,
+   "questionType": 1,
+   "title": " Which feature of Java allows the same compiled bytecode to run on different operating systems where a compatible JVM is available",
+   "options": [
+    " Multithreading",
+    " File naming",
+    " Platform independence",
+    " Manual compilation"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57755,
+   "questionType": 1,
+   "title": " Which file is created after successfully compiling HelloWorld.java?",
+   "options": [
+    " HelloWorld.txt",
+    " HelloWorld.git",
+    " HelloWorld.exe",
+    " HelloWorld.class"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57756,
+   "questionType": 1,
+   "title": " The JVM is a runtime environment, not a text editor or source-code compiler. It executes bytecode after the Java compiler has created the .class file.<br/>   State whether the given statement is true or false.",
+   "options": [
+    " True",
+    " False"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57757,
+   "questionType": 1,
+   "title": " Which among the following JVM process automatically removes unused objects from heap memory.",
+   "options": [
+    " Garbage Collector",
+    " Heap Memory",
+    " Stack Memory",
+    " JVM"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57758,
+   "questionType": 1,
+   "title": " An IDE simplifies development, but it does not replace the Java compiler or JVM.<br/>   State whether the given statement is true or false.",
+   "options": [
+    " True",
+    " False"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57759,
+   "questionType": 1,
+   "title": " ________________ is an interactive Java tool included with the JDK. It is a quick experiment tool.",
+   "options": [
+    " JShell",
+    " IntelliJ IDEA",
+    " Command Line",
+    " VS Code"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57760,
+   "questionType": 1,
+   "title": " A Java project folder initialized using git init which is tracked by Git. Which term among the following suits this condition.",
+   "options": [
+    " Remote",
+    " Repository",
+    " Commit",
+    " Push"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57761,
+   "questionType": 1,
+   "title": " Which command is used to compile a Java source file from the command line?",
+   "options": [
+    " java",
+    " jshell",
+    " git",
+    " javac"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57762,
+   "questionType": 1,
+   "title": " Which component executes Java bytecode?",
+   "options": [
+    " JDK",
+    " Git",
+    " Maven",
+    " JVM"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57763,
+   "questionType": 1,
+   "title": " Which one of the following options is the correct extension of a Java source file?",
+   "options": [
+    " .jav",
+    " .java",
+    " .class",
+    " .JAVA"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57764,
+   "questionType": 1,
+   "title": " A reserved word, also called keyword, has a predefined meaning in the Java language. Which among the following is correct.",
+   "options": [
+    " variable",
+    " int",
+    " method",
+    " constant"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57765,
+   "questionType": 1,
+   "title": " Which one of the following is a valid Java identifier?",
+   "options": [
+    " 2studentName",
+    " class",
+    " student-name",
+    " studentName"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57773,
+   "questionType": 1,
+   "title": " Which loop is guaranteed to execute its body at least once?",
+   "options": [
+    " while",
+    " for",
+    " do...while",
+    " switch"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57766,
+   "questionType": 1,
+   "title": " A variable declared with final must be assigned only once. After assignment, Java does not allow the program to change its value.<br/>    State whether the given statement is true or false.",
+   "options": [
+    " False",
+    " True"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57767,
+   "questionType": 1,
+   "title": " What is autoboxing in Java?",
+   "options": [
+    " Converting a string into a package",
+    " Converting a primitive value into a wrapper object automatically",
+    " Converting a class into an object",
+    " Converting bytecode into machine code"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57768,
+   "questionType": 1,
+   "title": " Which operator is used to check whether two values are equal in Java?",
+   "options": [
+    " =",
+    " !=",
+    " <=",
+    " =="
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57769,
+   "questionType": 1,
+   "title": " In Java, _____________ is commonly used to display output on the console and the _____________ class can be used to read input from the keyboard.",
+   "options": [
+    " None of the above",
+    " Both A and B",
+    " System.out.display(), Reader",
+    " System.out.println(), Scanner"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57770,
+   "questionType": 1,
+   "title": " Which Scanner method is commonly used to read a complete line of text?",
+   "options": [
+    " nextInt()",
+    " nextLine()",
+    " nextDouble()",
+    " nextBoolean()"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57771,
+   "questionType": 1,
+   "title": " What happens when the double value 89.75 is cast to int?",
+   "options": [
+    " It becomes 89",
+    " It becomes 89.75",
+    " It causes a compiler error always",
+    " It becomes 90"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4676,
+   "questionId": 57772,
+   "questionType": 1,
+   "title": " Which part of a switch statement runs when no case value matches?",
+   "options": [
+    " return",
+    " continue",
+    " break",
+    " default"
+   ],
+   "answers": [],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  }
+ ],
+ "4705": [
+  {
+   "examId": 4705,
+   "questionId": 58676,
+   "questionType": 1,
+   "title": " An array is useful when the ______________ is known and the values belong to the same category.",
+   "options": [
+    " Data Type",
+    " Number of values",
+    " length",
+    " index"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "B"
+   ],
+   "refWhy": "数组适用于元素个数已知且同类型的场景（PPT 原文：when the number of values is known）；声明时即固定长度。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58677,
+   "questionType": 1,
+   "title": " A program stores marks in int[] marks = 72, 38, 81, 67. Which expression correctly checks whether the second subject needs improvement?",
+   "options": [
+    " marks[4] < 40",
+    " marks[1] < 40",
+    " marks[2] < 40",
+    " marks.length < 40"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "B"
+   ],
+   "refWhy": "第二科 = 下标 1（下标从 0 开始）：marks[1] = 38 < 40。marks[4] 会越界。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58678,
+   "questionType": 1,
+   "title": " In int[][] marks = {{60, 70}, {80, 90}}, which value is returned by marks[1][0]?",
+   "options": [
+    " 80",
+    " 60",
+    " 70",
+    " 90"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "二维数组先行后列：marks[1] 是第 2 行 {80, 90}，再取 [0] 得 80。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58679,
+   "questionType": 1,
+   "title": " In a array traversal a _____________ is commonly used because the array length is known.",
+   "options": [
+    " if statement",
+    " while loop",
+    " for loop",
+    " switch statement"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "数组长度已知时用 for 循环按下标遍历最合适（PPT：for loop when number of repetitions is known）。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58680,
+   "questionType": 1,
+   "title": " A marks array is sorted using Arrays.sort(marks). Which statement is reliable after sorting in ascending order?",
+   "options": [
+    " marks[marks.length - 1] stores the highest mark",
+    " marks[0] stores the highest mark",
+    " marks[marks.length] stores the highest mark",
+    " The original order is preserved"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "Arrays.sort 升序后最大值在末尾 marks[marks.length - 1]；marks[marks.length] 越界。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58681,
+   "questionType": 1,
+   "title": " A user enters \"cse\" as a department value. Which expression is most suitable for checking whether it represents CSE regardless of spaces and case?",
+   "options": [
+    " department == \"CSE\"",
+    " department.contains(\"c\")",
+    " department.trim().equalsIgnoreCase(\"CSE\")",
+    " department.length() == 3"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "去首尾空格 + 忽略大小写比较：department.trim().equalsIgnoreCase(\"CSE\")。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58682,
+   "questionType": 1,
+   "title": " A portal receives attendance as the text value \"82.5\" from a form. Which method should be used before comparing it with 75.0?",
+   "options": [
+    " Math.round(\"82.5\")",
+    " Integer.parseInt(\"82.5\")",
+    " Double.parseDouble(\"82.5\")",
+    " Boolean.parseBoolean(\"82.5\")"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "文本转 double 用 Double.parseDouble(\"82.5\")；Integer.parseInt 不接受小数、Boolean 也不对。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58695,
+   "questionType": 1,
+   "title": " The ____________ keyword calls a superclass constructor or accesses superclass behavior. It should be used when subclass initialization depends on superclass initialization.",
+   "options": [
+    " extends",
+    " public",
+    " this",
+    " super"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "D"
+   ],
+   "refWhy": "super 用于调用父类构造器/访问父类成员；this 指当前对象，extends 只是声明继承。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58683,
+   "questionType": 1,
+   "title": " A report must display 2026-07-15 as 15-Jul-2026. Which formatter pattern is most suitable?",
+   "options": [
+    " dd-MMM-yyyy",
+    " HH:mm:ss",
+    " MM/dd/yyyy",
+    " yyyy-MM-dd"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "2026-07-15 → 15-Jul-2026 即 两位日-英文月缩写-四位年 = dd-MMM-yyyy。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58684,
+   "questionType": 1,
+   "title": " Which feature is suitable for writing multi-line SQL or JSON text in Java source code?",
+   "options": [
+    " Wrapper class",
+    " Two-dimensional array",
+    " LocalTime",
+    " Text block"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "D"
+   ],
+   "refWhy": "多行 SQL/JSON 文本用 Text Block（\"\"\" … \"\"\"）。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58685,
+   "questionType": 1,
+   "title": " Which method can check whether a String matches a regex pattern?",
+   "options": [
+    " format()",
+    " matches()",
+    " equals()",
+    " append()"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "B"
+   ],
+   "refWhy": "String.matches(regex) 判断整个字符串是否匹配正则。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58686,
+   "questionType": 1,
+   "title": " A class defines the structure from which objects are created. State whether the given statement is true or false.",
+   "options": [
+    " False",
+    " True"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "B"
+   ],
+   "refWhy": "「类是创建对象的结构/模板」表述正确 → True。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58687,
+   "questionType": 1,
+   "title": " A class has three constructors: one with no parameter, one with two String parameters, and one with two String parameters plus one int parameter. What concept is demonstrated?",
+   "options": [
+    " Method overriding",
+    " Polymorphic reference only",
+    " Package importing",
+    " Constructor overloading"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "D"
+   ],
+   "refWhy": "同一个类中多个同名、参数列表不同的构造器 = 构造器重载（Constructor overloading）。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58688,
+   "questionType": 1,
+   "title": " ______________ means keeping data and the methods that operate on that data together while controlling access to the internal state of an object.",
+   "options": [
+    " Class",
+    " polymorphism",
+    " Encapsulation",
+    " Inheritance"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "把数据与操作数据的方法放在一起并控制访问 = 封装（Encapsulation）。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58689,
+   "questionType": 1,
+   "title": " ______________ means defining multiple methods with the same name but different parameter lists in the same class.",
+   "options": [
+    " Constructor Overloading",
+    " Method Overriding",
+    " Method Overloading",
+    " Constructor Overriding"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "同名、参数列表不同 → 方法重载（Method Overloading），不是重写。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58690,
+   "questionType": 1,
+   "title": " A loop calls showDashboard() on an array of PortalMember references. The output differs for student, faculty, and admin objects. What makes this possible?",
+   "options": [
+    " The compiler removes all subclasses.",
+    " Every object must have exactly the same field values.",
+    " The same reference type points to objects whose overridden methods run at runtime.",
+    " The array sorts the objects before calling the method."
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "多态：父类引用指向子类对象，运行时调用被重写的方法，输出随实际对象类型而变。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58691,
+   "questionType": 1,
+   "title": " Which operator is used to create an object?",
+   "options": [
+    " this",
+    " super",
+    " new",
+    " extends"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "new 运算符用于创建对象。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58692,
+   "questionType": 1,
+   "title": " Which access modifier restricts access to the same class only?",
+   "options": [
+    " private",
+    " default",
+    " public",
+    " protected"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "private 仅本类可见；default 同包、protected 同包+子类、public 全局。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58693,
+   "questionType": 1,
+   "title": " Which keyword is used to inherit from a class?",
+   "options": [
+    " extends",
+    " import",
+    " package",
+    " implements"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "extends 继承类；implements 用于实现接口。"
+  },
+  {
+   "examId": 4705,
+   "questionId": 58694,
+   "questionType": 1,
+   "title": " A class in package \"eduserve.app\" must read a private field from a class in package \"eduserve.model\". Which design is most appropriate?",
+   "options": [
+    " Use a public getter method provided by the model class.",
+    " Change the private field to public.",
+    " Remove the package declaration.",
+    " Use the new keyword inside the field name."
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "跨包读取另一类的 private 字段应通过 public getter，而不是破坏封装改可见性。"
+  }
+ ],
+ "4724": [
+  {
+   "examId": 4724,
+   "questionId": 59020,
+   "questionType": 1,
+   "title": "\tWhich one of the following tag can be used for data on table header? ",
+   "options": [
+    " &amp;lt; td&amp;gt;",
+    " &amp;lt; tr&amp;gt;",
+    " &amp;lt; th&amp;gt;",
+    " &amp;lt; thead&amp;gt;"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59024,
+   "questionType": 1,
+   "title": "\tWhich one of the following order we need to follow for hyperlink state?",
+   "options": [
+    " a:link -&gt; a:visited -&gt; a:hover -&gt; a:active",
+    " a:visited -&gt; a:link -&gt; a:hover -&gt; a:active",
+    " a:active -&gt; a:visited -&gt; a:link -&gt; a:hover ",
+    " a:hover -&gt; a:active -&gt; a:visited -&gt; a:link"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59014,
+   "questionType": 1,
+   "title": "\tWhich one of the following properties to specify the location or the URL of the Web page to be embedded inside the frame? ",
+   "options": [
+    " name",
+    " srcdoc",
+    " src",
+    " none"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 58999,
+   "questionType": 1,
+   "title": "\tHow many ways to implement CSS in HTML? ",
+   "options": [
+    " 2",
+    " 3",
+    " 1",
+    " None"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59003,
+   "questionType": 1,
+   "title": "\tWhich one of the following attribute to implement class selector in HTML tag? ",
+   "options": [
+    " id",
+    " name",
+    " class",
+    " type"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59019,
+   "questionType": 1,
+   "title": "\tWhich one of the following tag can be used for table header? ",
+   "options": [
+    " &amp;lt; table&amp;gt;",
+    " &amp;lt; head&amp;gt;",
+    " &amp;lt; body&amp;gt;",
+    " &amp;lt; thead&amp;gt;"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59000,
+   "questionType": 1,
+   "title": "\tWhich one of the following tags can be used to implement internal CSS? ",
+   "options": [
+    " &amp;lt; link&amp;gt;",
+    " &amp;lt; style&amp;gt;",
+    " &amp;lt; head&amp;gt;",
+    " None"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 58998,
+   "questionType": 1,
+   "title": "\tWhich one of the following CSS properties is used to control the capitalization of the text? ",
+   "options": [
+    " text-transform",
+    " text-decoration",
+    " text-align",
+    " text-indent"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59009,
+   "questionType": 1,
+   "title": "\tWhich one of the following tags can be used to specifies the content of the columns? ",
+   "options": [
+    " &amp;lt; tbody&amp;gt;",
+    " &amp;lt; tr&amp;gt;",
+    " &amp;lt; td&amp;gt;",
+    " &amp;lt; thead&amp;gt;"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59022,
+   "questionType": 1,
+   "title": "\tWhich one of the following properties is used to control the space between the table and the content in the table? ",
+   "options": [
+    " colspan ",
+    " border ",
+    " padding ",
+    " text-align "
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 58997,
+   "questionType": 1,
+   "title": "\tWhich one of the following CSS properties is used to specify some text in italics by using CSS? ",
+   "options": [
+    " font-weight",
+    " font-style",
+    " text-decoration ",
+    " text-transform"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59004,
+   "questionType": 1,
+   "title": "\tWhich one of the following properties is used to set font-type? ",
+   "options": [
+    " font-size",
+    " font-family",
+    " font-weight",
+    " All"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59001,
+   "questionType": 1,
+   "title": "\tWhich one of the following CSS has highest priority? ",
+   "options": [
+    " External CSS",
+    " Internal CSS",
+    " Inline CSS;",
+    " All of the above"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59017,
+   "questionType": 1,
+   "title": "\tWhich one of the following CSS properties can be used to change type of the list? ",
+   "options": [
+    " list-style",
+    " list-style-type",
+    " list-style-image",
+    " None"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59012,
+   "questionType": 1,
+   "title": "\tWhich one of the following tags can be used to set table title? ",
+   "options": [
+    " &amp;lt; title&amp;gt;",
+    " &amp;lt; caption&amp;gt;",
+    " &amp;lt; table&amp;gt;",
+    " &amp;lt; thead&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59011,
+   "questionType": 1,
+   "title": "\tIn table we have total 4 rows, we want to merge all rows as single cell what is the value do we need to used in rowspan properties? ",
+   "options": [
+    " 4",
+    " 5",
+    " 3",
+    " None"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59002,
+   "questionType": 1,
+   "title": "\tWhich one of the following symbol do we need to use for ID selector? ",
+   "options": [
+    " #",
+    " *",
+    " .",
+    " $"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59005,
+   "questionType": 1,
+   "title": "\tWhich one of the following properties is used to set text color? ",
+   "options": [
+    " font-color",
+    " text-color",
+    " color",
+    " All"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59013,
+   "questionType": 1,
+   "title": "\tWhich one of the following CSS properties is used to set the color of the border and text in a table? ",
+   "options": [
+    " border-color",
+    " color",
+    " background-color",
+    " text-color"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4724,
+   "questionId": 59018,
+   "questionType": 1,
+   "title": "\tWhich one of the following symbol is used for grouping of selector? ",
+   "options": [
+    " #",
+    " $",
+    " ,",
+    " *"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": 1,
+   "type": 2
+  }
+ ],
+ "4803": [
+  {
+   "examId": 4803,
+   "questionId": 60189,
+   "questionType": 1,
+   "title": " Which Java feature is most suitable when a variable must store one value from a fixed set such as APPROVED, REJECTED, and UNDER_REVIEW?",
+   "options": [
+    " enum",
+    " record",
+    " local class",
+    " module"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "固定一组常量值（APPROVED/REJECTED/UNDER_REVIEW）用 enum 最合适。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60190,
+   "questionType": 1,
+   "title": " What is the main purpose of a sealed class?",
+   "options": [
+    " To delete subclasses automatically",
+    " To replace all interfaces",
+    " To restrict which classes can extend it",
+    " To make every field public"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "sealed class 的作用是限制哪些类可以继承它。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60191,
+   "questionType": 1,
+   "title": " A service method must return registration number, student name, average marks, and status as one stable result object. Which Java feature gives the most concise design?",
+   "options": [
+    " A record",
+    " An enum only",
+    " A package statement",
+    " A local variable only"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "多个字段聚合成一个不可变结果对象 → record 最简洁。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60192,
+   "questionType": 1,
+   "title": " Which casting converts an int value into a double value without an explicit cast?",
+   "options": [
+    " Module casting",
+    " Anonymous class casting",
+    " Downcasting without checking",
+    " Widening primitive casting"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "D"
+   ],
+   "refWhy": "int → double 属于宽化基本类型转换（widening primitive conversion），无需显式强转。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60193,
+   "questionType": 1,
+   "title": " Which inner class type is declared inside a method?",
+   "options": [
+    " Local class",
+    " Top-level public class",
+    " Sealed class",
+    " Static nested class"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "声明在方法体内的类叫局部类（Local class）。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60194,
+   "questionType": 1,
+   "title": " Which of these two statements are true?<br/>   A. An enum is a special Java type used to define a flexible set of named constants. <br/>   B. Enums are useful when a value must be selected from a known list.",
+   "options": [
+    " false, true",
+    " true, true",
+    " true, false",
+    " false, false"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "A 说 enum 是 flexible set 错（enum 是 fixed set）；B「值来自已知列表」对 → false, true。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60208,
+   "questionType": 1,
+   "title": " A finally block is used after a try-catch structure. Which statement is most accurate?",
+   "options": [
+    " It is mainly used for cleanup actions that should run after the try-catch flow.",
+    " It runs only when the program has no exception.",
+    " It changes checked exceptions into unchecked exceptions.",
+    " It replaces all catch blocks."
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "finally 放清理代码，无论是否发生异常都会执行（除 System.exit 等特例）。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60195,
+   "questionType": 1,
+   "title": " A __________ carries data between different layers or components of an application.",
+   "options": [
+    " Data Travel Object",
+    " Data Track Object",
+    " Data Translate Object",
+    " Data Transfer Object"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "D"
+   ],
+   "refWhy": "在层/组件之间传递数据的对象 = Data Transfer Object（DTO）。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60196,
+   "questionType": 1,
+   "title": " A portal design should allow only LoginRequest, PaymentRequest, and ReportRequest to extend PortalRequest. Which design best communicates this restriction?",
+   "options": [
+    " Make PortalRequest a sealed class with permitted subclasses",
+    " Remove all subclasses",
+    " Use only public fields",
+    " Use one String variable for every request"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "sealed class + permits 精确列出允许的子类。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60197,
+   "questionType": 1,
+   "title": " An Object variable may contain a StudentSummary record. The code must check the type and then read the record values. Which expression is most suitable?",
+   "options": [
+    " new instanceof StudentSummary",
+    " StudentSummary instanceof value",
+    " value == StudentSummary",
+    " value instanceof StudentSummary summary"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "D"
+   ],
+   "refWhy": "instanceof 模式匹配：value instanceof StudentSummary summary，判断并绑定变量。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60198,
+   "questionType": 1,
+   "title": " A PortalUser reference may point to a StudentUser object. Which approach safely calls a StudentUser-specific method?",
+   "options": [
+    " Cast without checking every time",
+    " Use instanceof pattern matching before calling the method",
+    " Convert the object into an int",
+    " Change the superclass into a record"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "B"
+   ],
+   "refWhy": "先用 instanceof 判断类型再调用子类方法，避免 ClassCastException。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60199,
+   "questionType": 1,
+   "title": " A portal program converts a text value into an integer. The text contains letters instead of digits. Which statement best explains the result?",
+   "options": [
+    " The class becomes abstract at runtime.",
+    " The program automatically ignores the invalid value.",
+    " The JVM automatically changes the letters into zero.",
+    " The program may throw a NumberFormatException."
+   ],
+   "answers": [],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "D"
+   ],
+   "refWhy": "文本含字母时 parseInt 会抛 NumberFormatException。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60200,
+   "questionType": 1,
+   "title": " Which block contains code that may cause an exception?",
+   "options": [
+    " package",
+    " catch",
+    " try",
+    " import"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "try 块包含可能抛出异常的代码；catch 负责处理。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60201,
+   "questionType": 1,
+   "title": " Which keyword is used to manually raise an exception object?",
+   "options": [
+    " extends",
+    " throw",
+    " exports",
+    " throws"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "B"
+   ],
+   "refWhy": "throw 手动抛出异常对象；throws 只用于方法声明的异常列表。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60202,
+   "questionType": 1,
+   "title": " What is the main benefit of try-with-resources?",
+   "options": [
+    " It replaces unit tests",
+    " It automatically closes declared resources",
+    " It removes all checked exceptions",
+    " It creates enum constants"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "B"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "B"
+   ],
+   "refWhy": "try-with-resources 会自动关闭声明的资源。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60203,
+   "questionType": 1,
+   "title": " Which class helps represent a value that may be present or absent?",
+   "options": [
+    " Optional",
+    " Scanner only",
+    " System",
+    " StringBuilder only"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "A"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "A"
+   ],
+   "refWhy": "Optional 表示一个值可能存在也可能缺失。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60204,
+   "questionType": 1,
+   "title": " Which JUnit 5 assertion checks whether two values are equal?",
+   "options": [
+    " assertPackage",
+    " assertThrows",
+    " assertFalse only",
+    " assertEquals"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "D"
+   ],
+   "refWhy": "JUnit 5 用 assertEquals 断言两个值相等。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60205,
+   "questionType": 1,
+   "title": " A service method returns \"Approved\" when the average is at least 50. Which test expectation is most direct for average 78.8?",
+   "options": [
+    " Use only System.out.println()",
+    " assertThrows(IOException.class, ...)",
+    " Delete the test method",
+    " assertEquals(\"Approved\", decision)"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "D"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "D"
+   ],
+   "refWhy": "78.8 ≥ 50 应返回 \"Approved\"，最直接断言 assertEquals(\"Approved\", decision)。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60206,
+   "questionType": 1,
+   "title": " A service method may or may not find a student email address. Which return style clearly shows that the value may be absent?",
+   "options": [
+    " boolean only",
+    " void only",
+    " Optional<String>",
+    " int"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "可能查不到 → 返回 Optional<String> 明确表示值可能缺失。"
+  },
+  {
+   "examId": 4803,
+   "questionId": 60207,
+   "questionType": 1,
+   "title": " A program reads a report using a BufferedReader. Which structure is most suitable when the reader should be closed automatically?",
+   "options": [
+    " Only a record header",
+    " Only an enum",
+    " try-with-resources",
+    " Only a switch statement"
+   ],
+   "answers": [],
+   "userAnswers": [
+    "C"
+   ],
+   "score": 1,
+   "userScore": null,
+   "type": 2,
+   "refAnswers": [
+    "C"
+   ],
+   "refWhy": "BufferedReader 需关闭 → 用 try-with-resources 自动 close。"
+  }
+ ],
+ "4834": [
+  {
+   "examId": 4834,
+   "questionId": 57626,
+   "questionType": 1,
+   "title": "\tWhich one of the following tags enables you to display the alternate content on the browsers that do not support client-side scripting? ",
+   "options": [
+    " &amp;lt; SCRIPT&amp;gt;",
+    " &amp;lt; STYLE&amp;gt;",
+    " &amp;lt; NOSCRIPT&amp;gt;",
+    " &amp;lt; META&amp;gt;"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57642,
+   "questionType": 1,
+   "title": "What is the extension of HTML file? ",
+   "options": [
+    " .html",
+    " .htm",
+    " Only A",
+    " A &amp; B Both"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57628,
+   "questionType": 1,
+   "title": " Which one of the following tags can be used to create ordered list? ",
+   "options": [
+    " &amp;lt; OL&amp;gt;",
+    " &amp;lt; UL&amp;gt;",
+    " &amp;lt; LI&amp;gt;",
+    " &amp;lt; DL&amp;gt;"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57646,
+   "questionType": 1,
+   "title": " Which one of the following tag is used to make the text boldface? ",
+   "options": [
+    " &amp;lt; I&amp;gt;",
+    " &amp;lt; B&amp;gt;",
+    " &amp;lt; U&amp;gt;",
+    " None"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57625,
+   "questionType": 1,
+   "title": "\tWhich one of the following tags is used in an HTML document to set title of web page?",
+   "options": [
+    " &amp;lt; BODY&amp;gt;",
+    " &amp;lt; HEAD&amp;gt;",
+    " &amp;lt; TITLE&amp;gt;",
+    " &amp;lt; HTML&amp;gt; "
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57650,
+   "questionType": 1,
+   "title": " What is the shortcut of VS Code to Comment the line?",
+   "options": [
+    " CTRL+/",
+    " CTRL+\\",
+    " BOTH",
+    " None"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57624,
+   "questionType": 1,
+   "title": "\tWhich one of the following tags is used in an HTML document to instruct the browser about the version of HTML? ",
+   "options": [
+    "&amp;lt; HTML&amp;gt;",
+    "&amp;lt; !DOCTYPE HTML&amp;gt;",
+    "&amp;lt; TITLE&amp;gt;",
+    "&amp;lt; BODY&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57640,
+   "questionType": 1,
+   "title": " Which one of the following attribute is used to add specifies the name or the URL of CSS in LINK tag? ",
+   "options": [
+    " SRC",
+    " HREF",
+    " &amp;lt; LINK&amp;gt;",
+    " REL"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57630,
+   "questionType": 1,
+   "title": " Which one of the attribute used to insert image source in &amp;lt; IMG&amp;gt; tag? ",
+   "options": [
+    " src",
+    " alt",
+    " name",
+    " href"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57645,
+   "questionType": 1,
+   "title": " How many tags are present for heading in HTML? ",
+   "options": [
+    " 1",
+    " 4",
+    " 6",
+    " None"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57652,
+   "questionType": 1,
+   "title": " Which of the following tags is used to measuring data and displaying progress bar? ",
+   "options": [
+    " &amp;lt; METER&amp;gt;",
+    " &amp;lt; PROGRESS&amp;gt;",
+    " BOTH",
+    " None"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57627,
+   "questionType": 1,
+   "title": "\tYou need to embed an mp4 file in your HTML document. Which one of the following tags will you use for this purpose? ",
+   "options": [
+    " &amp;lt; AUDIO&amp;gt;",
+    " &amp;lt; VIDEO&amp;gt;",
+    " &amp;lt; STYLE&amp;gt;",
+    " &amp;lt; SCRIPT&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57634,
+   "questionType": 1,
+   "title": "Which one of the following tag is used in an HTML document to Add JavaScript? ",
+   "options": [
+    " &amp;lt; BODY &amp;gt;",
+    " &amp;lt; STYLE&amp;gt;",
+    " &amp;lt; LINK&amp;gt;",
+    " &amp;lt; SCRIPT&amp;gt;"
+   ],
+   "answers": [
+    "D"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57651,
+   "questionType": 1,
+   "title": " Which of the attribute used to specifies the URL of the document that opens on clicking the hyperlink? ",
+   "options": [
+    " &amp;lt; A&amp;gt;",
+    " href",
+    " src",
+    " None"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57629,
+   "questionType": 1,
+   "title": " Which one of the following tags can be used to insert a single line break? ",
+   "options": [
+    " &amp;lt; HR&amp;gt;",
+    " &amp;lt; BR&amp;gt;",
+    " &amp;lt; B&amp;gt;",
+    " &amp;lt; U&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57638,
+   "questionType": 1,
+   "title": " Which one of the following tag is used to insert photo in HTML? ",
+   "options": [
+    " &amp;lt; AUDIO &amp;gt;",
+    " &amp;lt; IMG&amp;gt;",
+    " &amp;lt; BODY&amp;gt;",
+    " &amp;lt; VIDEO&amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57635,
+   "questionType": 1,
+   "title": " In HTML which tag is using for display content on the Web Page? ",
+   "options": [
+    " &amp;lt; HEAD&amp;gt;",
+    " &amp;lt; HTML&amp;gt;",
+    " &amp;lt; BODY&amp;gt;",
+    " &amp;lt; TITLE&amp;gt;"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57647,
+   "questionType": 1,
+   "title": " Which one of the attribute is used to specifies the style of the bullet to be used in a list? ",
+   "options": [
+    " Start",
+    " Reversed",
+    " Type",
+    " None"
+   ],
+   "answers": [
+    "C"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57633,
+   "questionType": 1,
+   "title": "Which one of the following tag is used in an HTML document to Add inline CSS? ",
+   "options": [
+    " &amp;lt; SCRIPT&amp;gt;",
+    " &amp;lt; STYLE&amp;gt;",
+    " &amp;lt; LINK&amp;gt;",
+    " &amp;lt; BODY &amp;gt;"
+   ],
+   "answers": [
+    "B"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  },
+  {
+   "examId": 4834,
+   "questionId": 57648,
+   "questionType": 1,
+   "title": " Which one of the following tag is used to navigate the Web Pages? ",
+   "options": [
+    " &amp;lt; A&amp;gt;",
+    " &amp;lt; LINK&amp;gt;",
+    " &amp;lt; STYLE&amp;gt;",
+    " &amp;lt; SCRIPT&amp;gt;"
+   ],
+   "answers": [
+    "A"
+   ],
+   "userAnswers": [],
+   "score": 1,
+   "userScore": 0,
+   "type": 2
+  }
+ ]
+}
