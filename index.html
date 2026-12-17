@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NIIT 考试资料 · 刷题库</title>
+<style>
+  :root{
+    --bg:#f4f5fa; --card:#fff; --ink:#1b2030; --sub:#5b6478; --line:#e5e7ef;
+    --brand:#4f5bd5; --brand-2:#4350c9; --shadow:0 2px 6px rgba(20,25,45,.06),0 16px 40px rgba(20,25,45,.10);
+    --grad:linear-gradient(135deg,#5b6cf5,#4350c9);
+    --ok:#15803d; --ok-bg:#d8f3e6;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 18px;
+    background:radial-gradient(1000px 500px at 8% -8%,#eef2ff 0%,transparent 60%),radial-gradient(900px 460px at 100% 0%,#fff1f2 0%,transparent 55%),var(--bg);
+    color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;width:100%}
+  h1{display:flex;align-items:center;gap:12px;font-size:30px;margin:0 0 8px;letter-spacing:.3px}
+  h1::before{content:"🎯";font-size:30px}
+  .sub{color:var(--sub);font-size:14px;margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-bottom:30px}
+  a.card{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);transition:.18s;position:relative;overflow:hidden}
+  a.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--line);transition:.18s}
+  a.card:hover{transform:translateY(-3px);box-shadow:0 4px 10px rgba(20,25,45,.08),0 20px 44px rgba(20,25,45,.14)}
+  a.card:hover::before{background:var(--grad)}
+  a.card .ic{font-size:24px;display:block;margin-bottom:8px}
+  a.card .f{font-weight:700;font-size:16px;margin-bottom:4px}
+  a.card .d{font-size:13px;color:var(--sub);line-height:1.5}
+  .primary{color:#fff !important;background:var(--grad) !important;border-color:transparent !important}
+  .primary::before{background:transparent !important}
+  .primary .d{color:rgba(255,255,255,.82) !important}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;box-shadow:var(--shadow)}
+  .stat b{display:block;font-size:20px;line-height:1.25}
+  .stat span{font-size:12px;color:var(--sub)}
+  .stat.ok b{color:var(--ok)}
+  .foot{color:#94a3b8;font-size:12.5px;text-align:center;margin-top:12px}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  @media(max-width:560px){h1{font-size:24px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>NIIT 考试资料</h1>
+  <div class="sub">Java &amp; Web · 2026 期末考试 · 题库 / 课件 / 考点</div>
+
+  <div class="stats">
+    <div class="stat"><b>583</b><span>题库总题数</span></div>
+    <div class="stat ok"><b>105</b><span>真题</span></div>
+    <div class="stat"><b>302</b><span>英文预测题</span></div>
+    <div class="stat"><b>176</b><span>教师题</span></div>
+    <div class="stat"><b>17</b><span>课件</span></div>
+  </div>
+
+  <div class="grid">
+    <a class="card primary" href="question-bank/刷题.html">
+      <span class="ic">✅</span>
+      <div class="f">刷题本</div>
+      <div class="d">离线刷题 · 判分 / 模拟考试 / 错题 / 统计</div>
+    </a>
+    <a class="card" href="复习导览.html">
+      <span class="ic">📚</span>
+      <div class="f">复习资料导览</div>
+      <div class="d">章节卡 · 考点 · 课件入口</div>
+    </a>
+    <a class="card" href="question-bank/PPT考点全解析.md">
+      <span class="ic">📖</span>
+      <div class="f">PPT 考点全解析</div>
+      <div class="d">17 课件逐章考点 + 题号映射</div>
+    </a>
+    <a class="card" href="资料清单.md">
+      <span class="ic">🗂️</span>
+      <div class="f">资料清单</div>
+      <div class="d">50 个文件按类型整理</div>
+    </a>
+    <a class="card" href="question-bank/README.md">
+      <span class="ic">📘</span>
+      <div class="f">题库说明</div>
+      <div class="d">统计口径 · 维护命令</div>
+    </a>
+  </div>
+
+  <div class="foot">题型已按考试试卷图对齐（单选 / 填空 / 判断 / 配对 / 描述 / 论述 / 长答）</div>
+</div>
+</body>
+</html>
