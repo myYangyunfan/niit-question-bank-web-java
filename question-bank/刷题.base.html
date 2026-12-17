@@ -97,6 +97,9 @@
   .blank-wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
   .blank-input{flex:1;min-width:180px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px 14px;font-size:calc(var(--fs,16px) - 1px);font-family:inherit;outline:none}
   .blank-input:focus{border-color:var(--brand);background:var(--brand-soft)}
+  .blank-item{display:flex;align-items:center;gap:8px;flex:1 1 220px;min-width:180px}
+  .blank-item .blank-input{min-width:0;width:100%}
+  .blank-lab{font-size:12px;color:var(--ink-3);white-space:nowrap;flex:0 0 auto}
   /* 简答题自评 */
   .essay-wrap{margin:2px 0 4px}
   .essay-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:13.5px;font-weight:600;cursor:pointer;transition:.15s}
@@ -540,12 +543,31 @@ function normAns(s){
   return String(s == null ? "" : s).toLowerCase()
     .replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim().replace(/\s+/g, " ");
 }
+function blankMatch(ans, pick){
+  const p = normAns(pick);
+  const rawPick = String(pick == null ? "" : pick).trim().toLowerCase();
+  if(!p && !rawPick) return false;
+  const list = Array.isArray(ans) ? ans : [ans];
+  return list.some(x => {
+    if(!p){   // 纯符号答案（如 "@"）规范化后为空串，退回原文比较
+      return String(x).trim().toLowerCase() === rawPick;
+    }
+    if(normAns(x) === p) return true;
+    if(normAns(x).split(" or ").indexOf(p) >= 0) return true;   // "a or b" 备选
+    if(String(x).split("|").map(normAns).indexOf(p) >= 0) return true; // "a|b" 备选
+    return false;
+  });
+}
 function isRight(q, pick){
   if(!q || !q.a || !q.a.length || (pick === undefined || pick === null || pick === "")) return false;
   const ty = qtype(q);
   if(ty === "blank"){
-    const p = normAns(pick);
-    return q.a.some(x => normAns(x) === p || normAns(x).split(" or ").indexOf(p) >= 0);
+    if(q.nb > 1){   // 多空题：pick 为 JSON 数组字符串，按空位逐一判分
+      let parts; try{ parts = JSON.parse(pick); }catch(e){ return false; }
+      if(!Array.isArray(parts) || parts.length !== q.a.length) return false;
+      return q.a.every((x, i) => blankMatch(x, parts[i]));
+    }
+    return blankMatch(q.a, pick);
   }
   if(ty === "multi"){
     const got = String(pick).split("").filter(c => LETTERS.indexOf(c) >= 0).sort().join("");
@@ -584,7 +606,12 @@ function answerText(q){
 }
 function userText(q, pick){
   const ty = qtype(q);
-  if(ty === "blank") return String(pick == null ? "" : pick);
+  if(ty === "blank"){
+    if(q.nb > 1){
+      try{ return JSON.parse(pick).join(" / "); }catch(e){ return String(pick == null ? "" : pick); }
+    }
+    return String(pick == null ? "" : pick);
+  }
   if(ty === "multi") return String(pick || "").split("").join(", ");
   if(ty === "match") return matchText(pick);
   return String(pick == null ? "" : pick);
@@ -836,25 +863,57 @@ function renderQuestion(){
     wrap.appendChild(rate);
     optsBox.appendChild(wrap);
   }else if(isBlank){
-    // 填空题：文本输入框 + 提交按钮
+    // 填空题：文本输入框 + 提交按钮（nb>1 为多空题，逐空一个输入框）
     const wrap = document.createElement("div");
     wrap.className = "blank-wrap";
-    const inp = document.createElement("input");
-    inp.type = "text";
-    inp.className = "blank-input";
-    inp.placeholder = "Type your answer in English…";
-    inp.value = pick || "";
+    const locked = !inExam && !!ansMap()[key(q)];
     const submit = document.createElement("button");
     submit.className = "btn primary sm";
     submit.textContent = "提交答案";
-    const doSubmit = () => { const v = inp.value.trim(); if(v) choose(v); };
-    submit.onclick = doSubmit;
-    inp.addEventListener("keydown", e => { if(e.key === "Enter"){ e.preventDefault(); doSubmit(); } });
-    // 练习模式已作答 → 锁定
-    const locked = !inExam && !!ansMap()[key(q)];
-    if(locked){ inp.disabled = true; submit.disabled = true; }
-    wrap.appendChild(inp);
-    if(!locked || inExam) wrap.appendChild(submit);
+    if(q.nb > 1){
+      let saved = [];
+      try{ saved = JSON.parse(pick || "[]") || []; }catch(e){ saved = []; }
+      const inputs = [];
+      q.a.forEach((_, i) => {
+        const box = document.createElement("div");
+        box.className = "blank-item";
+        const lab = document.createElement("span");
+        lab.className = "blank-lab";
+        lab.textContent = "第 " + (i + 1) + " 空";
+        const el = document.createElement("input");
+        el.type = "text";
+        el.className = "blank-input";
+        el.placeholder = "Blank " + (i + 1) + "…";
+        el.value = saved[i] || "";
+        inputs.push(el);
+        box.appendChild(lab);
+        box.appendChild(el);
+        wrap.appendChild(box);
+      });
+      const doSubmit = () => {
+        const vals = inputs.map(el => el.value.trim());
+        if(vals.every(Boolean)) choose(JSON.stringify(vals));
+        else toast("还有空没填：共 " + q.nb + " 个空");
+      };
+      submit.onclick = doSubmit;
+      inputs.forEach(el => el.addEventListener("keydown", e => { if(e.key === "Enter"){ e.preventDefault(); doSubmit(); } }));
+      if(locked) inputs.forEach(el => el.disabled = true);
+      if(locked) submit.disabled = true;
+      if(!locked || inExam) wrap.appendChild(submit);
+    }else{
+      const inp = document.createElement("input");
+      inp.type = "text";
+      inp.className = "blank-input";
+      inp.placeholder = "Type your answer in English…";
+      inp.value = pick || "";
+      const doSubmit = () => { const v = inp.value.trim(); if(v) choose(v); };
+      submit.onclick = doSubmit;
+      inp.addEventListener("keydown", e => { if(e.key === "Enter"){ e.preventDefault(); doSubmit(); } });
+      // 练习模式已作答 → 锁定
+      if(locked){ inp.disabled = true; submit.disabled = true; }
+      wrap.appendChild(inp);
+      if(!locked || inExam) wrap.appendChild(submit);
+    }
     optsBox.appendChild(wrap);
   }else{
     q.o.forEach((text, i) => {

@@ -239,6 +239,7 @@ def main():
                     if q.get("L"): extra[-1]["L"] = q["L"]   # 配对题左列
                     if q.get("R"): extra[-1]["R"] = q["R"]   # 配对题右列
                     if q.get("sub"): extra[-1]["sub"] = q["sub"]  # descriptive/essay/long
+                    if q.get("nb"): extra[-1]["nb"] = q["nb"]    # 填空题空位数量（>1 为多空题）
                     if not extra[-1]["a"] and q.get("refAnswers"):
                         extra[-1]["a"] = q["refAnswers"]
                         extra[-1]["ref"] = 1

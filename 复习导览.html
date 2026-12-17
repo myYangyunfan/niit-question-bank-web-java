@@ -104,7 +104,7 @@ header h1::before{content:"📚";font-size:24px}
   <div class="stat"><b>2</b><span>学科</span></div>
   <div class="stat"><b>17</b><span>课件 PPT</span></div>
   <div class="stat"><b>463</b><span>幻灯片页</span></div>
-  <div class="stat"><b>583</b><span>题库总题数</span></div>
+  <div class="stat"><b>694</b><span>题库总题数</span></div>
   <div class="stat"><b>5</b><span>题型</span></div>
   <div class="stat"><b>7</b><span>考试场次</span></div>
 </div>
@@ -121,13 +121,14 @@ header h1::before{content:"📚";font-size:24px}
     <li><b>⚠️ 2 处盲区 PPT 没讲</b>：<code>git init</code>（Java Q8）、<code>text-transform</code>（Web Q28），全文出现 0 次，必须单独背。</li>
     <li><b>⚠️ Java Ch7 集合/泛型/Stream</b> PPT 讲得细但题库暂无考题，是下次最可能的出题点。</li>
     <li><b>✅ 已补 302 道英文预测题</b>：覆盖 Ch7 + 盲区 + PPT 随堂题 + 深挖定义句（类型/架构/构造器/集合/异常/JUnit/现代特性/表单/CSS/JS/jQuery/Vue）+ Vue Part 2（事件/按键修饰符、自定义事件、条件与列表渲染、过渡动画）。<b>题型已按考试图改造</b>：去多选、补配对/描述/论述/长答，见刷题页「预测」标记。</li>
-    <li><b>🏆 已并入 176 道教师题库原题（带标准答案）</b>：来自你新添的两份 docx，去重后 Java 68 + Web 108，含单选/判断/填空/<b>简答（19 题，自评模式）</b>，权威性高于预测题，见刷题页「教师题」标记。</li>
-    <li><b>🔎 官方未公布答案的 40 道 Java 真题已补参考答案 + 理由</b>（另有 2 道教师题老师标注「待确认」也补了）。全库 583 题现在都能刷、都能判分；题目带「参考答案 · 官方未公布」徽章，底部有 💡 理由。</li>
+    <li><b>🏆 已并入 287 道教师题库原题（带标准答案）</b>：两份 docx（Java 68 + Web 108）＋ 两份 Java 复习 PDF（填空 64 + 判断 47），含单选/判断/填空/<b>简答（19 题，自评模式）</b>，权威性高于预测题，见刷题页「教师题」标记。</li>
+    <li><b>📥 新并入两份 Java 复习 PDF（2026-12-17）</b>：<code>Java Review - Fill in the blanks</code> 64 题 ＋ <code>Java Review Questions - True or False</code> 49 题（去重后 47），全部带官方答案；其中 6 道填空题有 2–3 个空，刷题页已支持逐空输入并逐空判分。</li>
+    <li><b>🔎 官方未公布答案的 40 道 Java 真题已补参考答案 + 理由</b>（另有 2 道教师题老师标注「待确认」也补了）。全库 694 题现在都能刷、都能判分；题目带「参考答案 · 官方未公布」徽章，底部有 💡 理由。</li>
   </ul>
 </div>
 
 <div class="tabs">
-  <div class="tab on" data-k="java" onclick="sw('java')">☕ Java<span class="n">8 课件 · 234 页 · 264 题（60真题+136预测+68教师）</span></div>
+  <div class="tab on" data-k="java" onclick="sw('java')">☕ Java<span class="n">8 课件 · 234 页 · 375 题（60真题+136预测+179教师）</span></div>
   <div class="tab" data-k="web" onclick="sw('web')">🌐 Web<span class="n">9 课件 · 229 页 · 319 题（45真题+166预测+108教师）</span></div>
 </div>
 
@@ -258,15 +259,17 @@ header h1::before{content:"📚";font-size:24px}
 <div class="tools">
   <h3>🧰 工具箱 · 快捷入口</h3>
   <div class="grid">
-    <a class="lnk" href="question-bank/刷题.html"><span class="ic">✅</span><div class="f">刷题.html</div><div class="d">离线刷题 · 583题5题型 · 按考试图组卷 · 判分/错题/统计</div></a>
-    <a class="lnk" href="question-bank/teacher-questions.json"><span class="ic">🏆</span><div class="f">teacher-questions.json</div><div class="d">176 道教师原题源数据 · 带答案 · 可编辑</div></a>
+    <a class="lnk" href="question-bank/刷题.html"><span class="ic">✅</span><div class="f">刷题.html</div><div class="d">离线刷题 · 694题5题型 · 按考试图组卷 · 判分/错题/统计</div></a>
+    <a class="lnk" href="question-bank/teacher-questions.json"><span class="ic">🏆</span><div class="f">teacher-questions.json</div><div class="d">287 道教师原题源数据 · 带答案 · 可编辑</div></a>
     <a class="lnk" href="question-bank/predicted-questions.json"><span class="ic">🔮</span><div class="f">predicted-questions.json</div><div class="d">302 道英文预测题源数据 · 可编辑</div></a>
-    <a class="lnk" href="question-bank/PPT考点全解析.md"><span class="ic">📖</span><div class="f">PPT考点全解析.md</div><div class="d">16 课件完整解析 + 题号映射</div></a>
-    <a class="lnk" href="question-bank/java-question-bank.md"><span class="ic">☕</span><div class="f">java-question-bank.md</div><div class="d">Java 264 题 · 真题+预测+教师</div></a>
+    <a class="lnk" href="question-bank/PPT考点全解析.md"><span class="ic">📖</span><div class="f">PPT考点全解析.md</div><div class="d">17 课件完整解析 + 题号映射</div></a>
+    <a class="lnk" href="question-bank/java-question-bank.md"><span class="ic">☕</span><div class="f">java-question-bank.md</div><div class="d">Java 375 题 · 真题+预测+教师</div></a>
     <a class="lnk" href="question-bank/web-question-bank.md"><span class="ic">🌐</span><div class="f">web-question-bank.md</div><div class="d">Web 319 题 · 含配对/简答自评</div></a>
     <a class="lnk" href="question-bank/java-question-bank.json"><span class="ic">⚙️</span><div class="f">java-question-bank.json</div><div class="d">Java 结构化数据</div></a>
     <a class="lnk" href="question-bank/web-question-bank.json"><span class="ic">⚙️</span><div class="f">web-question-bank.json</div><div class="d">Web 结构化数据</div></a>
     <a class="lnk" href="java/Java%20MCQs%20Review%20Questions.pdf"><span class="ic">📕</span><div class="f">Java MCQs Review.pdf</div><div class="d">Java 选择题复习材料</div></a>
+    <a class="lnk" href="java/Java%20Review%20-%20Fill%20in%20the%20blanks%20-%20for%20Final%20Exam.pdf"><span class="ic">🆕</span><div class="f">Java Fill in the blanks.pdf</div><div class="d">64 道 Java 填空题（带答案，已入库）</div></a>
+    <a class="lnk" href="java/Java%20Review%20Questions%20-%20True%20or%20False.pdf"><span class="ic">🆕</span><div class="f">Java True or False.pdf</div><div class="d">49 道 Java 判断题（带答案，已入库）</div></a>
     <a class="lnk" href="web/Web_Front_End_Review_Material.pdf"><span class="ic">📗</span><div class="f">Web Front End Review.pdf</div><div class="d">Web 前端复习材料</div></a>
     <a class="lnk" href="web/web.txt"><span class="ic">📝</span><div class="f">web.txt</div><div class="d">7 个长问答重点章节</div></a>
     <a class="lnk" href="question-bank/README.md"><span class="ic">ℹ️</span><div class="f">README.md</div><div class="d">题库收录范围与统计说明</div></a>

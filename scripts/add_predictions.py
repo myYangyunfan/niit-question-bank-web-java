@@ -48,6 +48,7 @@ def q_to_bank(q, idx, flag):
     if q.get("L"): item["left"] = q["L"]
     if q.get("R"): item["right"] = q["R"]
     if q.get("sub"): item["sub"] = q["sub"]
+    if q.get("nb"): item["nb"] = q["nb"]
     if not q["a"] and q.get("refAnswers"):
         item["refAnswer"] = q["refAnswers"]
         item["refWhy"] = q.get("refWhy", "")

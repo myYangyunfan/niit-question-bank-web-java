@@ -2683,7 +2683,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 # 补充教师题
 
-> 以下 68 题为教师题（多题型），非平台真题，供冲刺练习。
+> 以下 179 题为教师题（多题型），非平台真题，供冲刺练习。
 
 
 ## 197. [单选] Which one of the following features of Java allows a program to simultaneously execute multiple tasks?
@@ -3565,5 +3565,1098 @@ An Error indicates a serious system problem that applications should not try to 
 **正确答案**：`A` （True）
 **来源**：教师题库 Q122 · 09.28 平台题 2
 **说明**：教师原题（带标准答案）
+
+---
+
+## 265. [判断] The JIT compiler converts frequently executed bytecode into native machine code during program execution.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #01
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 266. [判断] Java is case-insensitive language.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #02
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 267. [判断] A constant is a value that should not change after it is assigned.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #03
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 268. [判断] Primitive types in Java are not objects.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #04
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 269. [判断] Unboxing is the automatic conversion of a wrapper object back into its primitive value.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #05
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 270. [判断] The Scanner class cannot be used to read input from the keyboard.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #06
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 271. [判断] Casting is required when a value is converted from a narrower type to a wider type.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #07
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 272. [判断] Control flow decides which statements should be executed and which statements should be skipped.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #08
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 273. [判断] The switch statement is useful when a program must choose one action from several fixed options.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #09
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 274. [判断] A switch statement commonly uses break to stop execution after a matching case is completed.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #10
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 275. [判断] A switch expression is a modern form of switch that can produce a value.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #11
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 276. [判断] Switch expressions are useful when a program must choose and assign a result based on a fixed set of values.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #12
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 277. [判断] A for loop is suitable when the number of repetitions is unknown.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #13
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 278. [判断] A while loop is suitable when repetition depends on a condition checked before each execution.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #14
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 279. [判断] A do...while loop executes the loop body at least once and then checks the condition.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #15
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 280. [判断] A nested loop is a loop written outside another loop.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #16
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 281. [判断] Array traversal means visiting each element in an array.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #17
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 282. [判断] A wrapper class represents a primitive value as an object.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #18
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 283. [判断] A default constructor does receive arguments.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #19
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 284. [判断] The 'this' keyword refers to the current object.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #20
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 285. [判断] Method overloading means defining multiple methods with the same name but different parameter lists in the same class.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #21
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 286. [判断] Method overriding means redefining a superclass method in a subclass with the same method signature.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #22
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 287. [判断] An abstract class can contain fields, constructors, concrete methods, and abstract methods.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #23
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 288. [判断] An abstract method has no body and must be implemented by a concrete subclass.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #24
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 289. [判断] An abstract class can be instantiated directly.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #25
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 290. [判断] A DTO (Data Transfer Object) carries data between different layers or components of an application.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #26
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 291. [判断] A non-sealed subclass does not allow other classes to extend it.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #27
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 292. [判断] Pattern matching for switch allows a switch expression or statement to select behavior based on the runtime type of a value.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #28
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 293. [判断] Casting should be used carefully because an unsafe object cast can cause a ClassCastException at runtime.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #29
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 294. [判断] Local classes are declared inside a method.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #30
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 295. [判断] Checked exceptions are not verified by the compiler.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #31
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 296. [判断] The try block contains code that may cause an exception.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #32
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 297. [判断] The catch block handles a generic exception type.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #33
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 298. [判断] The throws keyword is used in a method declaration to indicate that the method may propagate an exception to its caller.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #34
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 299. [判断] A try-with-resources statement automatically closes resources that implement AutoCloseable.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #35
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 300. [判断] Optional is a container object that may contain a value or be empty.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #36
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 301. [判断] A simple test case normally follows three parts: arrange, act, and assert.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #37
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 302. [判断] In collection framework, Queue stores elements waiting to be processed.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #38
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 303. [判断] An Iterator gives more control and can be useful when elements need to be removed safely during traversal.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #39
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 304. [判断] Generics allow classes, interfaces, and methods to work with a specific type while still keeping the design reusable.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #40
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 305. [判断] Functional interfaces cannot be implemented using a lambda expression.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师复习 PDF · 判断 #41
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 306. [判断] Lambdas are commonly used with collection processing and streams because they make conditions, transformations, and actions direct.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #42
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 307. [判断] A stream is created from a source such as a collection.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #43
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 308. [判断] A file operation may fail because the file does not exist, the folder is not available, permissions are missing, or the data format is not suitable for processing.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #44
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 309. [判断] A byte stream reads one or more bytes.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #45
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 310. [判断] A Path represents the location of a file or folder.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #46
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 311. [判断] Files contains static methods for reading, writing, checking, creating, copying, moving, and deleting files.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师复习 PDF · 判断 #47
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 312. [填空] A ________ defines the structure and behavior of an entity, while an ________ represents a real instance of that class.
+
+
+**正确答案**：class / object
+**来源**：教师复习 PDF · 填空 #01
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 313. [填空] Java programs are compiled into an intermediate form known as ________.
+
+
+**正确答案**：bytecode
+**来源**：教师复习 PDF · 填空 #02
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 314. [填空] A Java program is written in a ________ source file and compiled into a ________ file containing bytecode.
+
+
+**正确答案**：.java / .class
+**来源**：教师复习 PDF · 填空 #03
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 315. [填空] To improve performance, the JVM uses a ________ compiler.
+
+
+**正确答案**：Just-In-Time
+**来源**：教师复习 PDF · 填空 #04
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 316. [填空] ________ stores objects created during program execution.
+
+
+**正确答案**：Heap Memory
+**来源**：教师复习 PDF · 填空 #05
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 317. [填空] A reserved word with a predefined language meaning is called ________.
+
+
+**正确答案**：keywords / keyword
+**来源**：教师复习 PDF · 填空 #06
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 318. [填空] A ________ is a named memory location that stores a value.
+
+
+**正确答案**：variable
+**来源**：教师复习 PDF · 填空 #07
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 319. [填空] Java uses the ________ keyword to create constants.
+
+
+**正确答案**：final
+**来源**：教师复习 PDF · 填空 #08
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 320. [填空] ________ are object-based versions of primitive types.
+
+
+**正确答案**：Wrapper classes / Wrapper class
+**来源**：教师复习 PDF · 填空 #09
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 321. [填空] ________ is the automatic conversion of a primitive value into its corresponding wrapper object.
+
+
+**正确答案**：Autoboxing
+**来源**：教师复习 PDF · 填空 #10
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 322. [填空] ________ decides the order in which operators are evaluated in an expression.
+
+
+**正确答案**：Operator precedence
+**来源**：教师复习 PDF · 填空 #11
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 323. [填空] ________ is a fixed-size group of values of the same data type.
+
+
+**正确答案**：Array
+**来源**：教师复习 PDF · 填空 #12
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 324. [填空] ________ sorts values in ascending order.
+
+
+**正确答案**：Arrays.sort(array) / Arrays.sort() / Arrays.sort
+**来源**：教师复习 PDF · 填空 #13
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 325. [填空] A ________ object represents a sequence of characters and its values are immutable.
+
+
+**正确答案**：String
+**来源**：教师复习 PDF · 填空 #14
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 326. [填空] ________ stores a date without time, ________ stores time without date, and ________ stores both date and time.
+
+
+**正确答案**：LocalDate or Local Date / LocalTime or Local Time / LocalDateTime or Local Date Time
+**来源**：教师复习 PDF · 填空 #15
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 327. [填空] ________ are patterns used to check whether text follows a required structure
+
+
+**正确答案**：Regular expressions / Regular expression
+**来源**：教师复习 PDF · 填空 #16
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 328. [填空] An ________ is an actual instance created from a class.
+
+
+**正确答案**：object
+**来源**：教师复习 PDF · 填空 #17
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 329. [填空] ________ hold object data, while ________ perform operations using that data.
+
+
+**正确答案**：Fields or field / methods or method
+**来源**：教师复习 PDF · 填空 #18
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 330. [填空] The ________ creates an object in memory and returns a reference to that object.
+
+
+**正确答案**：new operator / new
+**来源**：教师复习 PDF · 填空 #19
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 331. [填空] ________ means defining more than one constructor in the same class with different parameter lists.
+
+
+**正确答案**：Constructor overloading
+**来源**：教师复习 PDF · 填空 #20
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 332. [填空] ________ control where a class, field, constructor, or method can be accessed.
+
+
+**正确答案**：Access modifiers / Access modifier
+**来源**：教师复习 PDF · 填空 #21
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 333. [填空] ________ allows one class to reuse fields and methods from another class.
+
+
+**正确答案**：Inheritance
+**来源**：教师复习 PDF · 填空 #22
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 334. [填空] ________ means one reference type can point to different object types, and the method that runs depends on the actual object.
+
+
+**正确答案**：Polymorphism
+**来源**：教师复习 PDF · 填空 #23
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 335. [填空] An ________ defines behavior that a class agrees to implement
+
+
+**正确答案**：interface
+**来源**：教师复习 PDF · 填空 #24
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 336. [填空] An ________ is a special Java type used to define a fixed set of named constants.
+
+
+**正确答案**：enum
+**来源**：教师复习 PDF · 填空 #25
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 337. [填空] A ________ is a compact Java type designed to model immutable data.
+
+
+**正确答案**：record
+**来源**：教师复习 PDF · 填空 #26
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 338. [填空] A ________ restricts which classes can extend it.
+
+
+**正确答案**：sealed class / sealed classes
+**来源**：教师复习 PDF · 填空 #27
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 339. [填空] A ________ must declare whether it is final, sealed, or non-sealed.
+
+
+**正确答案**：permitted subclass / permitted subclasses
+**来源**：教师复习 PDF · 填空 #28
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 340. [填空] Pattern matching for ________ checks whether an object is of a certain type and, when the check succeeds, creates a variable of that type.
+
+
+**正确答案**：instanceof
+**来源**：教师复习 PDF · 填空 #29
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 341. [填空] A ________ allows code to match a record and extract its component values in the same operation.
+
+
+**正确答案**：record pattern / record patterns
+**来源**：教师复习 PDF · 填空 #30
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 342. [填空] ________ works with reference types and is commonly used in inheritance hierarchies.
+
+
+**正确答案**：Object casting / casting
+**来源**：教师复习 PDF · 填空 #31
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 343. [填空] ________ is declared inside another class and is not static.
+
+
+**正确答案**：Regular inner class
+**来源**：教师复习 PDF · 填空 #32
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 344. [填空] An ________ is a serious problem usually outside normal application control.
+
+
+**正确答案**：error
+**来源**：教师复习 PDF · 填空 #33
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 345. [填空] An ________ is a condition that occurs during program execution and can be handled by application code.
+
+
+**正确答案**：exception
+**来源**：教师复习 PDF · 填空 #34
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 346. [填空] ________ are usually caused by programming mistakes or invalid runtime conditions and are not forced by the compiler.
+
+
+**正确答案**：Unchecked exceptions / Unchecked exception
+**来源**：教师复习 PDF · 填空 #35
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 347. [填空] The ________ contains clean-up code that should run whether an exception occurs or not.
+
+
+**正确答案**：finally block
+**来源**：教师复习 PDF · 填空 #36
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 348. [填空] The ________ keyword is used to throw an exception object from within a method.
+
+
+**正确答案**：throw
+**来源**：教师复习 PDF · 填空 #37
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 349. [填空] A ________ is a user-defined exception class.
+
+
+**正确答案**：custom exception / user-defined exception
+**来源**：教师复习 PDF · 填空 #38
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 350. [填空] A ________ verifies a small unit of program behavior, typically a single method or class.
+
+
+**正确答案**：unit test / unittest
+**来源**：教师复习 PDF · 填空 #39
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 351. [填空] The ________ is a set of interfaces and classes used to store and process groups of objects.
+
+
+**正确答案**：Java Collection Framework / Collection Framework
+**来源**：教师复习 PDF · 填空 #40
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 352. [填空] The ________ is the root interface for many collection types such as List, Set, and Queue.
+
+
+**正确答案**：Collection interface
+**来源**：教师复习 PDF · 填空 #41
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 353. [填空] A ________ stores elements in insertion order and allows duplicate values.
+
+
+**正确答案**：List
+**来源**：教师复习 PDF · 填空 #42
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 354. [填空] ________ is commonly used when fast random (indexed) access is required.
+
+
+**正确答案**：ArrayList
+**来源**：教师复习 PDF · 填空 #43
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 355. [填空] ________ stores unique values and does not guarantee iteration order.
+
+
+**正确答案**：HashSet
+**来源**：教师复习 PDF · 填空 #44
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 356. [填空] ________ stores unique values in sorted order.
+
+
+**正确答案**：TreeSet
+**来源**：教师复习 PDF · 填空 #45
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 357. [填空] ________ provides efficient key-based lookup and does not guarantee key ordering.
+
+
+**正确答案**：HashMap
+**来源**：教师复习 PDF · 填空 #46
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 358. [填空] ________ stores key-value pairs sorted according to the natural ordering of keys (or a supplied Comparator).
+
+
+**正确答案**：TreeMap
+**来源**：教师复习 PDF · 填空 #47
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 359. [填空] Collections can be traversed using a ________ when every element needs to be read.
+
+
+**正确答案**：for-each loop / enhanced for loop
+**来源**：教师复习 PDF · 填空 #48
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 360. [填空] ________ is a class that works with a type parameter.
+
+
+**正确答案**：Generic class / generic classes
+**来源**：教师复习 PDF · 填空 #49
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 361. [填空] In the context of generics, ________ limits the unknown type to a range of types.
+
+
+**正确答案**：Bounded wildcard / Bounded wildcards
+**来源**：教师复习 PDF · 填空 #50
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 362. [填空] A ________ is an interface that has exactly one abstract method.
+
+
+**正确答案**：functional interface
+**来源**：教师复习 PDF · 填空 #51
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 363. [填空] A ________ provides a short way to write behavior for a functional interface.
+
+
+**正确答案**：lambda expression
+**来源**：教师复习 PDF · 填空 #52
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 364. [填空] The ________ processes data as a sequence of operations.
+
+
+**正确答案**：Stream API
+**来源**：教师复习 PDF · 填空 #53
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 365. [填空] ________ such as filter(), map(), and sorted() describe processing steps.
+
+
+**正确答案**：Intermediate operations / Intermediate operation
+**来源**：教师复习 PDF · 填空 #54
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 366. [填空] ________ such as collect(), toList(), forEach(), and reduce() produce the final result or action.
+
+
+**正确答案**：Terminal operations / Terminal operation
+**来源**：教师复习 PDF · 填空 #55
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 367. [填空] ________ is the process of storing data in files and retrieving data from files when required.
+
+
+**正确答案**：File handling / file handling or file I/O
+**来源**：教师复习 PDF · 填空 #56
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 368. [填空] ________ will add new data without removing existing content.
+
+
+**正确答案**：Append file / append mode
+**来源**：教师复习 PDF · 填空 #57
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 369. [填空] ________ will verify whether a path or file is available.
+
+
+**正确答案**：Check file / exists check
+**来源**：教师复习 PDF · 填空 #58
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 370. [填空] ________ and ________ improve text processing by reading and writing larger blocks internally.
+
+
+**正确答案**：BufferedReader or Buffered Reader / BufferedWriter or Buffered Writer
+**来源**：教师复习 PDF · 填空 #59
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 371. [填空] The NIO.2 API provides the ________ interface and the ________ utility class for modern file and directory operations.
+
+
+**正确答案**：Path / Files
+**来源**：教师复习 PDF · 填空 #60
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 372. [填空] ________ is the process of converting an object into a byte form so that it can be stored or transferred.
+
+
+**正确答案**：Serialization
+**来源**：教师复习 PDF · 填空 #61
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 373. [填空] ________ class writes objects to an output stream.
+
+
+**正确答案**：ObjectOutputStream
+**来源**：教师复习 PDF · 填空 #62
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 374. [填空] A ________ is a path of execution inside a program.
+
+
+**正确答案**：Thread
+**来源**：教师复习 PDF · 填空 #63
+**说明**：教师复习 PDF 原题（带官方答案）
+
+---
+
+## 375. [填空] ________ is a task that can be given to a thread.
+
+
+**正确答案**：Runnable
+**来源**：教师复习 PDF · 填空 #64
+**说明**：教师复习 PDF 原题（带官方答案）
 
 ---

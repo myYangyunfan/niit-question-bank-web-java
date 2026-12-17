@@ -22,12 +22,12 @@
 
 | 文件 | 内容 |
 | :--- | :--- |
-| [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**题型完全对齐考试题型图**：单选/填空/判断/配对/简答〔描述·论述·长答〕，无多选题；模拟考试按图组卷计分） |
-| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 136 预测 + 68 教师 = 264 题） |
+| [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**题型完全对齐考试题型图**：单选/填空/判断/配对/简答〔描述·论述·长答〕，无多选题；填空题支持多空题逐空判分；模拟考试按图组卷计分） |
+| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 136 预测 + 179 教师 = 375 题） |
 | [web-question-bank.md](web-question-bank.md) | Web 题库（45 真题 + 166 预测 + 108 教师 = 319 题） |
 | [java-question-bank.json](java-question-bank.json) | Java 结构化数据 |
 | [web-question-bank.json](web-question-bank.json) | Web 结构化数据 |
-| [teacher-questions.json](teacher-questions.json) | **176 道教师原题源数据**（来自两份「题库与答案」docx，去重后带标准答案，可编辑后再重建） |
+| [teacher-questions.json](teacher-questions.json) | **287 道教师原题源数据**（docx 176 + 两份 Java 复习 PDF 111，去重后带标准答案，可编辑后再重建） |
 | [predicted-questions.json](predicted-questions.json) | **302 道英文预测题源数据**（Java 136 + Web 166；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
 | [PPT考点全解析.md](PPT考点全解析.md) | 17 个课件的考点解析 + 题号映射 |
 | [raw-questions-2026-12-16.json](raw-questions-2026-12-16.json) | 7 场考试接口原始返回（140 条） |
@@ -38,7 +38,7 @@
 - 去重后：**105** 道唯一题目
   - **Java：60 题**，其中 20 题有官方答案（9 月场）；10 月场、11 月场未公布成绩，12 月场（NOV26）已作答但未公布答案
   - **Web：45 题**，全部有官方答案
-  - **参考答案补齐（2026-12-17）**：官方未公布答案的 **40 道 Java 真题**（11 月场 OCT26 / 12 月场 NOV26）已补 `refAnswers` + `refWhy` 理由（脚本 `scripts/add_ref_answers.py`，幂等）；另有 2 道教师题（Web Q074/Q075）教师文档自己标注"无完全正确选项/待确认"，也补了参考答案。全库 **583 题现全部可判分**，参考答案题在刷题页标「参考答案 · 官方未公布」徽章并显示理由
+  - **参考答案补齐（2026-12-17）**：官方未公布答案的 **40 道 Java 真题**（11 月场 OCT26 / 12 月场 NOV26）已补 `refAnswers` + `refWhy` 理由（脚本 `scripts/add_ref_answers.py`，幂等）；另有 2 道教师题（Web Q074/Q075）教师文档自己标注"无完全正确选项/待确认"，也补了参考答案。全库 **694 题现全部可判分**，参考答案题在刷题页标「参考答案 · 官方未公布」徽章并显示理由
 - 跨场次重合：
   - `MCPT-Java-Sep26-B2` 与 `SHZU-JAVA-MCPT-SEP26-B1B2` 为同一套 20 题（选项顺序打乱），已合并
   - `Web-SEP-MonthlyExam-B2` 与 `Grade 25 WEB Sep 2026` 重合 15 题，另新增 5 题，已合并
@@ -56,9 +56,13 @@
   - 去重口径：题干归一化精确匹配 + 前 10 词前缀 + Jaccard ≥0.82；9 道高相似题人工复核确认为真重复，无漏删
   - 简答题在刷题页为「折叠参考答案 + 掌握/需复习自评」模式；参考答案含中文讲解与代码块，已处理 `</script>` 转义避免破坏页面
   - **题型对齐考试图**：模拟考试按试卷结构组卷——Java：单选20×2 + 填空5×2 + 判断6×2 + 配对6×2 + 描述5×2 + 论述4×5；Web：单选20×2 + 填空5×2 + 判断5×2 + 配对5×2 + 长答6×5。配对题下拉选择左右映射、按位判分；简答按自评计分
-  - 合计题库：**Java 264 / Web 319（共 583 题）**；源数据见 `teacher-questions.json` + `predicted-questions.json`
+  - 合计题库：**Java 375 / Web 319（共 694 题）**；源数据见 `teacher-questions.json` + `predicted-questions.json`
   - 重建命令：编辑源数据后依次跑 `scripts/build_bank_v2.py` + `scripts/add_predictions.py`（两者均幂等）
   - ⚠️ Java 文档注明 11.06、12.04 试卷未开放回顾，教师题可能不含最新考法
+- **并入 Java 复习 PDF（2026-12-17 追加）**：`java/Java Review - Fill in the blanks - for Final Exam.pdf`（64 题）与 `java/Java Review Questions - True or False.pdf`（49 题），均为**带官方答案**的教师复习题
+  - 去重后并入 **111 道**（填空 64 + 判断 47；2 道判断题与已有真题题干重合跳过），脚本 `scripts/add_java_review_pdfs.py`（幂等），旧数据备份 `_backup/teacher-questions.before-java-review-pdfs.json`
+  - Java 教师题 68 → **179**（单选 68 / 判断 47 / 填空 64）；全库 583 → **694**
+  - **新增多空填空题支持**：6 道题含 2–3 个空（`nb` 字段），刷题页逐空一个输入框、逐空判分；单空题沿用备选答案列表（`a` 内可放多个可接受写法，支持 `or` / `|` 分隔；顺带修复了旧版含 `|` 备选与纯符号答案「@」判分失败的问题）
 
 ## 四、说明
 

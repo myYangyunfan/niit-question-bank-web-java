@@ -1020,6 +1020,1293 @@
           ],
           "src": "教师题库 Q122 · 09.28 平台题 2",
           "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The JIT compiler converts frequently executed bytecode into native machine code during program execution.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #01",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Java is case-insensitive language.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #02",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A constant is a value that should not change after it is assigned.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #03",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Primitive types in Java are not objects.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #04",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Unboxing is the automatic conversion of a wrapper object back into its primitive value.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #05",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The Scanner class cannot be used to read input from the keyboard.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #06",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Casting is required when a value is converted from a narrower type to a wider type.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #07",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Control flow decides which statements should be executed and which statements should be skipped.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #08",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The switch statement is useful when a program must choose one action from several fixed options.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #09",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A switch statement commonly uses break to stop execution after a matching case is completed.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #10",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A switch expression is a modern form of switch that can produce a value.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #11",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Switch expressions are useful when a program must choose and assign a result based on a fixed set of values.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #12",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A for loop is suitable when the number of repetitions is unknown.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #13",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A while loop is suitable when repetition depends on a condition checked before each execution.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #14",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A do...while loop executes the loop body at least once and then checks the condition.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #15",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A nested loop is a loop written outside another loop.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #16",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Array traversal means visiting each element in an array.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #17",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A wrapper class represents a primitive value as an object.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #18",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A default constructor does receive arguments.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #19",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The 'this' keyword refers to the current object.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #20",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Method overloading means defining multiple methods with the same name but different parameter lists in the same class.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #21",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Method overriding means redefining a superclass method in a subclass with the same method signature.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #22",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "An abstract class can contain fields, constructors, concrete methods, and abstract methods.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #23",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "An abstract method has no body and must be implemented by a concrete subclass.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #24",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "An abstract class can be instantiated directly.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #25",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A DTO (Data Transfer Object) carries data between different layers or components of an application.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #26",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A non-sealed subclass does not allow other classes to extend it.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #27",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Pattern matching for switch allows a switch expression or statement to select behavior based on the runtime type of a value.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #28",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Casting should be used carefully because an unsafe object cast can cause a ClassCastException at runtime.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #29",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Local classes are declared inside a method.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #30",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Checked exceptions are not verified by the compiler.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #31",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The try block contains code that may cause an exception.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #32",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The catch block handles a generic exception type.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #33",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The throws keyword is used in a method declaration to indicate that the method may propagate an exception to its caller.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #34",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A try-with-resources statement automatically closes resources that implement AutoCloseable.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #35",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Optional is a container object that may contain a value or be empty.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #36",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A simple test case normally follows three parts: arrange, act, and assert.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #37",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "In collection framework, Queue stores elements waiting to be processed.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #38",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "An Iterator gives more control and can be useful when elements need to be removed safely during traversal.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #39",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Generics allow classes, interfaces, and methods to work with a specific type while still keeping the design reusable.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #40",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Functional interfaces cannot be implemented using a lambda expression.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师复习 PDF · 判断 #41",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Lambdas are commonly used with collection processing and streams because they make conditions, transformations, and actions direct.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #42",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A stream is created from a source such as a collection.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #43",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A file operation may fail because the file does not exist, the folder is not available, permissions are missing, or the data format is not suitable for processing.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #44",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A byte stream reads one or more bytes.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #45",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "A Path represents the location of a file or folder.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #46",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "Files contains static methods for reading, writing, checking, creating, copying, moving, and deleting files.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师复习 PDF · 判断 #47",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ defines the structure and behavior of an entity, while an ________ represents a real instance of that class.",
+          "o": [],
+          "a": [
+            "class",
+            "object"
+          ],
+          "src": "教师复习 PDF · 填空 #01",
+          "why": "教师复习 PDF 原题（带官方答案）",
+          "nb": 2
+        },
+        {
+          "ty": "blank",
+          "t": "Java programs are compiled into an intermediate form known as ________.",
+          "o": [],
+          "a": [
+            "bytecode"
+          ],
+          "src": "教师复习 PDF · 填空 #02",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A Java program is written in a ________ source file and compiled into a ________ file containing bytecode.",
+          "o": [],
+          "a": [
+            ".java",
+            ".class"
+          ],
+          "src": "教师复习 PDF · 填空 #03",
+          "why": "教师复习 PDF 原题（带官方答案）",
+          "nb": 2
+        },
+        {
+          "ty": "blank",
+          "t": "To improve performance, the JVM uses a ________ compiler.",
+          "o": [],
+          "a": [
+            "Just-In-Time"
+          ],
+          "src": "教师复习 PDF · 填空 #04",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ stores objects created during program execution.",
+          "o": [],
+          "a": [
+            "Heap Memory"
+          ],
+          "src": "教师复习 PDF · 填空 #05",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A reserved word with a predefined language meaning is called ________.",
+          "o": [],
+          "a": [
+            "keywords",
+            "keyword"
+          ],
+          "src": "教师复习 PDF · 填空 #06",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ is a named memory location that stores a value.",
+          "o": [],
+          "a": [
+            "variable"
+          ],
+          "src": "教师复习 PDF · 填空 #07",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "Java uses the ________ keyword to create constants.",
+          "o": [],
+          "a": [
+            "final"
+          ],
+          "src": "教师复习 PDF · 填空 #08",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ are object-based versions of primitive types.",
+          "o": [],
+          "a": [
+            "Wrapper classes",
+            "Wrapper class"
+          ],
+          "src": "教师复习 PDF · 填空 #09",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ is the automatic conversion of a primitive value into its corresponding wrapper object.",
+          "o": [],
+          "a": [
+            "Autoboxing"
+          ],
+          "src": "教师复习 PDF · 填空 #10",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ decides the order in which operators are evaluated in an expression.",
+          "o": [],
+          "a": [
+            "Operator precedence"
+          ],
+          "src": "教师复习 PDF · 填空 #11",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ is a fixed-size group of values of the same data type.",
+          "o": [],
+          "a": [
+            "Array"
+          ],
+          "src": "教师复习 PDF · 填空 #12",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ sorts values in ascending order.",
+          "o": [],
+          "a": [
+            "Arrays.sort(array)",
+            "Arrays.sort()",
+            "Arrays.sort"
+          ],
+          "src": "教师复习 PDF · 填空 #13",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ object represents a sequence of characters and its values are immutable.",
+          "o": [],
+          "a": [
+            "String"
+          ],
+          "src": "教师复习 PDF · 填空 #14",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ stores a date without time, ________ stores time without date, and ________ stores both date and time.",
+          "o": [],
+          "a": [
+            "LocalDate or Local Date",
+            "LocalTime or Local Time",
+            "LocalDateTime or Local Date Time"
+          ],
+          "src": "教师复习 PDF · 填空 #15",
+          "why": "教师复习 PDF 原题（带官方答案）",
+          "nb": 3
+        },
+        {
+          "ty": "blank",
+          "t": "________ are patterns used to check whether text follows a required structure",
+          "o": [],
+          "a": [
+            "Regular expressions",
+            "Regular expression"
+          ],
+          "src": "教师复习 PDF · 填空 #16",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "An ________ is an actual instance created from a class.",
+          "o": [],
+          "a": [
+            "object"
+          ],
+          "src": "教师复习 PDF · 填空 #17",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ hold object data, while ________ perform operations using that data.",
+          "o": [],
+          "a": [
+            "Fields or field",
+            "methods or method"
+          ],
+          "src": "教师复习 PDF · 填空 #18",
+          "why": "教师复习 PDF 原题（带官方答案）",
+          "nb": 2
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ creates an object in memory and returns a reference to that object.",
+          "o": [],
+          "a": [
+            "new operator",
+            "new"
+          ],
+          "src": "教师复习 PDF · 填空 #19",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ means defining more than one constructor in the same class with different parameter lists.",
+          "o": [],
+          "a": [
+            "Constructor overloading"
+          ],
+          "src": "教师复习 PDF · 填空 #20",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ control where a class, field, constructor, or method can be accessed.",
+          "o": [],
+          "a": [
+            "Access modifiers",
+            "Access modifier"
+          ],
+          "src": "教师复习 PDF · 填空 #21",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ allows one class to reuse fields and methods from another class.",
+          "o": [],
+          "a": [
+            "Inheritance"
+          ],
+          "src": "教师复习 PDF · 填空 #22",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ means one reference type can point to different object types, and the method that runs depends on the actual object.",
+          "o": [],
+          "a": [
+            "Polymorphism"
+          ],
+          "src": "教师复习 PDF · 填空 #23",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "An ________ defines behavior that a class agrees to implement",
+          "o": [],
+          "a": [
+            "interface"
+          ],
+          "src": "教师复习 PDF · 填空 #24",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "An ________ is a special Java type used to define a fixed set of named constants.",
+          "o": [],
+          "a": [
+            "enum"
+          ],
+          "src": "教师复习 PDF · 填空 #25",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ is a compact Java type designed to model immutable data.",
+          "o": [],
+          "a": [
+            "record"
+          ],
+          "src": "教师复习 PDF · 填空 #26",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ restricts which classes can extend it.",
+          "o": [],
+          "a": [
+            "sealed class",
+            "sealed classes"
+          ],
+          "src": "教师复习 PDF · 填空 #27",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ must declare whether it is final, sealed, or non-sealed.",
+          "o": [],
+          "a": [
+            "permitted subclass",
+            "permitted subclasses"
+          ],
+          "src": "教师复习 PDF · 填空 #28",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "Pattern matching for ________ checks whether an object is of a certain type and, when the check succeeds, creates a variable of that type.",
+          "o": [],
+          "a": [
+            "instanceof"
+          ],
+          "src": "教师复习 PDF · 填空 #29",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ allows code to match a record and extract its component values in the same operation.",
+          "o": [],
+          "a": [
+            "record pattern",
+            "record patterns"
+          ],
+          "src": "教师复习 PDF · 填空 #30",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ works with reference types and is commonly used in inheritance hierarchies.",
+          "o": [],
+          "a": [
+            "Object casting",
+            "casting"
+          ],
+          "src": "教师复习 PDF · 填空 #31",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ is declared inside another class and is not static.",
+          "o": [],
+          "a": [
+            "Regular inner class"
+          ],
+          "src": "教师复习 PDF · 填空 #32",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "An ________ is a serious problem usually outside normal application control.",
+          "o": [],
+          "a": [
+            "error"
+          ],
+          "src": "教师复习 PDF · 填空 #33",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "An ________ is a condition that occurs during program execution and can be handled by application code.",
+          "o": [],
+          "a": [
+            "exception"
+          ],
+          "src": "教师复习 PDF · 填空 #34",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ are usually caused by programming mistakes or invalid runtime conditions and are not forced by the compiler.",
+          "o": [],
+          "a": [
+            "Unchecked exceptions",
+            "Unchecked exception"
+          ],
+          "src": "教师复习 PDF · 填空 #35",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ contains clean-up code that should run whether an exception occurs or not.",
+          "o": [],
+          "a": [
+            "finally block"
+          ],
+          "src": "教师复习 PDF · 填空 #36",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ keyword is used to throw an exception object from within a method.",
+          "o": [],
+          "a": [
+            "throw"
+          ],
+          "src": "教师复习 PDF · 填空 #37",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ is a user-defined exception class.",
+          "o": [],
+          "a": [
+            "custom exception",
+            "user-defined exception"
+          ],
+          "src": "教师复习 PDF · 填空 #38",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ verifies a small unit of program behavior, typically a single method or class.",
+          "o": [],
+          "a": [
+            "unit test",
+            "unittest"
+          ],
+          "src": "教师复习 PDF · 填空 #39",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ is a set of interfaces and classes used to store and process groups of objects.",
+          "o": [],
+          "a": [
+            "Java Collection Framework",
+            "Collection Framework"
+          ],
+          "src": "教师复习 PDF · 填空 #40",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ is the root interface for many collection types such as List, Set, and Queue.",
+          "o": [],
+          "a": [
+            "Collection interface"
+          ],
+          "src": "教师复习 PDF · 填空 #41",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ stores elements in insertion order and allows duplicate values.",
+          "o": [],
+          "a": [
+            "List"
+          ],
+          "src": "教师复习 PDF · 填空 #42",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ is commonly used when fast random (indexed) access is required.",
+          "o": [],
+          "a": [
+            "ArrayList"
+          ],
+          "src": "教师复习 PDF · 填空 #43",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ stores unique values and does not guarantee iteration order.",
+          "o": [],
+          "a": [
+            "HashSet"
+          ],
+          "src": "教师复习 PDF · 填空 #44",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ stores unique values in sorted order.",
+          "o": [],
+          "a": [
+            "TreeSet"
+          ],
+          "src": "教师复习 PDF · 填空 #45",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ provides efficient key-based lookup and does not guarantee key ordering.",
+          "o": [],
+          "a": [
+            "HashMap"
+          ],
+          "src": "教师复习 PDF · 填空 #46",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ stores key-value pairs sorted according to the natural ordering of keys (or a supplied Comparator).",
+          "o": [],
+          "a": [
+            "TreeMap"
+          ],
+          "src": "教师复习 PDF · 填空 #47",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "Collections can be traversed using a ________ when every element needs to be read.",
+          "o": [],
+          "a": [
+            "for-each loop",
+            "enhanced for loop"
+          ],
+          "src": "教师复习 PDF · 填空 #48",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ is a class that works with a type parameter.",
+          "o": [],
+          "a": [
+            "Generic class",
+            "generic classes"
+          ],
+          "src": "教师复习 PDF · 填空 #49",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "In the context of generics, ________ limits the unknown type to a range of types.",
+          "o": [],
+          "a": [
+            "Bounded wildcard",
+            "Bounded wildcards"
+          ],
+          "src": "教师复习 PDF · 填空 #50",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ is an interface that has exactly one abstract method.",
+          "o": [],
+          "a": [
+            "functional interface"
+          ],
+          "src": "教师复习 PDF · 填空 #51",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ provides a short way to write behavior for a functional interface.",
+          "o": [],
+          "a": [
+            "lambda expression"
+          ],
+          "src": "教师复习 PDF · 填空 #52",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ processes data as a sequence of operations.",
+          "o": [],
+          "a": [
+            "Stream API"
+          ],
+          "src": "教师复习 PDF · 填空 #53",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ such as filter(), map(), and sorted() describe processing steps.",
+          "o": [],
+          "a": [
+            "Intermediate operations",
+            "Intermediate operation"
+          ],
+          "src": "教师复习 PDF · 填空 #54",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ such as collect(), toList(), forEach(), and reduce() produce the final result or action.",
+          "o": [],
+          "a": [
+            "Terminal operations",
+            "Terminal operation"
+          ],
+          "src": "教师复习 PDF · 填空 #55",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ is the process of storing data in files and retrieving data from files when required.",
+          "o": [],
+          "a": [
+            "File handling",
+            "file handling or file I/O"
+          ],
+          "src": "教师复习 PDF · 填空 #56",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ will add new data without removing existing content.",
+          "o": [],
+          "a": [
+            "Append file",
+            "append mode"
+          ],
+          "src": "教师复习 PDF · 填空 #57",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ will verify whether a path or file is available.",
+          "o": [],
+          "a": [
+            "Check file",
+            "exists check"
+          ],
+          "src": "教师复习 PDF · 填空 #58",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ and ________ improve text processing by reading and writing larger blocks internally.",
+          "o": [],
+          "a": [
+            "BufferedReader or Buffered Reader",
+            "BufferedWriter or Buffered Writer"
+          ],
+          "src": "教师复习 PDF · 填空 #59",
+          "why": "教师复习 PDF 原题（带官方答案）",
+          "nb": 2
+        },
+        {
+          "ty": "blank",
+          "t": "The NIO.2 API provides the ________ interface and the ________ utility class for modern file and directory operations.",
+          "o": [],
+          "a": [
+            "Path",
+            "Files"
+          ],
+          "src": "教师复习 PDF · 填空 #60",
+          "why": "教师复习 PDF 原题（带官方答案）",
+          "nb": 2
+        },
+        {
+          "ty": "blank",
+          "t": "________ is the process of converting an object into a byte form so that it can be stored or transferred.",
+          "o": [],
+          "a": [
+            "Serialization"
+          ],
+          "src": "教师复习 PDF · 填空 #61",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ class writes objects to an output stream.",
+          "o": [],
+          "a": [
+            "ObjectOutputStream"
+          ],
+          "src": "教师复习 PDF · 填空 #62",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "A ________ is a path of execution inside a program.",
+          "o": [],
+          "a": [
+            "Thread"
+          ],
+          "src": "教师复习 PDF · 填空 #63",
+          "why": "教师复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "________ is a task that can be given to a thread.",
+          "o": [],
+          "a": [
+            "Runnable"
+          ],
+          "src": "教师复习 PDF · 填空 #64",
+          "why": "教师复习 PDF 原题（带官方答案）"
         }
       ]
     },
