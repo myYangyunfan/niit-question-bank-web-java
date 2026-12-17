@@ -1,0 +1,6523 @@
+{
+  "subject": "Web",
+  "exams": [
+    {
+      "examId": 4668,
+      "name": "Grade 25 WEB Sep 2026 B1 B2",
+      "date": "2026-10-09",
+      "subject": "Web",
+      "score": "18 / 20",
+      "publish": true
+    },
+    {
+      "examId": 4724,
+      "name": "G25-Web-Oct-B1B2-ClassTest",
+      "date": "2026-11-06",
+      "subject": "Web",
+      "score": "18 / 20",
+      "publish": true
+    },
+    {
+      "examId": 4834,
+      "name": "Web-SEP-MonthlyExam-B2-R5J1300163 Keeran",
+      "date": "2026-12-07",
+      "subject": "Web",
+      "score": "未考试",
+      "publish": true
+    }
+  ],
+  "count": 319,
+  "questions": [
+    {
+      "index": 1,
+      "title": "Which one of the attribute used to insert image source in < IMG> tag?",
+      "options": {
+        "A": "src",
+        "B": "alt",
+        "C": "name",
+        "D": "href"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4668": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57630,
+        57630
+      ]
+    },
+    {
+      "index": 2,
+      "title": "What is the extension of HTML file?",
+      "options": {
+        "A": ".html",
+        "B": ".htm",
+        "C": "Only A",
+        "D": "A & B Both"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {
+        "4668": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57642,
+        57642
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Which one of the following tags is used in an HTML document to set title of web page?",
+      "options": {
+        "A": "< BODY>",
+        "B": "< HEAD>",
+        "C": "< TITLE>",
+        "D": "< HTML>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4668": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57625,
+        57625
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Which one of the following tag is used in an HTML document to Add inline CSS?",
+      "options": {
+        "A": "< SCRIPT>",
+        "B": "< STYLE>",
+        "C": "< LINK>",
+        "D": "< BODY >"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57633,
+        57633
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Which one of the attribute used to set size of image?",
+      "options": {
+        "A": "< IMG>",
+        "B": "HEIGHT & WIDTH",
+        "C": "SRC",
+        "D": "ALT"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668
+      ],
+      "questionIds": [
+        57631
+      ]
+    },
+    {
+      "index": 6,
+      "title": "You need to embed an mp4 file in your HTML document. Which one of the following tags will you use for this purpose?",
+      "options": {
+        "A": "< AUDIO>",
+        "B": "< VIDEO>",
+        "C": "< STYLE>",
+        "D": "< SCRIPT>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57627,
+        57627
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Which one of the following tags can be used to insert a single line break?",
+      "options": {
+        "A": "< HR>",
+        "B": "< BR>",
+        "C": "< B>",
+        "D": "< U>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57629,
+        57629
+      ]
+    },
+    {
+      "index": 8,
+      "title": "Which one of the following tag is used to make the text boldface?",
+      "options": {
+        "A": "< I>",
+        "B": "< B>",
+        "C": "< U>",
+        "D": "None"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57646,
+        57646
+      ]
+    },
+    {
+      "index": 9,
+      "title": "Which one of the following tags is used in an HTML document to instruct the browser about the version of HTML?",
+      "options": {
+        "A": "< HTML>",
+        "B": "< !DOCTYPE HTML>",
+        "C": "< TITLE>",
+        "D": "< BODY>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57624,
+        57624
+      ]
+    },
+    {
+      "index": 10,
+      "title": "What is the image format we can use in HTML < IMG> tag?",
+      "options": {
+        "A": "GIF",
+        "B": "JPEG",
+        "C": "PNG",
+        "D": "All of the above"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {
+        "4668": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4668
+      ],
+      "questionIds": [
+        57653
+      ]
+    },
+    {
+      "index": 11,
+      "title": "Which one of the following tag is used to specifies a base URL or address for all the related links on a page?",
+      "options": {
+        "A": "< BASE>",
+        "B": "< A>",
+        "C": "< BODY>",
+        "D": "< HEAD>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4668": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4668
+      ],
+      "questionIds": [
+        57641
+      ]
+    },
+    {
+      "index": 12,
+      "title": "Which of the following tags is used to measuring data and displaying progress bar?",
+      "options": {
+        "A": "< METER>",
+        "B": "< PROGRESS>",
+        "C": "BOTH",
+        "D": "None"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4668": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57652,
+        57652
+      ]
+    },
+    {
+      "index": 13,
+      "title": "What is the shortcut of VS Code to Comment the line?",
+      "options": {
+        "A": "CTRL+/",
+        "B": "CTRL+\\",
+        "C": "BOTH",
+        "D": "None"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4668": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57650,
+        57650
+      ]
+    },
+    {
+      "index": 14,
+      "title": "Which one of the following tag is used to create menu in HTML?",
+      "options": {
+        "A": "< NAV >",
+        "B": "< MENU>",
+        "C": "< BODY>",
+        "D": "< HR>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668
+      ],
+      "questionIds": [
+        57637
+      ]
+    },
+    {
+      "index": 15,
+      "title": "Which one of the following tag is used to navigate the Web Pages?",
+      "options": {
+        "A": "< A>",
+        "B": "< LINK>",
+        "C": "< STYLE>",
+        "D": "< SCRIPT>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4668": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57648,
+        57648
+      ]
+    },
+    {
+      "index": 16,
+      "title": "How many tags are present for heading in HTML?",
+      "options": {
+        "A": "1",
+        "B": "4",
+        "C": "6",
+        "D": "None"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4668": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57645,
+        57645
+      ]
+    },
+    {
+      "index": 17,
+      "title": "In HTML which tag is using for display content on the Web Page?",
+      "options": {
+        "A": "< HEAD>",
+        "B": "< HTML>",
+        "C": "< BODY>",
+        "D": "< TITLE>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4668": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57635,
+        57635
+      ]
+    },
+    {
+      "index": 18,
+      "title": "Which of the attribute used to specifies the URL of the document that opens on clicking the hyperlink?",
+      "options": {
+        "A": "< A>",
+        "B": "href",
+        "C": "src",
+        "D": "None"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57651,
+        57651
+      ]
+    },
+    {
+      "index": 19,
+      "title": "Which one of the following tag is used to define section in a document?",
+      "options": {
+        "A": "< ASIDE>",
+        "B": "< DIV>",
+        "C": "< P>",
+        "D": "< H1>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668
+      ],
+      "questionIds": [
+        57643
+      ]
+    },
+    {
+      "index": 20,
+      "title": "Which one of the following tag is used to insert photo in HTML?",
+      "options": {
+        "A": "< AUDIO >",
+        "B": "< IMG>",
+        "C": "< BODY>",
+        "D": "< VIDEO>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4668": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4668,
+        4834
+      ],
+      "questionIds": [
+        57638,
+        57638
+      ]
+    },
+    {
+      "index": 21,
+      "title": "Which one of the following tag can be used for data on table header?",
+      "options": {
+        "A": "< td>",
+        "B": "< tr>",
+        "C": "< th>",
+        "D": "< thead>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4724": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59020
+      ]
+    },
+    {
+      "index": 22,
+      "title": "Which one of the following order we need to follow for hyperlink state?",
+      "options": {
+        "A": "a:link -> a:visited -> a:hover -> a:active",
+        "B": "a:visited -> a:link -> a:hover -> a:active",
+        "C": "a:active -> a:visited -> a:link -> a:hover",
+        "D": "a:hover -> a:active -> a:visited -> a:link"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4724": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59024
+      ]
+    },
+    {
+      "index": 23,
+      "title": "Which one of the following properties to specify the location or the URL of the Web page to be embedded inside the frame?",
+      "options": {
+        "A": "name",
+        "B": "srcdoc",
+        "C": "src",
+        "D": "none"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4724": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59014
+      ]
+    },
+    {
+      "index": 24,
+      "title": "How many ways to implement CSS in HTML?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "None"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4724": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        58999
+      ]
+    },
+    {
+      "index": 25,
+      "title": "Which one of the following attribute to implement class selector in HTML tag?",
+      "options": {
+        "A": "id",
+        "B": "name",
+        "C": "class",
+        "D": "type"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4724": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59003
+      ]
+    },
+    {
+      "index": 26,
+      "title": "Which one of the following tag can be used for table header?",
+      "options": {
+        "A": "< table>",
+        "B": "< head>",
+        "C": "< body>",
+        "D": "< thead>"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {
+        "4724": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59019
+      ]
+    },
+    {
+      "index": 27,
+      "title": "Which one of the following tags can be used to implement internal CSS?",
+      "options": {
+        "A": "< link>",
+        "B": "< style>",
+        "C": "< head>",
+        "D": "None"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4724": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59000
+      ]
+    },
+    {
+      "index": 28,
+      "title": "Which one of the following CSS properties is used to control the capitalization of the text?",
+      "options": {
+        "A": "text-transform",
+        "B": "text-decoration",
+        "C": "text-align",
+        "D": "text-indent"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4724": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        58998
+      ]
+    },
+    {
+      "index": 29,
+      "title": "Which one of the following tags can be used to specifies the content of the columns?",
+      "options": {
+        "A": "< tbody>",
+        "B": "< tr>",
+        "C": "< td>",
+        "D": "< thead>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4724": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59009
+      ]
+    },
+    {
+      "index": 30,
+      "title": "Which one of the following properties is used to control the space between the table and the content in the table?",
+      "options": {
+        "A": "colspan",
+        "B": "border",
+        "C": "padding",
+        "D": "text-align"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4724": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59022
+      ]
+    },
+    {
+      "index": 31,
+      "title": "Which one of the following CSS properties is used to specify some text in italics by using CSS?",
+      "options": {
+        "A": "font-weight",
+        "B": "font-style",
+        "C": "text-decoration",
+        "D": "text-transform"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4724": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        58997
+      ]
+    },
+    {
+      "index": 32,
+      "title": "Which one of the following properties is used to set font-type?",
+      "options": {
+        "A": "font-size",
+        "B": "font-family",
+        "C": "font-weight",
+        "D": "All"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4724": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59004
+      ]
+    },
+    {
+      "index": 33,
+      "title": "Which one of the following CSS has highest priority?",
+      "options": {
+        "A": "External CSS",
+        "B": "Internal CSS",
+        "C": "Inline CSS;",
+        "D": "All of the above"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4724": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59001
+      ]
+    },
+    {
+      "index": 34,
+      "title": "Which one of the following CSS properties can be used to change type of the list?",
+      "options": {
+        "A": "list-style",
+        "B": "list-style-type",
+        "C": "list-style-image",
+        "D": "None"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4724": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59017
+      ]
+    },
+    {
+      "index": 35,
+      "title": "Which one of the following tags can be used to set table title?",
+      "options": {
+        "A": "< title>",
+        "B": "< caption>",
+        "C": "< table>",
+        "D": "< thead>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4724": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59012
+      ]
+    },
+    {
+      "index": 36,
+      "title": "In table we have total 4 rows, we want to merge all rows as single cell what is the value do we need to used in rowspan properties?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "None"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4724": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59011
+      ]
+    },
+    {
+      "index": 37,
+      "title": "Which one of the following symbol do we need to use for ID selector?",
+      "options": {
+        "A": "#",
+        "B": "*",
+        "C": ".",
+        "D": "$"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4724": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59002
+      ]
+    },
+    {
+      "index": 38,
+      "title": "Which one of the following properties is used to set text color?",
+      "options": {
+        "A": "font-color",
+        "B": "text-color",
+        "C": "color",
+        "D": "All"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4724": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59005
+      ]
+    },
+    {
+      "index": 39,
+      "title": "Which one of the following CSS properties is used to set the color of the border and text in a table?",
+      "options": {
+        "A": "border-color",
+        "B": "color",
+        "C": "background-color",
+        "D": "text-color"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4724": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59013
+      ]
+    },
+    {
+      "index": 40,
+      "title": "Which one of the following symbol is used for grouping of selector?",
+      "options": {
+        "A": "#",
+        "B": "$",
+        "C": ",",
+        "D": "*"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4724": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4724
+      ],
+      "questionIds": [
+        59018
+      ]
+    },
+    {
+      "index": 41,
+      "title": "Which one of the following tags enables you to display the alternate content on the browsers that do not support client-side scripting?",
+      "options": {
+        "A": "< SCRIPT>",
+        "B": "< STYLE>",
+        "C": "< NOSCRIPT>",
+        "D": "< META>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [
+        4834
+      ],
+      "questionIds": [
+        57626
+      ]
+    },
+    {
+      "index": 42,
+      "title": "Which one of the following tags can be used to create ordered list?",
+      "options": {
+        "A": "< OL>",
+        "B": "< UL>",
+        "C": "< LI>",
+        "D": "< DL>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [
+        4834
+      ],
+      "questionIds": [
+        57628
+      ]
+    },
+    {
+      "index": 43,
+      "title": "Which one of the following attribute is used to add specifies the name or the URL of CSS in LINK tag?",
+      "options": {
+        "A": "SRC",
+        "B": "HREF",
+        "C": "< LINK>",
+        "D": "REL"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [
+        4834
+      ],
+      "questionIds": [
+        57640
+      ]
+    },
+    {
+      "index": 44,
+      "title": "Which one of the following tag is used in an HTML document to Add JavaScript?",
+      "options": {
+        "A": "< BODY >",
+        "B": "< STYLE>",
+        "C": "< LINK>",
+        "D": "< SCRIPT>"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [
+        4834
+      ],
+      "questionIds": [
+        57634
+      ]
+    },
+    {
+      "index": 45,
+      "title": "Which one of the attribute is used to specifies the style of the bullet to be used in a list?",
+      "options": {
+        "A": "Start",
+        "B": "Reversed",
+        "C": "Type",
+        "D": "None"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [
+        4834
+      ],
+      "questionIds": [
+        57647
+      ]
+    },
+    {
+      "index": 46,
+      "title": "Which tag is used to define the title of a web page shown in the browser tab?",
+      "options": {
+        "A": "<head>",
+        "B": "<title>",
+        "C": "<meta>",
+        "D": "<header>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1",
+      "reason": "高频基础",
+      "predicted": true
+    },
+    {
+      "index": 47,
+      "title": "Which attribute of the <img> tag provides alternative text when the image cannot be displayed?",
+      "options": {
+        "A": "src",
+        "B": "alt",
+        "C": "width",
+        "D": "href"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-2",
+      "reason": "高频但题库未直接考alt",
+      "predicted": true
+    },
+    {
+      "index": 48,
+      "title": "Which tag defines a section or division in an HTML document?",
+      "options": {
+        "A": "<span>",
+        "B": "<div>",
+        "C": "<br>",
+        "D": "<hr>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web题库Q19对应",
+      "reason": "巩固",
+      "predicted": true
+    },
+    {
+      "index": 49,
+      "title": "Which HTML tag creates an ordered list?",
+      "options": {
+        "A": "<ul>",
+        "B": "<ol>",
+        "C": "<li>",
+        "D": "<dl>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "盲区 ol",
+      "reason": "PPT未系统列出",
+      "predicted": true
+    },
+    {
+      "index": 50,
+      "title": "Which tag is used to insert a single line break?",
+      "options": {
+        "A": "<br>",
+        "B": "<hr>",
+        "C": "<p>",
+        "D": "<div>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "盲区 br",
+      "reason": "题库Q7，PPT未列",
+      "predicted": true
+    },
+    {
+      "index": 51,
+      "title": "Which CSS property sets the space between the table content and its cell border?",
+      "options": {
+        "A": "margin",
+        "B": "padding",
+        "C": "border",
+        "D": "spacing"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web表格 #p30",
+      "reason": "易混margin/padding",
+      "predicted": true
+    },
+    {
+      "index": 52,
+      "title": "Which selector has the HIGHEST priority (specificity) in CSS?",
+      "options": {
+        "A": "Inline style",
+        "B": "ID selector",
+        "C": "Class selector",
+        "D": "Element selector"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2",
+      "reason": "题库Q33",
+      "predicted": true
+    },
+    {
+      "index": 53,
+      "title": "Which symbol is used for an ID selector in CSS?",
+      "options": {
+        "A": ".",
+        "B": "#",
+        "C": ",",
+        "D": ":"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2",
+      "reason": "题库Q37",
+      "predicted": true
+    },
+    {
+      "index": 54,
+      "title": "Which of the following is the correct order of CSS hyperlink states?",
+      "options": {
+        "A": "link, hover, visited, active",
+        "B": "link, visited, hover, active",
+        "C": "visited, link, active, hover",
+        "D": "hover, link, active, visited"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2",
+      "reason": "LoVe HAte",
+      "predicted": true
+    },
+    {
+      "index": 55,
+      "title": "Which HTML tag is used to add JavaScript to a document?",
+      "options": {
+        "A": "<script>",
+        "B": "<style>",
+        "C": "<link>",
+        "D": "<js>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-2",
+      "reason": "高频",
+      "predicted": true
+    },
+    {
+      "index": 56,
+      "title": "Which attribute in the <a> tag specifies the URL of the page to open on click?",
+      "options": {
+        "A": "src",
+        "B": "href",
+        "C": "alt",
+        "D": "target"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1",
+      "reason": "高频",
+      "predicted": true
+    },
+    {
+      "index": 57,
+      "title": "How many heading levels (h1 to hN) are defined in HTML?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1",
+      "reason": "题库Q16",
+      "predicted": true
+    },
+    {
+      "index": 58,
+      "title": "Which tag is used to specify a base URL for all relative links on a page?",
+      "options": {
+        "A": "<base>",
+        "B": "<link>",
+        "C": "<meta>",
+        "D": "<head>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1#p13",
+      "reason": "题库Q11",
+      "predicted": true
+    },
+    {
+      "index": 59,
+      "title": "Which tag measures data and displays a progress bar in HTML?",
+      "options": {
+        "A": "<progress>",
+        "B": "<meter>",
+        "C": "<bar>",
+        "D": "<scale>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-2#p20",
+      "reason": "题库Q12 meter",
+      "predicted": true
+    },
+    {
+      "index": 60,
+      "title": "Which form attribute specifies how data is submitted (e.g. get or post)?",
+      "options": {
+        "A": "action",
+        "B": "method",
+        "C": "target",
+        "D": "autocomplete"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1",
+      "reason": "表单考点",
+      "predicted": true
+    },
+    {
+      "index": 61,
+      "title": "Which <input> type is used to enter a password that masks the characters?",
+      "options": {
+        "A": "text",
+        "B": "password",
+        "C": "email",
+        "D": "hidden"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1",
+      "reason": "表单考点",
+      "predicted": true
+    },
+    {
+      "index": 62,
+      "title": "Which tag provides alternate content for browsers that do NOT support client-side scripting?",
+      "options": {
+        "A": "<script>",
+        "B": "<noscript>",
+        "C": "<canvas>",
+        "D": "<meta>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1",
+      "reason": "题库Q41",
+      "predicted": true
+    },
+    {
+      "index": 63,
+      "title": "The <br> tag is an empty tag and does not require a closing tag.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web基础",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 64,
+      "title": "An ID selector can be used on multiple elements on the same page.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch2",
+      "reason": "ID唯一",
+      "predicted": true
+    },
+    {
+      "index": 65,
+      "title": "External CSS always has higher priority than inline style.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch2",
+      "reason": "inline最高",
+      "predicted": true
+    },
+    {
+      "index": 66,
+      "title": "The <video> tag can be used to embed an MP4 file in HTML.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "盲区 video",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 67,
+      "title": "In a table, <th> defines a header cell while <td> defines a standard data cell.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch3",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 68,
+      "title": "Which HTML attribute sets the source path of an image? (Type one word)",
+      "options": {},
+      "answer": [
+        "src"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1-2",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 69,
+      "title": "Which CSS property changes the text color? (Type one word)",
+      "options": {},
+      "answer": [
+        "color"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch2",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 70,
+      "title": "Which attribute merges four rows into a single table cell? (Type one word)",
+      "options": {},
+      "answer": [
+        "rowspan"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch3",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 71,
+      "title": "Which HTML tag inserts a hyperlink? (Type one word, no brackets)",
+      "options": {},
+      "answer": [
+        "a"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 72,
+      "title": "What does HTML stand for?",
+      "options": {
+        "A": "HyperText Markup Language",
+        "B": "Hyper Transfer Markup Language",
+        "C": "High Text Markup Language",
+        "D": "HyperText Marking Language"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p2",
+      "reason": "全称未考",
+      "predicted": true
+    },
+    {
+      "index": 73,
+      "title": "Which type of web page has fixed content that changes only when the file is edited?",
+      "options": {
+        "A": "Dynamic",
+        "B": "Static",
+        "C": "Interactive",
+        "D": "Server-side"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p4",
+      "reason": "静态动态未考",
+      "predicted": true
+    },
+    {
+      "index": 74,
+      "title": "What is the World Wide Web (WWW)?",
+      "options": {
+        "A": "A global network of computers",
+        "B": "A system of interlinked pages accessed over the Internet",
+        "C": "A programming language",
+        "D": "A web browser"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p5",
+      "reason": "Internet vs WWW",
+      "predicted": true
+    },
+    {
+      "index": 75,
+      "title": "Which tool writes and edits HTML manually with syntax highlighting?",
+      "options": {
+        "A": "Graphic editor",
+        "B": "Text editor",
+        "C": "Browser",
+        "D": "Server"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p9",
+      "reason": "编辑器未考",
+      "predicted": true
+    },
+    {
+      "index": 76,
+      "title": "Which tool designs pages visually by drag and drop without manual coding?",
+      "options": {
+        "A": "Text editor",
+        "B": "Graphic editor",
+        "C": "Compiler",
+        "D": "Terminal"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p9",
+      "reason": "编辑器未考",
+      "predicted": true
+    },
+    {
+      "index": 77,
+      "title": "Which tag provides keywords and description for search engines?",
+      "options": {
+        "A": "<base>",
+        "B": "<meta>",
+        "C": "<title>",
+        "D": "<body>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p12",
+      "reason": "meta SEO",
+      "predicted": true
+    },
+    {
+      "index": 78,
+      "title": "Which tag connects an external CSS file to an HTML document?",
+      "options": {
+        "A": "<style>",
+        "B": "<script>",
+        "C": "<link>",
+        "D": "<meta>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p15",
+      "reason": "link 未考",
+      "predicted": true
+    },
+    {
+      "index": 79,
+      "title": "Which tag defines CSS directly inside an HTML document?",
+      "options": {
+        "A": "<link>",
+        "B": "<style>",
+        "C": "<css>",
+        "D": "<head>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p16",
+      "reason": "style 内部",
+      "predicted": true
+    },
+    {
+      "index": 80,
+      "title": "Which tag defines a paragraph of text?",
+      "options": {
+        "A": "<h1>",
+        "B": "<p>",
+        "C": "<div>",
+        "D": "<br>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p8",
+      "reason": "p 标签",
+      "predicted": true
+    },
+    {
+      "index": 81,
+      "title": "Which tag represents the main heading of a page?",
+      "options": {
+        "A": "<h6>",
+        "B": "<h1>",
+        "C": "<title>",
+        "D": "<head>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p8",
+      "reason": "h1",
+      "predicted": true
+    },
+    {
+      "index": 82,
+      "title": "Which tag applies styles to inline elements?",
+      "options": {
+        "A": "<div>",
+        "B": "<span>",
+        "C": "<p>",
+        "D": "<br>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p19",
+      "reason": "span",
+      "predicted": true
+    },
+    {
+      "index": 83,
+      "title": "How many types of lists are used in HTML?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-1#p20",
+      "reason": "列表类型数",
+      "predicted": true
+    },
+    {
+      "index": 84,
+      "title": "Which statement about <img> is correct?",
+      "options": {
+        "A": "Needs a closing </img>",
+        "B": "Self-closing, requires src and alt",
+        "C": "Only shows JPG",
+        "D": "Must be inside a table"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-2#p15",
+      "reason": "img 自闭合",
+      "predicted": true
+    },
+    {
+      "index": 85,
+      "title": "Which tag specifies a scalar measurement within a known range?",
+      "options": {
+        "A": "<progress>",
+        "B": "<meter>",
+        "C": "<bar>",
+        "D": "<measure>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch1-2#p20",
+      "reason": "meter",
+      "predicted": true
+    },
+    {
+      "index": 86,
+      "title": "What does CSS stand for?",
+      "options": {
+        "A": "Cascading Style Sheets",
+        "B": "Computer Style Sheets",
+        "C": "Creative Style Script",
+        "D": "Cascading Script Styles"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2-1#p2",
+      "reason": "CSS全称",
+      "predicted": true
+    },
+    {
+      "index": 87,
+      "title": "What is the correct basic CSS rule syntax?",
+      "options": {
+        "A": "property: selector;",
+        "B": "selector {property: value;}",
+        "C": "value {selector: property;}",
+        "D": "selector = property + value"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2-1#p2",
+      "reason": "CSS语法",
+      "predicted": true
+    },
+    {
+      "index": 88,
+      "title": "Which CSS property sets the size of text?",
+      "options": {
+        "A": "font-family",
+        "B": "font-size",
+        "C": "font-style",
+        "D": "color"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2-1#p18",
+      "reason": "font-size",
+      "predicted": true
+    },
+    {
+      "index": 89,
+      "title": "Which CSS property controls horizontal alignment of text?",
+      "options": {
+        "A": "font-family",
+        "B": "text-align",
+        "C": "color",
+        "D": "background"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2-1#p18",
+      "reason": "text-align",
+      "predicted": true
+    },
+    {
+      "index": 90,
+      "title": "Which CSS property specifies the background color or image of an element?",
+      "options": {
+        "A": "color",
+        "B": "background",
+        "C": "border",
+        "D": "padding"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2-1#p26",
+      "reason": "background",
+      "predicted": true
+    },
+    {
+      "index": 91,
+      "title": "Which CSS property specifies whether an element is visible?",
+      "options": {
+        "A": "display",
+        "B": "visibility",
+        "C": "float",
+        "D": "opacity"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2-1#p28",
+      "reason": "visibility",
+      "predicted": true
+    },
+    {
+      "index": 92,
+      "title": "Which CSS property places an element to the left or right margin?",
+      "options": {
+        "A": "display",
+        "B": "float",
+        "C": "visibility",
+        "D": "position"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch2-1#p29",
+      "reason": "float",
+      "predicted": true
+    },
+    {
+      "index": 93,
+      "title": "Which tag defines the header section (column titles) of a table?",
+      "options": {
+        "A": "<tbody>",
+        "B": "<tfoot>",
+        "C": "<thead>",
+        "D": "<caption>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3#p3",
+      "reason": "thead",
+      "predicted": true
+    },
+    {
+      "index": 94,
+      "title": "Which tag groups the main body rows of a table?",
+      "options": {
+        "A": "<thead>",
+        "B": "<tbody>",
+        "C": "<tfoot>",
+        "D": "<th>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3#p5",
+      "reason": "tbody",
+      "predicted": true
+    },
+    {
+      "index": 95,
+      "title": "Which tag defines a footer section for a table?",
+      "options": {
+        "A": "<thead>",
+        "B": "<tbody>",
+        "C": "<tfoot>",
+        "D": "<caption>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3#p15",
+      "reason": "tfoot",
+      "predicted": true
+    },
+    {
+      "index": 96,
+      "title": "Which attribute makes a single cell span across multiple columns?",
+      "options": {
+        "A": "rowspan",
+        "B": "colspan",
+        "C": "span",
+        "D": "width"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3#p8",
+      "reason": "colspan",
+      "predicted": true
+    },
+    {
+      "index": 97,
+      "title": "Which tag creates a row in a table?",
+      "options": {
+        "A": "<td>",
+        "B": "<th>",
+        "C": "<tr>",
+        "D": "<table>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3#p5",
+      "reason": "tr",
+      "predicted": true
+    },
+    {
+      "index": 98,
+      "title": "Which tag embeds one HTML page within another?",
+      "options": {
+        "A": "<frame>",
+        "B": "<iframe>",
+        "C": "<embed>",
+        "D": "<object>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3#p23",
+      "reason": "iframe",
+      "predicted": true
+    },
+    {
+      "index": 99,
+      "title": "Which form attribute specifies a unique name for the form?",
+      "options": {
+        "A": "id",
+        "B": "name",
+        "C": "action",
+        "D": "method"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p5",
+      "reason": "form name",
+      "predicted": true
+    },
+    {
+      "index": 100,
+      "title": "Which form attribute specifies the URL to which contents are submitted?",
+      "options": {
+        "A": "method",
+        "B": "action",
+        "C": "name",
+        "D": "target"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p5",
+      "reason": "action",
+      "predicted": true
+    },
+    {
+      "index": 101,
+      "title": "What is the default value of the form method attribute?",
+      "options": {
+        "A": "post",
+        "B": "get",
+        "C": "put",
+        "D": "send"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p6",
+      "reason": "method默认",
+      "predicted": true
+    },
+    {
+      "index": 102,
+      "title": "Which form attribute tells the browser NOT to validate data on submission?",
+      "options": {
+        "A": "autocomplete",
+        "B": "novalidate",
+        "C": "required",
+        "D": "method"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p8",
+      "reason": "novalidate",
+      "predicted": true
+    },
+    {
+      "index": 103,
+      "title": "Which input type creates radio buttons where only one option is selected?",
+      "options": {
+        "A": "checkbox",
+        "B": "radio",
+        "C": "text",
+        "D": "button"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p12",
+      "reason": "radio",
+      "predicted": true
+    },
+    {
+      "index": 104,
+      "title": "Which input type allows multiple selections?",
+      "options": {
+        "A": "radio",
+        "B": "checkbox",
+        "C": "hidden",
+        "D": "submit"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p12",
+      "reason": "checkbox",
+      "predicted": true
+    },
+    {
+      "index": 105,
+      "title": "Which attribute pre-selects a radio button or checkbox?",
+      "options": {
+        "A": "value",
+        "B": "checked",
+        "C": "required",
+        "D": "autofocus"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p12",
+      "reason": "checked",
+      "predicted": true
+    },
+    {
+      "index": 106,
+      "title": "Which input type clears all fields back to default values?",
+      "options": {
+        "A": "submit",
+        "B": "reset",
+        "C": "button",
+        "D": "hidden"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p14",
+      "reason": "reset",
+      "predicted": true
+    },
+    {
+      "index": 107,
+      "title": "For button/reset/submit, what does the value attribute define?",
+      "options": {
+        "A": "Default field text",
+        "B": "Text shown on the button",
+        "C": "Submitted URL",
+        "D": "Field name"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p20",
+      "reason": "value",
+      "predicted": true
+    },
+    {
+      "index": 108,
+      "title": "Which attribute means an input must not be left empty when submitting?",
+      "options": {
+        "A": "autofocus",
+        "B": "required",
+        "C": "autocomplete",
+        "D": "novalidate"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p21",
+      "reason": "required",
+      "predicted": true
+    },
+    {
+      "index": 109,
+      "title": "Which attribute gives focus to an element when the page loads?",
+      "options": {
+        "A": "required",
+        "B": "autofocus",
+        "C": "value",
+        "D": "checked"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p21",
+      "reason": "autofocus",
+      "predicted": true
+    },
+    {
+      "index": 110,
+      "title": "Which tag creates a list of predefined options for an input?",
+      "options": {
+        "A": "<select>",
+        "B": "<datalist>",
+        "C": "<output>",
+        "D": "<fieldset>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p31",
+      "reason": "datalist",
+      "predicted": true
+    },
+    {
+      "index": 111,
+      "title": "Which tag represents the result of a calculation?",
+      "options": {
+        "A": "<datalist>",
+        "B": "<output>",
+        "C": "<button>",
+        "D": "<label>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-1#p34",
+      "reason": "output",
+      "predicted": true
+    },
+    {
+      "index": 112,
+      "title": "What kind of language is JavaScript?",
+      "options": {
+        "A": "Compiled systems language",
+        "B": "High-level interpreted scripting language",
+        "C": "Markup language",
+        "D": "Database query language"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-2#p2",
+      "reason": "JS定义",
+      "predicted": true
+    },
+    {
+      "index": 113,
+      "title": "In JavaScript, what is a statement?",
+      "options": {
+        "A": "A comment line",
+        "B": "A complete instruction telling the browser to do something",
+        "C": "A variable name",
+        "D": "An HTML tag"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-2#p8",
+      "reason": "statement",
+      "predicted": true
+    },
+    {
+      "index": 114,
+      "title": "What is a variable in JavaScript?",
+      "options": {
+        "A": "A container that holds a value",
+        "B": "A type of browser",
+        "C": "A CSS rule",
+        "D": "An HTML tag"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-2#p10",
+      "reason": "variable",
+      "predicted": true
+    },
+    {
+      "index": 115,
+      "title": "Why are functions used in JavaScript?",
+      "options": {
+        "A": "Code callable many times without repetition",
+        "B": "To style text",
+        "C": "To create tables",
+        "D": "To close the browser"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-2#p15",
+      "reason": "function",
+      "predicted": true
+    },
+    {
+      "index": 116,
+      "title": "What does DOM allow JavaScript to do?",
+      "options": {
+        "A": "Read and manipulate page content",
+        "B": "Compile Java code",
+        "C": "Style with CSS only",
+        "D": "Store databases"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch4-2#p18",
+      "reason": "DOM",
+      "predicted": true
+    },
+    {
+      "index": 117,
+      "title": "What is jQuery?",
+      "options": {
+        "A": "A JS library to enhance pages and handle events",
+        "B": "A CSS framework",
+        "C": "A web server",
+        "D": "A database"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5#p2",
+      "reason": "jQuery定义",
+      "predicted": true
+    },
+    {
+      "index": 118,
+      "title": "What does the '$()' syntax in jQuery represent?",
+      "options": {
+        "A": "A CSS property",
+        "B": "Selecting elements and performing an action",
+        "C": "A Java keyword",
+        "D": "A table tag"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5#p4",
+      "reason": "jQuery语法",
+      "predicted": true
+    },
+    {
+      "index": 119,
+      "title": "Which jQuery function makes an element disappear on an event?",
+      "options": {
+        "A": "show()",
+        "B": "hide()",
+        "C": "fade()",
+        "D": "slide()"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5#p10",
+      "reason": "hide",
+      "predicted": true
+    },
+    {
+      "index": 120,
+      "title": "Which jQuery function switches between showing and hiding an element?",
+      "options": {
+        "A": "hide()",
+        "B": "show()",
+        "C": "toggle()",
+        "D": "animate()"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5#p12",
+      "reason": "toggle",
+      "predicted": true
+    },
+    {
+      "index": 121,
+      "title": "What is Vue primarily used for?",
+      "options": {
+        "A": "Building UIs as a JS framework",
+        "B": "Writing HTML tags only",
+        "C": "Managing databases",
+        "D": "Compiling Java"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch6#p11",
+      "reason": "Vue定义",
+      "predicted": true
+    },
+    {
+      "index": 122,
+      "title": "Which Vue directive binds values to HTML attributes?",
+      "options": {
+        "A": "v-on",
+        "B": "v-bind",
+        "C": "v-if",
+        "D": "v-for"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch6#p4",
+      "reason": "v-bind",
+      "predicted": true
+    },
+    {
+      "index": 123,
+      "title": "Which Vue directive listens to events on DOM elements?",
+      "options": {
+        "A": "v-bind",
+        "B": "v-on",
+        "C": "v-show",
+        "D": "v-html"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch6#p4",
+      "reason": "v-on",
+      "predicted": true
+    },
+    {
+      "index": 124,
+      "title": "Which syntax is used for interpolation in Vue.js?",
+      "options": {
+        "A": "{{ }}",
+        "B": "<% %>",
+        "C": "${}",
+        "D": "[[ ]]"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch6#p5",
+      "reason": "插值",
+      "predicted": true
+    },
+    {
+      "index": 125,
+      "title": "The <meta> tag can provide keywords for search engines.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch1-1#p12",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 126,
+      "title": "The <link> tag defines CSS directly inside an HTML document.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch1-1#p15",
+      "reason": "易错：link是外部",
+      "predicted": true
+    },
+    {
+      "index": 127,
+      "title": "The <span> tag applies styles to inline elements.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch1-1#p19",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 128,
+      "title": "The <tfoot> tag defines a footer section for a table.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch3#p15",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 129,
+      "title": "colspan merges a cell across multiple rows.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch3#p8",
+      "reason": "易错：colspan跨列",
+      "predicted": true
+    },
+    {
+      "index": 130,
+      "title": "The default form method is get.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch4-1#p6",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 131,
+      "title": "JavaScript is a compiled language.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch4-2#p2",
+      "reason": "易错：解释型",
+      "predicted": true
+    },
+    {
+      "index": 132,
+      "title": "What does HTML stand for? (Type three words)",
+      "options": {},
+      "answer": [
+        "hypertext markup language|hyper text markup language"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1-1#p2",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 133,
+      "title": "Which tag connects an external CSS file? (Type one word, no brackets)",
+      "options": {},
+      "answer": [
+        "link"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1-1#p15",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 134,
+      "title": "Which CSS property sets the size of text? (Type one word)",
+      "options": {},
+      "answer": [
+        "font-size"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch2-1#p18",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 135,
+      "title": "Which tag defines the header section of a table with column titles? (Type one word)",
+      "options": {},
+      "answer": [
+        "thead"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch3#p3",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 136,
+      "title": "Which form attribute specifies where form data is submitted? (Type one word)",
+      "options": {},
+      "answer": [
+        "action"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch4-1#p5",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 137,
+      "title": "Which jQuery function shows a hidden element? (Type one word)",
+      "options": {},
+      "answer": [
+        "show|show()"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch5#p11",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 138,
+      "title": "Which Vue directive listens to events? (Type one word)",
+      "options": {},
+      "answer": [
+        "v-on"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch6#p4",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 139,
+      "title": "In Vue.js, which directive is added to a DOM element to handle an event?",
+      "options": {
+        "A": "v-bind",
+        "B": "v-on",
+        "C": "v-if",
+        "D": "v-for"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p2 v-on 定义句",
+      "predicted": true
+    },
+    {
+      "index": 140,
+      "title": "What is the convenient shorthand for the v-on directive?",
+      "options": {
+        "A": "#",
+        "B": "@",
+        "C": "$",
+        "D": "&"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p2 @ 简写",
+      "predicted": true
+    },
+    {
+      "index": 141,
+      "title": "Which shorthand symbol replaces 'v-on:' in a Vue template? (Type one character)",
+      "options": {},
+      "answer": [
+        "@"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part2 PPT",
+      "reason": "p2 @ 简写",
+      "predicted": true
+    },
+    {
+      "index": 142,
+      "title": "To handle a click on a button in Vue, which template code is correct?",
+      "options": {
+        "A": "<button v-on:click='clickHandler'></button>",
+        "B": "<button v-bind:click='clickHandler'></button>",
+        "C": "<button v-if:click='clickHandler'></button>",
+        "D": "<button v-for:click='clickHandler'></button>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p2 代码示例",
+      "predicted": true
+    },
+    {
+      "index": 143,
+      "title": "In Vue, you can use ____ instead of the v-on directive.",
+      "options": {
+        "A": "the @ symbol",
+        "B": "the # symbol",
+        "C": "the $ symbol",
+        "D": "the * symbol"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p2 简写定义",
+      "predicted": true
+    },
+    {
+      "index": 144,
+      "title": "In the click event example, which method is called when the button is clicked?",
+      "options": {
+        "A": "add",
+        "B": "total",
+        "C": "num1",
+        "D": "mount"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p4 v-on:click='add'",
+      "predicted": true
+    },
+    {
+      "index": 145,
+      "title": "Given num1 = 100 and num2 = 50, what value is assigned to total when add() runs?",
+      "options": {
+        "A": "100",
+        "B": "50",
+        "C": "150",
+        "D": "0"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p4 代码运算",
+      "predicted": true
+    },
+    {
+      "index": 146,
+      "title": "In the click event example, the add() method is assigned to the button through v-on:click.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 PPT",
+      "reason": "p4 事件绑定",
+      "predicted": true
+    },
+    {
+      "index": 147,
+      "title": "Which Vue method mounts the application to '#app' in the example?",
+      "options": {
+        "A": "createApp().mount()",
+        "B": "data()",
+        "C": "methods()",
+        "D": "v-on()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p4 mount",
+      "predicted": true
+    },
+    {
+      "index": 148,
+      "title": "Which event modifier allows an event to execute only once?",
+      "options": {
+        "A": ".prevent",
+        "B": ".once",
+        "C": ".stop",
+        "D": ".self"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p5 .once 定义句",
+      "predicted": true
+    },
+    {
+      "index": 149,
+      "title": "Which event modifier is used to call event.preventDefault() inside a handler?",
+      "options": {
+        "A": ".once",
+        "B": ".stop",
+        "C": ".prevent",
+        "D": ".capture"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p5 preventDefault",
+      "predicted": true
+    },
+    {
+      "index": 150,
+      "title": "Which event modifier is used to call event.stopPropagation() inside a handler?",
+      "options": {
+        "A": ".stop",
+        "B": ".once",
+        "C": ".passive",
+        "D": ".self"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p5 stopPropagation",
+      "predicted": true
+    },
+    {
+      "index": 151,
+      "title": "To call an event modifier in Vue, you must add a dot operator before the modifier name.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 PPT",
+      "reason": "p5 点运算符",
+      "predicted": true
+    },
+    {
+      "index": 152,
+      "title": "Which event modifier makes a button clickable only once? (Type one word)",
+      "options": {},
+      "answer": [
+        "once"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part2 PPT",
+      "reason": "p5 .once",
+      "predicted": true
+    },
+    {
+      "index": 153,
+      "title": "The .prevent modifier is especially useful for preventing which default browser behaviors?",
+      "options": {
+        "A": "Animations",
+        "B": "Form submissions and link navigations",
+        "C": "Keyboard input",
+        "D": "CSS transitions"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p7 .prevent 用途",
+      "predicted": true
+    },
+    {
+      "index": 154,
+      "title": "Which button in the .once example can be clicked only once?",
+      "options": {
+        "A": "Just once clickable",
+        "B": "Click Me anytime",
+        "C": "Both buttons",
+        "D": "Neither button"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p6 示例",
+      "predicted": true
+    },
+    {
+      "index": 155,
+      "title": "Which event modifier is used when you do not want a link to open its url on click?",
+      "options": {
+        "A": ".once",
+        "B": ".prevent",
+        "C": ".stop",
+        "D": ".self"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p7 .prevent 例",
+      "predicted": true
+    },
+    {
+      "index": 156,
+      "title": "In Vue.js, key modifiers are mainly used when listening for which kind of events?",
+      "options": {
+        "A": "Mouse events",
+        "B": "Keyboard events",
+        "C": "Touch events",
+        "D": "Drag events"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p8 按键修饰符定义",
+      "predicted": true
+    },
+    {
+      "index": 157,
+      "title": "Which syntax calls a method only when the Enter key is pressed on a textbox?",
+      "options": {
+        "A": "v-on:click.enter",
+        "B": "v-on:keyup.enter",
+        "C": "v-on:keyup.esc",
+        "D": "v-bind:keyup.enter"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p8 语法",
+      "predicted": true
+    },
+    {
+      "index": 158,
+      "title": "Which key modifier reads both the 'Delete' and 'Backspace' keys?",
+      "options": {
+        "A": ".esc",
+        "B": ".delete",
+        "C": ".tab",
+        "D": ".space"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p10 .delete 注释",
+      "predicted": true
+    },
+    {
+      "index": 159,
+      "title": "Which key modifier is used to respond to the Escape key? (Type one word)",
+      "options": {},
+      "answer": [
+        "esc"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part2 PPT",
+      "reason": "p10 .esc",
+      "predicted": true
+    },
+    {
+      "index": 160,
+      "title": "The keyup.enter modifier calls the handler on every keystroke regardless of which key is pressed.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 PPT",
+      "reason": "p8-9 只在 enter 时触发",
+      "predicted": true
+    },
+    {
+      "index": 161,
+      "title": "The .delete key modifier reads only the Delete key and not Backspace.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 PPT",
+      "reason": "p10 注释",
+      "predicted": true
+    },
+    {
+      "index": 162,
+      "title": "What does event.target.value capture in the keyup.enter example?",
+      "options": {
+        "A": "The button text",
+        "B": "The textbox input value",
+        "C": "The page title",
+        "D": "The element id"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p8 代码",
+      "predicted": true
+    },
+    {
+      "index": 163,
+      "title": "Custom events are used when we need to tell the ____ that we want to make changes in the child component.",
+      "options": {
+        "A": "child component",
+        "B": "parent component",
+        "C": "root DOM",
+        "D": "browser"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p11 定义句",
+      "predicted": true
+    },
+    {
+      "index": 164,
+      "title": "Which method is used in the example to call the parent component method?",
+      "options": {
+        "A": "$emit",
+        "B": "$on",
+        "C": "$refs",
+        "D": "props"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p14 $emit 定义句",
+      "predicted": true
+    },
+    {
+      "index": 165,
+      "title": "In this.$emit('showlanguage', lng), what is lng?",
+      "options": {
+        "A": "The event name",
+        "B": "A parameter passed to the parent method",
+        "C": "The component name",
+        "D": "The prop name"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p14 参数传递",
+      "predicted": true
+    },
+    {
+      "index": 166,
+      "title": "In a child component definition, which property declares the values bound from the parent?",
+      "options": {
+        "A": "data",
+        "B": "methods",
+        "C": "props",
+        "D": "template"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p11 props",
+      "predicted": true
+    },
+    {
+      "index": 167,
+      "title": "In the custom event example, v-for loops over the languages array.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 PPT",
+      "reason": "p13 解释",
+      "predicted": true
+    },
+    {
+      "index": 168,
+      "title": "Which property is used by a child component to receive values from its parent? (Type one word)",
+      "options": {},
+      "answer": [
+        "props"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part2 PPT",
+      "reason": "p11 props",
+      "predicted": true
+    },
+    {
+      "index": 169,
+      "title": "Which directive conditionally renders a block only if its expression returns a true value?",
+      "options": {
+        "A": "v-show",
+        "B": "v-else",
+        "C": "v-if",
+        "D": "v-for"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p16 v-if 定义句",
+      "predicted": true
+    },
+    {
+      "index": 170,
+      "title": "Which directive allows you to customize what happens when a condition is false?",
+      "options": {
+        "A": "v-if",
+        "B": "v-else",
+        "C": "v-show",
+        "D": "v-bind"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p18 v-else 定义句",
+      "predicted": true
+    },
+    {
+      "index": 171,
+      "title": "What is the key difference between v-if and v-show?",
+      "options": {
+        "A": "v-if hides with display:none; v-show removes from the DOM",
+        "B": "v-if removes/adds the element in the DOM; v-show toggles display:none",
+        "C": "They are identical",
+        "D": "v-show only works with buttons"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p20 区别定义句",
+      "predicted": true
+    },
+    {
+      "index": 172,
+      "title": "When the condition is false, v-if removes the HTML element from the DOM.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 PPT",
+      "reason": "p20 v-if",
+      "predicted": true
+    },
+    {
+      "index": 173,
+      "title": "When the condition is false, v-show removes the HTML element from the DOM.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 PPT",
+      "reason": "p20 v-show 只是 display:none",
+      "predicted": true
+    },
+    {
+      "index": 174,
+      "title": "v-show hides an element by setting its display property to ____. (Type one word)",
+      "options": {},
+      "answer": [
+        "none"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part2 PPT",
+      "reason": "p20 display:none",
+      "predicted": true
+    },
+    {
+      "index": 175,
+      "title": "Which framework is described as 'a progressive framework for building user interfaces'?",
+      "options": {
+        "A": "Angular",
+        "B": "Vue.js",
+        "C": "jQuery",
+        "D": "React"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p16 定义句",
+      "predicted": true
+    },
+    {
+      "index": 176,
+      "title": "The core library of Vue.js is focused on which layer only?",
+      "options": {
+        "A": "view layer",
+        "B": "data layer",
+        "C": "network layer",
+        "D": "storage layer"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p16 定义句",
+      "predicted": true
+    },
+    {
+      "index": 177,
+      "title": "Which conditional-rendering check hides an element with display:none rather than removing it?",
+      "options": {
+        "A": "if",
+        "B": "if-else",
+        "C": "show",
+        "D": "for"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p16 show",
+      "predicted": true
+    },
+    {
+      "index": 178,
+      "title": "Which directive is used to render a list of items based on an array?",
+      "options": {
+        "A": "v-if",
+        "B": "v-show",
+        "C": "v-for",
+        "D": "v-bind"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p23 v-for 定义句",
+      "predicted": true
+    },
+    {
+      "index": 179,
+      "title": "In the v-for syntax 'item in items', what is 'items'?",
+      "options": {
+        "A": "An alias for the element",
+        "B": "The source data array",
+        "C": "A CSS class",
+        "D": "A method name"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p23 语法解释",
+      "predicted": true
+    },
+    {
+      "index": 180,
+      "title": "In the v-for syntax 'item in items', what does the alias 'item' stand for?",
+      "options": {
+        "A": "The source array",
+        "B": "An alias for the array element being iterated",
+        "C": "The index only",
+        "D": "The component name"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p23 语法解释",
+      "predicted": true
+    },
+    {
+      "index": 181,
+      "title": "In Vue list rendering, complete the special syntax: item ___ items (Type one word)",
+      "options": {},
+      "answer": [
+        "in"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part2 PPT",
+      "reason": "p23 item in items",
+      "predicted": true
+    },
+    {
+      "index": 182,
+      "title": "v-for is used to traverse over an object and display the required data.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 PPT",
+      "reason": "p22 定义句",
+      "predicted": true
+    },
+    {
+      "index": 183,
+      "title": "Which Vue element is used as a wrapper to apply transition effects?",
+      "options": {
+        "A": "<transition>",
+        "B": "<animation>",
+        "C": "<effect>",
+        "D": "<animate>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p27 语法",
+      "predicted": true
+    },
+    {
+      "index": 184,
+      "title": "Which transition class is called initially before the element is updated or added (the starting state)?",
+      "options": {
+        "A": "v-enter-active",
+        "B": "v-enter",
+        "C": "v-leave",
+        "D": "v-leave-active"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p29 v-enter 定义",
+      "predicted": true
+    },
+    {
+      "index": 185,
+      "title": "Which transition class defines the delay, duration, and easing curve for the entering phase?",
+      "options": {
+        "A": "v-enter",
+        "B": "v-leave",
+        "C": "v-enter-active",
+        "D": "v-leave-active"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p29 v-enter-active 定义",
+      "predicted": true
+    },
+    {
+      "index": 186,
+      "title": "Which transition class is applied during the leaving phase and removed when the transition is done?",
+      "options": {
+        "A": "v-enter",
+        "B": "v-enter-active",
+        "C": "v-leave",
+        "D": "v-leave-active"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p29 v-leave-active 定义",
+      "predicted": true
+    },
+    {
+      "index": 187,
+      "title": "If a transition is named 'fade', what does the entering class become?",
+      "options": {
+        "A": "v-enter",
+        "B": "fade-enter",
+        "C": "enter-fade",
+        "D": "fade-enter-active"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p29 前缀规则",
+      "predicted": true
+    },
+    {
+      "index": 188,
+      "title": "Which third-party CSS animation library is mentioned as integrable with Vue transitions?",
+      "options": {
+        "A": "Bootstrap",
+        "B": "Animate.css",
+        "C": "Velocity.js",
+        "D": "jQuery UI"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p27/p36 Animate.css",
+      "predicted": true
+    },
+    {
+      "index": 189,
+      "title": "Which third-party JavaScript animation library is mentioned as integrable?",
+      "options": {
+        "A": "Animate.css",
+        "B": "Velocity.js",
+        "C": "jQuery",
+        "D": "React"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p27 Velocity.js",
+      "predicted": true
+    },
+    {
+      "index": 190,
+      "title": "Custom transition classes are generally used when working with an external CSS library such as ____.",
+      "options": {
+        "A": "Animate.css",
+        "B": "Bootstrap",
+        "C": "Normalize.css",
+        "D": "Foundation"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p34 用途",
+      "predicted": true
+    },
+    {
+      "index": 191,
+      "title": "In the fade transition example, how many seconds does the opacity transition take? (Type a number)",
+      "options": {},
+      "answer": [
+        "3"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part2 PPT",
+      "reason": "p28 transition: opacity 3s",
+      "predicted": true
+    },
+    {
+      "index": 192,
+      "title": "Animation classes in Vue are applied in the same way as transition classes.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 PPT",
+      "reason": "p31 定义句",
+      "predicted": true
+    },
+    {
+      "index": 193,
+      "title": "In the animation example, what does @keyframes shift-in rotate the image from and to?",
+      "options": {
+        "A": "0 to 180 degrees",
+        "B": "0 to 360 degrees",
+        "C": "90 to 360 degrees",
+        "D": "0 to 90 degrees"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Vue Part2 PPT",
+      "reason": "p31-33 keyframes",
+      "predicted": true
+    },
+    {
+      "index": 194,
+      "title": "Match each HTML table tag with its purpose.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Ch3 表格标签配对",
+      "left": [
+        "<table>",
+        "<tr>",
+        "<td>",
+        "<th>"
+      ],
+      "right": [
+        "Defines a table row",
+        "Header cell",
+        "Defines a table",
+        "Standard data cell"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 195,
+      "title": "Match each HTML tag with its purpose.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "基础标签配对",
+      "left": [
+        "<img>",
+        "<a>",
+        "<form>",
+        "<br>"
+      ],
+      "right": [
+        "Defines a hyperlink",
+        "Inserts a line break",
+        "Embeds an image",
+        "Collects user input"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 196,
+      "title": "Match each CSS property with its effect.",
+      "options": {},
+      "answer": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "CSS 属性配对",
+      "left": [
+        "color",
+        "text-align",
+        "background",
+        "float"
+      ],
+      "right": [
+        "Sets horizontal text alignment",
+        "Sets text color",
+        "Places element left/right",
+        "Sets background color or image"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 197,
+      "title": "Match each Vue directive with its purpose.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Vue 指令配对",
+      "left": [
+        "v-if",
+        "v-for",
+        "v-bind",
+        "v-on"
+      ],
+      "right": [
+        "Render a list of items",
+        "Listen to DOM events",
+        "Conditionally render a block",
+        "Bind an HTML attribute"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 198,
+      "title": "Match each Vue event modifier with its effect.",
+      "options": {},
+      "answer": [
+        "C",
+        "D",
+        "A",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Vue Part2 事件修饰符配对",
+      "left": [
+        ".once",
+        ".prevent",
+        ".stop",
+        ".capture"
+      ],
+      "right": [
+        "Call stopPropagation()",
+        "Use capture mode",
+        "Run only once",
+        "Call preventDefault()"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 199,
+      "title": "Match each Vue key modifier with the key it detects.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Vue Part2 按键修饰符配对",
+      "left": [
+        ".enter",
+        ".tab",
+        ".delete",
+        ".esc"
+      ],
+      "right": [
+        "Tab key",
+        "Escape key",
+        "Enter key",
+        "Delete and Backspace"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 200,
+      "title": "Match each HTML document tag with its role.",
+      "options": {},
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "文档结构配对",
+      "left": [
+        "<head>",
+        "<body>",
+        "<title>",
+        "<meta>"
+      ],
+      "right": [
+        "Visible page content",
+        "Page title in browser tab",
+        "Metadata such as charset",
+        "Container for head elements"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 201,
+      "title": "Match each list tag with its meaning.",
+      "options": {},
+      "answer": [
+        "C",
+        "B",
+        "D",
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "列表标签配对",
+      "left": [
+        "<ul>",
+        "<ol>",
+        "<li>",
+        "<dl>"
+      ],
+      "right": [
+        "Definition list",
+        "Ordered list",
+        "Unordered list",
+        "List item"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 202,
+      "title": "Match each jQuery effect with its action.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "jQuery 特效配对",
+      "left": [
+        "hide()",
+        "show()",
+        "toggle()",
+        "fadeIn()"
+      ],
+      "right": [
+        "Reveals matched elements",
+        "Switches visibility",
+        "Hides matched elements",
+        "Fades in with opacity"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 203,
+      "title": "Match each DOM method with what it returns.",
+      "options": {},
+      "answer": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "DOM 方法配对",
+      "left": [
+        "getElementById()",
+        "querySelector()",
+        "getElementsByClassName()",
+        "querySelectorAll()"
+      ],
+      "right": [
+        "First element matching a CSS selector",
+        "A live HTMLCollection",
+        "A static NodeList",
+        "The element with the given id"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 204,
+      "title": "Match each form attribute with its role.",
+      "options": {},
+      "answer": [
+        "D",
+        "B",
+        "A",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "表单属性配对",
+      "left": [
+        "action",
+        "method",
+        "novalidate",
+        "required"
+      ],
+      "right": [
+        "Skips validation on submit",
+        "Sends form data via get/post",
+        "Field must be filled",
+        "URL that receives the form"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 205,
+      "title": "Match each CSS box-model part with its meaning.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "盒模型配对",
+      "left": [
+        "margin",
+        "padding",
+        "border",
+        "content"
+      ],
+      "right": [
+        "Space inside the border",
+        "The actual element text/image",
+        "Space outside the border",
+        "Line around the padding"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 206,
+      "title": "Match each CSS selector with what it selects.",
+      "options": {},
+      "answer": [
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "CSS 选择器配对",
+      "left": [
+        "#main",
+        ".box",
+        "p",
+        "div > p"
+      ],
+      "right": [
+        "All <p> elements",
+        "Element with id main",
+        "A <p> that is a direct child of div",
+        "All elements with class box"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 207,
+      "title": "Match each JavaScript keyword with its use.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "JS 变量声明配对",
+      "left": [
+        "var",
+        "let",
+        "const",
+        "function"
+      ],
+      "right": [
+        "Block-scoped, reassignable",
+        "Declares a function",
+        "Function-scoped variable",
+        "Block-scoped, cannot be reassigned"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 208,
+      "title": "Match each Vue transition class with when it applies.",
+      "options": {},
+      "answer": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Vue Part2 过渡类配对",
+      "left": [
+        "v-enter",
+        "v-enter-active",
+        "v-leave",
+        "v-leave-active"
+      ],
+      "right": [
+        "Applied during the whole entering phase",
+        "Starting state before insertion",
+        "Applied during the whole leaving phase",
+        "Added when leaving is triggered"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 209,
+      "title": "Match each HTML input type with its purpose.",
+      "options": {},
+      "answer": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "input 类型配对",
+      "left": [
+        "text",
+        "radio",
+        "checkbox",
+        "submit"
+      ],
+      "right": [
+        "Single-line text",
+        "Button that submits the form",
+        "Pick one from a group",
+        "Toggle on/off"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 210,
+      "title": "Match each CSS table property with its effect.",
+      "options": {},
+      "answer": [
+        "A",
+        "C",
+        "B",
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "CSS 表格属性配对",
+      "left": [
+        "border-collapse",
+        "caption-side",
+        "colspan",
+        "rowspan"
+      ],
+      "right": [
+        "Merges adjacent borders",
+        "Number of columns a cell spans",
+        "Position of the table caption",
+        "Number of rows a cell spans"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 211,
+      "title": "Match each web technology with its role.",
+      "options": {},
+      "answer": [
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Web 技术配对",
+      "left": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "jQuery"
+      ],
+      "right": [
+        "Adds behavior and interactivity",
+        "Structure of the page",
+        "Simplifies DOM scripting",
+        "Presentation and styling"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 212,
+      "title": "Which tag is used to create the largest heading?",
+      "options": {
+        "A": "<h6>",
+        "B": "<head>",
+        "C": "<h1>",
+        "D": "<heading>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q002 · 教师选择 2    /    第 1 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 213,
+      "title": "Which tag is used to insert an image?",
+      "options": {
+        "A": "<image>",
+        "B": "<img>",
+        "C": "<pic>",
+        "D": "<src>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q003 · 教师选择 3    /    第 1 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 214,
+      "title": "Which tag creates a hyperlink?",
+      "options": {
+        "A": "<link>",
+        "B": "<a>",
+        "C": "<href>",
+        "D": "<url>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q004 · 教师选择 4、填空 6    /    第 1 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 215,
+      "title": "Which tag is used to create a paragraph?",
+      "options": {
+        "A": "<p>",
+        "B": "<para>",
+        "C": "<text>",
+        "D": "<pg>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q005 · 教师选择 5    /    第 1 章    /    09.24 平台题 21",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 216,
+      "title": "Which attribute is used to provide alternative text for an image?",
+      "options": {
+        "A": "title",
+        "B": "description",
+        "C": "src",
+        "D": "alt"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q006 · 教师选择 6    /    第 1 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 217,
+      "title": "Which tag is used to define the title of a webpage shown in the browser tab?",
+      "options": {
+        "A": "<header>",
+        "B": "<title>",
+        "C": "<h1>",
+        "D": "<meta>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q007 · 教师选择 7    /    第 1 章    /    09.24 平台题 20",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 218,
+      "title": "Which HTML attribute is used to apply inline CSS?",
+      "options": {
+        "A": "class",
+        "B": "style",
+        "C": "src",
+        "D": "id"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q008 · 教师选择 8    /    第 1 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 219,
+      "title": "Which tag is used to insert a line break in an HTML document?",
+      "options": {
+        "A": "<lb>",
+        "B": "<break>",
+        "C": "<br>",
+        "D": "<line>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q009 · 教师选择 9、填空 1    /    第 1 章    /    09.24 平台题 16",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 220,
+      "title": "Which tag is used to group flow content in an HTML document?",
+      "options": {
+        "A": "<div>",
+        "B": "<group>",
+        "C": "<span>",
+        "D": "<section>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q010 · 教师选择 10    /    第 1 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 221,
+      "title": "Which tag was traditionally used to create an inline frame?",
+      "options": {
+        "A": "<frame>",
+        "B": "<iframe>",
+        "C": "<window>",
+        "D": "<frameset>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q011 · 教师选择 11    /    第 1 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 222,
+      "title": "Which tag is used to define an unordered list?",
+      "options": {
+        "A": "<ol>",
+        "B": "<ul>",
+        "C": "<li>",
+        "D": "<list>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q012 · 教师选择 12    /    第 1 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 223,
+      "title": "Which tag is used to create an HTML table?",
+      "options": {
+        "A": "<tbl>",
+        "B": "<table>",
+        "C": "<tr>",
+        "D": "<td>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q013 · 教师选择 13    /    第 3 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 224,
+      "title": "Which tag is used to define a table row?",
+      "options": {
+        "A": "<td>",
+        "B": "<th>",
+        "C": "<tr>",
+        "D": "<row>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q014 · 教师选择 14、填空 11    /    第 3 章    /    11.05 平台题 7",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 225,
+      "title": "Which tag is used to define a table cell that contains data?",
+      "options": {
+        "A": "<th>",
+        "B": "<td>",
+        "C": "<table>",
+        "D": "<tr>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q015 · 教师选择 15、填空 8    /    第 3 章    /    11.05 平台题 13",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 226,
+      "title": "Which tag is used to define a header cell in a table?",
+      "options": {
+        "A": "<td>",
+        "B": "<th>",
+        "C": "<thead>",
+        "D": "<thd>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q016 · 教师选择 16    /    第 3 章    /    11.05 平台题 18",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 227,
+      "title": "Which tag is used to group the body content in an HTML table?",
+      "options": {
+        "A": "<tbody>",
+        "B": "<table-body>",
+        "C": "<body>",
+        "D": "<content>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q017 · 教师选择 17    /    第 3 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 228,
+      "title": "Which attribute merges two or more columns in a table cell?",
+      "options": {
+        "A": "colspan",
+        "B": "rowspan",
+        "C": "merge",
+        "D": "combine"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q018 · 教师选择 18、填空 2    /    第 3 章    /    11.05 平台题 6",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 229,
+      "title": "Which attribute is used to merge two or more rows in a table cell?",
+      "options": {
+        "A": "colspan",
+        "B": "rowspan",
+        "C": "merge",
+        "D": "span"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q019 · 教师选择 19、填空 12    /    第 3 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 230,
+      "title": "Which tag is used to add a caption/title to an HTML table?",
+      "options": {
+        "A": "<title>",
+        "B": "<caption>",
+        "C": "<thead>",
+        "D": "<tabletitle>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q020 · 教师选择 20    /    第 3 章    /    11.05 平台题 19",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 231,
+      "title": "Which tag is used to create an HTML form?",
+      "options": {
+        "A": "<input>",
+        "B": "<form>",
+        "C": "<fieldset>",
+        "D": "<forminput>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q021 · 教师选择 21    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 232,
+      "title": "Which attribute in an HTML form specifies where the form data should be sent?",
+      "options": {
+        "A": "action",
+        "B": "method",
+        "C": "target",
+        "D": "submit"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q022 · 教师选择 22、判断 13、填空 14    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 233,
+      "title": "Which tag is used to create a single-line text input field?",
+      "options": {
+        "A": "<text>",
+        "B": "<textfield>",
+        "C": "<inputfield>",
+        "D": "<input>"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q023 · 教师选择 23    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 234,
+      "title": "Which input type creates a clickable button that submits the form?",
+      "options": {
+        "A": "type=\"button\"",
+        "B": "type=\"reset\"",
+        "C": "type=\"submit\"",
+        "D": "type=\"send\""
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q024 · 教师选择 24    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 235,
+      "title": "Which button type is used to clear all the fields in a form?",
+      "options": {
+        "A": "type=\"button\"",
+        "B": "type=\"clear\"",
+        "C": "type=\"reset\"",
+        "D": "type=\"submit\""
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q025 · 教师选择 25    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 236,
+      "title": "Which tag is used to create a dropdown list?",
+      "options": {
+        "A": "<list>",
+        "B": "<select>",
+        "C": "<dropdown>",
+        "D": "<option>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q026 · 教师选择 26、填空 13    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 237,
+      "title": "Which input type is used to hide the characters entered by the user?",
+      "options": {
+        "A": "text",
+        "B": "hidden",
+        "C": "password",
+        "D": "secure"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q027 · 教师选择 27    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 238,
+      "title": "Which input type allows the user to select a date from a calendar picker?",
+      "options": {
+        "A": "type=\"calendar\"",
+        "B": "type=\"datetime\"",
+        "C": "type=\"time\"",
+        "D": "type=\"date\""
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q028 · 教师选择 28    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 239,
+      "title": "Which tag is used to create a multi-line text input?",
+      "options": {
+        "A": "<input type=\"text\">",
+        "B": "<text>",
+        "C": "<textarea>",
+        "D": "<textbox>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q029 · 教师选择 29    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 240,
+      "title": "Which element is used to group related form elements together with a visible border and caption?",
+      "options": {
+        "A": "<div>",
+        "B": "<fieldset>",
+        "C": "<group>",
+        "D": "<legend>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q030 · 教师选择 30、填空 3    /    第 4 章 P1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 241,
+      "title": "Which property is used to change the text color?",
+      "options": {
+        "A": "font-color",
+        "B": "text-color",
+        "C": "color",
+        "D": "text-style"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q031 · 教师选择 31    /    第 2 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 242,
+      "title": "Which property is used to change the background color?",
+      "options": {
+        "A": "bgcolor",
+        "B": "background-color",
+        "C": "background",
+        "D": "all of the above"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q032 · 教师选择 32    /    第 2 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 243,
+      "title": "Which selector targets an element by its id?",
+      "options": {
+        "A": ".idname",
+        "B": "#idname",
+        "C": "*idname",
+        "D": "@idname"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q033 · 教师选择 33、填空 20    /    第 2 章    /    11.05 平台题 10",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 244,
+      "title": "How do you select an element with id menu in CSS?",
+      "options": {
+        "A": ".menu",
+        "B": "*menu",
+        "C": "#menu",
+        "D": "menu"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q034 · 教师选择 34    /    第 2 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 245,
+      "title": "How do you select all elements with class=\"box\" in CSS?",
+      "options": {
+        "A": "#box",
+        "B": ".box",
+        "C": "box",
+        "D": "*box"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q035 · 教师选择 35    /    第 2 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 246,
+      "title": "Which CSS property controls the space between the border and the content inside an element?",
+      "options": {
+        "A": "margin",
+        "B": "padding",
+        "C": "spacing",
+        "D": "border-space"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q036 · 教师选择 36、判断 15、填空 5    /    第 2 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 247,
+      "title": "Which CSS property is used to make text bold?",
+      "options": {
+        "A": "font-weight",
+        "B": "text-bold",
+        "C": "font-style",
+        "D": "bold-text"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q037 · 教师选择 37    /    第 2 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 248,
+      "title": "Which CSS property controls the space outside an element's border?",
+      "options": {
+        "A": "padding",
+        "B": "margin",
+        "C": "spacing",
+        "D": "gap"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q038 · 教师选择 38    /    第 2 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 249,
+      "title": "Which CSS property is used to change the font of an element?",
+      "options": {
+        "A": "font",
+        "B": "font-family",
+        "C": "text-font",
+        "D": "typeface"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q039 · 教师选择 39    /    第 2 章    /    11.05 平台题 16",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 250,
+      "title": "In CSS, which property is used to control the layout direction (row/column) of flex items?",
+      "options": {
+        "A": "flex-direction",
+        "B": "direction",
+        "C": "layout",
+        "D": "flex-layout"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q040 · 教师选择 40    /    第 2 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 251,
+      "title": "Which keyword is used to declare a variable that cannot be reassigned?",
+      "options": {
+        "A": "var",
+        "B": "let",
+        "C": "const",
+        "D": "static"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q041 · 教师选择 41、填空 15    /    第 4 章 P2",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 252,
+      "title": "Which symbol is used for strict equality comparison?",
+      "options": {
+        "A": "=",
+        "B": "==",
+        "C": "===",
+        "D": "!="
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q042 · 教师选择 42、填空 17    /    第 4 章 P2",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 253,
+      "title": "Which method writes a message to the browser console?",
+      "options": {
+        "A": "document.write()",
+        "B": "print()",
+        "C": "alert()",
+        "D": "console.log()"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q043 · 教师选择 43、填空 16    /    第 4 章 P2",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 254,
+      "title": "Which keyword is used to define a function in JavaScript?",
+      "options": {
+        "A": "fun",
+        "B": "function",
+        "C": "def",
+        "D": "none"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q044 · 教师选择 44    /    第 4 章 P2",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 255,
+      "title": "Which method is used to select an element by its ID in JavaScript?",
+      "options": {
+        "A": "document.getElementsByClassName()",
+        "B": "document.querySelector()",
+        "C": "document.getElementById()",
+        "D": "document.findElement()"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q045 · 教师选择 45    /    第 4 章 P2",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 256,
+      "title": "What is the correct way to write a single-line comment in JavaScript?",
+      "options": {
+        "A": "<!-- Comment -->",
+        "B": "/* Comment */",
+        "C": "// Comment",
+        "D": "# Comment"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q046 · 教师选择 46    /    第 4 章 P2",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 257,
+      "title": "Which symbol is used as the shortcut/alias for jQuery?",
+      "options": {
+        "A": "#",
+        "B": "$",
+        "C": "@",
+        "D": "&"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q048 · 教师选择 48、填空 18    /    第 5 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 258,
+      "title": "Which jQuery method is used to hide selected elements?",
+      "options": {
+        "A": "hide()",
+        "B": "show()",
+        "C": "toggle()",
+        "D": "display()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q049 · 教师选择 49、填空 19    /    第 5 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 259,
+      "title": "Which jQuery method is used to toggle between hide() and show()?",
+      "options": {
+        "A": "hideShow()",
+        "B": "switch()",
+        "C": "toggle()",
+        "D": "visible()"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q050 · 教师选择 50    /    第 5 章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 260,
+      "title": "The <title> element is used to display the main heading of a webpage inside the browser window. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q051 · 教师判断 1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 261,
+      "title": "By default, HTML tables do not have visible borders unless CSS or the border attribute is applied. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q052 · 教师判断 2",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 262,
+      "title": "The placeholder attribute in an <input> element provides a hint and disappears when the user starts typing. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q053 · 教师判断 3",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 263,
+      "title": "The <textarea> element requires a type attribute, just like the <input> element. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q054 · 教师判断 4",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 264,
+      "title": "The margin property in CSS controls the space inside an element, between the content and the border. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q055 · 教师判断 5",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 265,
+      "title": "The required attribute in an <input> field ensures the form can be submitted even if that field is empty. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q056 · 教师判断 6",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 266,
+      "title": "In CSS, display: none removes the element from the page layout, while visibility: hidden hides it but keeps its space. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q057 · 教师判断 7",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 267,
+      "title": "In JavaScript, == compares both value and type strictly, while === only compares values. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q058 · 教师判断 8",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 268,
+      "title": "The JavaScript method event.preventDefault() stops the browser's default action. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q059 · 教师判断 9",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 269,
+      "title": "The <br> tag is a block-level element used to create paragraphs. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q060 · 教师判断 11",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 270,
+      "title": "In an HTML table, <th> cells are typically displayed as bold and centered by default. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q061 · 教师判断 12",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 271,
+      "title": "The <select> tag is used to create a multi-line text area. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q062 · 教师判断 14",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 272,
+      "title": "The # symbol is used in CSS to select elements by class name. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q063 · 教师判断 16",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 273,
+      "title": "const and let are modern JavaScript keywords for variable declaration. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q064 · 教师判断 17",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 274,
+      "title": "console.log() is used to display a popup alert box to the user. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q065 · 教师判断 18",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 275,
+      "title": "In jQuery, the $() function is used to select HTML elements. (True / False)",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "教师题库 Q066 · 教师判断 20",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 276,
+      "title": "The ________ attribute of an <input> element specifies the type of data the user should enter.",
+      "options": {},
+      "answer": [
+        "type"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "教师题库 Q067 · 教师填空 4",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 277,
+      "title": "The CSS ________ property is used to set the background color of an element.",
+      "options": {},
+      "answer": [
+        "background-color"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "教师题库 Q068 · 教师填空 7",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 278,
+      "title": "The ________ attribute in a radio button group ensures only one option can be selected.",
+      "options": {},
+      "answer": [
+        "name"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "教师题库 Q069 · 教师填空 9",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 279,
+      "title": "Which declaration instructs the browser about the version of HTML?",
+      "options": {
+        "A": "<html>",
+        "B": "<!DOCTYPE html>",
+        "C": "<title>",
+        "D": "<body>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q071 · 09.24 平台题 3    /    第 1 章 P1 p.10",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 280,
+      "title": "You need to embed an mp4 file in your HTML document. Which tag will you use?",
+      "options": {
+        "A": "<audio>",
+        "B": "<video>",
+        "C": "<style>",
+        "D": "<script>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q072 · 09.24 平台题 4",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 281,
+      "title": "Which one of the following tags is used in an HTML document to add inline CSS?",
+      "options": {
+        "A": "<script>",
+        "B": "<style>",
+        "C": "<link>",
+        "D": "<body>"
+      },
+      "answer": [],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q074 · 09.24 平台题 7    /    第 2 章 p.5–8",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 282,
+      "title": "Which one of the following tags is used to create a menu in HTML?",
+      "options": {
+        "A": "<nav>",
+        "B": "<menu>",
+        "C": "<body>",
+        "D": "<hr>"
+      },
+      "answer": [],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q075 · 09.24 平台题 8",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 283,
+      "title": "Which tag specifies a base URL or address for all the relative links on a page?",
+      "options": {
+        "A": "<base>",
+        "B": "<a>",
+        "C": "<body>",
+        "D": "<head>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q077 · 09.24 平台题 10    /    第 1 章 P1 p.13",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 284,
+      "title": "Which one of the following tags is used to define a section in a document?",
+      "options": {
+        "A": "<aside>",
+        "B": "<div>",
+        "C": "<p>",
+        "D": "<h1>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q078 · 09.24 平台题 11",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 285,
+      "title": "Which tag can be used to insert items in a list?",
+      "options": {
+        "A": "<ul>",
+        "B": "<ol>",
+        "C": "<li>",
+        "D": "<dl>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q080 · 09.24 平台题 13",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 286,
+      "title": "Which tag displays alternate content on browsers that do not support client-side scripting?",
+      "options": {
+        "A": "<script>",
+        "B": "<style>",
+        "C": "<noscript>",
+        "D": "<meta>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q083 · 09.24 平台题 17    /    第 1 章 P1 p.17",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 287,
+      "title": "Which HTML tag holds the content displayed on the web page?",
+      "options": {
+        "A": "<head>",
+        "B": "<html>",
+        "C": "<body>",
+        "D": "<title>"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q085 · 09.24 平台题 19    /    第 1 章 P1 p.18",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 288,
+      "title": "How many ways are there to implement CSS in HTML?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "None"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q086 · 11.05 平台题 2    /    第 2 章 p.5",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 289,
+      "title": "Which CSS property sets the color of the border and text in a table?",
+      "options": {
+        "A": "border-color",
+        "B": "color",
+        "C": "background-color",
+        "D": "text-color"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q087 · 11.05 平台题 3    /    第 3 章 p.19",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 290,
+      "title": "Which tag can be used to implement internal CSS?",
+      "options": {
+        "A": "<link>",
+        "B": "<style>",
+        "C": "<head>",
+        "D": "None"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q088 · 11.05 平台题 4    /    第 2 章 p.7",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 291,
+      "title": "Which order should we follow for hyperlink states?",
+      "options": {
+        "A": "a:link → a:visited → a:hover → a:active",
+        "B": "a:visited → a:link → a:hover → a:active",
+        "C": "a:active → a:visited → a:link → a:hover",
+        "D": "a:hover → a:active → a:visited → a:link"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q089 · 11.05 平台题 5    /    第 2 章 p.21–24",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 292,
+      "title": "Which one of the following CSS types has highest priority?",
+      "options": {
+        "A": "External CSS",
+        "B": "Internal CSS",
+        "C": "Inline CSS",
+        "D": "All of the above"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q090 · 11.05 平台题 8    /    第 2 章 p.9",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 293,
+      "title": "Which CSS property is used to set the appearance of an element on a Web page?",
+      "options": {
+        "A": "display",
+        "B": "visibility",
+        "C": "Both",
+        "D": "None"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q091 · 11.05 平台题 9    /    第 2 章 p.28",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 294,
+      "title": "Which symbol is used for grouping selectors?",
+      "options": {
+        "A": "#",
+        "B": "$",
+        "C": ",",
+        "D": "*"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q092 · 11.05 平台题 11    /    第 2 章 p.27",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 295,
+      "title": "Which tag can be used for the table header section?",
+      "options": {
+        "A": "<table>",
+        "B": "<head>",
+        "C": "<body>",
+        "D": "<thead>"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q093 · 11.05 平台题 12    /    第 3 章 p.13",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 296,
+      "title": "Which tag can divide a web page into sections?",
+      "options": {
+        "A": "<iframe>",
+        "B": "<frameset>",
+        "C": "<body>",
+        "D": "<head>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q094 · 11.05 平台题 14    /    第 3 章 p.22–24",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 297,
+      "title": "In a table with 4 rows, we want a single cell spanning all rows. What value do we need for rowspan?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "None"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q095 · 11.05 平台题 15    /    第 3 章 p.10",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 298,
+      "title": "Which attribute implements a class selector in an HTML tag?",
+      "options": {
+        "A": "id",
+        "B": "name",
+        "C": "class",
+        "D": "type"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q096 · 11.05 平台题 17    /    第 2 章 p.14",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 299,
+      "title": "Which CSS property can be used to change the type of the list marker?",
+      "options": {
+        "A": "list-style",
+        "B": "list-style-type",
+        "C": "list-style-image",
+        "D": "None"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q097 · 11.05 平台题 20    /    第 2 章 p.25",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 300,
+      "title": "Which property sets table borders to collapse into a single border?",
+      "options": {
+        "A": "text-align",
+        "B": "collapse",
+        "C": "border-collapse",
+        "D": "B & C"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q098 · 11.05 平台题 21    /    第 3 章 p.19",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 301,
+      "title": "Create a Student Registration Form using HTML Form concepts with 5 input fields and labels and Submit & Reset buttons.",
+      "options": {},
+      "answer": [
+        "表单用 label 关联五个控件。提交时发送有 name 的字段，重置时恢复初始值。\n<form method=\"post\">\n  <label>姓名 <input name=\"student\" required></label>\n  <label>学号 <input name=\"id\" required></label>\n  <label>邮箱 <input type=\"email\" name=\"email\"></label>\n  <label>电话 <input type=\"tel\" name=\"tel\"></label>\n  <label>生日 <input type=\"date\" name=\"dob\"></label>\n  <button type=\"submit\">Submit</button>\n  <button type=\"reset\">Reset</button>\n</form>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q099 · 教师简答 1    /    课件 Ch. 4 P1 p.11–15、28",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 302,
+      "title": "Create a Student Marks Table using HTML Table concepts. Display student records. Use <thead> and <tbody>, add a caption 'Semester 1 Examination Results'.",
+      "options": {},
+      "answer": [
+        "caption 给出表名，thead 放列标题，tbody 放每位学生的成绩。\n<table>\n  <caption>Semester 1 Examination Results</caption>\n  <thead><tr><th>ID</th><th>Name</th><th>Marks</th></tr></thead>\n  <tbody>\n    <tr><td>01</td><td>Li</td><td>92</td></tr>\n    <tr><td>02</td><td>Wu</td><td>86</td></tr>\n  </tbody>\n</table>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q100 · 教师简答 2    /    课件 Ch. 3 p.4–6、13–18",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 303,
+      "title": "What is JavaScript? Create a login screen with username and password and validate with JavaScript.",
+      "options": {},
+      "answer": [
+        "JavaScript 是能响应事件、操作页面的编程语言。示例检查用户名是否为空、密码是否达到 8 位。真正的身份验证由服务器完成。\n<form id=\"login\">\n  <label>用户名 <input name=\"user\"></label>\n  <label>密码 <input type=\"password\" name=\"pwd\"></label>\n  <button>登录</button><output id=\"msg\"></output>\n</form>\n<script>\ndocument.getElementById('login').onsubmit = function(e) {\n  e.preventDefault();\n  const ok = this.elements.user.value.trim() !== '' &&\n             this.elements.pwd.value.length >= 8;\n  document.getElementById('msg').textContent =\n    ok ? '格式通过' : '请输入用户名和至少 8 位密码';\n};\n</script>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q101 · 教师简答 3    /    课件 Ch. 4 P2 p.20–22",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 304,
+      "title": "What is jQuery? Write jQuery code to show and hide function.",
+      "options": {},
+      "answer": [
+        "jQuery 是简化 DOM 操作和事件处理的 JavaScript 库。先加载 jQuery，再用 hide() 隐藏段落，用 show() 恢复显示。\n<button id=\"hide\">隐藏</button><button id=\"show\">显示</button>\n<p id=\"note\">Hello</p>\n<script>\n$('#hide').on('click', () => $('#note').hide());\n$('#show').on('click', () => $('#note').show());\n</script>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q102 · 教师简答 4    /    课件 Ch. 5 p.10–11",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 305,
+      "title": "In jQuery, how many types of selectors are there? Describe all selectors with proper examples.",
+      "options": {},
+      "answer": [
+        "课件分三类。元素名选择器匹配同类标签，属性选择器按属性名或值筛选，CSS 选择器可按 ID、类或层级定位。三类在语法上有交集。\n$('p')                  // 所有段落\n$('input[type=email]')  // 邮箱输入框\n$('#menu')              // 指定 ID\n$('.item')              // 指定类\n$('nav a')              // nav 内的链接"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q103 · 教师简答 5    /    课件 Ch. 5 p.5–7",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 306,
+      "title": "Describe Vue.js. Write a program to use a click event in Vue.js.",
+      "options": {},
+      "answer": [
+        "Vue.js 是用于构建用户界面的渐进式 JavaScript 框架。点击按钮时，@click 修改响应式数据，插值表达式随即更新。\n<script src=\"https://unpkg.com/vue@3/dist/vue.global.js\"></script>\n<div id=\"app\">\n  <button @click=\"count++\">点击 {{ count }} 次</button>\n</div>\n<script>\nVue.createApp({ data() { return { count: 0 }; } }).mount('#app');\n</script>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q104 · 教师简答 6    /    课件 Ch. 6 P1 p.7、15",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 307,
+      "title": "Design an Online Food Delivery Form using HTML Form concepts with input fields, labels, a <select> tag, and Submit & Reset buttons.",
+      "options": {},
+      "answer": [
+        "使用 select 选择餐品，用 number 限定最少订购一份。\n<form method=\"post\">\n  <label>姓名 <input name=\"customer\" required></label>\n  <label>地址 <input name=\"address\" required></label>\n  <label>餐品 <select name=\"dish\">\n    <option>Rice</option><option>Noodles</option>\n  </select></label>\n  <label>份数 <input name=\"qty\" type=\"number\" min=\"1\" value=\"1\"></label>\n  <button type=\"submit\">Submit</button>\n  <button type=\"reset\">Reset</button>\n</form>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q105 · 教师简答 7    /    课件 Ch. 4 P1 p.26–33",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 308,
+      "title": "Write jQuery code to implement a toggle effect function.",
+      "options": {},
+      "answer": [
+        "已加载 jQuery 时，toggle() 让同一按钮在隐藏和显示之间切换，200 表示动画持续 200 毫秒。\n<button id=\"flip\">切换</button><p id=\"panel\">Details</p>\n<script>\n$('#flip').on('click', () => $('#panel').toggle(200));\n</script>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q106 · 教师简答 8    /    课件 Ch. 5 p.12",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 309,
+      "title": "What is CSS? How many types of style sheets are there in CSS? Describe all with examples.",
+      "options": {},
+      "answer": [
+        "CSS 即层叠样式表，用于控制网页外观和布局。行内样式写在元素的 style 属性中，内部样式放在页面的 style 元素内，外部样式用 link 引入，可供多页复用。\n<p style=\"color:red\">Inline</p>\n<style>p { color: blue; }</style>\n<link rel=\"stylesheet\" href=\"site.css\">\n/* site.css */\np { color: green; }"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q107 · 教师简答 9    /    课件 Ch. 2 p.5–8",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 310,
+      "title": "Explain the difference between <thead>, <tbody> and <tfoot> in HTML tables with an example.",
+      "options": {},
+      "answer": [
+        "thead 组织表头，tbody 组织数据行，tfoot 组织总计等表尾信息。th 是单个表头单元格。\n<table>\n  <thead><tr><th>Item</th><th>Qty</th></tr></thead>\n  <tbody><tr><td>Book</td><td>2</td></tr></tbody>\n  <tfoot><tr><th>Total</th><td>2</td></tr></tfoot>\n</table>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q108 · 教师简答 11    /    课件 Ch. 3 p.13–16",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 311,
+      "title": "What are HTML forms? Explain the purpose of the action and method attributes with an example.",
+      "options": {},
+      "answer": [
+        "表单收集并提交用户输入。action 指定提交地址，method 指定 HTTP 方法。GET 通常把参数放在查询串中，POST 通常把数据放在请求体中。\n<form action=\"/search\" method=\"get\">\n  <label>搜索 <input name=\"q\"></label><button>搜索</button>\n</form>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q109 · 教师简答 12    /    课件 Ch. 4 P1 p.4–7",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 312,
+      "title": "List and explain different input types in HTML5 forms with examples.",
+      "options": {},
+      "answer": [
+        "type 决定输入控件的行为。text 输入文字，password 遮蔽字符，email 检查邮箱格式，number 输入数字，date 选日期，radio 同名单选，checkbox 可多选，file 选择文件，submit 提交，reset 重置。\n<input type=\"email\" name=\"mail\" required>\n<input type=\"number\" name=\"qty\" min=\"1\">\n<input type=\"date\" name=\"day\">\n<input type=\"radio\" name=\"size\" value=\"S\">S\n<input type=\"radio\" name=\"size\" value=\"M\">M\n<input type=\"checkbox\" name=\"gift\">Gift"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q110 · 教师简答 13    /    课件 Ch. 4 P1 p.11–20",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 313,
+      "title": "Explain the box model in CSS. How do margin, border and padding differ?",
+      "options": {},
+      "answer": [
+        "盒模型从内向外依次为内容、内边距 padding、边框 border、外边距 margin。默认 content-box 下，内容宽 100px，左右各有 10px 内边距和 2px 边框，边框盒宽 124px。左右再各留 5px 外边距，合计占宽 134px。"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q111 · 教师简答 14    /    补充说明",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 314,
+      "title": "What are CSS selectors? Explain ID, class and element selectors with examples.",
+      "options": {},
+      "answer": [
+        "选择器决定规则作用于哪些元素。ID 在同一文档中应唯一，类可复用，元素选择器按标签名匹配。\n#menu { color: navy; }\n.box  { padding: 8px; }\np     { line-height: 1.5; }"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q112 · 教师简答 15    /    课件 Ch. 2 p.11–16",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 315,
+      "title": "Explain the difference between == and === in JavaScript with examples.",
+      "options": {},
+      "answer": [
+        "== 在类型不同时可能先转换再比较，=== 不做类型转换。字符串 '5' 和数字 5 宽松相等，严格比较则为假。\n'5' == 5    // true\n'5' === 5   // false"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q113 · 教师简答 16    /    补充说明",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 316,
+      "title": "What are JavaScript functions? Write a function that takes two numbers and returns their sum.",
+      "options": {},
+      "answer": [
+        "函数是可重复调用的代码块。参数接收输入，return 将结果交给调用者。以下函数假设两个参数都是数字。\nfunction add(a, b) { return a + b; }\nconsole.log(add(2, 3));  // 5"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q114 · 教师简答 17    /    课件 Ch. 4 P2 p.15",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 317,
+      "title": "Explain the difference between var, let and const in JavaScript.",
+      "options": {},
+      "answer": [
+        "var 通常具有函数作用域，允许在同一函数内重复声明。let 和 const 具有块级作用域，声明前访问会报错。let 可重新赋值，const 声明时要初始化，之后不能重新绑定，但对象内容仍可修改。\nlet count = 1;\ncount += 1;\nconst user = { name: 'Li' };\nuser.name = 'Wu';"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q115 · 教师简答 18    /    课件 Ch. 4 P2 p.10",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 318,
+      "title": "What is the DOM? How can JavaScript access and modify an element by its ID?",
+      "options": {},
+      "answer": [
+        "DOM 是文档对象模型，以节点树表示网页。先通过 ID 找到元素，再用 textContent 修改文字。\n<p id=\"status\">Waiting</p>\n<script>\ndocument.getElementById('status').textContent = 'Ready';\n</script>"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q116 · 教师简答 19    /    课件 Ch. 4 P2 p.19",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 319,
+      "title": "Compare and contrast HTML, CSS, JavaScript and jQuery. What role does each play in web development?",
+      "options": {},
+      "answer": [
+        "HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互逻辑，jQuery 是简化常见 JavaScript 操作的库。例如，HTML 放置按钮，CSS 调整颜色，JavaScript 响应点击，jQuery 可用 $('#panel').toggle() 切换面板的显示状态。"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "教师题库 Q117 · 教师简答 20    /    补充说明",
+      "reason": "教师原题（带标准答案）",
+      "sub": "long",
+      "from_teacher": true
+    }
+  ]
+}

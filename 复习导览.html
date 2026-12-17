@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NIIT 复习资料导览 · Java &amp; Web</title>
+<style>
+:root{
+  --bg:#f4f5f7; --card:#fff; --ink:#1f2430; --sub:#5b6472; --line:#e5e8ee;
+  --java:#c2410c; --java-bg:#fff2e8; --web:#1d4ed8; --web-bg:#eaf1ff;
+  --hot:#dc2626; --warn:#b45309; --ok:#15803d; --shadow:0 1px 3px rgba(20,28,45,.06),0 6px 18px rgba(20,28,45,.04);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 22px 60px}
+header h1{margin:0 0 6px;font-size:27px;letter-spacing:.3px}
+.sub{color:var(--sub);font-size:14px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 18px;box-shadow:var(--shadow);min-width:110px}
+.stat b{display:block;font-size:23px;line-height:1.2}
+.stat span{font-size:12px;color:var(--sub)}
+.note{background:#fffbeb;border:1px solid #fde68a;border-left:4px solid #f59e0b;border-radius:10px;padding:14px 18px;margin:0 0 24px}
+.note b{color:#92400e}
+.note ul{margin:8px 0 0;padding-left:20px}
+.note li{margin:3px 0}
+.tabs{display:flex;gap:8px;margin-bottom:18px;position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0}
+.tab{flex:1;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px;cursor:pointer;font-size:16px;font-weight:600;color:var(--sub);box-shadow:var(--shadow);transition:.15s}
+.tab .n{font-size:12px;font-weight:400;display:block;margin-top:2px}
+.tab.on[data-k="java"]{border-color:var(--java);color:var(--java);background:var(--java-bg)}
+.tab.on[data-k="web"]{border-color:var(--web);color:var(--web);background:var(--web-bg)}
+.panel{display:none}.panel.on{display:block}
+.sec-h{display:flex;align-items:center;gap:10px;margin:6px 0 14px}
+.sec-h .dot{width:10px;height:10px;border-radius:50%}
+.java .dot{background:var(--java)}.web .dot{background:var(--web)}
+.sec-h h2{margin:0;font-size:19px}.sec-h .meta{margin-left:auto;color:var(--sub);font-size:13px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:13px;margin:0 0 11px;box-shadow:var(--shadow);overflow:hidden}
+.ch summary{list-style:none;cursor:pointer;padding:15px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ch summary::-webkit-details-marker{display:none}
+.ch summary:hover{background:#fafbfc}
+.badge{font-size:12px;font-weight:700;color:#fff;background:var(--sub);border-radius:7px;padding:3px 8px;white-space:nowrap}
+.java .badge{background:var(--java)}.web .badge{background:var(--web)}
+.ttl{font-weight:600;font-size:15.5px;flex:1;min-width:180px}
+.qs{font-size:12.5px;color:var(--sub);white-space:nowrap}
+.heat{font-size:12px;font-weight:600;white-space:nowrap}
+.heat.hi{color:var(--hot)}.heat.mid{color:var(--warn)}.heat.low{color:#64748b}
+.ppt{font-size:12.5px;text-decoration:none;color:var(--web);border:1px solid var(--line);border-radius:7px;padding:3px 9px;white-space:nowrap}
+.ppt:hover{background:var(--web-bg)}
+.body{padding:0 18px 16px;border-top:1px dashed var(--line)}
+.body ul{margin:12px 0 8px;padding-left:20px}.body li{margin:4px 0}
+.qtag{display:inline-block;background:#f1f5f9;border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-size:12px;margin:2px 3px 2px 0;color:#334155;font-family:ui-monospace,Menlo,monospace}
+.warnbox{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:12px 16px;margin:14px 0 4px;font-size:14px}
+.tools{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:var(--shadow);margin-top:26px}
+.tools h3{margin:0 0 12px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:10px}
+.lnk{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px 13px;transition:.15s;background:#fcfcfd}
+.lnk:hover{border-color:#93c5fd;background:var(--web-bg);transform:translateY(-1px)}
+.lnk .f{font-weight:600;font-size:14px}.lnk .d{font-size:12px;color:var(--sub);margin-top:2px}
+.lnk .ic{float:left;margin-right:8px}
+.order{margin-top:22px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:16px 20px}
+.order h3{margin:0 0 8px;color:#1e3a8a;font-size:16px}
+.order ol{margin:0;padding-left:22px}.order li{margin:5px 0}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:30px}
+code{background:#f1f5f9;border-radius:4px;padding:1px 5px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>NIIT 复习资料导览 <span style="font-weight:400;color:#94a3b8">/ Java &amp; Web</span></h1>
+  <div class="sub">2026-12-17 整理 · 来源 quiz.niit.com.cn 已结束考试 · 点章节展开考点，点紫色按钮打开原课件</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>2</b><span>学科</span></div>
+  <div class="stat"><b>16</b><span>课件 PPT</span></div>
+  <div class="stat"><b>427</b><span>幻灯片页</span></div>
+  <div class="stat"><b>583</b><span>题库总题数</span></div>
+  <div class="stat"><b>5</b><span>题型</span></div>
+  <div class="stat"><b>7</b><span>考试场次</span></div>
+</div>
+
+<div class="note">
+  <b>📌 先看结论（决定怎么复习）</b>
+  <ul>
+    <li><b>🎯 题型已按你给的试卷图改造（无多选题，有配对题）</b>：<br>
+      ☕ Java（100 分）＝单选 20×2 ＋填空 5×2 ＋判断 6×2 ＋<b>配对 6×2</b> ＋描述 5×2 ＋论述 4×5<br>
+      🌐 Web（100 分）＝单选 20×2 ＋填空 5×2 ＋判断 5×2 ＋<b>配对 5×2</b> ＋长答 6×5<br>
+      刷题页「进入模拟考试」按此结构自动组卷计分；侧栏常显当前学科试卷结构。</li>
+    <li><b>Java 考的就是 PPT 随堂题</b>：60 题几乎全部出自各章 “Just a Minute”，题干原文能定位到具体页。</li>
+    <li><b>Web 考标签，不考框架</b>：45 题里 44 题是 HTML 标签 / CSS 属性记忆；Vue、jQuery 大章几乎不出代码题。</li>
+    <li><b>⚠️ 2 处盲区 PPT 没讲</b>：<code>git init</code>（Java Q8）、<code>text-transform</code>（Web Q28），全文出现 0 次，必须单独背。</li>
+    <li><b>⚠️ Java Ch7 集合/泛型/Stream</b> PPT 讲得细但题库暂无考题，是下次最可能的出题点。</li>
+    <li><b>✅ 已补 302 道英文预测题</b>：覆盖 Ch7 + 盲区 + PPT 随堂题 + 深挖定义句（类型/架构/构造器/集合/异常/JUnit/现代特性/表单/CSS/JS/jQuery/Vue）+ Vue Part 2（事件/按键修饰符、自定义事件、条件与列表渲染、过渡动画）。<b>题型已按考试图改造</b>：去多选、补配对/描述/论述/长答，见刷题页「预测」标记。</li>
+    <li><b>🏆 已并入 176 道教师题库原题（带标准答案）</b>：来自你新添的两份 docx，去重后 Java 68 + Web 108，含单选/判断/填空/<b>简答（19 题，自评模式）</b>，权威性高于预测题，见刷题页「教师题」标记。</li>
+  </ul>
+</div>
+
+<div class="tabs">
+  <div class="tab on" data-k="java" onclick="sw('java')">☕ Java<span class="n">8 课件 · 234 页 · 264 题（60真题+136预测+68教师）</span></div>
+  <div class="tab" data-k="web" onclick="sw('web')">🌐 Web<span class="n">9 课件 · 229 页 · 319 题（45真题+166预测+108教师）</span></div>
+</div>
+
+<!-- ============ JAVA ============ -->
+<div id="java" class="panel on java">
+  <div class="sec-h"><span class="dot"></span><h2>Java 章节导览</h2><span class="meta">按考试出题量排序 · 点展开考点</span></div>
+
+  <details class="ch"><summary><span class="badge">Ch2</span><span class="ttl">Java 基础 · Fundamentals</span><span class="qs">11 题</span><span class="heat hi">🔥🔥 最高</span><a class="ppt" href="java/ppt/Introduction%20to%20Java%20-%20Chapter%202.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>关键字有预定义含义；标识符区分大小写（studentName ≠ StudentName）。<b>final</b> 常量赋值后不可改。</li>
+    <li>8 种原始类型 + 包装类；<b>自动装箱</b>=原始值转包装对象，拆箱反之；判等用 <code>==</code> 不是 <code>=</code>。</li>
+    <li><code>System.out.println()</code> 输出；<code>Scanner</code> 读键盘，<code>nextLine()</code> 读整行（需 import）。</li>
+    <li>转换：int→double 自动；<b>89.75 转 int = 89</b>（截断，非四舍五入）。</li>
+    <li><b>do-while 至少执行一次</b>；switch 无匹配走 <code>default</code>；for/while/do-while 循环。</li>
+  </ul><span class="qtag">Q4</span><span class="qtag">Q12–Q20</span><span class="qtag">Q44</span></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch6</span><span class="ttl">异常 · 防御式编程 · JUnit</span><span class="qs">10 题</span><span class="heat hi">🔥🔥 最高</span><a class="ppt" href="java/ppt/Exception%20Handling,%20Defensive%20Programming%20and%20Unit%20Testing%20-%20Chapter%206(2).pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>Error（环境严重问题）vs Exception（可处理）；受检异常编译器强制处理，非受检不强制。</li>
+    <li>try 放可能异常代码 / catch 处理 / <b>finally 必执行的清理</b>；<code>throw</code> 抛对象，<code>throws</code> 声明传播。</li>
+    <li>文本转 int 含字母 → <b>NumberFormatException</b>；<b>try-with-resources 自动关闭</b>资源。</li>
+    <li><b>Optional</b> 表示值可能存在或缺失；JUnit <code>assertEquals</code> 判等；测试遵循 <b>Arrange-Act-Assert</b>。</li>
+  </ul><span class="qtag">Q47</span><span class="qtag">Q52–Q60</span></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch3</span><span class="ttl">数组 · 字符串 · 工具类</span><span class="qs">10 题</span><span class="heat hi">🔥 高</span><a class="ppt" href="java/ppt/Arrays,%20Strings%20and%20Utility%20Classes%20-%20Chapter%203.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>索引从 0 开始；<code>marks[1][0]</code> 选第 2 行第 1 列 = 80；<code>Arrays.sort()</code> 升序后最大值在 <code>length-1</code>。</li>
+    <li>String 不可变；判断 "cse" 用 <code>trim().equalsIgnoreCase()</code>；拼接大量文本用 StringBuilder。</li>
+    <li><b>文本块三引号 """</b> 写多行 SQL/JSON；<code>Double.parseDouble("82.5")</code>；<code>matches(regex)</code> 校验格式。</li>
+    <li>日期 <code>LocalDate</code> + <code>DateTimeFormatter</code>：<b>dd-MMM-yyyy</b> → 15-Jul-2026。</li>
+  </ul><span class="qtag">Q21–Q27</span><span class="qtag">Q29</span><span class="qtag">Q30</span><span class="qtag">Q31</span></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch4</span><span class="ttl">面向对象 OOP</span><span class="qs">10 题</span><span class="heat hi">🔥🔥 最高</span><a class="ppt" href="java/ppt/Object%20Oriented%20Programming%20in%20Java%20-%20Chapter%204(1).pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>类=蓝图，对象=实例；<code>new</code> 在堆创建对象返回引用；构造器默认/参数化/<b>重载（同名不同参数）</b>。</li>
+    <li><b>封装</b>=private 字段 + public getter/setter，可在赋值前校验；跨包读私有字段用 public getter。</li>
+    <li><code>this</code> 当前对象，<code>super</code> 父类；<code>extends</code> 继承；多态=同一引用运行时调用不同对象方法。</li>
+    <li>抽象类/接口选择：可直接建对象→类；部分行为交子类→抽象类；定义一种能力→接口。</li>
+  </ul><span class="qtag">Q28</span><span class="qtag">Q32–Q40</span></div></details>
+
+  <details class="ch"><summary><span class="badge">Part1</span><span class="ttl">Java 导论 · 架构 · JDK</span><span class="qs">9 题</span><span class="heat mid">🔥 高</span><a class="ppt" href="java/ppt/Introduction%20to%20Java-Part1%20-%20Introduction%20to%20Java.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li><b>平台无关</b>：字节码在任何有 JVM 的系统运行；源文件 <code>.java</code>，<code>javac</code> 编译生成 <code>.class</code>。</li>
+    <li>JVM 是运行时环境，执行字节码；GC 垃圾回收自动清理堆中未用对象。</li>
+    <li><b>JShell</b> 是 JDK 自带交互式实验工具；IDE 简化开发但不替代编译器/JVM。</li>
+  </ul><span class="qtag">Q1</span><span class="qtag">Q2</span><span class="qtag">Q3</span><span class="qtag">Q5</span><span class="qtag">Q6</span><span class="qtag">Q7</span><span class="qtag">Q9–Q11</span></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch5</span><span class="ttl">现代 Java 特性</span><span class="qs">9 题</span><span class="heat mid">🔥 高</span><a class="ppt" href="java/ppt/Modern%20Java%20Language%20Features%20-%20Chapter%205(2).pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li><b>enum</b> 固定命名常量集；<b>record</b> 不可变数据载体 / DTO。</li>
+    <li><b>sealed</b> 类限制哪些子类可继承；<b>instanceof 模式匹配</b>检查类型同时创建变量，省去转型。</li>
+    <li>局部内部类声明在方法内；模块 <code>module-info.java</code> 用 exports/requires 控制可见性。</li>
+  </ul><span class="qtag">Q41</span><span class="qtag">Q42</span><span class="qtag">Q43</span><span class="qtag">Q45</span><span class="qtag">Q46</span><span class="qtag">Q48–Q51</span></div></details>
+
+  <details class="ch"><summary><span class="badge">构造器</span><span class="ttl">构造器专题 · Part2</span><span class="qs">并入 Ch4</span><span class="heat low">—</span><a class="ppt" href="java/ppt/Introduction%20to%20Java-Part2%20-%20Constructors(2).pptx">打开课件</a></summary>
+  <div class="body"><ul><li>默认 / 参数化 / 重载构造器；考点已并入 Ch4 的 Q33。</li></ul></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch7</span><span class="ttl">集合 · 泛型 · 函数式（预防性复习）</span><span class="qs">题库 0 题</span><span class="heat mid">⚠️ 潜在</span><a class="ppt" href="java/ppt/Collections,%20Generics%20and%20Functional%20Programming(1).pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>List 有序可重复 / Set 唯一（去重选 Set）/ Map 键值对（不继承 Collection）/ Queue 按等待顺序处理。</li>
+    <li>ArrayList 快速索引；HashSet 唯一无序；TreeSet/TreeMap 有序；Iterator 遍历时可安全 remove。</li>
+    <li>泛型 <code>ResultBox&lt;String&gt;</code> 类型安全；<code>List&lt;? extends Number&gt;</code>；类型擦除=运行时泛型信息丢失。</li>
+    <li>函数式接口（单抽象方法）；Lambda <code>v -&gt; v&gt;=50</code>；Stream filter/map/sorted → collect/toList/reduce，findFirst 返回 Optional。</li>
+  </ul><div class="warnbox">⚠️ PPT 讲得细但 60 题无一道考这里，下次最可能新增出题，建议预防性复习。</div></div></details>
+
+  <div class="warnbox" style="margin-top:16px">⚠️ <b>盲区补充</b>：Q8 考 <code>git init</code> / Git 工作区概念——Java 课件全文出现 <b>0 次</b>，来自教材，需单独背。</div>
+</div>
+
+<!-- ============ WEB ============ -->
+<div id="web" class="panel web">
+  <div class="sec-h"><span class="dot"></span><h2>Web 章节导览</h2><span class="meta">题目按标签记忆交叉考查 · 点展开考点</span></div>
+
+  <details class="ch"><summary><span class="badge">Ch2</span><span class="ttl">CSS 样式 · Enhancing Web Pages</span><span class="qs">最密集</span><span class="heat hi">🔥🔥 最高</span><a class="ppt" href="web/PPT/Chapter%202-%20%20Enhancing%20Web%20Pages%20-%20Part1.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>CSS 三种实现方式：inline / internal(<code>&lt;style&gt;</code>) / external(<code>&lt;link&gt;</code>)；<b>优先级 inline 最高</b>。</li>
+    <li>ID 选择器 <code>#</code>，class 选择器 <code>.</code>（属性 class），分组用逗号 <code>,</code>。</li>
+    <li>字体 <code>font-family</code>，斜体 <code>font-style</code>，文字色 <code>color</code>；列表 <code>list-style-type</code>。</li>
+    <li>超链接四态顺序 <b>LoVe HAte</b>：a:link → a:visited → a:hover → a:active。</li>
+  </ul></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch3</span><span class="ttl">表格与框架 · Tables &amp; Frames</span><span class="qs">最密集</span><span class="heat hi">🔥🔥 最高</span><a class="ppt" href="web/PPT/Chapter%203%20-%20Working%20with%20Tables%20and%20Frames.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>表头单元格 <code>&lt;th&gt;</code>，普通单元格 <code>&lt;td&gt;</code>，标题 <code>&lt;caption&gt;</code>。</li>
+    <li>合并 4 行用 <code>rowspan="4"</code>；内容与边框间距用 <code>padding</code>。</li>
+    <li>框架 <code>&lt;iframe src="..."&gt;</code>，src 指定嵌入页面 URL；表格边框与文字色 border-color / color。</li>
+  </ul></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch1-1</span><span class="ttl">HTML 入门 · Web Technology</span><span class="qs">基础结构</span><span class="heat mid">🔥 中</span><a class="ppt" href="web/PPT/Chapter%201-%20Web%20Technology%20%20-%20Part1.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>HTML 是标记语言（描述结构），非编程语言；扩展名 <code>.html</code> / <code>.htm</code>。</li>
+    <li><code>&lt;!DOCTYPE html&gt;</code> 声明版本；<code>&lt;title&gt;</code> 网页标题；<code>&lt;body&gt;</code> 显示内容。</li>
+    <li>标题标签 h1–h6 共 <b>6</b> 个；<code>&lt;base&gt;</code> 定义基础 URL；<code>&lt;script&gt;</code> 加 JavaScript；<code>&lt;style&gt;</code> 内嵌 CSS。</li>
+  </ul></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch1-2</span><span class="ttl">图片 · VS Code · meter</span><span class="qs">图片题</span><span class="heat mid">🔥 中</span><a class="ppt" href="web/PPT/Chapter%201-%20Web%20Technology%20%20-%20Part2.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>插入图片 <code>&lt;img src="..."&gt;</code>，尺寸 <code>width</code>/<code>height</code>；格式 jpg / png / gif 全支持。</li>
+    <li>VS Code 注释快捷键 <code>Ctrl + /</code>；<code>&lt;meter&gt;</code> / <code>&lt;progress&gt;</code> 显示计量/进度。</li>
+  </ul></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch4-1</span><span class="ttl">表单 · Creating Dynamic Web Pages</span><span class="qs">考得少</span><span class="heat low">—</span><a class="ppt" href="web/PPT/Chapter%204%20-%20Creating%20Dynamic%20Web%20Pages%20-%20Part%201.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li><code>&lt;form&gt;</code> 属性 method(get/post)/autocomplete/target；input 类型 text/password/email/url/range/radio/checkbox。</li>
+    <li><code>&lt;select&gt;</code> 下拉，<code>&lt;label&gt;</code> 标签，<code>&lt;fieldset&gt;</code> 分组，<code>&lt;textarea&gt;</code> 多行，<code>&lt;datalist&gt;</code>，<code>&lt;output&gt;</code>。</li>
+  </ul></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch4-2</span><span class="ttl">JavaScript 概述</span><span class="qs">3 题</span><span class="heat low">低</span><a class="ppt" href="web/PPT/Chapter%204%20-%20Overview%20of%20JavaScript%20%20-%20Part%202.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li><code>&lt;script&gt;</code> 嵌入 JS；变量 let/const、数据类型、函数；分号结尾。</li>
+    <li>操作 HTML/CSS、响应事件、表单验证、localStorage 存键值、AJAX 与服务器通信。</li>
+  </ul></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch5</span><span class="ttl">jQuery 视觉特效</span><span class="qs">5 题</span><span class="heat low">低</span><a class="ppt" href="web/PPT/Chapter%205%20-%20Adding%20Visual%20Effects-%20JQuery.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li><code>$</code> 选择器选元素后操作；show/hide、toggle、slide、fade、animate 特效。</li>
+    <li>事件 load/click；表单提交处理。（题库多把 jQuery 概念与其他标签混合作干扰项）</li>
+  </ul></div></details>
+
+  <details class="ch"><summary><span class="badge">Ch6</span><span class="ttl">VueJS 入门</span><span class="qs">几乎不考代码</span><span class="heat low">低</span><a class="ppt" href="web/PPT/Chapter%206%20-%20VueJS%20Introduction%20-%20Part%201.pptx">打开课件</a></summary>
+  <div class="body"><ul>
+    <li>虚拟 DOM、数据绑定、computed 计算属性；指令 v-for / v-if / v-on / v-bind。</li>
+    <li>组件基础、CDN 引入、Webpack 创建项目。（18 页 PPT，题库无 Vue 代码题）</li>
+  </ul></div></details>
+
+  <div class="warnbox" style="margin-top:16px">⚠️ <b>盲区补充</b>：<code>text-transform</code>（控制文本大小写，Q28 答案）在 Web 课件全文出现 <b>0 次</b>；另 <code>&lt;video&gt;</code>、<code>&lt;br&gt;</code>、<code>&lt;ol&gt;</code> 属通用 HTML 基础，PPT 未系统列出，需自己补。</div>
+</div>
+
+<div class="tools">
+  <h3>🧰 工具箱 · 快捷入口</h3>
+  <div class="grid">
+    <a class="lnk" href="question-bank/刷题.html"><span class="ic">✅</span><div class="f">刷题.html</div><div class="d">离线刷题 · 583题5题型 · 按考试图组卷 · 判分/错题/统计</div></a>
+    <a class="lnk" href="question-bank/teacher-questions.json"><span class="ic">🏆</span><div class="f">teacher-questions.json</div><div class="d">176 道教师原题源数据 · 带答案 · 可编辑</div></a>
+    <a class="lnk" href="question-bank/predicted-questions.json"><span class="ic">🔮</span><div class="f">predicted-questions.json</div><div class="d">302 道英文预测题源数据 · 可编辑</div></a>
+    <a class="lnk" href="question-bank/PPT考点全解析.md"><span class="ic">📖</span><div class="f">PPT考点全解析.md</div><div class="d">16 课件完整解析 + 题号映射</div></a>
+    <a class="lnk" href="question-bank/java-question-bank.md"><span class="ic">☕</span><div class="f">java-question-bank.md</div><div class="d">Java 264 题 · 真题+预测+教师</div></a>
+    <a class="lnk" href="question-bank/web-question-bank.md"><span class="ic">🌐</span><div class="f">web-question-bank.md</div><div class="d">Web 319 题 · 含配对/简答自评</div></a>
+    <a class="lnk" href="question-bank/java-question-bank.json"><span class="ic">⚙️</span><div class="f">java-question-bank.json</div><div class="d">Java 结构化数据</div></a>
+    <a class="lnk" href="question-bank/web-question-bank.json"><span class="ic">⚙️</span><div class="f">web-question-bank.json</div><div class="d">Web 结构化数据</div></a>
+    <a class="lnk" href="java/Java%20MCQs%20Review%20Questions.pdf"><span class="ic">📕</span><div class="f">Java MCQs Review.pdf</div><div class="d">Java 选择题复习材料</div></a>
+    <a class="lnk" href="web/Web_Front_End_Review_Material.pdf"><span class="ic">📗</span><div class="f">Web Front End Review.pdf</div><div class="d">Web 前端复习材料</div></a>
+    <a class="lnk" href="web/web.txt"><span class="ic">📝</span><div class="f">web.txt</div><div class="d">7 个长问答重点章节</div></a>
+    <a class="lnk" href="question-bank/README.md"><span class="ic">ℹ️</span><div class="f">README.md</div><div class="d">题库收录范围与统计说明</div></a>
+    <a class="lnk" href="question-bank/raw-questions-2026-12-16.json"><span class="ic">🗂️</span><div class="f">raw-questions.json</div><div class="d">7 场考试接口原始返回 140 条</div></a>
+    <a class="lnk" href="scripts/build_bank_v2.py"><span class="ic">🔧</span><div class="f">build_bank_v2.py</div><div class="d">题库构建脚本（路径已修正）</div></a>
+  </div>
+</div>
+
+<div class="order">
+  <h3>🎯 建议复习顺序</h3>
+  <ol>
+    <li>先扫上方「先看结论」+ 两张速记卡（考点全解析.md 第三节），建立全局印象。</li>
+    <li><b>Java</b>：按 Ch2 → Ch4 → Ch6 → Ch3 → Part1 → Ch5 顺序过 PPT 的 Just a Minute（正好按出题量）。</li>
+    <li><b>Web</b>：先背考点全解析里的 HTML 标签速查 &amp; CSS 速查表，再看 Ch2/Ch3 课件，Vue/jQuery 只需看概念。</li>
+    <li>单独背 2 处盲区：<code>git init</code>、<code>text-transform</code>，以及 video/br/ol 标签。</li>
+    <li>Java Ch7 集合/泛型/Stream 做预防性复习（当前题库未考，风险点）。</li>
+    <li>最后用「刷题.html」按学科模拟考试，错题回看对应章节。</li>
+  </ol>
+</div>
+
+<footer>本页为本地导览 · 所有链接指向同目录真实文件 · 用浏览器打开后点击即可访问</footer>
+</div>
+<script>
+function sw(k){
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===k)});
+  document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.k===k)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

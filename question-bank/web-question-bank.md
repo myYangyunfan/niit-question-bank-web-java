@@ -1,0 +1,4245 @@
+# Web 题库（NIIT · 2026 年 9 月起）
+
+## 数据来源
+
+| 考试名称 | 考试日期 | 我的成绩 | 官方答案 |
+| :--- | :--- | :--- | :--- |
+| Grade 25 WEB Sep 2026 B1 B2 | 2026-10-09 | 18 / 20 | 已公布 |
+| G25-Web-Oct-B1B2-ClassTest | 2026-11-06 | 18 / 20 | 已公布 |
+| Web-SEP-MonthlyExam-B2-R5J1300163 Keeran | 2026-12-07 | 未考试 | 已公布 |
+
+共 **45** 道题（已跨场次去重），其中 **45** 道有官方答案。
+
+> 说明：`answers` 为官方标准答案；`我的作答` 仅在本人参加过该场考试时有值（选项顺序各场可能不同，字母以本卷展示的选项顺序为准）。
+
+---
+
+## 1. Which one of the attribute used to insert image source in < IMG> tag?
+
+- **A.** src
+- **B.** alt
+- **C.** name
+- **D.** href
+
+**正确答案**：`A`（src）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`A`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57630, 57630
+
+---
+
+## 2. What is the extension of HTML file?
+
+- **A.** .html
+- **B.** .htm
+- **C.** Only A
+- **D.** A & B Both
+
+**正确答案**：`D`（A & B Both）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`D`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57642, 57642
+
+---
+
+## 3. Which one of the following tags is used in an HTML document to set title of web page?
+
+- **A.** < BODY>
+- **B.** < HEAD>
+- **C.** < TITLE>
+- **D.** < HTML>
+
+**正确答案**：`C`（< TITLE>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`C`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57625, 57625
+
+---
+
+## 4. Which one of the following tag is used in an HTML document to Add inline CSS?
+
+- **A.** < SCRIPT>
+- **B.** < STYLE>
+- **C.** < LINK>
+- **D.** < BODY >
+
+**正确答案**：`B`（< STYLE>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57633, 57633
+
+---
+
+## 5. Which one of the attribute used to set size of image?
+
+- **A.** < IMG>
+- **B.** HEIGHT & WIDTH
+- **C.** SRC
+- **D.** ALT
+
+**正确答案**：`B`（HEIGHT & WIDTH）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）
+**题目 ID**：57631
+
+---
+
+## 6. You need to embed an mp4 file in your HTML document. Which one of the following tags will you use for this purpose?
+
+- **A.** < AUDIO>
+- **B.** < VIDEO>
+- **C.** < STYLE>
+- **D.** < SCRIPT>
+
+**正确答案**：`B`（< VIDEO>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57627, 57627
+
+---
+
+## 7. Which one of the following tags can be used to insert a single line break?
+
+- **A.** < HR>
+- **B.** < BR>
+- **C.** < B>
+- **D.** < U>
+
+**正确答案**：`B`（< BR>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57629, 57629
+
+---
+
+## 8. Which one of the following tag is used to make the text boldface?
+
+- **A.** < I>
+- **B.** < B>
+- **C.** < U>
+- **D.** None
+
+**正确答案**：`B`（< B>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57646, 57646
+
+---
+
+## 9. Which one of the following tags is used in an HTML document to instruct the browser about the version of HTML?
+
+- **A.** < HTML>
+- **B.** < !DOCTYPE HTML>
+- **C.** < TITLE>
+- **D.** < BODY>
+
+**正确答案**：`B`（< !DOCTYPE HTML>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57624, 57624
+
+---
+
+## 10. What is the image format we can use in HTML < IMG> tag?
+
+- **A.** GIF
+- **B.** JPEG
+- **C.** PNG
+- **D.** All of the above
+
+**正确答案**：`D`（All of the above）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`D`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）
+**题目 ID**：57653
+
+---
+
+## 11. Which one of the following tag is used to specifies a base URL or address for all the related links on a page?
+
+- **A.** < BASE>
+- **B.** < A>
+- **C.** < BODY>
+- **D.** < HEAD>
+
+**正确答案**：`A`（< BASE>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`A`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）
+**题目 ID**：57641
+
+---
+
+## 12. Which of the following tags is used to measuring data and displaying progress bar?
+
+- **A.** < METER>
+- **B.** < PROGRESS>
+- **C.** BOTH
+- **D.** None
+
+**正确答案**：`C`（BOTH）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`A`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57652, 57652
+
+---
+
+## 13. What is the shortcut of VS Code to Comment the line?
+
+- **A.** CTRL+/
+- **B.** CTRL+\
+- **C.** BOTH
+- **D.** None
+
+**正确答案**：`A`（CTRL+/）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`A`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57650, 57650
+
+---
+
+## 14. Which one of the following tag is used to create menu in HTML?
+
+- **A.** < NAV >
+- **B.** < MENU>
+- **C.** < BODY>
+- **D.** < HR>
+
+**正确答案**：`A`（< NAV >）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）
+**题目 ID**：57637
+
+---
+
+## 15. Which one of the following tag is used to navigate the Web Pages?
+
+- **A.** < A>
+- **B.** < LINK>
+- **C.** < STYLE>
+- **D.** < SCRIPT>
+
+**正确答案**：`A`（< A>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`A`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57648, 57648
+
+---
+
+## 16. How many tags are present for heading in HTML?
+
+- **A.** 1
+- **B.** 4
+- **C.** 6
+- **D.** None
+
+**正确答案**：`C`（6）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`C`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57645, 57645
+
+---
+
+## 17. In HTML which tag is using for display content on the Web Page?
+
+- **A.** < HEAD>
+- **B.** < HTML>
+- **C.** < BODY>
+- **D.** < TITLE>
+
+**正确答案**：`C`（< BODY>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`C`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57635, 57635
+
+---
+
+## 18. Which of the attribute used to specifies the URL of the document that opens on clicking the hyperlink?
+
+- **A.** < A>
+- **B.** href
+- **C.** src
+- **D.** None
+
+**正确答案**：`B`（href）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57651, 57651
+
+---
+
+## 19. Which one of the following tag is used to define section in a document?
+
+- **A.** < ASIDE>
+- **B.** < DIV>
+- **C.** < P>
+- **D.** < H1>
+
+**正确答案**：`B`（< DIV>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）
+**题目 ID**：57643
+
+---
+
+## 20. Which one of the following tag is used to insert photo in HTML?
+
+- **A.** < AUDIO >
+- **B.** < IMG>
+- **C.** < BODY>
+- **D.** < VIDEO>
+
+**正确答案**：`B`（< IMG>）
+**我的作答**：Grade 25 WEB Sep 2026 B1 B2：`B`
+**来源**：Grade 25 WEB Sep 2026 B1 B2（2026-10-09）；Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57638, 57638
+
+---
+
+## 21. Which one of the following tag can be used for data on table header?
+
+- **A.** < td>
+- **B.** < tr>
+- **C.** < th>
+- **D.** < thead>
+
+**正确答案**：`C`（< th>）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`C`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59020
+
+---
+
+## 22. Which one of the following order we need to follow for hyperlink state?
+
+- **A.** a:link -> a:visited -> a:hover -> a:active
+- **B.** a:visited -> a:link -> a:hover -> a:active
+- **C.** a:active -> a:visited -> a:link -> a:hover
+- **D.** a:hover -> a:active -> a:visited -> a:link
+
+**正确答案**：`A`（a:link -> a:visited -> a:hover -> a:active）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`A`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59024
+
+---
+
+## 23. Which one of the following properties to specify the location or the URL of the Web page to be embedded inside the frame?
+
+- **A.** name
+- **B.** srcdoc
+- **C.** src
+- **D.** none
+
+**正确答案**：`C`（src）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`C`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59014
+
+---
+
+## 24. How many ways to implement CSS in HTML?
+
+- **A.** 2
+- **B.** 3
+- **C.** 1
+- **D.** None
+
+**正确答案**：`B`（3）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`B`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：58999
+
+---
+
+## 25. Which one of the following attribute to implement class selector in HTML tag?
+
+- **A.** id
+- **B.** name
+- **C.** class
+- **D.** type
+
+**正确答案**：`C`（class）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`C`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59003
+
+---
+
+## 26. Which one of the following tag can be used for table header?
+
+- **A.** < table>
+- **B.** < head>
+- **C.** < body>
+- **D.** < thead>
+
+**正确答案**：`D`（< thead>）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`D`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59019
+
+---
+
+## 27. Which one of the following tags can be used to implement internal CSS?
+
+- **A.** < link>
+- **B.** < style>
+- **C.** < head>
+- **D.** None
+
+**正确答案**：`B`（< style>）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`B`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59000
+
+---
+
+## 28. Which one of the following CSS properties is used to control the capitalization of the text?
+
+- **A.** text-transform
+- **B.** text-decoration
+- **C.** text-align
+- **D.** text-indent
+
+**正确答案**：`A`（text-transform）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`A`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：58998
+
+---
+
+## 29. Which one of the following tags can be used to specifies the content of the columns?
+
+- **A.** < tbody>
+- **B.** < tr>
+- **C.** < td>
+- **D.** < thead>
+
+**正确答案**：`C`（< td>）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`C`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59009
+
+---
+
+## 30. Which one of the following properties is used to control the space between the table and the content in the table?
+
+- **A.** colspan
+- **B.** border
+- **C.** padding
+- **D.** text-align
+
+**正确答案**：`C`（padding）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`C`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59022
+
+---
+
+## 31. Which one of the following CSS properties is used to specify some text in italics by using CSS?
+
+- **A.** font-weight
+- **B.** font-style
+- **C.** text-decoration
+- **D.** text-transform
+
+**正确答案**：`B`（font-style）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`B`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：58997
+
+---
+
+## 32. Which one of the following properties is used to set font-type?
+
+- **A.** font-size
+- **B.** font-family
+- **C.** font-weight
+- **D.** All
+
+**正确答案**：`B`（font-family）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`B`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59004
+
+---
+
+## 33. Which one of the following CSS has highest priority?
+
+- **A.** External CSS
+- **B.** Internal CSS
+- **C.** Inline CSS;
+- **D.** All of the above
+
+**正确答案**：`C`（Inline CSS;）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`C`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59001
+
+---
+
+## 34. Which one of the following CSS properties can be used to change type of the list?
+
+- **A.** list-style
+- **B.** list-style-type
+- **C.** list-style-image
+- **D.** None
+
+**正确答案**：`B`（list-style-type）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`B`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59017
+
+---
+
+## 35. Which one of the following tags can be used to set table title?
+
+- **A.** < title>
+- **B.** < caption>
+- **C.** < table>
+- **D.** < thead>
+
+**正确答案**：`B`（< caption>）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`B`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59012
+
+---
+
+## 36. In table we have total 4 rows, we want to merge all rows as single cell what is the value do we need to used in rowspan properties?
+
+- **A.** 4
+- **B.** 5
+- **C.** 3
+- **D.** None
+
+**正确答案**：`B`（5）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`A`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59011
+
+---
+
+## 37. Which one of the following symbol do we need to use for ID selector?
+
+- **A.** #
+- **B.** *
+- **C.** .
+- **D.** $
+
+**正确答案**：`A`（#）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`A`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59002
+
+---
+
+## 38. Which one of the following properties is used to set text color?
+
+- **A.** font-color
+- **B.** text-color
+- **C.** color
+- **D.** All
+
+**正确答案**：`C`（color）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`C`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59005
+
+---
+
+## 39. Which one of the following CSS properties is used to set the color of the border and text in a table?
+
+- **A.** border-color
+- **B.** color
+- **C.** background-color
+- **D.** text-color
+
+**正确答案**：`B`（color）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`A`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59013
+
+---
+
+## 40. Which one of the following symbol is used for grouping of selector?
+
+- **A.** #
+- **B.** $
+- **C.** ,
+- **D.** *
+
+**正确答案**：`C`（,）
+**我的作答**：G25-Web-Oct-B1B2-ClassTest：`C`
+**来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
+**题目 ID**：59018
+
+---
+
+## 41. Which one of the following tags enables you to display the alternate content on the browsers that do not support client-side scripting?
+
+- **A.** < SCRIPT>
+- **B.** < STYLE>
+- **C.** < NOSCRIPT>
+- **D.** < META>
+
+**正确答案**：`C`（< NOSCRIPT>）
+**来源**：Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57626
+
+---
+
+## 42. Which one of the following tags can be used to create ordered list?
+
+- **A.** < OL>
+- **B.** < UL>
+- **C.** < LI>
+- **D.** < DL>
+
+**正确答案**：`A`（< OL>）
+**来源**：Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57628
+
+---
+
+## 43. Which one of the following attribute is used to add specifies the name or the URL of CSS in LINK tag?
+
+- **A.** SRC
+- **B.** HREF
+- **C.** < LINK>
+- **D.** REL
+
+**正确答案**：`B`（HREF）
+**来源**：Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57640
+
+---
+
+## 44. Which one of the following tag is used in an HTML document to Add JavaScript?
+
+- **A.** < BODY >
+- **B.** < STYLE>
+- **C.** < LINK>
+- **D.** < SCRIPT>
+
+**正确答案**：`D`（< SCRIPT>）
+**来源**：Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57634
+
+---
+
+## 45. Which one of the attribute is used to specifies the style of the bullet to be used in a list?
+
+- **A.** Start
+- **B.** Reversed
+- **C.** Type
+- **D.** None
+
+**正确答案**：`C`（Type）
+**来源**：Web-SEP-MonthlyExam-B2-R5J1300163 Keeran（2026-12-07）
+**题目 ID**：57647
+
+---
+
+---
+
+# 补充预测题
+
+> 以下 166 题为预测题（多题型），非平台真题，供冲刺练习。
+
+
+## 46. [单选] Which tag is used to define the title of a web page shown in the browser tab?
+
+- **A.** <head>
+- **B.** <title>
+- **C.** <meta>
+- **D.** <header>
+
+**正确答案**：`B` （<title>）
+**来源**：Web Ch1
+**说明**：高频基础
+
+---
+
+## 47. [单选] Which attribute of the <img> tag provides alternative text when the image cannot be displayed?
+
+- **A.** src
+- **B.** alt
+- **C.** width
+- **D.** href
+
+**正确答案**：`B` （alt）
+**来源**：Web Ch1-2
+**说明**：高频但题库未直接考alt
+
+---
+
+## 48. [单选] Which tag defines a section or division in an HTML document?
+
+- **A.** <span>
+- **B.** <div>
+- **C.** <br>
+- **D.** <hr>
+
+**正确答案**：`B` （<div>）
+**来源**：Web题库Q19对应
+**说明**：巩固
+
+---
+
+## 49. [单选] Which HTML tag creates an ordered list?
+
+- **A.** <ul>
+- **B.** <ol>
+- **C.** <li>
+- **D.** <dl>
+
+**正确答案**：`B` （<ol>）
+**来源**：盲区 ol
+**说明**：PPT未系统列出
+
+---
+
+## 50. [单选] Which tag is used to insert a single line break?
+
+- **A.** <br>
+- **B.** <hr>
+- **C.** <p>
+- **D.** <div>
+
+**正确答案**：`A` （<br>）
+**来源**：盲区 br
+**说明**：题库Q7，PPT未列
+
+---
+
+## 51. [单选] Which CSS property sets the space between the table content and its cell border?
+
+- **A.** margin
+- **B.** padding
+- **C.** border
+- **D.** spacing
+
+**正确答案**：`B` （padding）
+**来源**：Web表格 #p30
+**说明**：易混margin/padding
+
+---
+
+## 52. [单选] Which selector has the HIGHEST priority (specificity) in CSS?
+
+- **A.** Inline style
+- **B.** ID selector
+- **C.** Class selector
+- **D.** Element selector
+
+**正确答案**：`A` （Inline style）
+**来源**：Web Ch2
+**说明**：题库Q33
+
+---
+
+## 53. [单选] Which symbol is used for an ID selector in CSS?
+
+- **A.** .
+- **B.** #
+- **C.** ,
+- **D.** :
+
+**正确答案**：`B` （#）
+**来源**：Web Ch2
+**说明**：题库Q37
+
+---
+
+## 54. [单选] Which of the following is the correct order of CSS hyperlink states?
+
+- **A.** link, hover, visited, active
+- **B.** link, visited, hover, active
+- **C.** visited, link, active, hover
+- **D.** hover, link, active, visited
+
+**正确答案**：`B` （link, visited, hover, active）
+**来源**：Web Ch2
+**说明**：LoVe HAte
+
+---
+
+## 55. [单选] Which HTML tag is used to add JavaScript to a document?
+
+- **A.** <script>
+- **B.** <style>
+- **C.** <link>
+- **D.** <js>
+
+**正确答案**：`A` （<script>）
+**来源**：Web Ch4-2
+**说明**：高频
+
+---
+
+## 56. [单选] Which attribute in the <a> tag specifies the URL of the page to open on click?
+
+- **A.** src
+- **B.** href
+- **C.** alt
+- **D.** target
+
+**正确答案**：`B` （href）
+**来源**：Web Ch1
+**说明**：高频
+
+---
+
+## 57. [单选] How many heading levels (h1 to hN) are defined in HTML?
+
+- **A.** 4
+- **B.** 5
+- **C.** 6
+- **D.** 7
+
+**正确答案**：`C` （6）
+**来源**：Web Ch1
+**说明**：题库Q16
+
+---
+
+## 58. [单选] Which tag is used to specify a base URL for all relative links on a page?
+
+- **A.** <base>
+- **B.** <link>
+- **C.** <meta>
+- **D.** <head>
+
+**正确答案**：`A` （<base>）
+**来源**：Web Ch1#p13
+**说明**：题库Q11
+
+---
+
+## 59. [单选] Which tag measures data and displays a progress bar in HTML?
+
+- **A.** <progress>
+- **B.** <meter>
+- **C.** <bar>
+- **D.** <scale>
+
+**正确答案**：`B` （<meter>）
+**来源**：Web Ch1-2#p20
+**说明**：题库Q12 meter
+
+---
+
+## 60. [单选] Which form attribute specifies how data is submitted (e.g. get or post)?
+
+- **A.** action
+- **B.** method
+- **C.** target
+- **D.** autocomplete
+
+**正确答案**：`B` （method）
+**来源**：Web Ch4-1
+**说明**：表单考点
+
+---
+
+## 61. [单选] Which <input> type is used to enter a password that masks the characters?
+
+- **A.** text
+- **B.** password
+- **C.** email
+- **D.** hidden
+
+**正确答案**：`B` （password）
+**来源**：Web Ch4-1
+**说明**：表单考点
+
+---
+
+## 62. [单选] Which tag provides alternate content for browsers that do NOT support client-side scripting?
+
+- **A.** <script>
+- **B.** <noscript>
+- **C.** <canvas>
+- **D.** <meta>
+
+**正确答案**：`B` （<noscript>）
+**来源**：Web Ch1
+**说明**：题库Q41
+
+---
+
+## 63. [判断] The <br> tag is an empty tag and does not require a closing tag.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web基础
+**说明**：判断题
+
+---
+
+## 64. [判断] An ID selector can be used on multiple elements on the same page.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Web Ch2
+**说明**：ID唯一
+
+---
+
+## 65. [判断] External CSS always has higher priority than inline style.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Web Ch2
+**说明**：inline最高
+
+---
+
+## 66. [判断] The <video> tag can be used to embed an MP4 file in HTML.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：盲区 video
+**说明**：判断题
+
+---
+
+## 67. [判断] In a table, <th> defines a header cell while <td> defines a standard data cell.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch3
+**说明**：判断题
+
+---
+
+## 68. [填空] Which HTML attribute sets the source path of an image? (Type one word)
+
+
+**正确答案**：src
+**来源**：Web Ch1-2
+**说明**：填空
+
+---
+
+## 69. [填空] Which CSS property changes the text color? (Type one word)
+
+
+**正确答案**：color
+**来源**：Web Ch2
+**说明**：填空
+
+---
+
+## 70. [填空] Which attribute merges four rows into a single table cell? (Type one word)
+
+
+**正确答案**：rowspan
+**来源**：Web Ch3
+**说明**：填空
+
+---
+
+## 71. [填空] Which HTML tag inserts a hyperlink? (Type one word, no brackets)
+
+
+**正确答案**：a
+**来源**：Web Ch1
+**说明**：填空
+
+---
+
+## 72. [单选] What does HTML stand for?
+
+- **A.** HyperText Markup Language
+- **B.** Hyper Transfer Markup Language
+- **C.** High Text Markup Language
+- **D.** HyperText Marking Language
+
+**正确答案**：`A` （HyperText Markup Language）
+**来源**：Web Ch1-1#p2
+**说明**：全称未考
+
+---
+
+## 73. [单选] Which type of web page has fixed content that changes only when the file is edited?
+
+- **A.** Dynamic
+- **B.** Static
+- **C.** Interactive
+- **D.** Server-side
+
+**正确答案**：`B` （Static）
+**来源**：Web Ch1-1#p4
+**说明**：静态动态未考
+
+---
+
+## 74. [单选] What is the World Wide Web (WWW)?
+
+- **A.** A global network of computers
+- **B.** A system of interlinked pages accessed over the Internet
+- **C.** A programming language
+- **D.** A web browser
+
+**正确答案**：`B` （A system of interlinked pages accessed over the Internet）
+**来源**：Web Ch1-1#p5
+**说明**：Internet vs WWW
+
+---
+
+## 75. [单选] Which tool writes and edits HTML manually with syntax highlighting?
+
+- **A.** Graphic editor
+- **B.** Text editor
+- **C.** Browser
+- **D.** Server
+
+**正确答案**：`B` （Text editor）
+**来源**：Web Ch1-1#p9
+**说明**：编辑器未考
+
+---
+
+## 76. [单选] Which tool designs pages visually by drag and drop without manual coding?
+
+- **A.** Text editor
+- **B.** Graphic editor
+- **C.** Compiler
+- **D.** Terminal
+
+**正确答案**：`B` （Graphic editor）
+**来源**：Web Ch1-1#p9
+**说明**：编辑器未考
+
+---
+
+## 77. [单选] Which tag provides keywords and description for search engines?
+
+- **A.** <base>
+- **B.** <meta>
+- **C.** <title>
+- **D.** <body>
+
+**正确答案**：`B` （<meta>）
+**来源**：Web Ch1-1#p12
+**说明**：meta SEO
+
+---
+
+## 78. [单选] Which tag connects an external CSS file to an HTML document?
+
+- **A.** <style>
+- **B.** <script>
+- **C.** <link>
+- **D.** <meta>
+
+**正确答案**：`C` （<link>）
+**来源**：Web Ch1-1#p15
+**说明**：link 未考
+
+---
+
+## 79. [单选] Which tag defines CSS directly inside an HTML document?
+
+- **A.** <link>
+- **B.** <style>
+- **C.** <css>
+- **D.** <head>
+
+**正确答案**：`B` （<style>）
+**来源**：Web Ch1-1#p16
+**说明**：style 内部
+
+---
+
+## 80. [单选] Which tag defines a paragraph of text?
+
+- **A.** <h1>
+- **B.** <p>
+- **C.** <div>
+- **D.** <br>
+
+**正确答案**：`B` （<p>）
+**来源**：Web Ch1-1#p8
+**说明**：p 标签
+
+---
+
+## 81. [单选] Which tag represents the main heading of a page?
+
+- **A.** <h6>
+- **B.** <h1>
+- **C.** <title>
+- **D.** <head>
+
+**正确答案**：`B` （<h1>）
+**来源**：Web Ch1-1#p8
+**说明**：h1
+
+---
+
+## 82. [单选] Which tag applies styles to inline elements?
+
+- **A.** <div>
+- **B.** <span>
+- **C.** <p>
+- **D.** <br>
+
+**正确答案**：`B` （<span>）
+**来源**：Web Ch1-1#p19
+**说明**：span
+
+---
+
+## 83. [单选] How many types of lists are used in HTML?
+
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 5
+
+**正确答案**：`B` （3）
+**来源**：Web Ch1-1#p20
+**说明**：列表类型数
+
+---
+
+## 84. [单选] Which statement about <img> is correct?
+
+- **A.** Needs a closing </img>
+- **B.** Self-closing, requires src and alt
+- **C.** Only shows JPG
+- **D.** Must be inside a table
+
+**正确答案**：`B` （Self-closing, requires src and alt）
+**来源**：Web Ch1-2#p15
+**说明**：img 自闭合
+
+---
+
+## 85. [单选] Which tag specifies a scalar measurement within a known range?
+
+- **A.** <progress>
+- **B.** <meter>
+- **C.** <bar>
+- **D.** <measure>
+
+**正确答案**：`B` （<meter>）
+**来源**：Web Ch1-2#p20
+**说明**：meter
+
+---
+
+## 86. [单选] What does CSS stand for?
+
+- **A.** Cascading Style Sheets
+- **B.** Computer Style Sheets
+- **C.** Creative Style Script
+- **D.** Cascading Script Styles
+
+**正确答案**：`A` （Cascading Style Sheets）
+**来源**：Web Ch2-1#p2
+**说明**：CSS全称
+
+---
+
+## 87. [单选] What is the correct basic CSS rule syntax?
+
+- **A.** property: selector;
+- **B.** selector {property: value;}
+- **C.** value {selector: property;}
+- **D.** selector = property + value
+
+**正确答案**：`B` （selector {property: value;}）
+**来源**：Web Ch2-1#p2
+**说明**：CSS语法
+
+---
+
+## 88. [单选] Which CSS property sets the size of text?
+
+- **A.** font-family
+- **B.** font-size
+- **C.** font-style
+- **D.** color
+
+**正确答案**：`B` （font-size）
+**来源**：Web Ch2-1#p18
+**说明**：font-size
+
+---
+
+## 89. [单选] Which CSS property controls horizontal alignment of text?
+
+- **A.** font-family
+- **B.** text-align
+- **C.** color
+- **D.** background
+
+**正确答案**：`B` （text-align）
+**来源**：Web Ch2-1#p18
+**说明**：text-align
+
+---
+
+## 90. [单选] Which CSS property specifies the background color or image of an element?
+
+- **A.** color
+- **B.** background
+- **C.** border
+- **D.** padding
+
+**正确答案**：`B` （background）
+**来源**：Web Ch2-1#p26
+**说明**：background
+
+---
+
+## 91. [单选] Which CSS property specifies whether an element is visible?
+
+- **A.** display
+- **B.** visibility
+- **C.** float
+- **D.** opacity
+
+**正确答案**：`B` （visibility）
+**来源**：Web Ch2-1#p28
+**说明**：visibility
+
+---
+
+## 92. [单选] Which CSS property places an element to the left or right margin?
+
+- **A.** display
+- **B.** float
+- **C.** visibility
+- **D.** position
+
+**正确答案**：`B` （float）
+**来源**：Web Ch2-1#p29
+**说明**：float
+
+---
+
+## 93. [单选] Which tag defines the header section (column titles) of a table?
+
+- **A.** <tbody>
+- **B.** <tfoot>
+- **C.** <thead>
+- **D.** <caption>
+
+**正确答案**：`C` （<thead>）
+**来源**：Web Ch3#p3
+**说明**：thead
+
+---
+
+## 94. [单选] Which tag groups the main body rows of a table?
+
+- **A.** <thead>
+- **B.** <tbody>
+- **C.** <tfoot>
+- **D.** <th>
+
+**正确答案**：`B` （<tbody>）
+**来源**：Web Ch3#p5
+**说明**：tbody
+
+---
+
+## 95. [单选] Which tag defines a footer section for a table?
+
+- **A.** <thead>
+- **B.** <tbody>
+- **C.** <tfoot>
+- **D.** <caption>
+
+**正确答案**：`C` （<tfoot>）
+**来源**：Web Ch3#p15
+**说明**：tfoot
+
+---
+
+## 96. [单选] Which attribute makes a single cell span across multiple columns?
+
+- **A.** rowspan
+- **B.** colspan
+- **C.** span
+- **D.** width
+
+**正确答案**：`B` （colspan）
+**来源**：Web Ch3#p8
+**说明**：colspan
+
+---
+
+## 97. [单选] Which tag creates a row in a table?
+
+- **A.** <td>
+- **B.** <th>
+- **C.** <tr>
+- **D.** <table>
+
+**正确答案**：`C` （<tr>）
+**来源**：Web Ch3#p5
+**说明**：tr
+
+---
+
+## 98. [单选] Which tag embeds one HTML page within another?
+
+- **A.** <frame>
+- **B.** <iframe>
+- **C.** <embed>
+- **D.** <object>
+
+**正确答案**：`B` （<iframe>）
+**来源**：Web Ch3#p23
+**说明**：iframe
+
+---
+
+## 99. [单选] Which form attribute specifies a unique name for the form?
+
+- **A.** id
+- **B.** name
+- **C.** action
+- **D.** method
+
+**正确答案**：`B` （name）
+**来源**：Web Ch4-1#p5
+**说明**：form name
+
+---
+
+## 100. [单选] Which form attribute specifies the URL to which contents are submitted?
+
+- **A.** method
+- **B.** action
+- **C.** name
+- **D.** target
+
+**正确答案**：`B` （action）
+**来源**：Web Ch4-1#p5
+**说明**：action
+
+---
+
+## 101. [单选] What is the default value of the form method attribute?
+
+- **A.** post
+- **B.** get
+- **C.** put
+- **D.** send
+
+**正确答案**：`B` （get）
+**来源**：Web Ch4-1#p6
+**说明**：method默认
+
+---
+
+## 102. [单选] Which form attribute tells the browser NOT to validate data on submission?
+
+- **A.** autocomplete
+- **B.** novalidate
+- **C.** required
+- **D.** method
+
+**正确答案**：`B` （novalidate）
+**来源**：Web Ch4-1#p8
+**说明**：novalidate
+
+---
+
+## 103. [单选] Which input type creates radio buttons where only one option is selected?
+
+- **A.** checkbox
+- **B.** radio
+- **C.** text
+- **D.** button
+
+**正确答案**：`B` （radio）
+**来源**：Web Ch4-1#p12
+**说明**：radio
+
+---
+
+## 104. [单选] Which input type allows multiple selections?
+
+- **A.** radio
+- **B.** checkbox
+- **C.** hidden
+- **D.** submit
+
+**正确答案**：`B` （checkbox）
+**来源**：Web Ch4-1#p12
+**说明**：checkbox
+
+---
+
+## 105. [单选] Which attribute pre-selects a radio button or checkbox?
+
+- **A.** value
+- **B.** checked
+- **C.** required
+- **D.** autofocus
+
+**正确答案**：`B` （checked）
+**来源**：Web Ch4-1#p12
+**说明**：checked
+
+---
+
+## 106. [单选] Which input type clears all fields back to default values?
+
+- **A.** submit
+- **B.** reset
+- **C.** button
+- **D.** hidden
+
+**正确答案**：`B` （reset）
+**来源**：Web Ch4-1#p14
+**说明**：reset
+
+---
+
+## 107. [单选] For button/reset/submit, what does the value attribute define?
+
+- **A.** Default field text
+- **B.** Text shown on the button
+- **C.** Submitted URL
+- **D.** Field name
+
+**正确答案**：`B` （Text shown on the button）
+**来源**：Web Ch4-1#p20
+**说明**：value
+
+---
+
+## 108. [单选] Which attribute means an input must not be left empty when submitting?
+
+- **A.** autofocus
+- **B.** required
+- **C.** autocomplete
+- **D.** novalidate
+
+**正确答案**：`B` （required）
+**来源**：Web Ch4-1#p21
+**说明**：required
+
+---
+
+## 109. [单选] Which attribute gives focus to an element when the page loads?
+
+- **A.** required
+- **B.** autofocus
+- **C.** value
+- **D.** checked
+
+**正确答案**：`B` （autofocus）
+**来源**：Web Ch4-1#p21
+**说明**：autofocus
+
+---
+
+## 110. [单选] Which tag creates a list of predefined options for an input?
+
+- **A.** <select>
+- **B.** <datalist>
+- **C.** <output>
+- **D.** <fieldset>
+
+**正确答案**：`B` （<datalist>）
+**来源**：Web Ch4-1#p31
+**说明**：datalist
+
+---
+
+## 111. [单选] Which tag represents the result of a calculation?
+
+- **A.** <datalist>
+- **B.** <output>
+- **C.** <button>
+- **D.** <label>
+
+**正确答案**：`B` （<output>）
+**来源**：Web Ch4-1#p34
+**说明**：output
+
+---
+
+## 112. [单选] What kind of language is JavaScript?
+
+- **A.** Compiled systems language
+- **B.** High-level interpreted scripting language
+- **C.** Markup language
+- **D.** Database query language
+
+**正确答案**：`B` （High-level interpreted scripting language）
+**来源**：Web Ch4-2#p2
+**说明**：JS定义
+
+---
+
+## 113. [单选] In JavaScript, what is a statement?
+
+- **A.** A comment line
+- **B.** A complete instruction telling the browser to do something
+- **C.** A variable name
+- **D.** An HTML tag
+
+**正确答案**：`B` （A complete instruction telling the browser to do something）
+**来源**：Web Ch4-2#p8
+**说明**：statement
+
+---
+
+## 114. [单选] What is a variable in JavaScript?
+
+- **A.** A container that holds a value
+- **B.** A type of browser
+- **C.** A CSS rule
+- **D.** An HTML tag
+
+**正确答案**：`A` （A container that holds a value）
+**来源**：Web Ch4-2#p10
+**说明**：variable
+
+---
+
+## 115. [单选] Why are functions used in JavaScript?
+
+- **A.** Code callable many times without repetition
+- **B.** To style text
+- **C.** To create tables
+- **D.** To close the browser
+
+**正确答案**：`A` （Code callable many times without repetition）
+**来源**：Web Ch4-2#p15
+**说明**：function
+
+---
+
+## 116. [单选] What does DOM allow JavaScript to do?
+
+- **A.** Read and manipulate page content
+- **B.** Compile Java code
+- **C.** Style with CSS only
+- **D.** Store databases
+
+**正确答案**：`A` （Read and manipulate page content）
+**来源**：Web Ch4-2#p18
+**说明**：DOM
+
+---
+
+## 117. [单选] What is jQuery?
+
+- **A.** A JS library to enhance pages and handle events
+- **B.** A CSS framework
+- **C.** A web server
+- **D.** A database
+
+**正确答案**：`A` （A JS library to enhance pages and handle events）
+**来源**：Web Ch5#p2
+**说明**：jQuery定义
+
+---
+
+## 118. [单选] What does the '$()' syntax in jQuery represent?
+
+- **A.** A CSS property
+- **B.** Selecting elements and performing an action
+- **C.** A Java keyword
+- **D.** A table tag
+
+**正确答案**：`B` （Selecting elements and performing an action）
+**来源**：Web Ch5#p4
+**说明**：jQuery语法
+
+---
+
+## 119. [单选] Which jQuery function makes an element disappear on an event?
+
+- **A.** show()
+- **B.** hide()
+- **C.** fade()
+- **D.** slide()
+
+**正确答案**：`B` （hide()）
+**来源**：Web Ch5#p10
+**说明**：hide
+
+---
+
+## 120. [单选] Which jQuery function switches between showing and hiding an element?
+
+- **A.** hide()
+- **B.** show()
+- **C.** toggle()
+- **D.** animate()
+
+**正确答案**：`C` （toggle()）
+**来源**：Web Ch5#p12
+**说明**：toggle
+
+---
+
+## 121. [单选] What is Vue primarily used for?
+
+- **A.** Building UIs as a JS framework
+- **B.** Writing HTML tags only
+- **C.** Managing databases
+- **D.** Compiling Java
+
+**正确答案**：`A` （Building UIs as a JS framework）
+**来源**：Web Ch6#p11
+**说明**：Vue定义
+
+---
+
+## 122. [单选] Which Vue directive binds values to HTML attributes?
+
+- **A.** v-on
+- **B.** v-bind
+- **C.** v-if
+- **D.** v-for
+
+**正确答案**：`B` （v-bind）
+**来源**：Web Ch6#p4
+**说明**：v-bind
+
+---
+
+## 123. [单选] Which Vue directive listens to events on DOM elements?
+
+- **A.** v-bind
+- **B.** v-on
+- **C.** v-show
+- **D.** v-html
+
+**正确答案**：`B` （v-on）
+**来源**：Web Ch6#p4
+**说明**：v-on
+
+---
+
+## 124. [单选] Which syntax is used for interpolation in Vue.js?
+
+- **A.** {{ }}
+- **B.** <% %>
+- **C.** ${}
+- **D.** [[ ]]
+
+**正确答案**：`A` （{{ }}）
+**来源**：Web Ch6#p5
+**说明**：插值
+
+---
+
+## 125. [判断] The <meta> tag can provide keywords for search engines.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch1-1#p12
+**说明**：判断题
+
+---
+
+## 126. [判断] The <link> tag defines CSS directly inside an HTML document.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Web Ch1-1#p15
+**说明**：易错：link是外部
+
+---
+
+## 127. [判断] The <span> tag applies styles to inline elements.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch1-1#p19
+**说明**：判断题
+
+---
+
+## 128. [判断] The <tfoot> tag defines a footer section for a table.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch3#p15
+**说明**：判断题
+
+---
+
+## 129. [判断] colspan merges a cell across multiple rows.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Web Ch3#p8
+**说明**：易错：colspan跨列
+
+---
+
+## 130. [判断] The default form method is get.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch4-1#p6
+**说明**：判断题
+
+---
+
+## 131. [判断] JavaScript is a compiled language.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Web Ch4-2#p2
+**说明**：易错：解释型
+
+---
+
+## 132. [填空] What does HTML stand for? (Type three words)
+
+
+**正确答案**：hypertext markup language|hyper text markup language
+**来源**：Web Ch1-1#p2
+**说明**：填空
+
+---
+
+## 133. [填空] Which tag connects an external CSS file? (Type one word, no brackets)
+
+
+**正确答案**：link
+**来源**：Web Ch1-1#p15
+**说明**：填空
+
+---
+
+## 134. [填空] Which CSS property sets the size of text? (Type one word)
+
+
+**正确答案**：font-size
+**来源**：Web Ch2-1#p18
+**说明**：填空
+
+---
+
+## 135. [填空] Which tag defines the header section of a table with column titles? (Type one word)
+
+
+**正确答案**：thead
+**来源**：Web Ch3#p3
+**说明**：填空
+
+---
+
+## 136. [填空] Which form attribute specifies where form data is submitted? (Type one word)
+
+
+**正确答案**：action
+**来源**：Web Ch4-1#p5
+**说明**：填空
+
+---
+
+## 137. [填空] Which jQuery function shows a hidden element? (Type one word)
+
+
+**正确答案**：show|show()
+**来源**：Web Ch5#p11
+**说明**：填空
+
+---
+
+## 138. [填空] Which Vue directive listens to events? (Type one word)
+
+
+**正确答案**：v-on
+**来源**：Web Ch6#p4
+**说明**：填空
+
+---
+
+## 139. [单选] In Vue.js, which directive is added to a DOM element to handle an event?
+
+- **A.** v-bind
+- **B.** v-on
+- **C.** v-if
+- **D.** v-for
+
+**正确答案**：`B` （v-on）
+**来源**：Vue Part2 PPT
+**说明**：p2 v-on 定义句
+
+---
+
+## 140. [单选] What is the convenient shorthand for the v-on directive?
+
+- **A.** #
+- **B.** @
+- **C.** $
+- **D.** &
+
+**正确答案**：`B` （@）
+**来源**：Vue Part2 PPT
+**说明**：p2 @ 简写
+
+---
+
+## 141. [填空] Which shorthand symbol replaces 'v-on:' in a Vue template? (Type one character)
+
+
+**正确答案**：@
+**来源**：Vue Part2 PPT
+**说明**：p2 @ 简写
+
+---
+
+## 142. [单选] To handle a click on a button in Vue, which template code is correct?
+
+- **A.** <button v-on:click='clickHandler'></button>
+- **B.** <button v-bind:click='clickHandler'></button>
+- **C.** <button v-if:click='clickHandler'></button>
+- **D.** <button v-for:click='clickHandler'></button>
+
+**正确答案**：`A` （<button v-on:click='clickHandler'></button>）
+**来源**：Vue Part2 PPT
+**说明**：p2 代码示例
+
+---
+
+## 143. [单选] In Vue, you can use ____ instead of the v-on directive.
+
+- **A.** the @ symbol
+- **B.** the # symbol
+- **C.** the $ symbol
+- **D.** the * symbol
+
+**正确答案**：`A` （the @ symbol）
+**来源**：Vue Part2 PPT
+**说明**：p2 简写定义
+
+---
+
+## 144. [单选] In the click event example, which method is called when the button is clicked?
+
+- **A.** add
+- **B.** total
+- **C.** num1
+- **D.** mount
+
+**正确答案**：`A` （add）
+**来源**：Vue Part2 PPT
+**说明**：p4 v-on:click='add'
+
+---
+
+## 145. [单选] Given num1 = 100 and num2 = 50, what value is assigned to total when add() runs?
+
+- **A.** 100
+- **B.** 50
+- **C.** 150
+- **D.** 0
+
+**正确答案**：`C` （150）
+**来源**：Vue Part2 PPT
+**说明**：p4 代码运算
+
+---
+
+## 146. [判断] In the click event example, the add() method is assigned to the button through v-on:click.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Vue Part2 PPT
+**说明**：p4 事件绑定
+
+---
+
+## 147. [单选] Which Vue method mounts the application to '#app' in the example?
+
+- **A.** createApp().mount()
+- **B.** data()
+- **C.** methods()
+- **D.** v-on()
+
+**正确答案**：`A` （createApp().mount()）
+**来源**：Vue Part2 PPT
+**说明**：p4 mount
+
+---
+
+## 148. [单选] Which event modifier allows an event to execute only once?
+
+- **A.** .prevent
+- **B.** .once
+- **C.** .stop
+- **D.** .self
+
+**正确答案**：`B` （.once）
+**来源**：Vue Part2 PPT
+**说明**：p5 .once 定义句
+
+---
+
+## 149. [单选] Which event modifier is used to call event.preventDefault() inside a handler?
+
+- **A.** .once
+- **B.** .stop
+- **C.** .prevent
+- **D.** .capture
+
+**正确答案**：`C` （.prevent）
+**来源**：Vue Part2 PPT
+**说明**：p5 preventDefault
+
+---
+
+## 150. [单选] Which event modifier is used to call event.stopPropagation() inside a handler?
+
+- **A.** .stop
+- **B.** .once
+- **C.** .passive
+- **D.** .self
+
+**正确答案**：`A` （.stop）
+**来源**：Vue Part2 PPT
+**说明**：p5 stopPropagation
+
+---
+
+## 151. [判断] To call an event modifier in Vue, you must add a dot operator before the modifier name.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Vue Part2 PPT
+**说明**：p5 点运算符
+
+---
+
+## 152. [填空] Which event modifier makes a button clickable only once? (Type one word)
+
+
+**正确答案**：once
+**来源**：Vue Part2 PPT
+**说明**：p5 .once
+
+---
+
+## 153. [单选] The .prevent modifier is especially useful for preventing which default browser behaviors?
+
+- **A.** Animations
+- **B.** Form submissions and link navigations
+- **C.** Keyboard input
+- **D.** CSS transitions
+
+**正确答案**：`B` （Form submissions and link navigations）
+**来源**：Vue Part2 PPT
+**说明**：p7 .prevent 用途
+
+---
+
+## 154. [单选] Which button in the .once example can be clicked only once?
+
+- **A.** Just once clickable
+- **B.** Click Me anytime
+- **C.** Both buttons
+- **D.** Neither button
+
+**正确答案**：`A` （Just once clickable）
+**来源**：Vue Part2 PPT
+**说明**：p6 示例
+
+---
+
+## 155. [单选] Which event modifier is used when you do not want a link to open its url on click?
+
+- **A.** .once
+- **B.** .prevent
+- **C.** .stop
+- **D.** .self
+
+**正确答案**：`B` （.prevent）
+**来源**：Vue Part2 PPT
+**说明**：p7 .prevent 例
+
+---
+
+## 156. [单选] In Vue.js, key modifiers are mainly used when listening for which kind of events?
+
+- **A.** Mouse events
+- **B.** Keyboard events
+- **C.** Touch events
+- **D.** Drag events
+
+**正确答案**：`B` （Keyboard events）
+**来源**：Vue Part2 PPT
+**说明**：p8 按键修饰符定义
+
+---
+
+## 157. [单选] Which syntax calls a method only when the Enter key is pressed on a textbox?
+
+- **A.** v-on:click.enter
+- **B.** v-on:keyup.enter
+- **C.** v-on:keyup.esc
+- **D.** v-bind:keyup.enter
+
+**正确答案**：`B` （v-on:keyup.enter）
+**来源**：Vue Part2 PPT
+**说明**：p8 语法
+
+---
+
+## 158. [单选] Which key modifier reads both the 'Delete' and 'Backspace' keys?
+
+- **A.** .esc
+- **B.** .delete
+- **C.** .tab
+- **D.** .space
+
+**正确答案**：`B` （.delete）
+**来源**：Vue Part2 PPT
+**说明**：p10 .delete 注释
+
+---
+
+## 159. [填空] Which key modifier is used to respond to the Escape key? (Type one word)
+
+
+**正确答案**：esc
+**来源**：Vue Part2 PPT
+**说明**：p10 .esc
+
+---
+
+## 160. [判断] The keyup.enter modifier calls the handler on every keystroke regardless of which key is pressed.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Vue Part2 PPT
+**说明**：p8-9 只在 enter 时触发
+
+---
+
+## 161. [判断] The .delete key modifier reads only the Delete key and not Backspace.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Vue Part2 PPT
+**说明**：p10 注释
+
+---
+
+## 162. [单选] What does event.target.value capture in the keyup.enter example?
+
+- **A.** The button text
+- **B.** The textbox input value
+- **C.** The page title
+- **D.** The element id
+
+**正确答案**：`B` （The textbox input value）
+**来源**：Vue Part2 PPT
+**说明**：p8 代码
+
+---
+
+## 163. [单选] Custom events are used when we need to tell the ____ that we want to make changes in the child component.
+
+- **A.** child component
+- **B.** parent component
+- **C.** root DOM
+- **D.** browser
+
+**正确答案**：`B` （parent component）
+**来源**：Vue Part2 PPT
+**说明**：p11 定义句
+
+---
+
+## 164. [单选] Which method is used in the example to call the parent component method?
+
+- **A.** $emit
+- **B.** $on
+- **C.** $refs
+- **D.** props
+
+**正确答案**：`A` （$emit）
+**来源**：Vue Part2 PPT
+**说明**：p14 $emit 定义句
+
+---
+
+## 165. [单选] In this.$emit('showlanguage', lng), what is lng?
+
+- **A.** The event name
+- **B.** A parameter passed to the parent method
+- **C.** The component name
+- **D.** The prop name
+
+**正确答案**：`B` （A parameter passed to the parent method）
+**来源**：Vue Part2 PPT
+**说明**：p14 参数传递
+
+---
+
+## 166. [单选] In a child component definition, which property declares the values bound from the parent?
+
+- **A.** data
+- **B.** methods
+- **C.** props
+- **D.** template
+
+**正确答案**：`C` （props）
+**来源**：Vue Part2 PPT
+**说明**：p11 props
+
+---
+
+## 167. [判断] In the custom event example, v-for loops over the languages array.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Vue Part2 PPT
+**说明**：p13 解释
+
+---
+
+## 168. [填空] Which property is used by a child component to receive values from its parent? (Type one word)
+
+
+**正确答案**：props
+**来源**：Vue Part2 PPT
+**说明**：p11 props
+
+---
+
+## 169. [单选] Which directive conditionally renders a block only if its expression returns a true value?
+
+- **A.** v-show
+- **B.** v-else
+- **C.** v-if
+- **D.** v-for
+
+**正确答案**：`C` （v-if）
+**来源**：Vue Part2 PPT
+**说明**：p16 v-if 定义句
+
+---
+
+## 170. [单选] Which directive allows you to customize what happens when a condition is false?
+
+- **A.** v-if
+- **B.** v-else
+- **C.** v-show
+- **D.** v-bind
+
+**正确答案**：`B` （v-else）
+**来源**：Vue Part2 PPT
+**说明**：p18 v-else 定义句
+
+---
+
+## 171. [单选] What is the key difference between v-if and v-show?
+
+- **A.** v-if hides with display:none; v-show removes from the DOM
+- **B.** v-if removes/adds the element in the DOM; v-show toggles display:none
+- **C.** They are identical
+- **D.** v-show only works with buttons
+
+**正确答案**：`B` （v-if removes/adds the element in the DOM; v-show toggles display:none）
+**来源**：Vue Part2 PPT
+**说明**：p20 区别定义句
+
+---
+
+## 172. [判断] When the condition is false, v-if removes the HTML element from the DOM.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Vue Part2 PPT
+**说明**：p20 v-if
+
+---
+
+## 173. [判断] When the condition is false, v-show removes the HTML element from the DOM.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Vue Part2 PPT
+**说明**：p20 v-show 只是 display:none
+
+---
+
+## 174. [填空] v-show hides an element by setting its display property to ____. (Type one word)
+
+
+**正确答案**：none
+**来源**：Vue Part2 PPT
+**说明**：p20 display:none
+
+---
+
+## 175. [单选] Which framework is described as 'a progressive framework for building user interfaces'?
+
+- **A.** Angular
+- **B.** Vue.js
+- **C.** jQuery
+- **D.** React
+
+**正确答案**：`B` （Vue.js）
+**来源**：Vue Part2 PPT
+**说明**：p16 定义句
+
+---
+
+## 176. [单选] The core library of Vue.js is focused on which layer only?
+
+- **A.** view layer
+- **B.** data layer
+- **C.** network layer
+- **D.** storage layer
+
+**正确答案**：`A` （view layer）
+**来源**：Vue Part2 PPT
+**说明**：p16 定义句
+
+---
+
+## 177. [单选] Which conditional-rendering check hides an element with display:none rather than removing it?
+
+- **A.** if
+- **B.** if-else
+- **C.** show
+- **D.** for
+
+**正确答案**：`C` （show）
+**来源**：Vue Part2 PPT
+**说明**：p16 show
+
+---
+
+## 178. [单选] Which directive is used to render a list of items based on an array?
+
+- **A.** v-if
+- **B.** v-show
+- **C.** v-for
+- **D.** v-bind
+
+**正确答案**：`C` （v-for）
+**来源**：Vue Part2 PPT
+**说明**：p23 v-for 定义句
+
+---
+
+## 179. [单选] In the v-for syntax 'item in items', what is 'items'?
+
+- **A.** An alias for the element
+- **B.** The source data array
+- **C.** A CSS class
+- **D.** A method name
+
+**正确答案**：`B` （The source data array）
+**来源**：Vue Part2 PPT
+**说明**：p23 语法解释
+
+---
+
+## 180. [单选] In the v-for syntax 'item in items', what does the alias 'item' stand for?
+
+- **A.** The source array
+- **B.** An alias for the array element being iterated
+- **C.** The index only
+- **D.** The component name
+
+**正确答案**：`B` （An alias for the array element being iterated）
+**来源**：Vue Part2 PPT
+**说明**：p23 语法解释
+
+---
+
+## 181. [填空] In Vue list rendering, complete the special syntax: item ___ items (Type one word)
+
+
+**正确答案**：in
+**来源**：Vue Part2 PPT
+**说明**：p23 item in items
+
+---
+
+## 182. [判断] v-for is used to traverse over an object and display the required data.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Vue Part2 PPT
+**说明**：p22 定义句
+
+---
+
+## 183. [单选] Which Vue element is used as a wrapper to apply transition effects?
+
+- **A.** <transition>
+- **B.** <animation>
+- **C.** <effect>
+- **D.** <animate>
+
+**正确答案**：`A` （<transition>）
+**来源**：Vue Part2 PPT
+**说明**：p27 语法
+
+---
+
+## 184. [单选] Which transition class is called initially before the element is updated or added (the starting state)?
+
+- **A.** v-enter-active
+- **B.** v-enter
+- **C.** v-leave
+- **D.** v-leave-active
+
+**正确答案**：`B` （v-enter）
+**来源**：Vue Part2 PPT
+**说明**：p29 v-enter 定义
+
+---
+
+## 185. [单选] Which transition class defines the delay, duration, and easing curve for the entering phase?
+
+- **A.** v-enter
+- **B.** v-leave
+- **C.** v-enter-active
+- **D.** v-leave-active
+
+**正确答案**：`C` （v-enter-active）
+**来源**：Vue Part2 PPT
+**说明**：p29 v-enter-active 定义
+
+---
+
+## 186. [单选] Which transition class is applied during the leaving phase and removed when the transition is done?
+
+- **A.** v-enter
+- **B.** v-enter-active
+- **C.** v-leave
+- **D.** v-leave-active
+
+**正确答案**：`D` （v-leave-active）
+**来源**：Vue Part2 PPT
+**说明**：p29 v-leave-active 定义
+
+---
+
+## 187. [单选] If a transition is named 'fade', what does the entering class become?
+
+- **A.** v-enter
+- **B.** fade-enter
+- **C.** enter-fade
+- **D.** fade-enter-active
+
+**正确答案**：`B` （fade-enter）
+**来源**：Vue Part2 PPT
+**说明**：p29 前缀规则
+
+---
+
+## 188. [单选] Which third-party CSS animation library is mentioned as integrable with Vue transitions?
+
+- **A.** Bootstrap
+- **B.** Animate.css
+- **C.** Velocity.js
+- **D.** jQuery UI
+
+**正确答案**：`B` （Animate.css）
+**来源**：Vue Part2 PPT
+**说明**：p27/p36 Animate.css
+
+---
+
+## 189. [单选] Which third-party JavaScript animation library is mentioned as integrable?
+
+- **A.** Animate.css
+- **B.** Velocity.js
+- **C.** jQuery
+- **D.** React
+
+**正确答案**：`B` （Velocity.js）
+**来源**：Vue Part2 PPT
+**说明**：p27 Velocity.js
+
+---
+
+## 190. [单选] Custom transition classes are generally used when working with an external CSS library such as ____.
+
+- **A.** Animate.css
+- **B.** Bootstrap
+- **C.** Normalize.css
+- **D.** Foundation
+
+**正确答案**：`A` （Animate.css）
+**来源**：Vue Part2 PPT
+**说明**：p34 用途
+
+---
+
+## 191. [填空] In the fade transition example, how many seconds does the opacity transition take? (Type a number)
+
+
+**正确答案**：3
+**来源**：Vue Part2 PPT
+**说明**：p28 transition: opacity 3s
+
+---
+
+## 192. [判断] Animation classes in Vue are applied in the same way as transition classes.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Vue Part2 PPT
+**说明**：p31 定义句
+
+---
+
+## 193. [单选] In the animation example, what does @keyframes shift-in rotate the image from and to?
+
+- **A.** 0 to 180 degrees
+- **B.** 0 to 360 degrees
+- **C.** 90 to 360 degrees
+- **D.** 0 to 90 degrees
+
+**正确答案**：`B` （0 to 360 degrees）
+**来源**：Vue Part2 PPT
+**说明**：p31-33 keyframes
+
+---
+
+## 194. [配对] Match each HTML table tag with its purpose.
+
+**左列**：1. <table>；2. <tr>；3. <td>；4. <th>
+**右列**：A. Defines a table row；B. Header cell；C. Defines a table；D. Standard data cell
+
+**正确配对**：
+
+1. <table> → C. Defines a table
+2. <tr> → A. Defines a table row
+3. <td> → D. Standard data cell
+4. <th> → B. Header cell
+
+**右列选项**：A. Defines a table row；B. Header cell；C. Defines a table；D. Standard data cell
+**来源**：试卷题型对齐 · Match
+**说明**：Ch3 表格标签配对
+
+---
+
+## 195. [配对] Match each HTML tag with its purpose.
+
+**左列**：1. <img>；2. <a>；3. <form>；4. <br>
+**右列**：A. Defines a hyperlink；B. Inserts a line break；C. Embeds an image；D. Collects user input
+
+**正确配对**：
+
+1. <img> → C. Embeds an image
+2. <a> → A. Defines a hyperlink
+3. <form> → D. Collects user input
+4. <br> → B. Inserts a line break
+
+**右列选项**：A. Defines a hyperlink；B. Inserts a line break；C. Embeds an image；D. Collects user input
+**来源**：试卷题型对齐 · Match
+**说明**：基础标签配对
+
+---
+
+## 196. [配对] Match each CSS property with its effect.
+
+**左列**：1. color；2. text-align；3. background；4. float
+**右列**：A. Sets horizontal text alignment；B. Sets text color；C. Places element left/right；D. Sets background color or image
+
+**正确配对**：
+
+1. color → B. Sets text color
+2. text-align → A. Sets horizontal text alignment
+3. background → D. Sets background color or image
+4. float → C. Places element left/right
+
+**右列选项**：A. Sets horizontal text alignment；B. Sets text color；C. Places element left/right；D. Sets background color or image
+**来源**：试卷题型对齐 · Match
+**说明**：CSS 属性配对
+
+---
+
+## 197. [配对] Match each Vue directive with its purpose.
+
+**左列**：1. v-if；2. v-for；3. v-bind；4. v-on
+**右列**：A. Render a list of items；B. Listen to DOM events；C. Conditionally render a block；D. Bind an HTML attribute
+
+**正确配对**：
+
+1. v-if → C. Conditionally render a block
+2. v-for → A. Render a list of items
+3. v-bind → D. Bind an HTML attribute
+4. v-on → B. Listen to DOM events
+
+**右列选项**：A. Render a list of items；B. Listen to DOM events；C. Conditionally render a block；D. Bind an HTML attribute
+**来源**：试卷题型对齐 · Match
+**说明**：Vue 指令配对
+
+---
+
+## 198. [配对] Match each Vue event modifier with its effect.
+
+**左列**：1. .once；2. .prevent；3. .stop；4. .capture
+**右列**：A. Call stopPropagation()；B. Use capture mode；C. Run only once；D. Call preventDefault()
+
+**正确配对**：
+
+1. .once → C. Run only once
+2. .prevent → D. Call preventDefault()
+3. .stop → A. Call stopPropagation()
+4. .capture → B. Use capture mode
+
+**右列选项**：A. Call stopPropagation()；B. Use capture mode；C. Run only once；D. Call preventDefault()
+**来源**：试卷题型对齐 · Match
+**说明**：Vue Part2 事件修饰符配对
+
+---
+
+## 199. [配对] Match each Vue key modifier with the key it detects.
+
+**左列**：1. .enter；2. .tab；3. .delete；4. .esc
+**右列**：A. Tab key；B. Escape key；C. Enter key；D. Delete and Backspace
+
+**正确配对**：
+
+1. .enter → C. Enter key
+2. .tab → A. Tab key
+3. .delete → D. Delete and Backspace
+4. .esc → B. Escape key
+
+**右列选项**：A. Tab key；B. Escape key；C. Enter key；D. Delete and Backspace
+**来源**：试卷题型对齐 · Match
+**说明**：Vue Part2 按键修饰符配对
+
+---
+
+## 200. [配对] Match each HTML document tag with its role.
+
+**左列**：1. <head>；2. <body>；3. <title>；4. <meta>
+**右列**：A. Visible page content；B. Page title in browser tab；C. Metadata such as charset；D. Container for head elements
+
+**正确配对**：
+
+1. <head> → A. Visible page content
+2. <body> → B. Page title in browser tab
+3. <title> → D. Container for head elements
+4. <meta> → C. Metadata such as charset
+
+**右列选项**：A. Visible page content；B. Page title in browser tab；C. Metadata such as charset；D. Container for head elements
+**来源**：试卷题型对齐 · Match
+**说明**：文档结构配对
+
+---
+
+## 201. [配对] Match each list tag with its meaning.
+
+**左列**：1. <ul>；2. <ol>；3. <li>；4. <dl>
+**右列**：A. Definition list；B. Ordered list；C. Unordered list；D. List item
+
+**正确配对**：
+
+1. <ul> → C. Unordered list
+2. <ol> → B. Ordered list
+3. <li> → D. List item
+4. <dl> → A. Definition list
+
+**右列选项**：A. Definition list；B. Ordered list；C. Unordered list；D. List item
+**来源**：试卷题型对齐 · Match
+**说明**：列表标签配对
+
+---
+
+## 202. [配对] Match each jQuery effect with its action.
+
+**左列**：1. hide()；2. show()；3. toggle()；4. fadeIn()
+**右列**：A. Reveals matched elements；B. Switches visibility；C. Hides matched elements；D. Fades in with opacity
+
+**正确配对**：
+
+1. hide() → C. Hides matched elements
+2. show() → A. Reveals matched elements
+3. toggle() → B. Switches visibility
+4. fadeIn() → D. Fades in with opacity
+
+**右列选项**：A. Reveals matched elements；B. Switches visibility；C. Hides matched elements；D. Fades in with opacity
+**来源**：试卷题型对齐 · Match
+**说明**：jQuery 特效配对
+
+---
+
+## 203. [配对] Match each DOM method with what it returns.
+
+**左列**：1. getElementById()；2. querySelector()；3. getElementsByClassName()；4. querySelectorAll()
+**右列**：A. First element matching a CSS selector；B. A live HTMLCollection；C. A static NodeList；D. The element with the given id
+
+**正确配对**：
+
+1. getElementById() → D. The element with the given id
+2. querySelector() → A. First element matching a CSS selector
+3. getElementsByClassName() → B. A live HTMLCollection
+4. querySelectorAll() → C. A static NodeList
+
+**右列选项**：A. First element matching a CSS selector；B. A live HTMLCollection；C. A static NodeList；D. The element with the given id
+**来源**：试卷题型对齐 · Match
+**说明**：DOM 方法配对
+
+---
+
+## 204. [配对] Match each form attribute with its role.
+
+**左列**：1. action；2. method；3. novalidate；4. required
+**右列**：A. Skips validation on submit；B. Sends form data via get/post；C. Field must be filled；D. URL that receives the form
+
+**正确配对**：
+
+1. action → D. URL that receives the form
+2. method → B. Sends form data via get/post
+3. novalidate → A. Skips validation on submit
+4. required → C. Field must be filled
+
+**右列选项**：A. Skips validation on submit；B. Sends form data via get/post；C. Field must be filled；D. URL that receives the form
+**来源**：试卷题型对齐 · Match
+**说明**：表单属性配对
+
+---
+
+## 205. [配对] Match each CSS box-model part with its meaning.
+
+**左列**：1. margin；2. padding；3. border；4. content
+**右列**：A. Space inside the border；B. The actual element text/image；C. Space outside the border；D. Line around the padding
+
+**正确配对**：
+
+1. margin → C. Space outside the border
+2. padding → A. Space inside the border
+3. border → D. Line around the padding
+4. content → B. The actual element text/image
+
+**右列选项**：A. Space inside the border；B. The actual element text/image；C. Space outside the border；D. Line around the padding
+**来源**：试卷题型对齐 · Match
+**说明**：盒模型配对
+
+---
+
+## 206. [配对] Match each CSS selector with what it selects.
+
+**左列**：1. #main；2. .box；3. p；4. div > p
+**右列**：A. All <p> elements；B. Element with id main；C. A <p> that is a direct child of div；D. All elements with class box
+
+**正确配对**：
+
+1. #main → B. Element with id main
+2. .box → D. All elements with class box
+3. p → A. All <p> elements
+4. div > p → C. A <p> that is a direct child of div
+
+**右列选项**：A. All <p> elements；B. Element with id main；C. A <p> that is a direct child of div；D. All elements with class box
+**来源**：试卷题型对齐 · Match
+**说明**：CSS 选择器配对
+
+---
+
+## 207. [配对] Match each JavaScript keyword with its use.
+
+**左列**：1. var；2. let；3. const；4. function
+**右列**：A. Block-scoped, reassignable；B. Declares a function；C. Function-scoped variable；D. Block-scoped, cannot be reassigned
+
+**正确配对**：
+
+1. var → C. Function-scoped variable
+2. let → A. Block-scoped, reassignable
+3. const → D. Block-scoped, cannot be reassigned
+4. function → B. Declares a function
+
+**右列选项**：A. Block-scoped, reassignable；B. Declares a function；C. Function-scoped variable；D. Block-scoped, cannot be reassigned
+**来源**：试卷题型对齐 · Match
+**说明**：JS 变量声明配对
+
+---
+
+## 208. [配对] Match each Vue transition class with when it applies.
+
+**左列**：1. v-enter；2. v-enter-active；3. v-leave；4. v-leave-active
+**右列**：A. Applied during the whole entering phase；B. Starting state before insertion；C. Applied during the whole leaving phase；D. Added when leaving is triggered
+
+**正确配对**：
+
+1. v-enter → B. Starting state before insertion
+2. v-enter-active → A. Applied during the whole entering phase
+3. v-leave → D. Added when leaving is triggered
+4. v-leave-active → C. Applied during the whole leaving phase
+
+**右列选项**：A. Applied during the whole entering phase；B. Starting state before insertion；C. Applied during the whole leaving phase；D. Added when leaving is triggered
+**来源**：试卷题型对齐 · Match
+**说明**：Vue Part2 过渡类配对
+
+---
+
+## 209. [配对] Match each HTML input type with its purpose.
+
+**左列**：1. text；2. radio；3. checkbox；4. submit
+**右列**：A. Single-line text；B. Button that submits the form；C. Pick one from a group；D. Toggle on/off
+
+**正确配对**：
+
+1. text → A. Single-line text
+2. radio → C. Pick one from a group
+3. checkbox → D. Toggle on/off
+4. submit → B. Button that submits the form
+
+**右列选项**：A. Single-line text；B. Button that submits the form；C. Pick one from a group；D. Toggle on/off
+**来源**：试卷题型对齐 · Match
+**说明**：input 类型配对
+
+---
+
+## 210. [配对] Match each CSS table property with its effect.
+
+**左列**：1. border-collapse；2. caption-side；3. colspan；4. rowspan
+**右列**：A. Merges adjacent borders；B. Number of columns a cell spans；C. Position of the table caption；D. Number of rows a cell spans
+
+**正确配对**：
+
+1. border-collapse → A. Merges adjacent borders
+2. caption-side → C. Position of the table caption
+3. colspan → B. Number of columns a cell spans
+4. rowspan → D. Number of rows a cell spans
+
+**右列选项**：A. Merges adjacent borders；B. Number of columns a cell spans；C. Position of the table caption；D. Number of rows a cell spans
+**来源**：试卷题型对齐 · Match
+**说明**：CSS 表格属性配对
+
+---
+
+## 211. [配对] Match each web technology with its role.
+
+**左列**：1. HTML；2. CSS；3. JavaScript；4. jQuery
+**右列**：A. Adds behavior and interactivity；B. Structure of the page；C. Simplifies DOM scripting；D. Presentation and styling
+
+**正确配对**：
+
+1. HTML → B. Structure of the page
+2. CSS → D. Presentation and styling
+3. JavaScript → A. Adds behavior and interactivity
+4. jQuery → C. Simplifies DOM scripting
+
+**右列选项**：A. Adds behavior and interactivity；B. Structure of the page；C. Simplifies DOM scripting；D. Presentation and styling
+**来源**：试卷题型对齐 · Match
+**说明**：Web 技术配对
+
+---
+
+---
+
+# 补充教师题
+
+> 以下 108 题为教师题（多题型），非平台真题，供冲刺练习。
+
+
+## 212. [单选] Which tag is used to create the largest heading?
+
+- **A.** <h6>
+- **B.** <head>
+- **C.** <h1>
+- **D.** <heading>
+
+**正确答案**：`C` （<h1>）
+**来源**：教师题库 Q002 · 教师选择 2    /    第 1 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 213. [单选] Which tag is used to insert an image?
+
+- **A.** <image>
+- **B.** <img>
+- **C.** <pic>
+- **D.** <src>
+
+**正确答案**：`B` （<img>）
+**来源**：教师题库 Q003 · 教师选择 3    /    第 1 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 214. [单选] Which tag creates a hyperlink?
+
+- **A.** <link>
+- **B.** <a>
+- **C.** <href>
+- **D.** <url>
+
+**正确答案**：`B` （<a>）
+**来源**：教师题库 Q004 · 教师选择 4、填空 6    /    第 1 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 215. [单选] Which tag is used to create a paragraph?
+
+- **A.** <p>
+- **B.** <para>
+- **C.** <text>
+- **D.** <pg>
+
+**正确答案**：`A` （<p>）
+**来源**：教师题库 Q005 · 教师选择 5    /    第 1 章    /    09.24 平台题 21
+**说明**：教师原题（带标准答案）
+
+---
+
+## 216. [单选] Which attribute is used to provide alternative text for an image?
+
+- **A.** title
+- **B.** description
+- **C.** src
+- **D.** alt
+
+**正确答案**：`D` （alt）
+**来源**：教师题库 Q006 · 教师选择 6    /    第 1 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 217. [单选] Which tag is used to define the title of a webpage shown in the browser tab?
+
+- **A.** <header>
+- **B.** <title>
+- **C.** <h1>
+- **D.** <meta>
+
+**正确答案**：`B` （<title>）
+**来源**：教师题库 Q007 · 教师选择 7    /    第 1 章    /    09.24 平台题 20
+**说明**：教师原题（带标准答案）
+
+---
+
+## 218. [单选] Which HTML attribute is used to apply inline CSS?
+
+- **A.** class
+- **B.** style
+- **C.** src
+- **D.** id
+
+**正确答案**：`B` （style）
+**来源**：教师题库 Q008 · 教师选择 8    /    第 1 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 219. [单选] Which tag is used to insert a line break in an HTML document?
+
+- **A.** <lb>
+- **B.** <break>
+- **C.** <br>
+- **D.** <line>
+
+**正确答案**：`C` （<br>）
+**来源**：教师题库 Q009 · 教师选择 9、填空 1    /    第 1 章    /    09.24 平台题 16
+**说明**：教师原题（带标准答案）
+
+---
+
+## 220. [单选] Which tag is used to group flow content in an HTML document?
+
+- **A.** <div>
+- **B.** <group>
+- **C.** <span>
+- **D.** <section>
+
+**正确答案**：`A` （<div>）
+**来源**：教师题库 Q010 · 教师选择 10    /    第 1 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 221. [单选] Which tag was traditionally used to create an inline frame?
+
+- **A.** <frame>
+- **B.** <iframe>
+- **C.** <window>
+- **D.** <frameset>
+
+**正确答案**：`B` （<iframe>）
+**来源**：教师题库 Q011 · 教师选择 11    /    第 1 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 222. [单选] Which tag is used to define an unordered list?
+
+- **A.** <ol>
+- **B.** <ul>
+- **C.** <li>
+- **D.** <list>
+
+**正确答案**：`B` （<ul>）
+**来源**：教师题库 Q012 · 教师选择 12    /    第 1 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 223. [单选] Which tag is used to create an HTML table?
+
+- **A.** <tbl>
+- **B.** <table>
+- **C.** <tr>
+- **D.** <td>
+
+**正确答案**：`B` （<table>）
+**来源**：教师题库 Q013 · 教师选择 13    /    第 3 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 224. [单选] Which tag is used to define a table row?
+
+- **A.** <td>
+- **B.** <th>
+- **C.** <tr>
+- **D.** <row>
+
+**正确答案**：`C` （<tr>）
+**来源**：教师题库 Q014 · 教师选择 14、填空 11    /    第 3 章    /    11.05 平台题 7
+**说明**：教师原题（带标准答案）
+
+---
+
+## 225. [单选] Which tag is used to define a table cell that contains data?
+
+- **A.** <th>
+- **B.** <td>
+- **C.** <table>
+- **D.** <tr>
+
+**正确答案**：`B` （<td>）
+**来源**：教师题库 Q015 · 教师选择 15、填空 8    /    第 3 章    /    11.05 平台题 13
+**说明**：教师原题（带标准答案）
+
+---
+
+## 226. [单选] Which tag is used to define a header cell in a table?
+
+- **A.** <td>
+- **B.** <th>
+- **C.** <thead>
+- **D.** <thd>
+
+**正确答案**：`B` （<th>）
+**来源**：教师题库 Q016 · 教师选择 16    /    第 3 章    /    11.05 平台题 18
+**说明**：教师原题（带标准答案）
+
+---
+
+## 227. [单选] Which tag is used to group the body content in an HTML table?
+
+- **A.** <tbody>
+- **B.** <table-body>
+- **C.** <body>
+- **D.** <content>
+
+**正确答案**：`A` （<tbody>）
+**来源**：教师题库 Q017 · 教师选择 17    /    第 3 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 228. [单选] Which attribute merges two or more columns in a table cell?
+
+- **A.** colspan
+- **B.** rowspan
+- **C.** merge
+- **D.** combine
+
+**正确答案**：`A` （colspan）
+**来源**：教师题库 Q018 · 教师选择 18、填空 2    /    第 3 章    /    11.05 平台题 6
+**说明**：教师原题（带标准答案）
+
+---
+
+## 229. [单选] Which attribute is used to merge two or more rows in a table cell?
+
+- **A.** colspan
+- **B.** rowspan
+- **C.** merge
+- **D.** span
+
+**正确答案**：`B` （rowspan）
+**来源**：教师题库 Q019 · 教师选择 19、填空 12    /    第 3 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 230. [单选] Which tag is used to add a caption/title to an HTML table?
+
+- **A.** <title>
+- **B.** <caption>
+- **C.** <thead>
+- **D.** <tabletitle>
+
+**正确答案**：`B` （<caption>）
+**来源**：教师题库 Q020 · 教师选择 20    /    第 3 章    /    11.05 平台题 19
+**说明**：教师原题（带标准答案）
+
+---
+
+## 231. [单选] Which tag is used to create an HTML form?
+
+- **A.** <input>
+- **B.** <form>
+- **C.** <fieldset>
+- **D.** <forminput>
+
+**正确答案**：`B` （<form>）
+**来源**：教师题库 Q021 · 教师选择 21    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 232. [单选] Which attribute in an HTML form specifies where the form data should be sent?
+
+- **A.** action
+- **B.** method
+- **C.** target
+- **D.** submit
+
+**正确答案**：`A` （action）
+**来源**：教师题库 Q022 · 教师选择 22、判断 13、填空 14    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 233. [单选] Which tag is used to create a single-line text input field?
+
+- **A.** <text>
+- **B.** <textfield>
+- **C.** <inputfield>
+- **D.** <input>
+
+**正确答案**：`D` （<input>）
+**来源**：教师题库 Q023 · 教师选择 23    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 234. [单选] Which input type creates a clickable button that submits the form?
+
+- **A.** type="button"
+- **B.** type="reset"
+- **C.** type="submit"
+- **D.** type="send"
+
+**正确答案**：`C` （type="submit"）
+**来源**：教师题库 Q024 · 教师选择 24    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 235. [单选] Which button type is used to clear all the fields in a form?
+
+- **A.** type="button"
+- **B.** type="clear"
+- **C.** type="reset"
+- **D.** type="submit"
+
+**正确答案**：`C` （type="reset"）
+**来源**：教师题库 Q025 · 教师选择 25    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 236. [单选] Which tag is used to create a dropdown list?
+
+- **A.** <list>
+- **B.** <select>
+- **C.** <dropdown>
+- **D.** <option>
+
+**正确答案**：`B` （<select>）
+**来源**：教师题库 Q026 · 教师选择 26、填空 13    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 237. [单选] Which input type is used to hide the characters entered by the user?
+
+- **A.** text
+- **B.** hidden
+- **C.** password
+- **D.** secure
+
+**正确答案**：`C` （password）
+**来源**：教师题库 Q027 · 教师选择 27    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 238. [单选] Which input type allows the user to select a date from a calendar picker?
+
+- **A.** type="calendar"
+- **B.** type="datetime"
+- **C.** type="time"
+- **D.** type="date"
+
+**正确答案**：`D` （type="date"）
+**来源**：教师题库 Q028 · 教师选择 28    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 239. [单选] Which tag is used to create a multi-line text input?
+
+- **A.** <input type="text">
+- **B.** <text>
+- **C.** <textarea>
+- **D.** <textbox>
+
+**正确答案**：`C` （<textarea>）
+**来源**：教师题库 Q029 · 教师选择 29    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 240. [单选] Which element is used to group related form elements together with a visible border and caption?
+
+- **A.** <div>
+- **B.** <fieldset>
+- **C.** <group>
+- **D.** <legend>
+
+**正确答案**：`B` （<fieldset>）
+**来源**：教师题库 Q030 · 教师选择 30、填空 3    /    第 4 章 P1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 241. [单选] Which property is used to change the text color?
+
+- **A.** font-color
+- **B.** text-color
+- **C.** color
+- **D.** text-style
+
+**正确答案**：`C` （color）
+**来源**：教师题库 Q031 · 教师选择 31    /    第 2 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 242. [单选] Which property is used to change the background color?
+
+- **A.** bgcolor
+- **B.** background-color
+- **C.** background
+- **D.** all of the above
+
+**正确答案**：`B` （background-color）
+**来源**：教师题库 Q032 · 教师选择 32    /    第 2 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 243. [单选] Which selector targets an element by its id?
+
+- **A.** .idname
+- **B.** #idname
+- **C.** *idname
+- **D.** @idname
+
+**正确答案**：`B` （#idname）
+**来源**：教师题库 Q033 · 教师选择 33、填空 20    /    第 2 章    /    11.05 平台题 10
+**说明**：教师原题（带标准答案）
+
+---
+
+## 244. [单选] How do you select an element with id menu in CSS?
+
+- **A.** .menu
+- **B.** *menu
+- **C.** #menu
+- **D.** menu
+
+**正确答案**：`C` （#menu）
+**来源**：教师题库 Q034 · 教师选择 34    /    第 2 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 245. [单选] How do you select all elements with class="box" in CSS?
+
+- **A.** #box
+- **B.** .box
+- **C.** box
+- **D.** *box
+
+**正确答案**：`B` （.box）
+**来源**：教师题库 Q035 · 教师选择 35    /    第 2 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 246. [单选] Which CSS property controls the space between the border and the content inside an element?
+
+- **A.** margin
+- **B.** padding
+- **C.** spacing
+- **D.** border-space
+
+**正确答案**：`B` （padding）
+**来源**：教师题库 Q036 · 教师选择 36、判断 15、填空 5    /    第 2 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 247. [单选] Which CSS property is used to make text bold?
+
+- **A.** font-weight
+- **B.** text-bold
+- **C.** font-style
+- **D.** bold-text
+
+**正确答案**：`A` （font-weight）
+**来源**：教师题库 Q037 · 教师选择 37    /    第 2 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 248. [单选] Which CSS property controls the space outside an element's border?
+
+- **A.** padding
+- **B.** margin
+- **C.** spacing
+- **D.** gap
+
+**正确答案**：`B` （margin）
+**来源**：教师题库 Q038 · 教师选择 38    /    第 2 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 249. [单选] Which CSS property is used to change the font of an element?
+
+- **A.** font
+- **B.** font-family
+- **C.** text-font
+- **D.** typeface
+
+**正确答案**：`B` （font-family）
+**来源**：教师题库 Q039 · 教师选择 39    /    第 2 章    /    11.05 平台题 16
+**说明**：教师原题（带标准答案）
+
+---
+
+## 250. [单选] In CSS, which property is used to control the layout direction (row/column) of flex items?
+
+- **A.** flex-direction
+- **B.** direction
+- **C.** layout
+- **D.** flex-layout
+
+**正确答案**：`A` （flex-direction）
+**来源**：教师题库 Q040 · 教师选择 40    /    第 2 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 251. [单选] Which keyword is used to declare a variable that cannot be reassigned?
+
+- **A.** var
+- **B.** let
+- **C.** const
+- **D.** static
+
+**正确答案**：`C` （const）
+**来源**：教师题库 Q041 · 教师选择 41、填空 15    /    第 4 章 P2
+**说明**：教师原题（带标准答案）
+
+---
+
+## 252. [单选] Which symbol is used for strict equality comparison?
+
+- **A.** =
+- **B.** ==
+- **C.** ===
+- **D.** !=
+
+**正确答案**：`C` （===）
+**来源**：教师题库 Q042 · 教师选择 42、填空 17    /    第 4 章 P2
+**说明**：教师原题（带标准答案）
+
+---
+
+## 253. [单选] Which method writes a message to the browser console?
+
+- **A.** document.write()
+- **B.** print()
+- **C.** alert()
+- **D.** console.log()
+
+**正确答案**：`D` （console.log()）
+**来源**：教师题库 Q043 · 教师选择 43、填空 16    /    第 4 章 P2
+**说明**：教师原题（带标准答案）
+
+---
+
+## 254. [单选] Which keyword is used to define a function in JavaScript?
+
+- **A.** fun
+- **B.** function
+- **C.** def
+- **D.** none
+
+**正确答案**：`B` （function）
+**来源**：教师题库 Q044 · 教师选择 44    /    第 4 章 P2
+**说明**：教师原题（带标准答案）
+
+---
+
+## 255. [单选] Which method is used to select an element by its ID in JavaScript?
+
+- **A.** document.getElementsByClassName()
+- **B.** document.querySelector()
+- **C.** document.getElementById()
+- **D.** document.findElement()
+
+**正确答案**：`C` （document.getElementById()）
+**来源**：教师题库 Q045 · 教师选择 45    /    第 4 章 P2
+**说明**：教师原题（带标准答案）
+
+---
+
+## 256. [单选] What is the correct way to write a single-line comment in JavaScript?
+
+- **A.** <!-- Comment -->
+- **B.** /* Comment */
+- **C.** // Comment
+- **D.** # Comment
+
+**正确答案**：`C` （// Comment）
+**来源**：教师题库 Q046 · 教师选择 46    /    第 4 章 P2
+**说明**：教师原题（带标准答案）
+
+---
+
+## 257. [单选] Which symbol is used as the shortcut/alias for jQuery?
+
+- **A.** #
+- **B.** $
+- **C.** @
+- **D.** &
+
+**正确答案**：`B` （$）
+**来源**：教师题库 Q048 · 教师选择 48、填空 18    /    第 5 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 258. [单选] Which jQuery method is used to hide selected elements?
+
+- **A.** hide()
+- **B.** show()
+- **C.** toggle()
+- **D.** display()
+
+**正确答案**：`A` （hide()）
+**来源**：教师题库 Q049 · 教师选择 49、填空 19    /    第 5 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 259. [单选] Which jQuery method is used to toggle between hide() and show()?
+
+- **A.** hideShow()
+- **B.** switch()
+- **C.** toggle()
+- **D.** visible()
+
+**正确答案**：`C` （toggle()）
+**来源**：教师题库 Q050 · 教师选择 50    /    第 5 章
+**说明**：教师原题（带标准答案）
+
+---
+
+## 260. [判断] The <title> element is used to display the main heading of a webpage inside the browser window. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师题库 Q051 · 教师判断 1
+**说明**：教师原题（带标准答案）
+
+---
+
+## 261. [判断] By default, HTML tables do not have visible borders unless CSS or the border attribute is applied. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师题库 Q052 · 教师判断 2
+**说明**：教师原题（带标准答案）
+
+---
+
+## 262. [判断] The placeholder attribute in an <input> element provides a hint and disappears when the user starts typing. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师题库 Q053 · 教师判断 3
+**说明**：教师原题（带标准答案）
+
+---
+
+## 263. [判断] The <textarea> element requires a type attribute, just like the <input> element. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师题库 Q054 · 教师判断 4
+**说明**：教师原题（带标准答案）
+
+---
+
+## 264. [判断] The margin property in CSS controls the space inside an element, between the content and the border. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师题库 Q055 · 教师判断 5
+**说明**：教师原题（带标准答案）
+
+---
+
+## 265. [判断] The required attribute in an <input> field ensures the form can be submitted even if that field is empty. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师题库 Q056 · 教师判断 6
+**说明**：教师原题（带标准答案）
+
+---
+
+## 266. [判断] In CSS, display: none removes the element from the page layout, while visibility: hidden hides it but keeps its space. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师题库 Q057 · 教师判断 7
+**说明**：教师原题（带标准答案）
+
+---
+
+## 267. [判断] In JavaScript, == compares both value and type strictly, while === only compares values. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师题库 Q058 · 教师判断 8
+**说明**：教师原题（带标准答案）
+
+---
+
+## 268. [判断] The JavaScript method event.preventDefault() stops the browser's default action. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师题库 Q059 · 教师判断 9
+**说明**：教师原题（带标准答案）
+
+---
+
+## 269. [判断] The <br> tag is a block-level element used to create paragraphs. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师题库 Q060 · 教师判断 11
+**说明**：教师原题（带标准答案）
+
+---
+
+## 270. [判断] In an HTML table, <th> cells are typically displayed as bold and centered by default. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师题库 Q061 · 教师判断 12
+**说明**：教师原题（带标准答案）
+
+---
+
+## 271. [判断] The <select> tag is used to create a multi-line text area. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师题库 Q062 · 教师判断 14
+**说明**：教师原题（带标准答案）
+
+---
+
+## 272. [判断] The # symbol is used in CSS to select elements by class name. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师题库 Q063 · 教师判断 16
+**说明**：教师原题（带标准答案）
+
+---
+
+## 273. [判断] const and let are modern JavaScript keywords for variable declaration. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师题库 Q064 · 教师判断 17
+**说明**：教师原题（带标准答案）
+
+---
+
+## 274. [判断] console.log() is used to display a popup alert box to the user. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：教师题库 Q065 · 教师判断 18
+**说明**：教师原题（带标准答案）
+
+---
+
+## 275. [判断] In jQuery, the $() function is used to select HTML elements. (True / False)
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：教师题库 Q066 · 教师判断 20
+**说明**：教师原题（带标准答案）
+
+---
+
+## 276. [填空] The ________ attribute of an <input> element specifies the type of data the user should enter.
+
+
+**正确答案**：type
+**来源**：教师题库 Q067 · 教师填空 4
+**说明**：教师原题（带标准答案）
+
+---
+
+## 277. [填空] The CSS ________ property is used to set the background color of an element.
+
+
+**正确答案**：background-color
+**来源**：教师题库 Q068 · 教师填空 7
+**说明**：教师原题（带标准答案）
+
+---
+
+## 278. [填空] The ________ attribute in a radio button group ensures only one option can be selected.
+
+
+**正确答案**：name
+**来源**：教师题库 Q069 · 教师填空 9
+**说明**：教师原题（带标准答案）
+
+---
+
+## 279. [单选] Which declaration instructs the browser about the version of HTML?
+
+- **A.** <html>
+- **B.** <!DOCTYPE html>
+- **C.** <title>
+- **D.** <body>
+
+**正确答案**：`B` （<!DOCTYPE html>）
+**来源**：教师题库 Q071 · 09.24 平台题 3    /    第 1 章 P1 p.10
+**说明**：教师原题（带标准答案）
+
+---
+
+## 280. [单选] You need to embed an mp4 file in your HTML document. Which tag will you use?
+
+- **A.** <audio>
+- **B.** <video>
+- **C.** <style>
+- **D.** <script>
+
+**正确答案**：`B` （<video>）
+**来源**：教师题库 Q072 · 09.24 平台题 4
+**说明**：教师原题（带标准答案）
+
+---
+
+## 281. [单选] Which one of the following tags is used in an HTML document to add inline CSS?
+
+- **A.** <script>
+- **B.** <style>
+- **C.** <link>
+- **D.** <body>
+
+**正确答案**：`` （）
+**来源**：教师题库 Q074 · 09.24 平台题 7    /    第 2 章 p.5–8
+**说明**：教师原题（带标准答案）
+
+---
+
+## 282. [单选] Which one of the following tags is used to create a menu in HTML?
+
+- **A.** <nav>
+- **B.** <menu>
+- **C.** <body>
+- **D.** <hr>
+
+**正确答案**：`` （）
+**来源**：教师题库 Q075 · 09.24 平台题 8
+**说明**：教师原题（带标准答案）
+
+---
+
+## 283. [单选] Which tag specifies a base URL or address for all the relative links on a page?
+
+- **A.** <base>
+- **B.** <a>
+- **C.** <body>
+- **D.** <head>
+
+**正确答案**：`A` （<base>）
+**来源**：教师题库 Q077 · 09.24 平台题 10    /    第 1 章 P1 p.13
+**说明**：教师原题（带标准答案）
+
+---
+
+## 284. [单选] Which one of the following tags is used to define a section in a document?
+
+- **A.** <aside>
+- **B.** <div>
+- **C.** <p>
+- **D.** <h1>
+
+**正确答案**：`B` （<div>）
+**来源**：教师题库 Q078 · 09.24 平台题 11
+**说明**：教师原题（带标准答案）
+
+---
+
+## 285. [单选] Which tag can be used to insert items in a list?
+
+- **A.** <ul>
+- **B.** <ol>
+- **C.** <li>
+- **D.** <dl>
+
+**正确答案**：`C` （<li>）
+**来源**：教师题库 Q080 · 09.24 平台题 13
+**说明**：教师原题（带标准答案）
+
+---
+
+## 286. [单选] Which tag displays alternate content on browsers that do not support client-side scripting?
+
+- **A.** <script>
+- **B.** <style>
+- **C.** <noscript>
+- **D.** <meta>
+
+**正确答案**：`C` （<noscript>）
+**来源**：教师题库 Q083 · 09.24 平台题 17    /    第 1 章 P1 p.17
+**说明**：教师原题（带标准答案）
+
+---
+
+## 287. [单选] Which HTML tag holds the content displayed on the web page?
+
+- **A.** <head>
+- **B.** <html>
+- **C.** <body>
+- **D.** <title>
+
+**正确答案**：`C` （<body>）
+**来源**：教师题库 Q085 · 09.24 平台题 19    /    第 1 章 P1 p.18
+**说明**：教师原题（带标准答案）
+
+---
+
+## 288. [单选] How many ways are there to implement CSS in HTML?
+
+- **A.** 2
+- **B.** 3
+- **C.** 1
+- **D.** None
+
+**正确答案**：`B` （3）
+**来源**：教师题库 Q086 · 11.05 平台题 2    /    第 2 章 p.5
+**说明**：教师原题（带标准答案）
+
+---
+
+## 289. [单选] Which CSS property sets the color of the border and text in a table?
+
+- **A.** border-color
+- **B.** color
+- **C.** background-color
+- **D.** text-color
+
+**正确答案**：`B` （color）
+**来源**：教师题库 Q087 · 11.05 平台题 3    /    第 3 章 p.19
+**说明**：教师原题（带标准答案）
+
+---
+
+## 290. [单选] Which tag can be used to implement internal CSS?
+
+- **A.** <link>
+- **B.** <style>
+- **C.** <head>
+- **D.** None
+
+**正确答案**：`B` （<style>）
+**来源**：教师题库 Q088 · 11.05 平台题 4    /    第 2 章 p.7
+**说明**：教师原题（带标准答案）
+
+---
+
+## 291. [单选] Which order should we follow for hyperlink states?
+
+- **A.** a:link → a:visited → a:hover → a:active
+- **B.** a:visited → a:link → a:hover → a:active
+- **C.** a:active → a:visited → a:link → a:hover
+- **D.** a:hover → a:active → a:visited → a:link
+
+**正确答案**：`A` （a:link → a:visited → a:hover → a:active）
+**来源**：教师题库 Q089 · 11.05 平台题 5    /    第 2 章 p.21–24
+**说明**：教师原题（带标准答案）
+
+---
+
+## 292. [单选] Which one of the following CSS types has highest priority?
+
+- **A.** External CSS
+- **B.** Internal CSS
+- **C.** Inline CSS
+- **D.** All of the above
+
+**正确答案**：`C` （Inline CSS）
+**来源**：教师题库 Q090 · 11.05 平台题 8    /    第 2 章 p.9
+**说明**：教师原题（带标准答案）
+
+---
+
+## 293. [单选] Which CSS property is used to set the appearance of an element on a Web page?
+
+- **A.** display
+- **B.** visibility
+- **C.** Both
+- **D.** None
+
+**正确答案**：`A` （display）
+**来源**：教师题库 Q091 · 11.05 平台题 9    /    第 2 章 p.28
+**说明**：教师原题（带标准答案）
+
+---
+
+## 294. [单选] Which symbol is used for grouping selectors?
+
+- **A.** #
+- **B.** $
+- **C.** ,
+- **D.** *
+
+**正确答案**：`C` （,）
+**来源**：教师题库 Q092 · 11.05 平台题 11    /    第 2 章 p.27
+**说明**：教师原题（带标准答案）
+
+---
+
+## 295. [单选] Which tag can be used for the table header section?
+
+- **A.** <table>
+- **B.** <head>
+- **C.** <body>
+- **D.** <thead>
+
+**正确答案**：`D` （<thead>）
+**来源**：教师题库 Q093 · 11.05 平台题 12    /    第 3 章 p.13
+**说明**：教师原题（带标准答案）
+
+---
+
+## 296. [单选] Which tag can divide a web page into sections?
+
+- **A.** <iframe>
+- **B.** <frameset>
+- **C.** <body>
+- **D.** <head>
+
+**正确答案**：`B` （<frameset>）
+**来源**：教师题库 Q094 · 11.05 平台题 14    /    第 3 章 p.22–24
+**说明**：教师原题（带标准答案）
+
+---
+
+## 297. [单选] In a table with 4 rows, we want a single cell spanning all rows. What value do we need for rowspan?
+
+- **A.** 4
+- **B.** 5
+- **C.** 3
+- **D.** None
+
+**正确答案**：`A` （4）
+**来源**：教师题库 Q095 · 11.05 平台题 15    /    第 3 章 p.10
+**说明**：教师原题（带标准答案）
+
+---
+
+## 298. [单选] Which attribute implements a class selector in an HTML tag?
+
+- **A.** id
+- **B.** name
+- **C.** class
+- **D.** type
+
+**正确答案**：`C` （class）
+**来源**：教师题库 Q096 · 11.05 平台题 17    /    第 2 章 p.14
+**说明**：教师原题（带标准答案）
+
+---
+
+## 299. [单选] Which CSS property can be used to change the type of the list marker?
+
+- **A.** list-style
+- **B.** list-style-type
+- **C.** list-style-image
+- **D.** None
+
+**正确答案**：`B` （list-style-type）
+**来源**：教师题库 Q097 · 11.05 平台题 20    /    第 2 章 p.25
+**说明**：教师原题（带标准答案）
+
+---
+
+## 300. [单选] Which property sets table borders to collapse into a single border?
+
+- **A.** text-align
+- **B.** collapse
+- **C.** border-collapse
+- **D.** B & C
+
+**正确答案**：`C` （border-collapse）
+**来源**：教师题库 Q098 · 11.05 平台题 21    /    第 3 章 p.19
+**说明**：教师原题（带标准答案）
+
+---
+
+## 301. [长答题] Create a Student Registration Form using HTML Form concepts with 5 input fields and labels and Submit & Reset buttons.
+
+
+**参考答案**：
+
+```
+表单用 label 关联五个控件。提交时发送有 name 的字段，重置时恢复初始值。
+<form method="post">
+  <label>姓名 <input name="student" required></label>
+  <label>学号 <input name="id" required></label>
+  <label>邮箱 <input type="email" name="email"></label>
+  <label>电话 <input type="tel" name="tel"></label>
+  <label>生日 <input type="date" name="dob"></label>
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+</form>
+```
+**来源**：教师题库 Q099 · 教师简答 1    /    课件 Ch. 4 P1 p.11–15、28
+**说明**：教师原题（带标准答案）
+
+---
+
+## 302. [长答题] Create a Student Marks Table using HTML Table concepts. Display student records. Use <thead> and <tbody>, add a caption 'Semester 1 Examination Results'.
+
+
+**参考答案**：
+
+```
+caption 给出表名，thead 放列标题，tbody 放每位学生的成绩。
+<table>
+  <caption>Semester 1 Examination Results</caption>
+  <thead><tr><th>ID</th><th>Name</th><th>Marks</th></tr></thead>
+  <tbody>
+    <tr><td>01</td><td>Li</td><td>92</td></tr>
+    <tr><td>02</td><td>Wu</td><td>86</td></tr>
+  </tbody>
+</table>
+```
+**来源**：教师题库 Q100 · 教师简答 2    /    课件 Ch. 3 p.4–6、13–18
+**说明**：教师原题（带标准答案）
+
+---
+
+## 303. [长答题] What is JavaScript? Create a login screen with username and password and validate with JavaScript.
+
+
+**参考答案**：
+
+```
+JavaScript 是能响应事件、操作页面的编程语言。示例检查用户名是否为空、密码是否达到 8 位。真正的身份验证由服务器完成。
+<form id="login">
+  <label>用户名 <input name="user"></label>
+  <label>密码 <input type="password" name="pwd"></label>
+  <button>登录</button><output id="msg"></output>
+</form>
+<script>
+document.getElementById('login').onsubmit = function(e) {
+  e.preventDefault();
+  const ok = this.elements.user.value.trim() !== '' &&
+             this.elements.pwd.value.length >= 8;
+  document.getElementById('msg').textContent =
+    ok ? '格式通过' : '请输入用户名和至少 8 位密码';
+};
+</script>
+```
+**来源**：教师题库 Q101 · 教师简答 3    /    课件 Ch. 4 P2 p.20–22
+**说明**：教师原题（带标准答案）
+
+---
+
+## 304. [长答题] What is jQuery? Write jQuery code to show and hide function.
+
+
+**参考答案**：
+
+```
+jQuery 是简化 DOM 操作和事件处理的 JavaScript 库。先加载 jQuery，再用 hide() 隐藏段落，用 show() 恢复显示。
+<button id="hide">隐藏</button><button id="show">显示</button>
+<p id="note">Hello</p>
+<script>
+$('#hide').on('click', () => $('#note').hide());
+$('#show').on('click', () => $('#note').show());
+</script>
+```
+**来源**：教师题库 Q102 · 教师简答 4    /    课件 Ch. 5 p.10–11
+**说明**：教师原题（带标准答案）
+
+---
+
+## 305. [长答题] In jQuery, how many types of selectors are there? Describe all selectors with proper examples.
+
+
+**参考答案**：
+
+```
+课件分三类。元素名选择器匹配同类标签，属性选择器按属性名或值筛选，CSS 选择器可按 ID、类或层级定位。三类在语法上有交集。
+$('p')                  // 所有段落
+$('input[type=email]')  // 邮箱输入框
+$('#menu')              // 指定 ID
+$('.item')              // 指定类
+$('nav a')              // nav 内的链接
+```
+**来源**：教师题库 Q103 · 教师简答 5    /    课件 Ch. 5 p.5–7
+**说明**：教师原题（带标准答案）
+
+---
+
+## 306. [长答题] Describe Vue.js. Write a program to use a click event in Vue.js.
+
+
+**参考答案**：
+
+```
+Vue.js 是用于构建用户界面的渐进式 JavaScript 框架。点击按钮时，@click 修改响应式数据，插值表达式随即更新。
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<div id="app">
+  <button @click="count++">点击 {{ count }} 次</button>
+</div>
+<script>
+Vue.createApp({ data() { return { count: 0 }; } }).mount('#app');
+</script>
+```
+**来源**：教师题库 Q104 · 教师简答 6    /    课件 Ch. 6 P1 p.7、15
+**说明**：教师原题（带标准答案）
+
+---
+
+## 307. [长答题] Design an Online Food Delivery Form using HTML Form concepts with input fields, labels, a <select> tag, and Submit & Reset buttons.
+
+
+**参考答案**：
+
+```
+使用 select 选择餐品，用 number 限定最少订购一份。
+<form method="post">
+  <label>姓名 <input name="customer" required></label>
+  <label>地址 <input name="address" required></label>
+  <label>餐品 <select name="dish">
+    <option>Rice</option><option>Noodles</option>
+  </select></label>
+  <label>份数 <input name="qty" type="number" min="1" value="1"></label>
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+</form>
+```
+**来源**：教师题库 Q105 · 教师简答 7    /    课件 Ch. 4 P1 p.26–33
+**说明**：教师原题（带标准答案）
+
+---
+
+## 308. [长答题] Write jQuery code to implement a toggle effect function.
+
+
+**参考答案**：
+
+```
+已加载 jQuery 时，toggle() 让同一按钮在隐藏和显示之间切换，200 表示动画持续 200 毫秒。
+<button id="flip">切换</button><p id="panel">Details</p>
+<script>
+$('#flip').on('click', () => $('#panel').toggle(200));
+</script>
+```
+**来源**：教师题库 Q106 · 教师简答 8    /    课件 Ch. 5 p.12
+**说明**：教师原题（带标准答案）
+
+---
+
+## 309. [长答题] What is CSS? How many types of style sheets are there in CSS? Describe all with examples.
+
+
+**参考答案**：
+
+```
+CSS 即层叠样式表，用于控制网页外观和布局。行内样式写在元素的 style 属性中，内部样式放在页面的 style 元素内，外部样式用 link 引入，可供多页复用。
+<p style="color:red">Inline</p>
+<style>p { color: blue; }</style>
+<link rel="stylesheet" href="site.css">
+/* site.css */
+p { color: green; }
+```
+**来源**：教师题库 Q107 · 教师简答 9    /    课件 Ch. 2 p.5–8
+**说明**：教师原题（带标准答案）
+
+---
+
+## 310. [长答题] Explain the difference between <thead>, <tbody> and <tfoot> in HTML tables with an example.
+
+
+**参考答案**：
+
+```
+thead 组织表头，tbody 组织数据行，tfoot 组织总计等表尾信息。th 是单个表头单元格。
+<table>
+  <thead><tr><th>Item</th><th>Qty</th></tr></thead>
+  <tbody><tr><td>Book</td><td>2</td></tr></tbody>
+  <tfoot><tr><th>Total</th><td>2</td></tr></tfoot>
+</table>
+```
+**来源**：教师题库 Q108 · 教师简答 11    /    课件 Ch. 3 p.13–16
+**说明**：教师原题（带标准答案）
+
+---
+
+## 311. [长答题] What are HTML forms? Explain the purpose of the action and method attributes with an example.
+
+
+**参考答案**：
+
+```
+表单收集并提交用户输入。action 指定提交地址，method 指定 HTTP 方法。GET 通常把参数放在查询串中，POST 通常把数据放在请求体中。
+<form action="/search" method="get">
+  <label>搜索 <input name="q"></label><button>搜索</button>
+</form>
+```
+**来源**：教师题库 Q109 · 教师简答 12    /    课件 Ch. 4 P1 p.4–7
+**说明**：教师原题（带标准答案）
+
+---
+
+## 312. [长答题] List and explain different input types in HTML5 forms with examples.
+
+
+**参考答案**：
+
+```
+type 决定输入控件的行为。text 输入文字，password 遮蔽字符，email 检查邮箱格式，number 输入数字，date 选日期，radio 同名单选，checkbox 可多选，file 选择文件，submit 提交，reset 重置。
+<input type="email" name="mail" required>
+<input type="number" name="qty" min="1">
+<input type="date" name="day">
+<input type="radio" name="size" value="S">S
+<input type="radio" name="size" value="M">M
+<input type="checkbox" name="gift">Gift
+```
+**来源**：教师题库 Q110 · 教师简答 13    /    课件 Ch. 4 P1 p.11–20
+**说明**：教师原题（带标准答案）
+
+---
+
+## 313. [长答题] Explain the box model in CSS. How do margin, border and padding differ?
+
+
+**参考答案**：
+
+```
+盒模型从内向外依次为内容、内边距 padding、边框 border、外边距 margin。默认 content-box 下，内容宽 100px，左右各有 10px 内边距和 2px 边框，边框盒宽 124px。左右再各留 5px 外边距，合计占宽 134px。
+```
+**来源**：教师题库 Q111 · 教师简答 14    /    补充说明
+**说明**：教师原题（带标准答案）
+
+---
+
+## 314. [长答题] What are CSS selectors? Explain ID, class and element selectors with examples.
+
+
+**参考答案**：
+
+```
+选择器决定规则作用于哪些元素。ID 在同一文档中应唯一，类可复用，元素选择器按标签名匹配。
+#menu { color: navy; }
+.box  { padding: 8px; }
+p     { line-height: 1.5; }
+```
+**来源**：教师题库 Q112 · 教师简答 15    /    课件 Ch. 2 p.11–16
+**说明**：教师原题（带标准答案）
+
+---
+
+## 315. [长答题] Explain the difference between == and === in JavaScript with examples.
+
+
+**参考答案**：
+
+```
+== 在类型不同时可能先转换再比较，=== 不做类型转换。字符串 '5' 和数字 5 宽松相等，严格比较则为假。
+'5' == 5    // true
+'5' === 5   // false
+```
+**来源**：教师题库 Q113 · 教师简答 16    /    补充说明
+**说明**：教师原题（带标准答案）
+
+---
+
+## 316. [长答题] What are JavaScript functions? Write a function that takes two numbers and returns their sum.
+
+
+**参考答案**：
+
+```
+函数是可重复调用的代码块。参数接收输入，return 将结果交给调用者。以下函数假设两个参数都是数字。
+function add(a, b) { return a + b; }
+console.log(add(2, 3));  // 5
+```
+**来源**：教师题库 Q114 · 教师简答 17    /    课件 Ch. 4 P2 p.15
+**说明**：教师原题（带标准答案）
+
+---
+
+## 317. [长答题] Explain the difference between var, let and const in JavaScript.
+
+
+**参考答案**：
+
+```
+var 通常具有函数作用域，允许在同一函数内重复声明。let 和 const 具有块级作用域，声明前访问会报错。let 可重新赋值，const 声明时要初始化，之后不能重新绑定，但对象内容仍可修改。
+let count = 1;
+count += 1;
+const user = { name: 'Li' };
+user.name = 'Wu';
+```
+**来源**：教师题库 Q115 · 教师简答 18    /    课件 Ch. 4 P2 p.10
+**说明**：教师原题（带标准答案）
+
+---
+
+## 318. [长答题] What is the DOM? How can JavaScript access and modify an element by its ID?
+
+
+**参考答案**：
+
+```
+DOM 是文档对象模型，以节点树表示网页。先通过 ID 找到元素，再用 textContent 修改文字。
+<p id="status">Waiting</p>
+<script>
+document.getElementById('status').textContent = 'Ready';
+</script>
+```
+**来源**：教师题库 Q116 · 教师简答 19    /    课件 Ch. 4 P2 p.19
+**说明**：教师原题（带标准答案）
+
+---
+
+## 319. [长答题] Compare and contrast HTML, CSS, JavaScript and jQuery. What role does each play in web development?
+
+
+**参考答案**：
+
+```
+HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互逻辑，jQuery 是简化常见 JavaScript 操作的库。例如，HTML 放置按钮，CSS 调整颜色，JavaScript 响应点击，jQuery 可用 $('#panel').toggle() 切换面板的显示状态。
+```
+**来源**：教师题库 Q117 · 教师简答 20    /    补充说明
+**说明**：教师原题（带标准答案）
+
+---

@@ -1,0 +1,5515 @@
+{
+  "subject": "Java",
+  "exams": [
+    {
+      "examId": 4643,
+      "name": "SHZU-JAVA-MCPT-SEP26-B1B2",
+      "date": "2026-09-29",
+      "subject": "Java",
+      "score": "20 / 20",
+      "publish": true
+    },
+    {
+      "examId": 4676,
+      "name": "MCPT-Java-Sep26-B2",
+      "date": "2026-10-14",
+      "subject": "Java",
+      "score": "未考试",
+      "publish": false
+    },
+    {
+      "examId": 4705,
+      "name": "SHZU-JAVA-MCPT-OCT26-B1B2",
+      "date": "2026-11-06",
+      "subject": "Java",
+      "score": "未公布",
+      "publish": false
+    },
+    {
+      "examId": 4803,
+      "name": "SHZU-JAVA-MCPT-NOV26-B1B2",
+      "date": "2026-12-04",
+      "subject": "Java",
+      "score": "未公布",
+      "publish": false
+    }
+  ],
+  "count": 264,
+  "questions": [
+    {
+      "index": 1,
+      "title": "Which feature of Java allows the same compiled bytecode to run on different operating systems where a compatible JVM is available",
+      "options": {
+        "A": "Multithreading",
+        "B": "Manual compilation",
+        "C": "Platform independence",
+        "D": "File naming"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4643": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57502,
+        57754
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Which file is created after successfully compiling HelloWorld.java?",
+      "options": {
+        "A": "HelloWorld.txt",
+        "B": "HelloWorld.exe",
+        "C": "HelloWorld.class",
+        "D": "HelloWorld.git"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4643": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57503,
+        57755
+      ]
+    },
+    {
+      "index": 3,
+      "title": "The JVM is a runtime environment, not a text editor or source-code compiler. It executes bytecode after the Java compiler has created the .class file. State whether the given statement is true or false.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4643": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57504,
+        57756
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Which loop is guaranteed to execute its body at least once?",
+      "options": {
+        "A": "switch",
+        "B": "do...while",
+        "C": "while",
+        "D": "for"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4643": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57521,
+        57773
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Which among the following JVM process automatically removes unused objects from heap memory.",
+      "options": {
+        "A": "Garbage Collector",
+        "B": "Heap Memory",
+        "C": "Stack Memory",
+        "D": "JVM"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4643": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57505,
+        57757
+      ]
+    },
+    {
+      "index": 6,
+      "title": "An IDE simplifies development, but it does not replace the Java compiler or JVM. State whether the given statement is true or false.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4643": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57506,
+        57758
+      ]
+    },
+    {
+      "index": 7,
+      "title": "________________ is an interactive Java tool included with the JDK. It is a quick experiment tool.",
+      "options": {
+        "A": "Command Line",
+        "B": "IntelliJ IDEA",
+        "C": "VS Code",
+        "D": "JShell"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {
+        "4643": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57507,
+        57759
+      ]
+    },
+    {
+      "index": 8,
+      "title": "A Java project folder initialized using git init which is tracked by Git. Which term among the following suits this condition.",
+      "options": {
+        "A": "Commit",
+        "B": "Push",
+        "C": "Remote",
+        "D": "Repository"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {
+        "4643": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57508,
+        57760
+      ]
+    },
+    {
+      "index": 9,
+      "title": "Which command is used to compile a Java source file from the command line?",
+      "options": {
+        "A": "jshell",
+        "B": "java",
+        "C": "javac",
+        "D": "git"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4643": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57509,
+        57761
+      ]
+    },
+    {
+      "index": 10,
+      "title": "Which component executes Java bytecode?",
+      "options": {
+        "A": "Git",
+        "B": "JVM",
+        "C": "JDK",
+        "D": "Maven"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4643": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57510,
+        57762
+      ]
+    },
+    {
+      "index": 11,
+      "title": "Which one of the following options is the correct extension of a Java source file?",
+      "options": {
+        "A": ".jav",
+        "B": ".JAVA",
+        "C": ".class",
+        "D": ".java"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {
+        "4643": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57511,
+        57763
+      ]
+    },
+    {
+      "index": 12,
+      "title": "A reserved word, also called keyword, has a predefined meaning in the Java language. Which among the following is correct.",
+      "options": {
+        "A": "int",
+        "B": "constant",
+        "C": "method",
+        "D": "variable"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4643": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57512,
+        57764
+      ]
+    },
+    {
+      "index": 13,
+      "title": "Which one of the following is a valid Java identifier?",
+      "options": {
+        "A": "studentName",
+        "B": "student-name",
+        "C": "class",
+        "D": "2studentName"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4643": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57513,
+        57765
+      ]
+    },
+    {
+      "index": 14,
+      "title": "A variable declared with final must be assigned only once. After assignment, Java does not allow the program to change its value. State whether the given statement is true or false.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {
+        "4643": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57514,
+        57766
+      ]
+    },
+    {
+      "index": 15,
+      "title": "What is autoboxing in Java?",
+      "options": {
+        "A": "Converting a class into an object",
+        "B": "Converting bytecode into machine code",
+        "C": "Converting a primitive value into a wrapper object automatically",
+        "D": "Converting a string into a package"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {
+        "4643": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57515,
+        57767
+      ]
+    },
+    {
+      "index": 16,
+      "title": "Which operator is used to check whether two values are equal in Java?",
+      "options": {
+        "A": "=",
+        "B": "!=",
+        "C": "<=",
+        "D": "=="
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {
+        "4643": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57516,
+        57768
+      ]
+    },
+    {
+      "index": 17,
+      "title": "In Java, _____________ is commonly used to display output on the console and the _____________ class can be used to read input from the keyboard.",
+      "options": {
+        "A": "System.out.display(), Reader",
+        "B": "None of the above",
+        "C": "Both A and B",
+        "D": "System.out.println(), Scanner"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {
+        "4643": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57517,
+        57769
+      ]
+    },
+    {
+      "index": 18,
+      "title": "Which Scanner method is commonly used to read a complete line of text?",
+      "options": {
+        "A": "nextDouble()",
+        "B": "nextLine()",
+        "C": "nextInt()",
+        "D": "nextBoolean()"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4643": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57518,
+        57770
+      ]
+    },
+    {
+      "index": 19,
+      "title": "What happens when the double value 89.75 is cast to int?",
+      "options": {
+        "A": "It becomes 89.75",
+        "B": "It causes a compiler error always",
+        "C": "It becomes 90",
+        "D": "It becomes 89"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {
+        "4643": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57519,
+        57771
+      ]
+    },
+    {
+      "index": 20,
+      "title": "Which part of a switch statement runs when no case value matches?",
+      "options": {
+        "A": "break",
+        "B": "default",
+        "C": "return",
+        "D": "continue"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {
+        "4643": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4643,
+        4676
+      ],
+      "questionIds": [
+        57520,
+        57772
+      ]
+    },
+    {
+      "index": 21,
+      "title": "An array is useful when the ______________ is known and the values belong to the same category.",
+      "options": {
+        "A": "Data Type",
+        "B": "Number of values",
+        "C": "length",
+        "D": "index"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58676
+      ]
+    },
+    {
+      "index": 22,
+      "title": "A program stores marks in int[] marks = 72, 38, 81, 67. Which expression correctly checks whether the second subject needs improvement?",
+      "options": {
+        "A": "marks[4] < 40",
+        "B": "marks[1] < 40",
+        "C": "marks[2] < 40",
+        "D": "marks.length < 40"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58677
+      ]
+    },
+    {
+      "index": 23,
+      "title": "In int[][] marks = {{60, 70}, {80, 90}}, which value is returned by marks[1][0]?",
+      "options": {
+        "A": "80",
+        "B": "60",
+        "C": "70",
+        "D": "90"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58678
+      ]
+    },
+    {
+      "index": 24,
+      "title": "In a array traversal a _____________ is commonly used because the array length is known.",
+      "options": {
+        "A": "if statement",
+        "B": "while loop",
+        "C": "for loop",
+        "D": "switch statement"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58679
+      ]
+    },
+    {
+      "index": 25,
+      "title": "A marks array is sorted using Arrays.sort(marks). Which statement is reliable after sorting in ascending order?",
+      "options": {
+        "A": "marks[marks.length - 1] stores the highest mark",
+        "B": "marks[0] stores the highest mark",
+        "C": "marks[marks.length] stores the highest mark",
+        "D": "The original order is preserved"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58680
+      ]
+    },
+    {
+      "index": 26,
+      "title": "A user enters \"cse\" as a department value. Which expression is most suitable for checking whether it represents CSE regardless of spaces and case?",
+      "options": {
+        "A": "department == \"CSE\"",
+        "B": "department.contains(\"c\")",
+        "C": "department.trim().equalsIgnoreCase(\"CSE\")",
+        "D": "department.length() == 3"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58681
+      ]
+    },
+    {
+      "index": 27,
+      "title": "A portal receives attendance as the text value \"82.5\" from a form. Which method should be used before comparing it with 75.0?",
+      "options": {
+        "A": "Math.round(\"82.5\")",
+        "B": "Integer.parseInt(\"82.5\")",
+        "C": "Double.parseDouble(\"82.5\")",
+        "D": "Boolean.parseBoolean(\"82.5\")"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58682
+      ]
+    },
+    {
+      "index": 28,
+      "title": "The ____________ keyword calls a superclass constructor or accesses superclass behavior. It should be used when subclass initialization depends on superclass initialization.",
+      "options": {
+        "A": "extends",
+        "B": "public",
+        "C": "this",
+        "D": "super"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58695
+      ]
+    },
+    {
+      "index": 29,
+      "title": "A report must display 2026-07-15 as 15-Jul-2026. Which formatter pattern is most suitable?",
+      "options": {
+        "A": "dd-MMM-yyyy",
+        "B": "HH:mm:ss",
+        "C": "MM/dd/yyyy",
+        "D": "yyyy-MM-dd"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58683
+      ]
+    },
+    {
+      "index": 30,
+      "title": "Which feature is suitable for writing multi-line SQL or JSON text in Java source code?",
+      "options": {
+        "A": "Wrapper class",
+        "B": "Two-dimensional array",
+        "C": "LocalTime",
+        "D": "Text block"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58684
+      ]
+    },
+    {
+      "index": 31,
+      "title": "Which method can check whether a String matches a regex pattern?",
+      "options": {
+        "A": "format()",
+        "B": "matches()",
+        "C": "equals()",
+        "D": "append()"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58685
+      ]
+    },
+    {
+      "index": 32,
+      "title": "A class defines the structure from which objects are created. State whether the given statement is true or false.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58686
+      ]
+    },
+    {
+      "index": 33,
+      "title": "A class has three constructors: one with no parameter, one with two String parameters, and one with two String parameters plus one int parameter. What concept is demonstrated?",
+      "options": {
+        "A": "Method overriding",
+        "B": "Polymorphic reference only",
+        "C": "Package importing",
+        "D": "Constructor overloading"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58687
+      ]
+    },
+    {
+      "index": 34,
+      "title": "______________ means keeping data and the methods that operate on that data together while controlling access to the internal state of an object.",
+      "options": {
+        "A": "Class",
+        "B": "polymorphism",
+        "C": "Encapsulation",
+        "D": "Inheritance"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58688
+      ]
+    },
+    {
+      "index": 35,
+      "title": "______________ means defining multiple methods with the same name but different parameter lists in the same class.",
+      "options": {
+        "A": "Constructor Overloading",
+        "B": "Method Overriding",
+        "C": "Method Overloading",
+        "D": "Constructor Overriding"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58689
+      ]
+    },
+    {
+      "index": 36,
+      "title": "A loop calls showDashboard() on an array of PortalMember references. The output differs for student, faculty, and admin objects. What makes this possible?",
+      "options": {
+        "A": "The compiler removes all subclasses.",
+        "B": "Every object must have exactly the same field values.",
+        "C": "The same reference type points to objects whose overridden methods run at runtime.",
+        "D": "The array sorts the objects before calling the method."
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58690
+      ]
+    },
+    {
+      "index": 37,
+      "title": "Which operator is used to create an object?",
+      "options": {
+        "A": "this",
+        "B": "super",
+        "C": "new",
+        "D": "extends"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58691
+      ]
+    },
+    {
+      "index": 38,
+      "title": "Which access modifier restricts access to the same class only?",
+      "options": {
+        "A": "private",
+        "B": "default",
+        "C": "public",
+        "D": "protected"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58692
+      ]
+    },
+    {
+      "index": 39,
+      "title": "Which keyword is used to inherit from a class?",
+      "options": {
+        "A": "extends",
+        "B": "import",
+        "C": "package",
+        "D": "implements"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58693
+      ]
+    },
+    {
+      "index": 40,
+      "title": "A class in package \"eduserve.app\" must read a private field from a class in package \"eduserve.model\". Which design is most appropriate?",
+      "options": {
+        "A": "Use a public getter method provided by the model class.",
+        "B": "Change the private field to public.",
+        "C": "Remove the package declaration.",
+        "D": "Use the new keyword inside the field name."
+      },
+      "answer": [],
+      "userAnswers": {
+        "4705": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4705
+      ],
+      "questionIds": [
+        58694
+      ]
+    },
+    {
+      "index": 41,
+      "title": "Which Java feature is most suitable when a variable must store one value from a fixed set such as APPROVED, REJECTED, and UNDER_REVIEW?",
+      "options": {
+        "A": "enum",
+        "B": "record",
+        "C": "local class",
+        "D": "module"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60189
+      ]
+    },
+    {
+      "index": 42,
+      "title": "What is the main purpose of a sealed class?",
+      "options": {
+        "A": "To delete subclasses automatically",
+        "B": "To replace all interfaces",
+        "C": "To restrict which classes can extend it",
+        "D": "To make every field public"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60190
+      ]
+    },
+    {
+      "index": 43,
+      "title": "A service method must return registration number, student name, average marks, and status as one stable result object. Which Java feature gives the most concise design?",
+      "options": {
+        "A": "A record",
+        "B": "An enum only",
+        "C": "A package statement",
+        "D": "A local variable only"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60191
+      ]
+    },
+    {
+      "index": 44,
+      "title": "Which casting converts an int value into a double value without an explicit cast?",
+      "options": {
+        "A": "Module casting",
+        "B": "Anonymous class casting",
+        "C": "Downcasting without checking",
+        "D": "Widening primitive casting"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60192
+      ]
+    },
+    {
+      "index": 45,
+      "title": "Which inner class type is declared inside a method?",
+      "options": {
+        "A": "Local class",
+        "B": "Top-level public class",
+        "C": "Sealed class",
+        "D": "Static nested class"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60193
+      ]
+    },
+    {
+      "index": 46,
+      "title": "Which of these two statements are true? A. An enum is a special Java type used to define a flexible set of named constants. B. Enums are useful when a value must be selected from a known list.",
+      "options": {
+        "A": "false, true",
+        "B": "true, true",
+        "C": "true, false",
+        "D": "false, false"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60194
+      ]
+    },
+    {
+      "index": 47,
+      "title": "A finally block is used after a try-catch structure. Which statement is most accurate?",
+      "options": {
+        "A": "It is mainly used for cleanup actions that should run after the try-catch flow.",
+        "B": "It runs only when the program has no exception.",
+        "C": "It changes checked exceptions into unchecked exceptions.",
+        "D": "It replaces all catch blocks."
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60208
+      ]
+    },
+    {
+      "index": 48,
+      "title": "A __________ carries data between different layers or components of an application.",
+      "options": {
+        "A": "Data Travel Object",
+        "B": "Data Track Object",
+        "C": "Data Translate Object",
+        "D": "Data Transfer Object"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60195
+      ]
+    },
+    {
+      "index": 49,
+      "title": "A portal design should allow only LoginRequest, PaymentRequest, and ReportRequest to extend PortalRequest. Which design best communicates this restriction?",
+      "options": {
+        "A": "Make PortalRequest a sealed class with permitted subclasses",
+        "B": "Remove all subclasses",
+        "C": "Use only public fields",
+        "D": "Use one String variable for every request"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60196
+      ]
+    },
+    {
+      "index": 50,
+      "title": "An Object variable may contain a StudentSummary record. The code must check the type and then read the record values. Which expression is most suitable?",
+      "options": {
+        "A": "new instanceof StudentSummary",
+        "B": "StudentSummary instanceof value",
+        "C": "value == StudentSummary",
+        "D": "value instanceof StudentSummary summary"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60197
+      ]
+    },
+    {
+      "index": 51,
+      "title": "A PortalUser reference may point to a StudentUser object. Which approach safely calls a StudentUser-specific method?",
+      "options": {
+        "A": "Cast without checking every time",
+        "B": "Use instanceof pattern matching before calling the method",
+        "C": "Convert the object into an int",
+        "D": "Change the superclass into a record"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60198
+      ]
+    },
+    {
+      "index": 52,
+      "title": "A portal program converts a text value into an integer. The text contains letters instead of digits. Which statement best explains the result?",
+      "options": {
+        "A": "The class becomes abstract at runtime.",
+        "B": "The program automatically ignores the invalid value.",
+        "C": "The JVM automatically changes the letters into zero.",
+        "D": "The program may throw a NumberFormatException."
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60199
+      ]
+    },
+    {
+      "index": 53,
+      "title": "Which block contains code that may cause an exception?",
+      "options": {
+        "A": "package",
+        "B": "catch",
+        "C": "try",
+        "D": "import"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60200
+      ]
+    },
+    {
+      "index": 54,
+      "title": "Which keyword is used to manually raise an exception object?",
+      "options": {
+        "A": "extends",
+        "B": "throw",
+        "C": "exports",
+        "D": "throws"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60201
+      ]
+    },
+    {
+      "index": 55,
+      "title": "What is the main benefit of try-with-resources?",
+      "options": {
+        "A": "It replaces unit tests",
+        "B": "It automatically closes declared resources",
+        "C": "It removes all checked exceptions",
+        "D": "It creates enum constants"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "B"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60202
+      ]
+    },
+    {
+      "index": 56,
+      "title": "Which class helps represent a value that may be present or absent?",
+      "options": {
+        "A": "Optional",
+        "B": "Scanner only",
+        "C": "System",
+        "D": "StringBuilder only"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "A"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60203
+      ]
+    },
+    {
+      "index": 57,
+      "title": "Which JUnit 5 assertion checks whether two values are equal?",
+      "options": {
+        "A": "assertPackage",
+        "B": "assertThrows",
+        "C": "assertFalse only",
+        "D": "assertEquals"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60204
+      ]
+    },
+    {
+      "index": 58,
+      "title": "A service method returns \"Approved\" when the average is at least 50. Which test expectation is most direct for average 78.8?",
+      "options": {
+        "A": "Use only System.out.println()",
+        "B": "assertThrows(IOException.class, ...)",
+        "C": "Delete the test method",
+        "D": "assertEquals(\"Approved\", decision)"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "D"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60205
+      ]
+    },
+    {
+      "index": 59,
+      "title": "A service method may or may not find a student email address. Which return style clearly shows that the value may be absent?",
+      "options": {
+        "A": "boolean only",
+        "B": "void only",
+        "C": "Optional<String>",
+        "D": "int"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60206
+      ]
+    },
+    {
+      "index": 60,
+      "title": "A program reads a report using a BufferedReader. Which structure is most suitable when the reader should be closed automatically?",
+      "options": {
+        "A": "Only a record header",
+        "B": "Only an enum",
+        "C": "try-with-resources",
+        "D": "Only a switch statement"
+      },
+      "answer": [],
+      "userAnswers": {
+        "4803": [
+          "C"
+        ]
+      },
+      "examIds": [
+        4803
+      ],
+      "questionIds": [
+        60207
+      ]
+    },
+    {
+      "index": 61,
+      "title": "Which operator combines two boolean conditions and requires BOTH to be true?",
+      "options": {
+        "A": "||",
+        "B": "&&",
+        "C": "!",
+        "D": "%"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p26 Just a Minute",
+      "reason": "PPT随堂题原题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 62,
+      "title": "Which combination is commonly used to build a simple console menu?",
+      "options": {
+        "A": "for loop and class loader",
+        "B": "do-while loop and switch statement",
+        "C": "JVM and JRE",
+        "D": "wrapper class and bytecode verifier"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p35",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 63,
+      "title": "A program builds a report by appending 20 lines inside a loop. Which class is usually the better choice in a simple console program?",
+      "options": {
+        "A": "String",
+        "B": "StringBuilder",
+        "C": "Integer",
+        "D": "LocalDate"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch3#p17",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 64,
+      "title": "Which collection type is the strongest choice to store registration numbers WITHOUT duplicates?",
+      "options": {
+        "A": "List",
+        "B": "Set",
+        "C": "Map value only",
+        "D": "Primitive int variable"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p5",
+      "reason": "Ch7 题库0题，最可能新增",
+      "predicted": true
+    },
+    {
+      "index": 65,
+      "title": "A page must show course codes in alphabetical order while preventing duplicates. Which implementation fits best?",
+      "options": {
+        "A": "ArrayList",
+        "B": "HashSet",
+        "C": "TreeSet",
+        "D": "LinkedList only"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p8",
+      "reason": "Ch7 未考",
+      "predicted": true
+    },
+    {
+      "index": 66,
+      "title": "A method must remove invalid marks while traversing an ArrayList. Which approach is safer than removing inside a for-each loop?",
+      "options": {
+        "A": "Use Iterator and its remove() method",
+        "B": "Use only System.out.println()",
+        "C": "Convert the list into a string",
+        "D": "Use a random key in a map"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p10",
+      "reason": "Ch7 未考",
+      "predicted": true
+    },
+    {
+      "index": 67,
+      "title": "A utility must total Integer, Double, or other numeric lists. Which parameter is most suitable?",
+      "options": {
+        "A": "List<? extends Number>",
+        "B": "List<String>",
+        "C": "List<Object>",
+        "D": "int only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p13",
+      "reason": "Ch7 未考",
+      "predicted": true
+    },
+    {
+      "index": 68,
+      "title": "A method receives List<?> and prints each value as Object. What is the strongest reason this is acceptable?",
+      "options": {
+        "A": "It only reads values and does not need the exact element type",
+        "B": "It secretly changes every value into an enum",
+        "C": "The wildcard disables all compiler checks",
+        "D": "The list must always contain integers"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p15",
+      "reason": "Ch7 未考",
+      "predicted": true
+    },
+    {
+      "index": 69,
+      "title": "A report uses 'average -> average >= 50.0' to decide approval. What role does this lambda play?",
+      "options": {
+        "A": "It represents a condition that can be passed and executed",
+        "B": "It creates a database table",
+        "C": "It disables generic checks",
+        "D": "It replaces the Java compiler"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p19",
+      "reason": "Ch7 未考",
+      "predicted": true
+    },
+    {
+      "index": 70,
+      "title": "A stream must keep only approved results before displaying names. Which operation removes rejected results?",
+      "options": {
+        "A": "filter()",
+        "B": "map()",
+        "C": "toString() only",
+        "D": "new only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p21",
+      "reason": "Ch7 未考",
+      "predicted": true
+    },
+    {
+      "index": 71,
+      "title": "A stream searches for the first student with average below 50; none may exist. Which return type represents this possibility?",
+      "options": {
+        "A": "Optional<StudentResult>",
+        "B": "int only",
+        "C": "void only",
+        "D": "HashMap with no key"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p23",
+      "reason": "Ch7 未考",
+      "predicted": true
+    },
+    {
+      "index": 72,
+      "title": "A portal rule reports attendance below 75 percent as a specific validation failure. Which design communicates the rule most clearly?",
+      "options": {
+        "A": "Create a custom InvalidAttendanceException",
+        "B": "Use a random double variable",
+        "C": "Ignore the failed rule",
+        "D": "Remove the method declaration"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch6#p13",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 73,
+      "title": "A method divides total marks by subject count. Which defensive check should be done BEFORE division?",
+      "options": {
+        "A": "Check that subject count is greater than zero",
+        "B": "Convert the class into an interface",
+        "C": "Always catch Throwable",
+        "D": "Remove all validation rules"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch6#p20",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 74,
+      "title": "A validation interface has validate(), default printValidationStatus(), static ruleInformation(), and a private helper. Which call is valid from another class?",
+      "options": {
+        "A": "Validatable.formatMessage(true)",
+        "B": "Validatable.ruleInformation()",
+        "C": "Validatable.validate()",
+        "D": "StudentRegistration.ruleInformation()"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch4#p26",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 75,
+      "title": "Unrelated classes (StudentRegistration, FeePayment, CourseEnrollment) each must provide validate() but share no fields. Which design is most suitable?",
+      "options": {
+        "A": "Put all classes in one large class",
+        "B": "Create a Validatable interface and let each class implement it",
+        "C": "Use only private fields and no methods",
+        "D": "Create objects without defining any class"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch4#p28",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 76,
+      "title": "A helper needs direct access to StudentReport instance fields and is meaningful only for StudentReport. Which inner class type fits?",
+      "options": {
+        "A": "Regular inner class",
+        "B": "Package declaration",
+        "C": "Primitive cast",
+        "D": "Module descriptor only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch5#p22",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 77,
+      "title": "A project must expose eduserve.model to other modules but keep internal helper packages hidden. Which module declaration supports this?",
+      "options": {
+        "A": "exports eduserve.model;",
+        "B": "requires eduserve.model;",
+        "C": "private eduserve.model;",
+        "D": "new eduserve.model;"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch5#p25",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 78,
+      "title": "A switch expression processes a sealed request hierarchy. Why is this safer than checking many unrelated String values?",
+      "options": {
+        "A": "The compiler can reason about the permitted request types",
+        "B": "Strings are always faster than objects",
+        "C": "Records cannot be used with switch",
+        "D": "The switch automatically creates a database table"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch5#p16",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 79,
+      "title": "Two Student objects are created from the same class. Why does changing the name in one NOT change the other?",
+      "options": {
+        "A": "Both objects share the same field values permanently",
+        "B": "Each object has its own copy of instance fields",
+        "C": "The class creates only one object at runtime",
+        "D": "The main method prevents object data from changing"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch4#p5",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 80,
+      "title": "A StudentAccount declares attendancePercentage private and updates it only through setAttendancePercentage(). What is the strongest reason?",
+      "options": {
+        "A": "It makes the program shorter",
+        "B": "It prevents any object from being created",
+        "C": "It allows validation before the value is changed",
+        "D": "It removes the need for constructors"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch4#p13",
+      "reason": "PPT随堂题，题库未收录",
+      "predicted": true
+    },
+    {
+      "index": 81,
+      "title": "A Set collection allows duplicate values to be stored more than once.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch7 concept",
+      "reason": "概念判断题",
+      "predicted": true
+    },
+    {
+      "index": 82,
+      "title": "In Java, the && operator requires both boolean conditions to be true.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch2#p26",
+      "reason": "概念判断题",
+      "predicted": true
+    },
+    {
+      "index": 83,
+      "title": "A finally block runs only when the try block completes without any exception.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch6#p10",
+      "reason": "易错判断题",
+      "predicted": true
+    },
+    {
+      "index": 84,
+      "title": "StringBuffer is mutable, while String is immutable.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch3 concept",
+      "reason": "概念判断题",
+      "predicted": true
+    },
+    {
+      "index": 85,
+      "title": "A record is mainly used to carry immutable result data.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch5#p9",
+      "reason": "概念判断题",
+      "predicted": true
+    },
+    {
+      "index": 86,
+      "title": "Interface private methods can be called directly from another class.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch4#p26",
+      "reason": "易错判断题",
+      "predicted": true
+    },
+    {
+      "index": 87,
+      "title": "The exports directive makes a package available outside its module.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch5#p25",
+      "reason": "概念判断题",
+      "predicted": true
+    },
+    {
+      "index": 88,
+      "title": "Integer.parseInt(\"82.5\") is the correct way to parse a decimal text value.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch3#p23",
+      "reason": "易错：小数须用 parseDouble",
+      "predicted": true
+    },
+    {
+      "index": 89,
+      "title": "Which keyword declares a constant in Java whose value cannot be reassigned? (Type one word)",
+      "options": {},
+      "answer": [
+        "final"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch2#p12",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 90,
+      "title": "Which collection interface stores unique values with NO duplicates? (Type one word)",
+      "options": {},
+      "answer": [
+        "Set"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch7#p5",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 91,
+      "title": "Which stream operation keeps only elements that satisfy a condition? (Type one word)",
+      "options": {},
+      "answer": [
+        "filter"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch7#p21",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 92,
+      "title": "Which wrapper class parses a decimal text like \"82.5\" into a double? (Type the method name, e.g. Double.______)",
+      "options": {},
+      "answer": [
+        "parseDouble",
+        "Double.parseDouble"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch3#p23",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 93,
+      "title": "Which Java feature writes multi-line text with triple quotes? (Type two words)",
+      "options": {},
+      "answer": [
+        "text block"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch3#p19",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 94,
+      "title": "Which loop is guaranteed to execute its body at least once? (Type with dots, e.g. do...while)",
+      "options": {},
+      "answer": [
+        "do...while",
+        "do…while",
+        "do while"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch2#p32",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 95,
+      "title": "A Java project folder initialized with 'git init' and tracked by Git is called a:",
+      "options": {
+        "A": "Repository",
+        "B": "Bytecode file",
+        "C": "JAR archive",
+        "D": "Package declaration"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "盲区 git init",
+      "reason": "⚠️ PPT 0次出现，教材考点",
+      "predicted": true
+    },
+    {
+      "index": 96,
+      "title": "Which CSS property controls the capitalization / uppercase transformation of text?",
+      "options": {
+        "A": "text-transform",
+        "B": "font-family",
+        "C": "color",
+        "D": "padding"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "盲区 text-transform",
+      "reason": "⚠️ WEB Q28原题考点，PPT 0次",
+      "predicted": true
+    },
+    {
+      "index": 97,
+      "title": "Which HTML tag is used to embed an MP4 video in a page?",
+      "options": {
+        "A": "<img>",
+        "B": "<video>",
+        "C": "<audio>",
+        "D": "<br>"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "盲区 video",
+      "reason": "PPT未系统讲媒体标签",
+      "predicted": true
+    },
+    {
+      "index": 98,
+      "title": "Which Java feature means a program can run on any platform without changing the code?",
+      "options": {
+        "A": "Simple",
+        "B": "Portable",
+        "C": "Robust",
+        "D": "Multithreaded"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Part1#p5 特性",
+      "reason": "PPT定义：Portable",
+      "predicted": true
+    },
+    {
+      "index": 99,
+      "title": "Which Java feature uses memory management and exception handling to reduce program failures?",
+      "options": {
+        "A": "Simple",
+        "B": "Portable",
+        "C": "Robust",
+        "D": "Dynamic"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Part1#p6 特性",
+      "reason": "PPT定义：Robust",
+      "predicted": true
+    },
+    {
+      "index": 100,
+      "title": "Which Java feature allows several threads of execution to run concurrently in one program?",
+      "options": {
+        "A": "Portable",
+        "B": "Robust",
+        "C": "Multithreaded",
+        "D": "Simple"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Part1#p6 特性",
+      "reason": "PPT定义：Multithreaded",
+      "predicted": true
+    },
+    {
+      "index": 101,
+      "title": "Which tool provides the complete set to develop, compile, test and run Java programs?",
+      "options": {
+        "A": "JRE",
+        "B": "JVM",
+        "C": "JDK",
+        "D": "JShell"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Part1#p9 架构",
+      "reason": "JDK vs JRE 未考",
+      "predicted": true
+    },
+    {
+      "index": 102,
+      "title": "Which component provides the runtime environment, including the JVM and standard libraries?",
+      "options": {
+        "A": "JDK",
+        "B": "JRE",
+        "C": "Compiler",
+        "D": "Source file"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Part1#p9 架构",
+      "reason": "JRE 定义未考",
+      "predicted": true
+    },
+    {
+      "index": 103,
+      "title": "Which rule must a Java constructor follow?",
+      "options": {
+        "A": "Same name as class and no explicit return type",
+        "B": "Must return int",
+        "C": "Must be static",
+        "D": "Must have one parameter"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Part2#p4 构造器",
+      "reason": "构造器规则未考",
+      "predicted": true
+    },
+    {
+      "index": 104,
+      "title": "When a class declares no constructor, what does the compiler provide?",
+      "options": {
+        "A": "No constructor",
+        "B": "A default constructor with no parameters",
+        "C": "A parameterized constructor",
+        "D": "A compile error"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Part2#p3 构造器",
+      "reason": "默认构造器未考",
+      "predicted": true
+    },
+    {
+      "index": 105,
+      "title": "At which moment is a constructor called?",
+      "options": {
+        "A": "When the class is compiled",
+        "B": "When an instance is created",
+        "C": "When the file is saved",
+        "D": "When the JVM starts"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Part2#p3 构造器",
+      "reason": "调用时机未考",
+      "predicted": true
+    },
+    {
+      "index": 106,
+      "title": "In Java, how are studentName, StudentName and STUDENTNAME treated?",
+      "options": {
+        "A": "As the same identifier",
+        "B": "As three different identifiers",
+        "C": "As keywords",
+        "D": "As invalid names"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p8 标识符",
+      "reason": "大小写敏感未考",
+      "predicted": true
+    },
+    {
+      "index": 107,
+      "title": "Which feature lets the compiler infer a local variable type from the assigned value?",
+      "options": {
+        "A": "final",
+        "B": "var",
+        "C": "static",
+        "D": "const"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p11 var",
+      "reason": "var 未考",
+      "predicted": true
+    },
+    {
+      "index": 108,
+      "title": "How can a programmer make the evaluation order in an expression explicit?",
+      "options": {
+        "A": "Use parentheses",
+        "B": "Remove operators",
+        "C": "Use only int",
+        "D": "Rename variables"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p17 优先级",
+      "reason": "优先级未考",
+      "predicted": true
+    },
+    {
+      "index": 109,
+      "title": "An int is assigned to a double automatically. What is this conversion called?",
+      "options": {
+        "A": "Narrowing",
+        "B": "Widening",
+        "C": "Object casting",
+        "D": "Unboxing"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p22 转换",
+      "reason": "widening定义未考",
+      "predicted": true
+    },
+    {
+      "index": 110,
+      "title": "What is unboxing in Java?",
+      "options": {
+        "A": "Primitive becomes wrapper",
+        "B": "Wrapper becomes primitive",
+        "C": "Bytecode becomes source",
+        "D": "Class becomes interface"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p14 装箱拆箱",
+      "reason": "真题只考autoboxing",
+      "predicted": true
+    },
+    {
+      "index": 111,
+      "title": "Which wrapper class corresponds to the primitive type char?",
+      "options": {
+        "A": "Char",
+        "B": "Character",
+        "C": "String",
+        "D": "CharacterArray"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p13 包装类",
+      "reason": "映射未考",
+      "predicted": true
+    },
+    {
+      "index": 112,
+      "title": "In a switch, execution continues into the next case because break is missing. What is this called?",
+      "options": {
+        "A": "Overloading",
+        "B": "Fall-through",
+        "C": "Encapsulation",
+        "D": "Autoboxing"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p27 switch",
+      "reason": "fall-through 未考",
+      "predicted": true
+    },
+    {
+      "index": 113,
+      "title": "Which syntax makes a switch expression shorter by replacing colons with arrows?",
+      "options": {
+        "A": "Arrow syntax ->",
+        "B": "Colon syntax :",
+        "C": "Equals syntax =",
+        "D": "Semicolon syntax ;"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p28 switch表达式",
+      "reason": "arrow syntax 未考",
+      "predicted": true
+    },
+    {
+      "index": 114,
+      "title": "Which loop checks its condition BEFORE each execution?",
+      "options": {
+        "A": "do...while",
+        "B": "for",
+        "C": "while",
+        "D": "if...else"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch2#p31 循环",
+      "reason": "while vs do-while 未考",
+      "predicted": true
+    },
+    {
+      "index": 115,
+      "title": "What does it mean that String values are immutable?",
+      "options": {
+        "A": "They can be resized freely",
+        "B": "Content cannot change after creation",
+        "C": "They store only numbers",
+        "D": "They are always null"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch3#p14 String",
+      "reason": "immutable定义未考",
+      "predicted": true
+    },
+    {
+      "index": 116,
+      "title": "Which text class is both mutable and synchronized?",
+      "options": {
+        "A": "String",
+        "B": "StringBuilder",
+        "C": "StringBuffer",
+        "D": "Integer"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch3#p16 String",
+      "reason": "StringBuffer 特性",
+      "predicted": true
+    },
+    {
+      "index": 117,
+      "title": "Which String method checks whether text begins with a given prefix?",
+      "options": {
+        "A": "trim()",
+        "B": "length()",
+        "C": "contains()",
+        "D": "startsWith()"
+      },
+      "answer": [
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch3#p31 String方法",
+      "reason": "startsWith 未考",
+      "predicted": true
+    },
+    {
+      "index": 118,
+      "title": "What is a regular expression used for?",
+      "options": {
+        "A": "Compile Java code",
+        "B": "Check whether text follows a required structure",
+        "C": "Create objects",
+        "D": "Close resources"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch3#p27 regex",
+      "reason": "regex定义未考",
+      "predicted": true
+    },
+    {
+      "index": 119,
+      "title": "Which collection interface stores elements in insertion order and allows duplicates?",
+      "options": {
+        "A": "Set",
+        "B": "List",
+        "C": "Map",
+        "D": "Queue"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p6 集合",
+      "reason": "List定义未考",
+      "predicted": true
+    },
+    {
+      "index": 120,
+      "title": "Which implementation is commonly used when fast random indexed access is required?",
+      "options": {
+        "A": "LinkedList",
+        "B": "ArrayList",
+        "C": "HashSet",
+        "D": "TreeSet"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p7 ArrayList",
+      "reason": "ArrayList 用途",
+      "predicted": true
+    },
+    {
+      "index": 121,
+      "title": "Which statement about HashMap is correct?",
+      "options": {
+        "A": "Guarantees key ordering",
+        "B": "Efficient key lookup, no key ordering",
+        "C": "Stores only values without keys",
+        "D": "Is a List implementation"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p7 HashMap",
+      "reason": "HashMap 未考",
+      "predicted": true
+    },
+    {
+      "index": 122,
+      "title": "When are generic type mistakes detected in Java?",
+      "options": {
+        "A": "At runtime only",
+        "B": "At compile time",
+        "C": "When installed",
+        "D": "Never"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p12 泛型",
+      "reason": "编译期检查",
+      "predicted": true
+    },
+    {
+      "index": 123,
+      "title": "What does type erasure mean?",
+      "options": {
+        "A": "Checked at compile time, not kept as exact runtime type",
+        "B": "All objects become String",
+        "C": "Compiler removes classes",
+        "D": "Generics stop working"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p27 类型擦除",
+      "reason": "未考",
+      "predicted": true
+    },
+    {
+      "index": 124,
+      "title": "Which traversal gives more control such as safe removal during iteration?",
+      "options": {
+        "A": "for-each loop",
+        "B": "Iterator",
+        "C": "System.out.println",
+        "D": "toString"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p27 Iterator",
+      "reason": "对比未考",
+      "predicted": true
+    },
+    {
+      "index": 125,
+      "title": "Which Optional method provides a fallback when the Optional is empty?",
+      "options": {
+        "A": "of()",
+        "B": "get()",
+        "C": "orElse()",
+        "D": "isPresent()"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch7#p22 Optional",
+      "reason": "orElse 未考",
+      "predicted": true
+    },
+    {
+      "index": 126,
+      "title": "Which statement about checked exceptions is correct?",
+      "options": {
+        "A": "Verified by compiler, must be handled or declared",
+        "B": "Always programming mistakes",
+        "C": "Compiler ignores them",
+        "D": "Cannot be caught"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch6#p7 异常",
+      "reason": "分类未考",
+      "predicted": true
+    },
+    {
+      "index": 127,
+      "title": "Which exceptions are NOT forced by the compiler to be handled or declared?",
+      "options": {
+        "A": "Checked",
+        "B": "Unchecked",
+        "C": "All exceptions",
+        "D": "Only IOException"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch6#p7 异常",
+      "reason": "unchecked 未考",
+      "predicted": true
+    },
+    {
+      "index": 128,
+      "title": "Which keyword throws an exception object from within a method?",
+      "options": {
+        "A": "throws",
+        "B": "throw",
+        "C": "try",
+        "D": "final"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch6#p11 异常",
+      "reason": "throw vs throws",
+      "predicted": true
+    },
+    {
+      "index": 129,
+      "title": "Which keyword in a method declaration indicates it may propagate an exception?",
+      "options": {
+        "A": "throw",
+        "B": "throws",
+        "C": "catch",
+        "D": "finally"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch6#p11 异常",
+      "reason": "throws 未考",
+      "predicted": true
+    },
+    {
+      "index": 130,
+      "title": "Which base classes can a custom exception extend?",
+      "options": {
+        "A": "Exception or RuntimeException",
+        "B": "String or int",
+        "C": "List or Set",
+        "D": "Object only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch6#p12 自定义异常",
+      "reason": "定义未考",
+      "predicted": true
+    },
+    {
+      "index": 131,
+      "title": "Which interface must a resource implement to be closed by try-with-resources?",
+      "options": {
+        "A": "Runnable",
+        "B": "AutoCloseable",
+        "C": "Comparable",
+        "D": "Serializable"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch6#p14 资源",
+      "reason": "AutoCloseable",
+      "predicted": true
+    },
+    {
+      "index": 132,
+      "title": "In Arrange-Act-Assert, what does 'Act' mean?",
+      "options": {
+        "A": "Prepare object and input",
+        "B": "Call the method being tested",
+        "C": "Check the result",
+        "D": "Report the error"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch6#p24 JUnit",
+      "reason": "AAA 未考",
+      "predicted": true
+    },
+    {
+      "index": 133,
+      "title": "Which methods does a record automatically provide?",
+      "options": {
+        "A": "Only a constructor",
+        "B": "Constructor, accessors, toString, equals, hashCode",
+        "C": "Only getters",
+        "D": "Only main"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch5#p8 record",
+      "reason": "自动方法未考",
+      "predicted": true
+    },
+    {
+      "index": 134,
+      "title": "How are components declared in a record header stored?",
+      "options": {
+        "A": "Public static fields",
+        "B": "Private final fields",
+        "C": "Local variables",
+        "D": "Method parameters"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch5#p8 record",
+      "reason": "字段存储未考",
+      "predicted": true
+    },
+    {
+      "index": 135,
+      "title": "Which modifier allows a permitted subclass of a sealed class to be extended further?",
+      "options": {
+        "A": "final",
+        "B": "non-sealed",
+        "C": "sealed",
+        "D": "private"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch5#p11 sealed",
+      "reason": "子类修饰符",
+      "predicted": true
+    },
+    {
+      "index": 136,
+      "title": "What is the advantage of pattern matching for instanceof?",
+      "options": {
+        "A": "Requires a separate cast",
+        "B": "Creates a typed variable automatically",
+        "C": "Disables type checks",
+        "D": "Works only with int"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch5#p13 模式匹配",
+      "reason": "对比未考",
+      "predicted": true
+    },
+    {
+      "index": 137,
+      "title": "What can an unsafe object cast cause at runtime?",
+      "options": {
+        "A": "NumberFormatException",
+        "B": "ClassCastException",
+        "C": "IOException",
+        "D": "Only NullPointerException"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch5#p19 转换",
+      "reason": "ClassCastException",
+      "predicted": true
+    },
+    {
+      "index": 138,
+      "title": "What is the module descriptor file called in JPMS?",
+      "options": {
+        "A": "module.java",
+        "B": "module-info.java",
+        "C": "package-info.java",
+        "D": "main.java"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch5#p24 模块",
+      "reason": "描述符未考",
+      "predicted": true
+    },
+    {
+      "index": 139,
+      "title": "What does the 'this' keyword refer to in Java?",
+      "options": {
+        "A": "The parent class",
+        "B": "The current class object",
+        "C": "A static method",
+        "D": "The compiler"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch4#p10 this",
+      "reason": "this 未考",
+      "predicted": true
+    },
+    {
+      "index": 140,
+      "title": "What does an import statement allow?",
+      "options": {
+        "A": "Use a class from another package",
+        "B": "Delete a class",
+        "C": "Make a method private",
+        "D": "Start the JVM"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch4#p14 import",
+      "reason": "import 未考",
+      "predicted": true
+    },
+    {
+      "index": 141,
+      "title": "What is method overriding?",
+      "options": {
+        "A": "Multiple methods with same name in one class",
+        "B": "Redefine a superclass method in subclass with same signature",
+        "C": "Make a field private",
+        "D": "Create a constructor"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch4#p19 重写",
+      "reason": "overriding 未考",
+      "predicted": true
+    },
+    {
+      "index": 142,
+      "title": "Which statement about an abstract method is correct?",
+      "options": {
+        "A": "Has a full body",
+        "B": "Has no body and must be implemented by a concrete subclass",
+        "C": "Must be static",
+        "D": "Must be private"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch4#p24 抽象",
+      "reason": "抽象方法未考",
+      "predicted": true
+    },
+    {
+      "index": 143,
+      "title": "Which statement about an abstract class is correct?",
+      "options": {
+        "A": "Can be instantiated directly",
+        "B": "Cannot be instantiated directly",
+        "C": "Cannot contain constructors",
+        "D": "Must have only abstract methods"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Ch4#p24 抽象",
+      "reason": "抽象类未考",
+      "predicted": true
+    },
+    {
+      "index": 144,
+      "title": "A default constructor has no parameters.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Part2#p6",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 145,
+      "title": "Unboxing converts a wrapper object back into its primitive value.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch2#p14",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 146,
+      "title": "Checked exceptions are verified by the compiler.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch6#p7",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 147,
+      "title": "The throw keyword is used in a method declaration.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch6#p11",
+      "reason": "易错：throws才在声明",
+      "predicted": true
+    },
+    {
+      "index": 148,
+      "title": "An abstract class cannot be instantiated directly.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch4#p24",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 149,
+      "title": "Records represent immutable data carriers.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch5#p5",
+      "reason": "判断题",
+      "predicted": true
+    },
+    {
+      "index": 150,
+      "title": "Generic type information is preserved as exact runtime type information.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Ch7#p27",
+      "reason": "易错：类型擦除",
+      "predicted": true
+    },
+    {
+      "index": 151,
+      "title": "Which Java feature means a program runs on any platform without changing code? (Type one word)",
+      "options": {},
+      "answer": [
+        "portable"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Part1#p5",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 152,
+      "title": "Which keyword lets the compiler infer a local variable type from its value? (Type one word)",
+      "options": {},
+      "answer": [
+        "var"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch2#p11",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 153,
+      "title": "Which conversion changes a larger primitive into a smaller type with explicit cast? (Type one word)",
+      "options": {},
+      "answer": [
+        "narrowing"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch5#p19",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 154,
+      "title": "Which keyword throws an exception object from within a method? (Type one word)",
+      "options": {},
+      "answer": [
+        "throw"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch6#p11",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 155,
+      "title": "Which test pattern has three parts: Arrange, Act and ___? (Type one word)",
+      "options": {},
+      "answer": [
+        "assert"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch6#p24",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 156,
+      "title": "Which keyword declares a class that is a blueprint but cannot be instantiated? (Type one word)",
+      "options": {},
+      "answer": [
+        "abstract"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Ch4#p24",
+      "reason": "填空",
+      "predicted": true
+    },
+    {
+      "index": 157,
+      "title": "Match each Java keyword with its purpose.",
+      "options": {},
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Keyword 含义配对",
+      "left": [
+        "class",
+        "static",
+        "final",
+        "this"
+      ],
+      "right": [
+        "Refers to the current object",
+        "Declares a blueprint for objects",
+        "Belongs to the class, not an instance",
+        "Cannot be changed or re-assigned"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 158,
+      "title": "Match each collection type with its key characteristic.",
+      "options": {},
+      "answer": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Ch7 集合配对",
+      "left": [
+        "ArrayList",
+        "HashMap",
+        "LinkedList",
+        "HashSet"
+      ],
+      "right": [
+        "Stores key-value pairs",
+        "Ordered, index-based, resizable array",
+        "No duplicate elements",
+        "Doubly-linked list, fast insert/delete"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 159,
+      "title": "Match each access modifier with its visibility.",
+      "options": {},
+      "answer": [
+        "C",
+        "D",
+        "B",
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "访问修饰符配对",
+      "left": [
+        "public",
+        "private",
+        "protected",
+        "default"
+      ],
+      "right": [
+        "Same package only",
+        "Same package and subclasses",
+        "Everywhere",
+        "Same class only"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 160,
+      "title": "Match each exception-handling keyword with its role.",
+      "options": {},
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "异常处理配对",
+      "left": [
+        "try",
+        "catch",
+        "finally",
+        "throw"
+      ],
+      "right": [
+        "Always executes regardless of exception",
+        "Handles a thrown exception",
+        "Creates and throws an exception",
+        "Block of code that may throw"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 161,
+      "title": "Match each Java tool with its description.",
+      "options": {},
+      "answer": [
+        "B",
+        "C",
+        "A",
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "JDK/JRE/JVM 配对",
+      "left": [
+        "JDK",
+        "JRE",
+        "JVM",
+        "IDE"
+      ],
+      "right": [
+        "Runs compiled bytecode",
+        "Development kit including compiler",
+        "Provides libraries to run programs",
+        "Software for writing and debugging code"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 162,
+      "title": "Match each comparison operator/method with its meaning.",
+      "options": {},
+      "answer": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "比较运算配对",
+      "left": [
+        "==",
+        "equals()",
+        "compareTo()",
+        "instanceof"
+      ],
+      "right": [
+        "Compares object content",
+        "Checks reference equality",
+        "Tests object type",
+        "Returns negative/zero/positive"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 163,
+      "title": "Match each loop/statement with its behavior.",
+      "options": {},
+      "answer": [
+        "D",
+        "B",
+        "A",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "循环语句配对",
+      "left": [
+        "for",
+        "while",
+        "do-while",
+        "switch"
+      ],
+      "right": [
+        "Executes at least once",
+        "Pre-test loop",
+        "Selects among cases",
+        "Counter-controlled loop"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 164,
+      "title": "Match each primitive type with its category.",
+      "options": {},
+      "answer": [
+        "C",
+        "D",
+        "B",
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "基本类型配对",
+      "left": [
+        "int",
+        "double",
+        "boolean",
+        "char"
+      ],
+      "right": [
+        "Single 16-bit Unicode character",
+        "True or false value",
+        "32-bit integer",
+        "64-bit floating point"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 165,
+      "title": "Match each String-related class with its trait.",
+      "options": {},
+      "answer": [
+        "C",
+        "D",
+        "A",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "字符串类配对",
+      "left": [
+        "String",
+        "StringBuilder",
+        "StringBuffer",
+        "char"
+      ],
+      "right": [
+        "Mutable and synchronized",
+        "Primitive character type",
+        "Immutable object",
+        "Mutable and not synchronized"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 166,
+      "title": "Match each OOP keyword with its meaning.",
+      "options": {},
+      "answer": [
+        "C",
+        "D",
+        "A",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "OOP 关键字配对",
+      "left": [
+        "extends",
+        "implements",
+        "interface",
+        "abstract"
+      ],
+      "right": [
+        "A contract of methods",
+        "Cannot be instantiated",
+        "Inherit from a class",
+        "Implement an interface"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 167,
+      "title": "Match each Stream operation with its function.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Stream 操作配对",
+      "left": [
+        "filter()",
+        "map()",
+        "collect()",
+        "forEach()"
+      ],
+      "right": [
+        "Transforms each element",
+        "Accumulates into a result",
+        "Keeps elements matching a predicate",
+        "Performs an action per element"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 168,
+      "title": "Match each Optional method with its behavior.",
+      "options": {},
+      "answer": [
+        "B",
+        "C",
+        "A",
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "Optional 方法配对",
+      "left": [
+        "of()",
+        "ofNullable()",
+        "orElse()",
+        "ifPresent()"
+      ],
+      "right": [
+        "Returns value or default",
+        "Requires non-null value",
+        "Accepts null safely",
+        "Runs action if value present"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 169,
+      "title": "Match each module-info directive with its role.",
+      "options": {},
+      "answer": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "模块系统配对",
+      "left": [
+        "requires",
+        "exports",
+        "opens",
+        "uses"
+      ],
+      "right": [
+        "Makes a package public to other modules",
+        "Declares a module dependency",
+        "Declares a service to consume",
+        "Allows reflective access"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 170,
+      "title": "Match each number wrapper with its primitive.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "包装类配对",
+      "left": [
+        "Integer",
+        "Double",
+        "Boolean",
+        "Character"
+      ],
+      "right": [
+        "double",
+        "boolean",
+        "int",
+        "char"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 171,
+      "title": "Match each exception class with its situation.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "异常类配对",
+      "left": [
+        "NullPointerException",
+        "ArrayIndexOutOfBoundsException",
+        "ClassCastException",
+        "ArithmeticException"
+      ],
+      "right": [
+        "Invalid array index",
+        "Divide by zero",
+        "Accessing null object",
+        "Incompatible type cast"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 172,
+      "title": "Match each method concept with its definition.",
+      "options": {},
+      "answer": [
+        "D",
+        "A",
+        "C",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "方法概念配对",
+      "left": [
+        "constructor",
+        "overloading",
+        "overriding",
+        "encapsulation"
+      ],
+      "right": [
+        "Same name, different parameters",
+        "Hides internal details",
+        "Redefines a parent method",
+        "Initializes a new object"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 173,
+      "title": "Match each String method with its result.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "String 方法配对",
+      "left": [
+        "startsWith()",
+        "length()",
+        "substring()",
+        "charAt()"
+      ],
+      "right": [
+        "Number of characters",
+        "Character at an index",
+        "Tests prefix",
+        "Part of the string"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 174,
+      "title": "Match each Java concept with its description.",
+      "options": {},
+      "answer": [
+        "D",
+        "B",
+        "A",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "试卷题型对齐 · Match",
+      "reason": "现代 Java 特性配对",
+      "left": [
+        "record",
+        "sealed class",
+        "var",
+        "interface static method"
+      ],
+      "right": [
+        "Type inference for local variables",
+        "Restricts which classes may extend it",
+        "Helper method with a body in an interface",
+        "Immutable transparent carrier class"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 175,
+      "title": "What is a constructor in Java? State two of its rules.",
+      "options": {},
+      "answer": [
+        "A constructor is a special method used to initialize a newly created object. Rules: it must have the same name as the class, and it has no return type. A default no-arg constructor is provided if none is declared."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "构造器定义与规则",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 176,
+      "title": "Describe the difference between JDK, JRE and JVM.",
+      "options": {},
+      "answer": [
+        "JDK is the development kit containing the compiler and tools. JRE provides the libraries needed to run Java programs. JVM is the virtual machine that executes compiled bytecode."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "JDK/JRE/JVM 区别",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 177,
+      "title": "What is the difference between == and equals() in Java?",
+      "options": {},
+      "answer": [
+        "== compares references (memory addresses) for objects, or values for primitives. equals() is a method that compares object content when overridden (e.g. String)."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "== vs equals",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 178,
+      "title": "What is encapsulation and how is it achieved in Java?",
+      "options": {},
+      "answer": [
+        "Encapsulation hides internal data and exposes controlled access. It is achieved by declaring fields private and providing public getter/setter methods."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "封装概念",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 179,
+      "title": "Explain method overloading with an example.",
+      "options": {},
+      "answer": [
+        "Overloading means multiple methods with the same name but different parameter lists in one class. Example: add(int,int) and add(double,double). The compiler chooses based on arguments."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "方法重载",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 180,
+      "title": "What are checked and unchecked exceptions?",
+      "options": {},
+      "answer": [
+        "Checked exceptions are verified at compile time and must be caught or declared (e.g. IOException). Unchecked exceptions occur at runtime and inherit RuntimeException (e.g. NullPointerException)."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "受检/非受检异常",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 181,
+      "title": "Describe the main difference between ArrayList and LinkedList.",
+      "options": {},
+      "answer": [
+        "ArrayList stores elements in a resizable array, giving fast random access by index. LinkedList stores nodes, giving faster insertion and deletion but slower indexed access."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "ArrayList vs LinkedList",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 182,
+      "title": "What is the purpose of the static keyword?",
+      "options": {},
+      "answer": [
+        "static members belong to the class rather than any instance. A static method or field is shared by all objects and can be called using the class name."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "static 关键字",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 183,
+      "title": "What does the final keyword do when applied to a variable, method and class?",
+      "options": {},
+      "answer": [
+        "A final variable cannot be reassigned. A final method cannot be overridden. A final class cannot be extended."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "final 关键字",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 184,
+      "title": "Explain the difference between an interface and an abstract class.",
+      "options": {},
+      "answer": [
+        "An interface defines a contract of abstract methods (a class can implement many). An abstract class can have both abstract and concrete methods (a class extends only one)."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "接口 vs 抽象类",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 185,
+      "title": "What is autoboxing and unboxing?",
+      "options": {},
+      "answer": [
+        "Autoboxing converts a primitive to its wrapper class automatically (int to Integer). Unboxing converts a wrapper back to its primitive (Integer to int)."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "装箱/拆箱",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 186,
+      "title": "Describe the try-catch-finally structure.",
+      "options": {},
+      "answer": [
+        "try holds code that may throw. catch handles a specific exception. finally always executes whether or not an exception occurred, and is used for cleanup."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Descriptive",
+      "reason": "try-catch-finally",
+      "sub": "descriptive",
+      "predicted": true
+    },
+    {
+      "index": 187,
+      "title": "Explain the four pillars of Object-Oriented Programming with an example of each.",
+      "options": {},
+      "answer": [
+        "The four pillars are:\n1. Encapsulation - hiding data using private fields with public getters/setters.\n2. Inheritance - a child class reuses fields and methods of a parent via extends.\n3. Polymorphism - one interface, many forms; method overriding and overloading.\n4. Abstraction - exposing essential features while hiding implementation using abstract classes and interfaces.\nEach reduces complexity and improves maintainability of code."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "OOP 四大特性",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 188,
+      "title": "Discuss exception handling in Java. Explain try, catch, finally, throw and throws with an example.",
+      "options": {},
+      "answer": [
+        "Exception handling manages runtime errors so the program can continue. try encloses risky code. catch handles a matching exception type. finally always runs for cleanup such as closing resources. throw creates and throws an exception explicitly. throws declares that a method may pass an exception to its caller. Example: a divide method that throws ArithmeticException when the divisor is zero; the caller catches it in catch and always prints a message in finally."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "异常处理论述",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 189,
+      "title": "Compare ArrayList, LinkedList and HashMap. When would you use each?",
+      "options": {},
+      "answer": [
+        "ArrayList is an index-based resizable array with fast random access; use it when you read by index often. LinkedList is a doubly-linked list with fast insertion/deletion; use it when you modify the list frequently. HashMap stores key-value pairs with no guaranteed order; use it when you need fast lookup by key. All three implement interfaces from the Java Collections Framework and are not synchronized."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "集合框架论述",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 190,
+      "title": "Explain generics in Java and the benefit of type safety. Include type erasure.",
+      "options": {},
+      "answer": [
+        "Generics allow a class or method to operate on a type parameter, e.g. List<String>. They provide compile-time type checking, removing the need for casts and preventing ClassCastException at runtime. Type erasure means the compiler removes generic type information so the bytecode contains raw types, ensuring backward compatibility. For example, List<String> and List<Integer> both become List at runtime."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "泛型与类型擦除",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 191,
+      "title": "Describe the Java memory model in terms of stack, heap and garbage collection.",
+      "options": {},
+      "answer": [
+        "Local variables and method calls live on the stack, which is per-thread. Objects and instance fields live on the heap, shared by all threads. The garbage collector automatically reclaims heap memory occupied by objects that are no longer reachable, preventing memory leaks. Understanding this separation explains why primitives are copied by value and why reference variables point to heap objects."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "内存模型论述",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 192,
+      "title": "Explain the Stream API with filter, map and collect. Give a short pipeline example.",
+      "options": {},
+      "answer": [
+        "A Stream is a sequence of elements supporting functional-style operations. filter() keeps elements matching a predicate. map() transforms each element. collect() accumulates results into a container. Example: list.stream().filter(x -> x > 10).map(x -> x * 2).collect(Collectors.toList()) doubles all elements greater than ten. Streams do not modify the source and support lazy evaluation."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "Stream API 论述",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 193,
+      "title": "What are access modifiers in Java? Compare public, protected, default and private.",
+      "options": {},
+      "answer": [
+        "Java has four access levels. public is accessible from anywhere. protected is accessible in the same package and in subclasses even in other packages. default (package-private) is only accessible within the same package. private is accessible only inside the declaring class. Choosing the narrowest modifier that works is a key encapsulation practice."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "访问修饰符论述",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 194,
+      "title": "Explain inheritance and polymorphism with a real-world example.",
+      "options": {},
+      "answer": [
+        "Inheritance lets a subclass acquire fields and methods of a superclass using extends. For example, Dog extends Animal and inherits eat(). Polymorphism allows a reference of type Animal to point to a Dog object, and calling speak() invokes Dog's overridden version. This enables code to work with the general type while behaving correctly for each specific subtype, improving extensibility."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "继承与多态论述",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 195,
+      "title": "Describe records, sealed classes and pattern matching in modern Java.",
+      "options": {},
+      "answer": [
+        "A record is an immutable transparent carrier declared with record Point(int x, int y); the compiler generates the constructor, getters, equals, hashCode and toString. A sealed class restricts which subclasses may extend it using permits, giving controlled hierarchies. Pattern matching for instanceof lets you write if (obj instanceof String s) and use s directly, reducing boilerplate casts. Together they make Java code more concise and safer."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "现代 Java 特性论述",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 196,
+      "title": "Explain the difference between an Error and an Exception and describe common exception classes.",
+      "options": {},
+      "answer": [
+        "An Error indicates a serious system problem that applications should not try to catch, such as OutOfMemoryError. An Exception represents a recoverable condition. Checked exceptions like IOException must be handled at compile time, while runtime exceptions like NullPointerException, ArrayIndexOutOfBoundsException and ClassCastException indicate programming mistakes. Proper handling uses try-catch-finally and avoids catching Error."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "试卷题型对齐 · Essay",
+      "reason": "Error vs Exception 论述",
+      "sub": "essay",
+      "predicted": true
+    },
+    {
+      "index": 197,
+      "title": "Which one of the following features of Java allows a program to simultaneously execute multiple tasks?",
+      "options": {
+        "A": "Multithreading",
+        "B": "Portability",
+        "C": "Distributed",
+        "D": "Garbage collection"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q001 · 教师题 1",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 198,
+      "title": "A student installs Java on a Windows system. When the student runs java -version, the command works correctly. However, when the student runs javac -version, the command is not recognized. What is the most probable reason?",
+      "options": {
+        "A": "Git is not installed on the system",
+        "B": "Only the Java runtime is available, or the JDK bin folder is not added to PATH",
+        "C": "The Java source file name is incorrect",
+        "D": "Maven is not configured properly"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q004 · 教师题 4",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 199,
+      "title": "Which tool is most suitable for quickly testing a Java expression without creating a full project?",
+      "options": {
+        "A": "JVM",
+        "B": "JShell",
+        "C": "JRE",
+        "D": "Git"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q005 · 教师题 5    /    09.28 平台题 13",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 200,
+      "title": "What is the main purpose of JAVA_HOME?",
+      "options": {
+        "A": "To store source code",
+        "B": "To point to the JDK installation directory",
+        "C": "To create a Git commit",
+        "D": "To open an IDE"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q009 · 教师题 9",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 201,
+      "title": "Which Git command saves a snapshot of staged changes?",
+      "options": {
+        "A": "git push",
+        "B": "git init",
+        "C": "git commit",
+        "D": "git compile"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q010 · 教师题 10",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 202,
+      "title": "Which keyword is used to declare a constant value in Java?",
+      "options": {
+        "A": "static",
+        "B": "final",
+        "C": "var",
+        "D": "const"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q011 · 教师题 11    /    第 2 章 p.12",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 203,
+      "title": "Which of the following is a valid Java keyword?",
+      "options": {
+        "A": "studentName",
+        "B": "public",
+        "C": "variable",
+        "D": "main"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q020 · 教师题 20    /    第 2 章 p.7",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 204,
+      "title": "Which naming convention is commonly used for Java variable names?",
+      "options": {
+        "A": "pascalCase",
+        "B": "camelCase",
+        "C": "UPPER_SNAKE_CASE",
+        "D": "kebab-case"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q021 · 教师题 21    /    第 2 章 p.8",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 205,
+      "title": "Which wrapper class corresponds to the primitive type int?",
+      "options": {
+        "A": "Double",
+        "B": "Integer",
+        "C": "Boolean",
+        "D": "Character"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q022 · 教师题 22    /    第 2 章 p.13",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 206,
+      "title": "Which operator is used to find the remainder after division?",
+      "options": {
+        "A": "+",
+        "B": "/",
+        "C": "%",
+        "D": "&&"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q024 · 教师题 24    /    第 2 章 p.17",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 207,
+      "title": "Which construct is suitable for choosing between two alternatives based on a condition?",
+      "options": {
+        "A": "if...else",
+        "B": "class",
+        "C": "package",
+        "D": "import"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q025 · 教师题 25    /    第 2 章 p.25",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 208,
+      "title": "Which method should usually be used to compare String content?",
+      "options": {
+        "A": "==",
+        "B": "equals()",
+        "C": "compareKeyword()",
+        "D": "matchString()"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q026 · 教师题 26    /    第 3 章 p.14",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 209,
+      "title": "What is a nested loop?",
+      "options": {
+        "A": "A loop placed inside another loop",
+        "B": "A class placed inside a variable",
+        "C": "A method without return type",
+        "D": "A package inside a keyword"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q027 · 教师题 27    /    第 2 章 p.33",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 210,
+      "title": "A developer needs to store a formatted JSON message that spans several lines. Which Java feature keeps the message most readable in source code?",
+      "options": {
+        "A": "char",
+        "B": "Text block",
+        "C": "boolean",
+        "D": "StringBuffer capacity"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q033 · 教师题 33、41    /    第 3 章 p.19",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 211,
+      "title": "Which one of the following is a valid one-dimensional array declaration?",
+      "options": {
+        "A": "int marks = new int[5];",
+        "B": "int[] marks = new int[5];",
+        "C": "array marks = int[5];",
+        "D": "int marks[] = 5;"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q036 · 教师题 36    /    第 3 章 p.6",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 212,
+      "title": "What is the valid index range for an array with length 4?",
+      "options": {
+        "A": "1 to 4",
+        "B": "0 to 4",
+        "C": "0 to 3",
+        "D": "1 to 3"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q037 · 教师题 37    /    第 3 章 p.6",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 213,
+      "title": "Which utility method sorts an int array in ascending order?",
+      "options": {
+        "A": "Arrays.display()",
+        "B": "Arrays.sort()",
+        "C": "Arrays.length()",
+        "D": "Arrays.parse()"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q038 · 教师题 38    /    第 3 章 p.10",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 214,
+      "title": "Which String method is most suitable for removing leading and trailing spaces?",
+      "options": {
+        "A": "remove()",
+        "B": "trim()",
+        "C": "delete()",
+        "D": "clear()"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q039 · 教师题 39    /    第 3 章 p.14",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 215,
+      "title": "Why is StringBuilder commonly used for repeated text construction?",
+      "options": {
+        "A": "It stores only numbers.",
+        "B": "It is mutable and supports repeated append operations.",
+        "C": "It automatically validates email addresses.",
+        "D": "It replaces all arrays."
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q040 · 教师题 40    /    第 3 章 p.16",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 216,
+      "title": "Which class stores a date without storing a time?",
+      "options": {
+        "A": "LocalDate",
+        "B": "LocalTime",
+        "C": "LocalDateTime",
+        "D": "DateTimeFormatter"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q041 · 教师题 42    /    第 3 章 p.24",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 217,
+      "title": "A developer creates two Student objects from the same Student class. Which statement best explains why changing the name in one object does not change the name in the other object?",
+      "options": {
+        "A": "Both objects share the same field values permanently.",
+        "B": "Each object has its own copy of instance fields.",
+        "C": "The class creates only one object at runtime.",
+        "D": "The main method prevents object data from changing."
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q043 · 教师题 45    /    第 4 章 p.5",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 218,
+      "title": "A ReportPrinter class has printReport(), printReport(String type), and printReport(String type, int semester). Which concept is shown, and why?",
+      "options": {
+        "A": "Overriding, because the methods are in different classes.",
+        "B": "Overloading, because the same method name is used with different parameter lists.",
+        "C": "Encapsulation, because all methods must be private.",
+        "D": "Abstraction, because the class cannot be instantiated."
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q047 · 教师题 49    /    第 4 章 p.20",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 219,
+      "title": "A portal has many unrelated classes such as StudentRegistration, FeePayment, and CourseEnrollment. Each must provide a validate() method, but they do not share common fields. Which design is most suitable?",
+      "options": {
+        "A": "Put all classes in one large class.",
+        "B": "Create a Validatable interface and let each class implement it.",
+        "C": "Use only private fields and no methods.",
+        "D": "Create objects without defining any class."
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q050 · 教师题 52    /    第 4 章 p.28",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 220,
+      "title": "Which statement best describes a class in Java?",
+      "options": {
+        "A": "A fixed-size group of values",
+        "B": "A blueprint for creating objects",
+        "C": "A keyword used only for loops",
+        "D": "A package folder only"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q051 · 教师题 53    /    第 4 章 p.4",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 221,
+      "title": "Which constructor receives values during object creation?",
+      "options": {
+        "A": "Default constructor",
+        "B": "Parameterized constructor",
+        "C": "Private field",
+        "D": "Static import"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q053 · 教师题 55    /    第 4 章 p.8",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 222,
+      "title": "Why is ‘this’ used in a constructor?",
+      "options": {
+        "A": "To refer to the current object",
+        "B": "To delete an object",
+        "C": "To stop inheritance",
+        "D": "To create a package"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q054 · 教师题 56    /    第 4 章 p.10",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 223,
+      "title": "Which concept allows a superclass reference to call subclass overridden methods at runtime?",
+      "options": {
+        "A": "Encapsulation",
+        "B": "Polymorphism",
+        "C": "Parsing",
+        "D": "Localization"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q058 · 教师题 60    /    第 4 章 p.21",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 224,
+      "title": "Which Java type can contain abstract methods and default methods?",
+      "options": {
+        "A": "Interface",
+        "B": "int array",
+        "C": "local variable",
+        "D": "package statement"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q059 · 教师题 61    /    第 4 章 p.25",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 225,
+      "title": "A portal request status must be one of NEW, UNDER_REVIEW, APPROVED, or REJECTED. Which design is most suitable?",
+      "options": {
+        "A": "Store the status as any String value",
+        "B": "Use an enum named ServiceStatus",
+        "C": "Use a double value",
+        "D": "Store every status in a separate class."
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q061 · 教师题 63、71    /    第 5 章 p.7",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 226,
+      "title": "A switch expression processes a sealed request hierarchy containing LoginRequest, PaymentRequest, and ReportRequest. Why is this design safer than checking many unrelated String values?",
+      "options": {
+        "A": "The compiler can reason about the permitted request types",
+        "B": "Strings are always faster than objects",
+        "C": "Records cannot be used with switch",
+        "D": "The switch automatically creates a database table"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q065 · 教师题 67    /    第 5 章 p.16",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 227,
+      "title": "A helper class needs direct access to the instance fields of StudentReport and is meaningful only for StudentReport objects. Which inner class type is most suitable?",
+      "options": {
+        "A": "Regular inner class",
+        "B": "Package declaration",
+        "C": "Primitive cast",
+        "D": "Module descriptor only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q067 · 教师题 69    /    第 5 章 p.22",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 228,
+      "title": "Which statement about a record is correct?",
+      "options": {
+        "A": "A record is commonly used as an immutable data carrier",
+        "B": "A record must always extend another class",
+        "C": "A record allows direct reassignment of its components",
+        "D": "A record cannot have accessor methods"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q069 · 教师题 72",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 229,
+      "title": "In a switch using request patterns, what does each case usually represent?",
+      "options": {
+        "A": "A possible request type or pattern",
+        "B": "A database table name only",
+        "C": "A package folder only",
+        "D": "A loop counter"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q071 · 教师题 75",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 230,
+      "title": "What does a record pattern help do?",
+      "options": {
+        "A": "Match a record and extract its component values",
+        "B": "Create a new module automatically",
+        "C": "Convert all objects into strings",
+        "D": "Make enum constants mutable"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q072 · 教师题 76",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 231,
+      "title": "What is the purpose of module-info.java?",
+      "options": {
+        "A": "To describe a module and its dependencies or exported packages",
+        "B": "To store image captions",
+        "C": "To create enum constants at runtime",
+        "D": "To replace the main method"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q075 · 教师题 79",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 232,
+      "title": "Which module directive makes a package available to other modules?",
+      "options": {
+        "A": "exports",
+        "B": "new",
+        "C": "extends",
+        "D": "sealed"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q076 · 教师题 80",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 233,
+      "title": "A portal has a rule that attendance below 75 percent should be reported as a specific validation failure. Which design communicates the rule most clearly?",
+      "options": {
+        "A": "Create a custom InvalidAttendanceException.",
+        "B": "Use a random double variable.",
+        "C": "Ignore the failed rule.",
+        "D": "Remove the method declaration."
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q079 · 教师题 83、93    /    第 6 章 p.13",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 234,
+      "title": "Which statement best describes an exception in Java?",
+      "options": {
+        "A": "A normal loop counter",
+        "B": "An abnormal condition that occurs during program execution",
+        "C": "A package name",
+        "D": "A fixed enum constant"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q084 · 教师题 88",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 235,
+      "title": "Which block is commonly used for cleanup code?",
+      "options": {
+        "A": "finally",
+        "B": "record",
+        "C": "enum",
+        "D": "module"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q086 · 教师题 90",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 236,
+      "title": "Which keyword declares that a method may pass an exception to its caller?",
+      "options": {
+        "A": "throws",
+        "B": "throw",
+        "C": "new",
+        "D": "case"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q088 · 教师题 92",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 237,
+      "title": "Which JUnit 5 assertion checks whether code throws a specific exception?",
+      "options": {
+        "A": "assertThrows",
+        "B": "assertEquals",
+        "C": "assertNull only",
+        "D": "assertModule"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q092 · 教师题 97",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 238,
+      "title": "A portal module must store registration numbers without duplicates and does not need to store the same number twice. Which collection type is the strongest choice?",
+      "options": {
+        "A": "List",
+        "B": "Set",
+        "C": "Map value only",
+        "D": "Primitive int variable"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q093 · 教师题 98、107    /    集合与泛型 p.5",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 239,
+      "title": "A report page must display course codes in alphabetical order while also preventing duplicates. Which implementation communicates this requirement most clearly?",
+      "options": {
+        "A": "ArrayList",
+        "B": "HashSet",
+        "C": "TreeSet",
+        "D": "LinkedList only"
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q094 · 教师题 99、109    /    集合与泛型 p.8",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 240,
+      "title": "A portal report uses average -> average >= 50.0 to decide whether a result is approved. What role does this lambda expression play?",
+      "options": {
+        "A": "It represents a condition that can be passed and executed",
+        "B": "It creates a database table",
+        "C": "It disables generic checks",
+        "D": "It replaces the Java compiler"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q098 · 教师题 103    /    集合与泛型 p.19",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 241,
+      "title": "A stream pipeline must keep only approved results and then display student names. Which operation should normally remove rejected results?",
+      "options": {
+        "A": "filter()",
+        "B": "map()",
+        "C": "toString() only",
+        "D": "new only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q099 · 教师题 104、114    /    集合与泛型 p.21",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 242,
+      "title": "A stream searches for the first student with average below 50. No such student may exist. Which return type clearly represents this possibility?",
+      "options": {
+        "A": "Optional<StudentResult>",
+        "B": "int only",
+        "C": "void only",
+        "D": "HashMap with no key"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q100 · 教师题 105    /    集合与泛型 p.23",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 243,
+      "title": "Which interface is most suitable for storing ordered elements and allowing duplicates?",
+      "options": {
+        "A": "List",
+        "B": "Set",
+        "C": "Map",
+        "D": "Queue only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q101 · 教师题 106",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 244,
+      "title": "Which interface stores key-value pairs?",
+      "options": {
+        "A": "Map",
+        "B": "Queue",
+        "C": "List only",
+        "D": "Iterator"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q102 · 教师题 108",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 245,
+      "title": "What is the main benefit of generics?",
+      "options": {
+        "A": "They improve type safety at compile time",
+        "B": "They remove all objects",
+        "C": "They prevent methods from being created",
+        "D": "They make every value a String"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q103 · 教师题 111",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 246,
+      "title": "What is a functional interface?",
+      "options": {
+        "A": "An interface with exactly one abstract method",
+        "B": "A class with no methods",
+        "C": "A map with duplicate keys",
+        "D": "A package declaration"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q104 · 教师题 113",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 247,
+      "title": "Which Stream terminal operation may return Optional when a matching value may not exist?",
+      "options": {
+        "A": "findFirst()",
+        "B": "forEach()",
+        "C": "toList()",
+        "D": "println()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q105 · 教师题 115",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 248,
+      "title": "A portal program must write a processed report to a file and later read it again. Which design concern is most important?",
+      "options": {
+        "A": "The file operation should handle missing paths and I/O failures.",
+        "B": "The program should ignore all exceptions.",
+        "C": "The report should be stored only in a local variable.",
+        "D": "The class name should be changed after every write."
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q106 · 教师题 116    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 249,
+      "title": "A portal module must read student names and course codes from a text report. Which stream type communicates the requirement most clearly?",
+      "options": {
+        "A": "Character stream",
+        "B": "Only byte stream",
+        "C": "Thread lifecycle state",
+        "D": "Synchronized counter"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q107 · 教师题 117    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 250,
+      "title": "A program writes many result lines into a text file. Which choice best supports efficient text writing and line separation?",
+      "options": {
+        "A": "BufferedWriter with newLine()",
+        "B": "Only System.out.println()",
+        "C": "A random thread name",
+        "D": "A record without fields"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q108 · 教师题 118    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 251,
+      "title": "A report file should be created inside a folder only after the folder is available. Which NIO.2 method is most suitable for preparing the folder?",
+      "options": {
+        "A": "Files.createDirectories()",
+        "B": "Thread.sleep()",
+        "C": "ObjectInputStream only",
+        "D": "Iterator.remove()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q109 · 教师题 119    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 252,
+      "title": "A portal team wants to store objects directly in a binary form. Which point should be considered before using serialization?",
+      "options": {
+        "A": "Serialized data depends on class structure and should be handled carefully.",
+        "B": "Serialization always converts objects into SQL tables.",
+        "C": "Deserialization never needs validation.",
+        "D": "Serialization removes the need for file handling."
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q110 · 教师题 120    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 253,
+      "title": "A portal task is represented as a Runnable and passed to a Thread. Which statement best describes the Runnable?",
+      "options": {
+        "A": "It defines the work that the thread will execute.",
+        "B": "It stores only database passwords.",
+        "C": "It is the same as a file path.",
+        "D": "It prevents all concurrency."
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q111 · 教师题 121    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 254,
+      "title": "A portal application must run several independent report tasks without manually creating a Thread for each task. Which feature is the strongest choice?",
+      "options": {
+        "A": "ExecutorService",
+        "B": "Only StringBuilder",
+        "C": "Only a private field",
+        "D": "Only a package declaration."
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q112 · 教师题 122、131    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 255,
+      "title": "Two related tasks must load student profile and fee status together. If one task fails, the related operation should be handled as one unit. Which design idea best fits this requirement?",
+      "options": {
+        "A": "Structured concurrency awareness",
+        "B": "Ignoring task failure",
+        "C": "Using only a local variable",
+        "D": "Deleting the executor result"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q113 · 教师题 123    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 256,
+      "title": "Which API represents the location of a file or folder in modern Java file handling?",
+      "options": {
+        "A": "Path",
+        "B": "Thread",
+        "C": "Runnable",
+        "D": "HashSet"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q114 · 教师题 124    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 257,
+      "title": "Which class is suitable for reading text line by line from a file?",
+      "options": {
+        "A": "BufferedReader",
+        "B": "ObjectOutputStream only",
+        "C": "Thread",
+        "D": "ExecutorService only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q115 · 教师题 125    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 258,
+      "title": "Which stream type is most suitable for reading raw binary data?",
+      "options": {
+        "A": "Byte stream",
+        "B": "Character stream only",
+        "C": "for−each loop",
+        "D": "Optional"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q116 · 教师题 126    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 259,
+      "title": "Which method writes a line separator when using BufferedWriter?",
+      "options": {
+        "A": "newLine()",
+        "B": "join()",
+        "C": "submit()",
+        "D": "serialize()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q117 · 教师题 127    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 260,
+      "title": "Which interface allows an object to be written using Java object serialization?",
+      "options": {
+        "A": "Serializable",
+        "B": "Runnable only",
+        "C": "Map only",
+        "D": "Predicate only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q118 · 教师题 128    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 261,
+      "title": "Which method creates a new thread of execution?",
+      "options": {
+        "A": "start()",
+        "B": "run() only without start",
+        "C": "readLine()",
+        "D": "toList()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q119 · 教师题 129    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 262,
+      "title": "Which keyword is commonly used to protect a method that updates shared mutable data?",
+      "options": {
+        "A": "synchronized",
+        "B": "extends only",
+        "C": "exports",
+        "D": "record"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q120 · 教师题 130    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 263,
+      "title": "Which executor method creates a virtual thread for each submitted task?",
+      "options": {
+        "A": "Executors.newVirtualThreadPerTaskExecutor()",
+        "B": "Executors.newFixedThreadPool() only",
+        "C": "Files.readString()",
+        "D": "ObjectInputStream.readObject()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q121 · 教师题 132    /    所附课件未含本章",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 264,
+      "title": "An IDE simplifies development, but it does not replace the Java compiler or JVM.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "教师题库 Q122 · 09.28 平台题 2",
+      "reason": "教师原题（带标准答案）",
+      "from_teacher": true
+    }
+  ]
+}

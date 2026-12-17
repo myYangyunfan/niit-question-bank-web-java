@@ -1,0 +1,66 @@
+# NIIT 题库（2026 年 9 月起 · Java & Web）
+
+整理时间：2026-12-16　｜　来源：`quiz.niit.com.cn`「已结束考试」
+
+## 一、收录范围
+
+「已结束考试」共 22 场，其中 **2026-09 起** 且属于 **Java / Web** 的考试共 7 场，全部收录：
+
+| 考试名称 | 日期 | 科目 | 我的成绩 | 官方答案 |
+| :--- | :--- | :--- | :--- | :--- |
+| SHZU-JAVA-MCPT-SEP26-B1B2 | 2026-09-29 | Java | 20 / 20 | ✅ 已公布 |
+| Grade 25 WEB Sep 2026 B1 B2 | 2026-10-09 | Web | 18 / 20 | ✅ 已公布 |
+| MCPT-Java-Sep26-B2 | 2026-10-14 | Java | 未考试 | ❌ 未公布 |
+| SHZU-JAVA-MCPT-OCT26-B1B2 | 2026-11-06 | Java | 未公布 | ❌ 未公布 |
+| G25-Web-Oct-B1B2-ClassTest | 2026-11-06 | Web | 18 / 20 | ✅ 已公布 |
+| SHZU-JAVA-MCPT-NOV26-B1B2 | 2026-12-04 | Java | 未公布 | ❌ 未公布 |
+| Web-SEP-MonthlyExam-B2-R5J1300163 Keeran | 2026-12-07 | Web | 未考试 | ✅ 已公布 |
+
+其余 15 场为 2026-06 之前的 EFX / CET 英语 / Linux / IT English / Turing 等，不属于 Java、Web，未收录。
+
+## 二、成果文件
+
+| 文件 | 内容 |
+| :--- | :--- |
+| [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**题型完全对齐考试题型图**：单选/填空/判断/配对/简答〔描述·论述·长答〕，无多选题；模拟考试按图组卷计分） |
+| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 136 预测 + 68 教师 = 264 题） |
+| [web-question-bank.md](web-question-bank.md) | Web 题库（45 真题 + 166 预测 + 108 教师 = 319 题） |
+| [java-question-bank.json](java-question-bank.json) | Java 结构化数据 |
+| [web-question-bank.json](web-question-bank.json) | Web 结构化数据 |
+| [teacher-questions.json](teacher-questions.json) | **176 道教师原题源数据**（来自两份「题库与答案」docx，去重后带标准答案，可编辑后再重建） |
+| [predicted-questions.json](predicted-questions.json) | **302 道英文预测题源数据**（Java 136 + Web 166；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
+| [PPT考点全解析.md](PPT考点全解析.md) | 17 个课件的考点解析 + 题号映射 |
+| [raw-questions-2026-12-16.json](raw-questions-2026-12-16.json) | 7 场考试接口原始返回（140 条） |
+
+## 三、统计
+
+- 原始题量：**140** 条（7 场 × 20 题）
+- 去重后：**105** 道唯一题目
+  - **Java：60 题**，其中 20 题有官方答案（9 月场）；10 月场、11 月场未公布成绩，12 月场（NOV26）已作答但未公布答案
+  - **Web：45 题**，全部有官方答案
+- 跨场次重合：
+  - `MCPT-Java-Sep26-B2` 与 `SHZU-JAVA-MCPT-SEP26-B1B2` 为同一套 20 题（选项顺序打乱），已合并
+  - `Web-SEP-MonthlyExam-B2` 与 `Grade 25 WEB Sep 2026` 重合 15 题，另新增 5 题，已合并
+  - 其余场次之间无重合
+- 答案一致性：同名题跨场次按选项文本校验，**无冲突**（0 处）
+- **补充预测题（2026-12-17，四批共 302 道）**：基于 16+1 个 PPT 的「Just a Minute」随堂题 + 盲区 + 定义句深挖，全英文
+  - 第一批 72：Java +43（Ch7 集合/泛型/Stream、&&、StringBuilder、exports、接口静态方法、自定义异常）／Web +29（盲区 text-transform/video/br/ol、CSS 选择器、表单、高频标签）
+  - 第二批 136：Java +65（Java 特性/JDK-JRE/构造器规则/大小写敏感/var/类型擦除/widening-unboxing/checked-unchecked/throw-throws/AAA/record/sealed/内部类/this-import-overriding）／Web +71（HTML 全称/静态动态/meta SEO/语义标签/CSS 属性/表格结构/form 属性/input 类型/JS 概念/jQuery 效果/Vue 指令）
+  - 第三批 63（Vue Part 2 课件，2026-12-17 追加）：全部 Web +63，来自 `Chapter 6 - VueJS Introduction- Part 2.pptx`（实为 Ch8 Events + Ch9 Conditional Rendering，36 页）——v-on/@ 简写与 DOM 事件类型、事件修饰符(.once/.prevent/.stop/.capture/.self/.passive)、按键修饰符(.enter/.delete/.esc/方向键)、自定义事件($emit/props/v-for)、条件渲染(v-if/v-else/v-show 区别)、列表渲染(v-for/item in items)、过渡与动画(transition 类/自定义类/animate.css/Velocity.js)。此课件为全新盲区，此前 Vue 相关仅 7 题
+  - 第四批（题型对齐考试图，2026-12-17）：按用户提供的 Java/Web 两份试卷结构图改造——**移除全部 27 道多选题**（考卷无此题型），**新增配对题 Match the Following**（Java 18 / Web 18）、Java 描述题 descriptive 12 + 论述题 essay 10、Web 长答题 long 19（教师题转入）。改造脚本 `scripts/align_exam_format.py`，旧数据备份在 `question-bank/_backup/*.before-exam-align.*`
+  - 题型分布：单选 / 填空 / 判断 / 配对 / 简答（描述·论述·长答）；已校验：内部 0 重复、与真题 0 高相似（≥75%）、答案字母不越界
+  - 预测题非真题，用于冲刺覆盖；源数据见 `predicted-questions.json`
+- **并入教师原题（2026-12-17）**：从 `java/Java-题库与答案(1).docx`、`web/Web-题库与答案.docx` 提取的教师题库（带标准答案 + 来源标注），与现有题库按题干归一化精确去重后并入 **176 道新题**
+  - Java 68 道（全单选）；Web 108 道（单选 70 / 判断 16 / 填空 3 / **简答 19**）
+  - 去重口径：题干归一化精确匹配 + 前 10 词前缀 + Jaccard ≥0.82；9 道高相似题人工复核确认为真重复，无漏删
+  - 简答题在刷题页为「折叠参考答案 + 掌握/需复习自评」模式；参考答案含中文讲解与代码块，已处理 `</script>` 转义避免破坏页面
+  - **题型对齐考试图**：模拟考试按试卷结构组卷——Java：单选20×2 + 填空5×2 + 判断6×2 + 配对6×2 + 描述5×2 + 论述4×5；Web：单选20×2 + 填空5×2 + 判断5×2 + 配对5×2 + 长答6×5。配对题下拉选择左右映射、按位判分；简答按自评计分
+  - 合计题库：**Java 264 / Web 319（共 583 题）**；源数据见 `teacher-questions.json` + `predicted-questions.json`
+  - 重建命令：编辑源数据后依次跑 `scripts/build_bank_v2.py` + `scripts/add_predictions.py`（两者均幂等）
+  - ⚠️ Java 文档注明 11.06、12.04 试卷未开放回顾，教师题可能不含最新考法
+
+## 四、说明
+
+1. 「官方答案」取自平台答卷接口的 `answers` 字段；未公布成绩的场次该字段为空，题库中明确标注「暂无官方答案」，未自行编造。
+2. 「我的作答」来自 `userAnswers`，仅本人参加过的场次有值。各场选项顺序可能不同，作答字母仅对应所在场的选项顺序。
+3. 未公布成绩的 Java 场次（10 月、11 月）题目来自本人实际作答的试卷，题干与选项均为原题，可用于练习，只是无标准答案可判分。

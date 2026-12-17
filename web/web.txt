@@ -1,0 +1,7 @@
+Below are the important chapter for you long question.
+1) HTML Table
+2) HTML Form
+3) What is CSS? Types of selector.
+5)What is JavaScript? Events of JavaScript.
+6)What is JQuery? Function of JQuery.
+7) Vue.js? Events of Vue.js.

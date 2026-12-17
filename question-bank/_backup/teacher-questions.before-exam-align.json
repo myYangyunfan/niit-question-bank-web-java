@@ -1,0 +1,2506 @@
+{
+  "subjects": [
+    {
+      "key": "Java",
+      "questions": [
+        {
+          "ty": "single",
+          "t": "Which one of the following features of Java allows a program to simultaneously execute multiple tasks?",
+          "o": [
+            "Multithreading",
+            "Portability",
+            "Distributed",
+            "Garbage collection"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q001 · 教师题 1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A student installs Java on a Windows system. When the student runs java -version, the command works correctly. However, when the student runs javac -version, the command is not recognized. What is the most probable reason?",
+          "o": [
+            "Git is not installed on the system",
+            "Only the Java runtime is available, or the JDK bin folder is not added to PATH",
+            "The Java source file name is incorrect",
+            "Maven is not configured properly"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q004 · 教师题 4",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tool is most suitable for quickly testing a Java expression without creating a full project?",
+          "o": [
+            "JVM",
+            "JShell",
+            "JRE",
+            "Git"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q005 · 教师题 5    /    09.28 平台题 13",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "What is the main purpose of JAVA_HOME?",
+          "o": [
+            "To store source code",
+            "To point to the JDK installation directory",
+            "To create a Git commit",
+            "To open an IDE"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q009 · 教师题 9",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which Git command saves a snapshot of staged changes?",
+          "o": [
+            "git push",
+            "git init",
+            "git commit",
+            "git compile"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q010 · 教师题 10",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which keyword is used to declare a constant value in Java?",
+          "o": [
+            "static",
+            "final",
+            "var",
+            "const"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q011 · 教师题 11    /    第 2 章 p.12",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which of the following is a valid Java keyword?",
+          "o": [
+            "studentName",
+            "public",
+            "variable",
+            "main"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q020 · 教师题 20    /    第 2 章 p.7",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which naming convention is commonly used for Java variable names?",
+          "o": [
+            "pascalCase",
+            "camelCase",
+            "UPPER_SNAKE_CASE",
+            "kebab-case"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q021 · 教师题 21    /    第 2 章 p.8",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which wrapper class corresponds to the primitive type int?",
+          "o": [
+            "Double",
+            "Integer",
+            "Boolean",
+            "Character"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q022 · 教师题 22    /    第 2 章 p.13",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which operator is used to find the remainder after division?",
+          "o": [
+            "+",
+            "/",
+            "%",
+            "&&"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q024 · 教师题 24    /    第 2 章 p.17",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which construct is suitable for choosing between two alternatives based on a condition?",
+          "o": [
+            "if...else",
+            "class",
+            "package",
+            "import"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q025 · 教师题 25    /    第 2 章 p.25",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which method should usually be used to compare String content?",
+          "o": [
+            "==",
+            "equals()",
+            "compareKeyword()",
+            "matchString()"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q026 · 教师题 26    /    第 3 章 p.14",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "What is a nested loop?",
+          "o": [
+            "A loop placed inside another loop",
+            "A class placed inside a variable",
+            "A method without return type",
+            "A package inside a keyword"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q027 · 教师题 27    /    第 2 章 p.33",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A developer needs to store a formatted JSON message that spans several lines. Which Java feature keeps the message most readable in source code?",
+          "o": [
+            "char",
+            "Text block",
+            "boolean",
+            "StringBuffer capacity"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q033 · 教师题 33、41    /    第 3 章 p.19",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which one of the following is a valid one-dimensional array declaration?",
+          "o": [
+            "int marks = new int[5];",
+            "int[] marks = new int[5];",
+            "array marks = int[5];",
+            "int marks[] = 5;"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q036 · 教师题 36    /    第 3 章 p.6",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "What is the valid index range for an array with length 4?",
+          "o": [
+            "1 to 4",
+            "0 to 4",
+            "0 to 3",
+            "1 to 3"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q037 · 教师题 37    /    第 3 章 p.6",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which utility method sorts an int array in ascending order?",
+          "o": [
+            "Arrays.display()",
+            "Arrays.sort()",
+            "Arrays.length()",
+            "Arrays.parse()"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q038 · 教师题 38    /    第 3 章 p.10",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which String method is most suitable for removing leading and trailing spaces?",
+          "o": [
+            "remove()",
+            "trim()",
+            "delete()",
+            "clear()"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q039 · 教师题 39    /    第 3 章 p.14",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Why is StringBuilder commonly used for repeated text construction?",
+          "o": [
+            "It stores only numbers.",
+            "It is mutable and supports repeated append operations.",
+            "It automatically validates email addresses.",
+            "It replaces all arrays."
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q040 · 教师题 40    /    第 3 章 p.16",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which class stores a date without storing a time?",
+          "o": [
+            "LocalDate",
+            "LocalTime",
+            "LocalDateTime",
+            "DateTimeFormatter"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q041 · 教师题 42    /    第 3 章 p.24",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A developer creates two Student objects from the same Student class. Which statement best explains why changing the name in one object does not change the name in the other object?",
+          "o": [
+            "Both objects share the same field values permanently.",
+            "Each object has its own copy of instance fields.",
+            "The class creates only one object at runtime.",
+            "The main method prevents object data from changing."
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q043 · 教师题 45    /    第 4 章 p.5",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A ReportPrinter class has printReport(), printReport(String type), and printReport(String type, int semester). Which concept is shown, and why?",
+          "o": [
+            "Overriding, because the methods are in different classes.",
+            "Overloading, because the same method name is used with different parameter lists.",
+            "Encapsulation, because all methods must be private.",
+            "Abstraction, because the class cannot be instantiated."
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q047 · 教师题 49    /    第 4 章 p.20",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal has many unrelated classes such as StudentRegistration, FeePayment, and CourseEnrollment. Each must provide a validate() method, but they do not share common fields. Which design is most suitable?",
+          "o": [
+            "Put all classes in one large class.",
+            "Create a Validatable interface and let each class implement it.",
+            "Use only private fields and no methods.",
+            "Create objects without defining any class."
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q050 · 教师题 52    /    第 4 章 p.28",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which statement best describes a class in Java?",
+          "o": [
+            "A fixed-size group of values",
+            "A blueprint for creating objects",
+            "A keyword used only for loops",
+            "A package folder only"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q051 · 教师题 53    /    第 4 章 p.4",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which constructor receives values during object creation?",
+          "o": [
+            "Default constructor",
+            "Parameterized constructor",
+            "Private field",
+            "Static import"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q053 · 教师题 55    /    第 4 章 p.8",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Why is ‘this’ used in a constructor?",
+          "o": [
+            "To refer to the current object",
+            "To delete an object",
+            "To stop inheritance",
+            "To create a package"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q054 · 教师题 56    /    第 4 章 p.10",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which concept allows a superclass reference to call subclass overridden methods at runtime?",
+          "o": [
+            "Encapsulation",
+            "Polymorphism",
+            "Parsing",
+            "Localization"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q058 · 教师题 60    /    第 4 章 p.21",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which Java type can contain abstract methods and default methods?",
+          "o": [
+            "Interface",
+            "int array",
+            "local variable",
+            "package statement"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q059 · 教师题 61    /    第 4 章 p.25",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal request status must be one of NEW, UNDER_REVIEW, APPROVED, or REJECTED. Which design is most suitable?",
+          "o": [
+            "Store the status as any String value",
+            "Use an enum named ServiceStatus",
+            "Use a double value",
+            "Store every status in a separate class."
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q061 · 教师题 63、71    /    第 5 章 p.7",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A switch expression processes a sealed request hierarchy containing LoginRequest, PaymentRequest, and ReportRequest. Why is this design safer than checking many unrelated String values?",
+          "o": [
+            "The compiler can reason about the permitted request types",
+            "Strings are always faster than objects",
+            "Records cannot be used with switch",
+            "The switch automatically creates a database table"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q065 · 教师题 67    /    第 5 章 p.16",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A helper class needs direct access to the instance fields of StudentReport and is meaningful only for StudentReport objects. Which inner class type is most suitable?",
+          "o": [
+            "Regular inner class",
+            "Package declaration",
+            "Primitive cast",
+            "Module descriptor only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q067 · 教师题 69    /    第 5 章 p.22",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which statement about a record is correct?",
+          "o": [
+            "A record is commonly used as an immutable data carrier",
+            "A record must always extend another class",
+            "A record allows direct reassignment of its components",
+            "A record cannot have accessor methods"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q069 · 教师题 72",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "In a switch using request patterns, what does each case usually represent?",
+          "o": [
+            "A possible request type or pattern",
+            "A database table name only",
+            "A package folder only",
+            "A loop counter"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q071 · 教师题 75",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "What does a record pattern help do?",
+          "o": [
+            "Match a record and extract its component values",
+            "Create a new module automatically",
+            "Convert all objects into strings",
+            "Make enum constants mutable"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q072 · 教师题 76",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "What is the purpose of module-info.java?",
+          "o": [
+            "To describe a module and its dependencies or exported packages",
+            "To store image captions",
+            "To create enum constants at runtime",
+            "To replace the main method"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q075 · 教师题 79",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which module directive makes a package available to other modules?",
+          "o": [
+            "exports",
+            "new",
+            "extends",
+            "sealed"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q076 · 教师题 80",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal has a rule that attendance below 75 percent should be reported as a specific validation failure. Which design communicates the rule most clearly?",
+          "o": [
+            "Create a custom InvalidAttendanceException.",
+            "Use a random double variable.",
+            "Ignore the failed rule.",
+            "Remove the method declaration."
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q079 · 教师题 83、93    /    第 6 章 p.13",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which statement best describes an exception in Java?",
+          "o": [
+            "A normal loop counter",
+            "An abnormal condition that occurs during program execution",
+            "A package name",
+            "A fixed enum constant"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q084 · 教师题 88",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which block is commonly used for cleanup code?",
+          "o": [
+            "finally",
+            "record",
+            "enum",
+            "module"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q086 · 教师题 90",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which keyword declares that a method may pass an exception to its caller?",
+          "o": [
+            "throws",
+            "throw",
+            "new",
+            "case"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q088 · 教师题 92",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which JUnit 5 assertion checks whether code throws a specific exception?",
+          "o": [
+            "assertThrows",
+            "assertEquals",
+            "assertNull only",
+            "assertModule"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q092 · 教师题 97",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal module must store registration numbers without duplicates and does not need to store the same number twice. Which collection type is the strongest choice?",
+          "o": [
+            "List",
+            "Set",
+            "Map value only",
+            "Primitive int variable"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q093 · 教师题 98、107    /    集合与泛型 p.5",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A report page must display course codes in alphabetical order while also preventing duplicates. Which implementation communicates this requirement most clearly?",
+          "o": [
+            "ArrayList",
+            "HashSet",
+            "TreeSet",
+            "LinkedList only"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q094 · 教师题 99、109    /    集合与泛型 p.8",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal report uses average -> average >= 50.0 to decide whether a result is approved. What role does this lambda expression play?",
+          "o": [
+            "It represents a condition that can be passed and executed",
+            "It creates a database table",
+            "It disables generic checks",
+            "It replaces the Java compiler"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q098 · 教师题 103    /    集合与泛型 p.19",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A stream pipeline must keep only approved results and then display student names. Which operation should normally remove rejected results?",
+          "o": [
+            "filter()",
+            "map()",
+            "toString() only",
+            "new only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q099 · 教师题 104、114    /    集合与泛型 p.21",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A stream searches for the first student with average below 50. No such student may exist. Which return type clearly represents this possibility?",
+          "o": [
+            "Optional<StudentResult>",
+            "int only",
+            "void only",
+            "HashMap with no key"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q100 · 教师题 105    /    集合与泛型 p.23",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which interface is most suitable for storing ordered elements and allowing duplicates?",
+          "o": [
+            "List",
+            "Set",
+            "Map",
+            "Queue only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q101 · 教师题 106",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which interface stores key-value pairs?",
+          "o": [
+            "Map",
+            "Queue",
+            "List only",
+            "Iterator"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q102 · 教师题 108",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "What is the main benefit of generics?",
+          "o": [
+            "They improve type safety at compile time",
+            "They remove all objects",
+            "They prevent methods from being created",
+            "They make every value a String"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q103 · 教师题 111",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "What is a functional interface?",
+          "o": [
+            "An interface with exactly one abstract method",
+            "A class with no methods",
+            "A map with duplicate keys",
+            "A package declaration"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q104 · 教师题 113",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which Stream terminal operation may return Optional when a matching value may not exist?",
+          "o": [
+            "findFirst()",
+            "forEach()",
+            "toList()",
+            "println()"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q105 · 教师题 115",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal program must write a processed report to a file and later read it again. Which design concern is most important?",
+          "o": [
+            "The file operation should handle missing paths and I/O failures.",
+            "The program should ignore all exceptions.",
+            "The report should be stored only in a local variable.",
+            "The class name should be changed after every write."
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q106 · 教师题 116    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal module must read student names and course codes from a text report. Which stream type communicates the requirement most clearly?",
+          "o": [
+            "Character stream",
+            "Only byte stream",
+            "Thread lifecycle state",
+            "Synchronized counter"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q107 · 教师题 117    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A program writes many result lines into a text file. Which choice best supports efficient text writing and line separation?",
+          "o": [
+            "BufferedWriter with newLine()",
+            "Only System.out.println()",
+            "A random thread name",
+            "A record without fields"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q108 · 教师题 118    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A report file should be created inside a folder only after the folder is available. Which NIO.2 method is most suitable for preparing the folder?",
+          "o": [
+            "Files.createDirectories()",
+            "Thread.sleep()",
+            "ObjectInputStream only",
+            "Iterator.remove()"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q109 · 教师题 119    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal team wants to store objects directly in a binary form. Which point should be considered before using serialization?",
+          "o": [
+            "Serialized data depends on class structure and should be handled carefully.",
+            "Serialization always converts objects into SQL tables.",
+            "Deserialization never needs validation.",
+            "Serialization removes the need for file handling."
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q110 · 教师题 120    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal task is represented as a Runnable and passed to a Thread. Which statement best describes the Runnable?",
+          "o": [
+            "It defines the work that the thread will execute.",
+            "It stores only database passwords.",
+            "It is the same as a file path.",
+            "It prevents all concurrency."
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q111 · 教师题 121    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "A portal application must run several independent report tasks without manually creating a Thread for each task. Which feature is the strongest choice?",
+          "o": [
+            "ExecutorService",
+            "Only StringBuilder",
+            "Only a private field",
+            "Only a package declaration."
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q112 · 教师题 122、131    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Two related tasks must load student profile and fee status together. If one task fails, the related operation should be handled as one unit. Which design idea best fits this requirement?",
+          "o": [
+            "Structured concurrency awareness",
+            "Ignoring task failure",
+            "Using only a local variable",
+            "Deleting the executor result"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q113 · 教师题 123    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which API represents the location of a file or folder in modern Java file handling?",
+          "o": [
+            "Path",
+            "Thread",
+            "Runnable",
+            "HashSet"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q114 · 教师题 124    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which class is suitable for reading text line by line from a file?",
+          "o": [
+            "BufferedReader",
+            "ObjectOutputStream only",
+            "Thread",
+            "ExecutorService only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q115 · 教师题 125    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which stream type is most suitable for reading raw binary data?",
+          "o": [
+            "Byte stream",
+            "Character stream only",
+            "for−each loop",
+            "Optional"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q116 · 教师题 126    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which method writes a line separator when using BufferedWriter?",
+          "o": [
+            "newLine()",
+            "join()",
+            "submit()",
+            "serialize()"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q117 · 教师题 127    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which interface allows an object to be written using Java object serialization?",
+          "o": [
+            "Serializable",
+            "Runnable only",
+            "Map only",
+            "Predicate only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q118 · 教师题 128    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which method creates a new thread of execution?",
+          "o": [
+            "start()",
+            "run() only without start",
+            "readLine()",
+            "toList()"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q119 · 教师题 129    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which keyword is commonly used to protect a method that updates shared mutable data?",
+          "o": [
+            "synchronized",
+            "extends only",
+            "exports",
+            "record"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q120 · 教师题 130    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which executor method creates a virtual thread for each submitted task?",
+          "o": [
+            "Executors.newVirtualThreadPerTaskExecutor()",
+            "Executors.newFixedThreadPool() only",
+            "Files.readString()",
+            "ObjectInputStream.readObject()"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q121 · 教师题 132    /    所附课件未含本章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "An IDE simplifies development, but it does not replace the Java compiler or JVM.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q122 · 09.28 平台题 2",
+          "why": "教师原题（带标准答案）"
+        }
+      ]
+    },
+    {
+      "key": "Web",
+      "questions": [
+        {
+          "ty": "single",
+          "t": "Which tag is used to create the largest heading?",
+          "o": [
+            "<h6>",
+            "<head>",
+            "<h1>",
+            "<heading>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q002 · 教师选择 2    /    第 1 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to insert an image?",
+          "o": [
+            "<image>",
+            "<img>",
+            "<pic>",
+            "<src>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q003 · 教师选择 3    /    第 1 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag creates a hyperlink?",
+          "o": [
+            "<link>",
+            "<a>",
+            "<href>",
+            "<url>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q004 · 教师选择 4、填空 6    /    第 1 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to create a paragraph?",
+          "o": [
+            "<p>",
+            "<para>",
+            "<text>",
+            "<pg>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q005 · 教师选择 5    /    第 1 章    /    09.24 平台题 21",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute is used to provide alternative text for an image?",
+          "o": [
+            "title",
+            "description",
+            "src",
+            "alt"
+          ],
+          "a": [
+            "D"
+          ],
+          "src": "教师题库 Q006 · 教师选择 6    /    第 1 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to define the title of a webpage shown in the browser tab?",
+          "o": [
+            "<header>",
+            "<title>",
+            "<h1>",
+            "<meta>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q007 · 教师选择 7    /    第 1 章    /    09.24 平台题 20",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which HTML attribute is used to apply inline CSS?",
+          "o": [
+            "class",
+            "style",
+            "src",
+            "id"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q008 · 教师选择 8    /    第 1 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to insert a line break in an HTML document?",
+          "o": [
+            "<lb>",
+            "<break>",
+            "<br>",
+            "<line>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q009 · 教师选择 9、填空 1    /    第 1 章    /    09.24 平台题 16",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to group flow content in an HTML document?",
+          "o": [
+            "<div>",
+            "<group>",
+            "<span>",
+            "<section>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q010 · 教师选择 10    /    第 1 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag was traditionally used to create an inline frame?",
+          "o": [
+            "<frame>",
+            "<iframe>",
+            "<window>",
+            "<frameset>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q011 · 教师选择 11    /    第 1 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to define an unordered list?",
+          "o": [
+            "<ol>",
+            "<ul>",
+            "<li>",
+            "<list>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q012 · 教师选择 12    /    第 1 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to create an HTML table?",
+          "o": [
+            "<tbl>",
+            "<table>",
+            "<tr>",
+            "<td>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q013 · 教师选择 13    /    第 3 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to define a table row?",
+          "o": [
+            "<td>",
+            "<th>",
+            "<tr>",
+            "<row>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q014 · 教师选择 14、填空 11    /    第 3 章    /    11.05 平台题 7",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to define a table cell that contains data?",
+          "o": [
+            "<th>",
+            "<td>",
+            "<table>",
+            "<tr>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q015 · 教师选择 15、填空 8    /    第 3 章    /    11.05 平台题 13",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to define a header cell in a table?",
+          "o": [
+            "<td>",
+            "<th>",
+            "<thead>",
+            "<thd>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q016 · 教师选择 16    /    第 3 章    /    11.05 平台题 18",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to group the body content in an HTML table?",
+          "o": [
+            "<tbody>",
+            "<table-body>",
+            "<body>",
+            "<content>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q017 · 教师选择 17    /    第 3 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute merges two or more columns in a table cell?",
+          "o": [
+            "colspan",
+            "rowspan",
+            "merge",
+            "combine"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q018 · 教师选择 18、填空 2    /    第 3 章    /    11.05 平台题 6",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute is used to merge two or more rows in a table cell?",
+          "o": [
+            "colspan",
+            "rowspan",
+            "merge",
+            "span"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q019 · 教师选择 19、填空 12    /    第 3 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to add a caption/title to an HTML table?",
+          "o": [
+            "<title>",
+            "<caption>",
+            "<thead>",
+            "<tabletitle>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q020 · 教师选择 20    /    第 3 章    /    11.05 平台题 19",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to create an HTML form?",
+          "o": [
+            "<input>",
+            "<form>",
+            "<fieldset>",
+            "<forminput>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q021 · 教师选择 21    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute in an HTML form specifies where the form data should be sent?",
+          "o": [
+            "action",
+            "method",
+            "target",
+            "submit"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q022 · 教师选择 22、判断 13、填空 14    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to create a single-line text input field?",
+          "o": [
+            "<text>",
+            "<textfield>",
+            "<inputfield>",
+            "<input>"
+          ],
+          "a": [
+            "D"
+          ],
+          "src": "教师题库 Q023 · 教师选择 23    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which input type creates a clickable button that submits the form?",
+          "o": [
+            "type=\"button\"",
+            "type=\"reset\"",
+            "type=\"submit\"",
+            "type=\"send\""
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q024 · 教师选择 24    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which button type is used to clear all the fields in a form?",
+          "o": [
+            "type=\"button\"",
+            "type=\"clear\"",
+            "type=\"reset\"",
+            "type=\"submit\""
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q025 · 教师选择 25    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to create a dropdown list?",
+          "o": [
+            "<list>",
+            "<select>",
+            "<dropdown>",
+            "<option>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q026 · 教师选择 26、填空 13    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which input type is used to hide the characters entered by the user?",
+          "o": [
+            "text",
+            "hidden",
+            "password",
+            "secure"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q027 · 教师选择 27    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which input type allows the user to select a date from a calendar picker?",
+          "o": [
+            "type=\"calendar\"",
+            "type=\"datetime\"",
+            "type=\"time\"",
+            "type=\"date\""
+          ],
+          "a": [
+            "D"
+          ],
+          "src": "教师题库 Q028 · 教师选择 28    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to create a multi-line text input?",
+          "o": [
+            "<input type=\"text\">",
+            "<text>",
+            "<textarea>",
+            "<textbox>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q029 · 教师选择 29    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which element is used to group related form elements together with a visible border and caption?",
+          "o": [
+            "<div>",
+            "<fieldset>",
+            "<group>",
+            "<legend>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q030 · 教师选择 30、填空 3    /    第 4 章 P1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which property is used to change the text color?",
+          "o": [
+            "font-color",
+            "text-color",
+            "color",
+            "text-style"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q031 · 教师选择 31    /    第 2 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which property is used to change the background color?",
+          "o": [
+            "bgcolor",
+            "background-color",
+            "background",
+            "all of the above"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q032 · 教师选择 32    /    第 2 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which selector targets an element by its id?",
+          "o": [
+            ".idname",
+            "#idname",
+            "*idname",
+            "@idname"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q033 · 教师选择 33、填空 20    /    第 2 章    /    11.05 平台题 10",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "How do you select an element with id menu in CSS?",
+          "o": [
+            ".menu",
+            "*menu",
+            "#menu",
+            "menu"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q034 · 教师选择 34    /    第 2 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "How do you select all elements with class=\"box\" in CSS?",
+          "o": [
+            "#box",
+            ".box",
+            "box",
+            "*box"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q035 · 教师选择 35    /    第 2 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property controls the space between the border and the content inside an element?",
+          "o": [
+            "margin",
+            "padding",
+            "spacing",
+            "border-space"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q036 · 教师选择 36、判断 15、填空 5    /    第 2 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property is used to make text bold?",
+          "o": [
+            "font-weight",
+            "text-bold",
+            "font-style",
+            "bold-text"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q037 · 教师选择 37    /    第 2 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property controls the space outside an element's border?",
+          "o": [
+            "padding",
+            "margin",
+            "spacing",
+            "gap"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q038 · 教师选择 38    /    第 2 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property is used to change the font of an element?",
+          "o": [
+            "font",
+            "font-family",
+            "text-font",
+            "typeface"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q039 · 教师选择 39    /    第 2 章    /    11.05 平台题 16",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "In CSS, which property is used to control the layout direction (row/column) of flex items?",
+          "o": [
+            "flex-direction",
+            "direction",
+            "layout",
+            "flex-layout"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q040 · 教师选择 40    /    第 2 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which keyword is used to declare a variable that cannot be reassigned?",
+          "o": [
+            "var",
+            "let",
+            "const",
+            "static"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q041 · 教师选择 41、填空 15    /    第 4 章 P2",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which symbol is used for strict equality comparison?",
+          "o": [
+            "=",
+            "==",
+            "===",
+            "!="
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q042 · 教师选择 42、填空 17    /    第 4 章 P2",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which method writes a message to the browser console?",
+          "o": [
+            "document.write()",
+            "print()",
+            "alert()",
+            "console.log()"
+          ],
+          "a": [
+            "D"
+          ],
+          "src": "教师题库 Q043 · 教师选择 43、填空 16    /    第 4 章 P2",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which keyword is used to define a function in JavaScript?",
+          "o": [
+            "fun",
+            "function",
+            "def",
+            "none"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q044 · 教师选择 44    /    第 4 章 P2",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which method is used to select an element by its ID in JavaScript?",
+          "o": [
+            "document.getElementsByClassName()",
+            "document.querySelector()",
+            "document.getElementById()",
+            "document.findElement()"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q045 · 教师选择 45    /    第 4 章 P2",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "What is the correct way to write a single-line comment in JavaScript?",
+          "o": [
+            "<!-- Comment -->",
+            "/* Comment */",
+            "// Comment",
+            "# Comment"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q046 · 教师选择 46    /    第 4 章 P2",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which symbol is used as the shortcut/alias for jQuery?",
+          "o": [
+            "#",
+            "$",
+            "@",
+            "&"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q048 · 教师选择 48、填空 18    /    第 5 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which jQuery method is used to hide selected elements?",
+          "o": [
+            "hide()",
+            "show()",
+            "toggle()",
+            "display()"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q049 · 教师选择 49、填空 19    /    第 5 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which jQuery method is used to toggle between hide() and show()?",
+          "o": [
+            "hideShow()",
+            "switch()",
+            "toggle()",
+            "visible()"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q050 · 教师选择 50    /    第 5 章",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The <title> element is used to display the main heading of a webpage inside the browser window. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q051 · 教师判断 1",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "By default, HTML tables do not have visible borders unless CSS or the border attribute is applied. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q052 · 教师判断 2",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The placeholder attribute in an <input> element provides a hint and disappears when the user starts typing. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q053 · 教师判断 3",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The <textarea> element requires a type attribute, just like the <input> element. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q054 · 教师判断 4",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The margin property in CSS controls the space inside an element, between the content and the border. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q055 · 教师判断 5",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The required attribute in an <input> field ensures the form can be submitted even if that field is empty. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q056 · 教师判断 6",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "In CSS, display: none removes the element from the page layout, while visibility: hidden hides it but keeps its space. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q057 · 教师判断 7",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "In JavaScript, == compares both value and type strictly, while === only compares values. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q058 · 教师判断 8",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The JavaScript method event.preventDefault() stops the browser's default action. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q059 · 教师判断 9",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The <br> tag is a block-level element used to create paragraphs. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q060 · 教师判断 11",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "In an HTML table, <th> cells are typically displayed as bold and centered by default. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q061 · 教师判断 12",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The <select> tag is used to create a multi-line text area. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q062 · 教师判断 14",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The # symbol is used in CSS to select elements by class name. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q063 · 教师判断 16",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "const and let are modern JavaScript keywords for variable declaration. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q064 · 教师判断 17",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "console.log() is used to display a popup alert box to the user. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q065 · 教师判断 18",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "In jQuery, the $() function is used to select HTML elements. (True / False)",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q066 · 教师判断 20",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ attribute of an <input> element specifies the type of data the user should enter.",
+          "o": [],
+          "a": [
+            "type"
+          ],
+          "src": "教师题库 Q067 · 教师填空 4",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The CSS ________ property is used to set the background color of an element.",
+          "o": [],
+          "a": [
+            "background-color"
+          ],
+          "src": "教师题库 Q068 · 教师填空 7",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ attribute in a radio button group ensures only one option can be selected.",
+          "o": [],
+          "a": [
+            "name"
+          ],
+          "src": "教师题库 Q069 · 教师填空 9",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which declaration instructs the browser about the version of HTML?",
+          "o": [
+            "<html>",
+            "<!DOCTYPE html>",
+            "<title>",
+            "<body>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q071 · 09.24 平台题 3    /    第 1 章 P1 p.10",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "You need to embed an mp4 file in your HTML document. Which tag will you use?",
+          "o": [
+            "<audio>",
+            "<video>",
+            "<style>",
+            "<script>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q072 · 09.24 平台题 4",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which one of the following tags is used in an HTML document to add inline CSS?",
+          "o": [
+            "<script>",
+            "<style>",
+            "<link>",
+            "<body>"
+          ],
+          "a": [],
+          "src": "教师题库 Q074 · 09.24 平台题 7    /    第 2 章 p.5–8",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which one of the following tags is used to create a menu in HTML?",
+          "o": [
+            "<nav>",
+            "<menu>",
+            "<body>",
+            "<hr>"
+          ],
+          "a": [],
+          "src": "教师题库 Q075 · 09.24 平台题 8",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag specifies a base URL or address for all the relative links on a page?",
+          "o": [
+            "<base>",
+            "<a>",
+            "<body>",
+            "<head>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q077 · 09.24 平台题 10    /    第 1 章 P1 p.13",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which one of the following tags is used to define a section in a document?",
+          "o": [
+            "<aside>",
+            "<div>",
+            "<p>",
+            "<h1>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q078 · 09.24 平台题 11",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag can be used to insert items in a list?",
+          "o": [
+            "<ul>",
+            "<ol>",
+            "<li>",
+            "<dl>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q080 · 09.24 平台题 13",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag displays alternate content on browsers that do not support client-side scripting?",
+          "o": [
+            "<script>",
+            "<style>",
+            "<noscript>",
+            "<meta>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q083 · 09.24 平台题 17    /    第 1 章 P1 p.17",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which HTML tag holds the content displayed on the web page?",
+          "o": [
+            "<head>",
+            "<html>",
+            "<body>",
+            "<title>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q085 · 09.24 平台题 19    /    第 1 章 P1 p.18",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "How many ways are there to implement CSS in HTML?",
+          "o": [
+            "2",
+            "3",
+            "1",
+            "None"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q086 · 11.05 平台题 2    /    第 2 章 p.5",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property sets the color of the border and text in a table?",
+          "o": [
+            "border-color",
+            "color",
+            "background-color",
+            "text-color"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q087 · 11.05 平台题 3    /    第 3 章 p.19",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag can be used to implement internal CSS?",
+          "o": [
+            "<link>",
+            "<style>",
+            "<head>",
+            "None"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q088 · 11.05 平台题 4    /    第 2 章 p.7",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which order should we follow for hyperlink states?",
+          "o": [
+            "a:link → a:visited → a:hover → a:active",
+            "a:visited → a:link → a:hover → a:active",
+            "a:active → a:visited → a:link → a:hover",
+            "a:hover → a:active → a:visited → a:link"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q089 · 11.05 平台题 5    /    第 2 章 p.21–24",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which one of the following CSS types has highest priority?",
+          "o": [
+            "External CSS",
+            "Internal CSS",
+            "Inline CSS",
+            "All of the above"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q090 · 11.05 平台题 8    /    第 2 章 p.9",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property is used to set the appearance of an element on a Web page?",
+          "o": [
+            "display",
+            "visibility",
+            "Both",
+            "None"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q091 · 11.05 平台题 9    /    第 2 章 p.28",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which symbol is used for grouping selectors?",
+          "o": [
+            "#",
+            "$",
+            ",",
+            "*"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q092 · 11.05 平台题 11    /    第 2 章 p.27",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag can be used for the table header section?",
+          "o": [
+            "<table>",
+            "<head>",
+            "<body>",
+            "<thead>"
+          ],
+          "a": [
+            "D"
+          ],
+          "src": "教师题库 Q093 · 11.05 平台题 12    /    第 3 章 p.13",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag can divide a web page into sections?",
+          "o": [
+            "<iframe>",
+            "<frameset>",
+            "<body>",
+            "<head>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q094 · 11.05 平台题 14    /    第 3 章 p.22–24",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "In a table with 4 rows, we want a single cell spanning all rows. What value do we need for rowspan?",
+          "o": [
+            "4",
+            "5",
+            "3",
+            "None"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "教师题库 Q095 · 11.05 平台题 15    /    第 3 章 p.10",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute implements a class selector in an HTML tag?",
+          "o": [
+            "id",
+            "name",
+            "class",
+            "type"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q096 · 11.05 平台题 17    /    第 2 章 p.14",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property can be used to change the type of the list marker?",
+          "o": [
+            "list-style",
+            "list-style-type",
+            "list-style-image",
+            "None"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "教师题库 Q097 · 11.05 平台题 20    /    第 2 章 p.25",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "single",
+          "t": "Which property sets table borders to collapse into a single border?",
+          "o": [
+            "text-align",
+            "collapse",
+            "border-collapse",
+            "B & C"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "教师题库 Q098 · 11.05 平台题 21    /    第 3 章 p.19",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Create a Student Registration Form using HTML Form concepts with 5 input fields and labels and Submit & Reset buttons.",
+          "o": [],
+          "a": [
+            "表单用 label 关联五个控件。提交时发送有 name 的字段，重置时恢复初始值。\n<form method=\"post\">\n  <label>姓名 <input name=\"student\" required></label>\n  <label>学号 <input name=\"id\" required></label>\n  <label>邮箱 <input type=\"email\" name=\"email\"></label>\n  <label>电话 <input type=\"tel\" name=\"tel\"></label>\n  <label>生日 <input type=\"date\" name=\"dob\"></label>\n  <button type=\"submit\">Submit</button>\n  <button type=\"reset\">Reset</button>\n</form>"
+          ],
+          "src": "教师题库 Q099 · 教师简答 1    /    课件 Ch. 4 P1 p.11–15、28",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Create a Student Marks Table using HTML Table concepts. Display student records. Use <thead> and <tbody>, add a caption 'Semester 1 Examination Results'.",
+          "o": [],
+          "a": [
+            "caption 给出表名，thead 放列标题，tbody 放每位学生的成绩。\n<table>\n  <caption>Semester 1 Examination Results</caption>\n  <thead><tr><th>ID</th><th>Name</th><th>Marks</th></tr></thead>\n  <tbody>\n    <tr><td>01</td><td>Li</td><td>92</td></tr>\n    <tr><td>02</td><td>Wu</td><td>86</td></tr>\n  </tbody>\n</table>"
+          ],
+          "src": "教师题库 Q100 · 教师简答 2    /    课件 Ch. 3 p.4–6、13–18",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "What is JavaScript? Create a login screen with username and password and validate with JavaScript.",
+          "o": [],
+          "a": [
+            "JavaScript 是能响应事件、操作页面的编程语言。示例检查用户名是否为空、密码是否达到 8 位。真正的身份验证由服务器完成。\n<form id=\"login\">\n  <label>用户名 <input name=\"user\"></label>\n  <label>密码 <input type=\"password\" name=\"pwd\"></label>\n  <button>登录</button><output id=\"msg\"></output>\n</form>\n<script>\ndocument.getElementById('login').onsubmit = function(e) {\n  e.preventDefault();\n  const ok = this.elements.user.value.trim() !== '' &&\n             this.elements.pwd.value.length >= 8;\n  document.getElementById('msg').textContent =\n    ok ? '格式通过' : '请输入用户名和至少 8 位密码';\n};\n</script>"
+          ],
+          "src": "教师题库 Q101 · 教师简答 3    /    课件 Ch. 4 P2 p.20–22",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "What is jQuery? Write jQuery code to show and hide function.",
+          "o": [],
+          "a": [
+            "jQuery 是简化 DOM 操作和事件处理的 JavaScript 库。先加载 jQuery，再用 hide() 隐藏段落，用 show() 恢复显示。\n<button id=\"hide\">隐藏</button><button id=\"show\">显示</button>\n<p id=\"note\">Hello</p>\n<script>\n$('#hide').on('click', () => $('#note').hide());\n$('#show').on('click', () => $('#note').show());\n</script>"
+          ],
+          "src": "教师题库 Q102 · 教师简答 4    /    课件 Ch. 5 p.10–11",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "In jQuery, how many types of selectors are there? Describe all selectors with proper examples.",
+          "o": [],
+          "a": [
+            "课件分三类。元素名选择器匹配同类标签，属性选择器按属性名或值筛选，CSS 选择器可按 ID、类或层级定位。三类在语法上有交集。\n$('p')                  // 所有段落\n$('input[type=email]')  // 邮箱输入框\n$('#menu')              // 指定 ID\n$('.item')              // 指定类\n$('nav a')              // nav 内的链接"
+          ],
+          "src": "教师题库 Q103 · 教师简答 5    /    课件 Ch. 5 p.5–7",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Describe Vue.js. Write a program to use a click event in Vue.js.",
+          "o": [],
+          "a": [
+            "Vue.js 是用于构建用户界面的渐进式 JavaScript 框架。点击按钮时，@click 修改响应式数据，插值表达式随即更新。\n<script src=\"https://unpkg.com/vue@3/dist/vue.global.js\"></script>\n<div id=\"app\">\n  <button @click=\"count++\">点击 {{ count }} 次</button>\n</div>\n<script>\nVue.createApp({ data() { return { count: 0 }; } }).mount('#app');\n</script>"
+          ],
+          "src": "教师题库 Q104 · 教师简答 6    /    课件 Ch. 6 P1 p.7、15",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Design an Online Food Delivery Form using HTML Form concepts with input fields, labels, a <select> tag, and Submit & Reset buttons.",
+          "o": [],
+          "a": [
+            "使用 select 选择餐品，用 number 限定最少订购一份。\n<form method=\"post\">\n  <label>姓名 <input name=\"customer\" required></label>\n  <label>地址 <input name=\"address\" required></label>\n  <label>餐品 <select name=\"dish\">\n    <option>Rice</option><option>Noodles</option>\n  </select></label>\n  <label>份数 <input name=\"qty\" type=\"number\" min=\"1\" value=\"1\"></label>\n  <button type=\"submit\">Submit</button>\n  <button type=\"reset\">Reset</button>\n</form>"
+          ],
+          "src": "教师题库 Q105 · 教师简答 7    /    课件 Ch. 4 P1 p.26–33",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Write jQuery code to implement a toggle effect function.",
+          "o": [],
+          "a": [
+            "已加载 jQuery 时，toggle() 让同一按钮在隐藏和显示之间切换，200 表示动画持续 200 毫秒。\n<button id=\"flip\">切换</button><p id=\"panel\">Details</p>\n<script>\n$('#flip').on('click', () => $('#panel').toggle(200));\n</script>"
+          ],
+          "src": "教师题库 Q106 · 教师简答 8    /    课件 Ch. 5 p.12",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "What is CSS? How many types of style sheets are there in CSS? Describe all with examples.",
+          "o": [],
+          "a": [
+            "CSS 即层叠样式表，用于控制网页外观和布局。行内样式写在元素的 style 属性中，内部样式放在页面的 style 元素内，外部样式用 link 引入，可供多页复用。\n<p style=\"color:red\">Inline</p>\n<style>p { color: blue; }</style>\n<link rel=\"stylesheet\" href=\"site.css\">\n/* site.css */\np { color: green; }"
+          ],
+          "src": "教师题库 Q107 · 教师简答 9    /    课件 Ch. 2 p.5–8",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Explain the difference between <thead>, <tbody> and <tfoot> in HTML tables with an example.",
+          "o": [],
+          "a": [
+            "thead 组织表头，tbody 组织数据行，tfoot 组织总计等表尾信息。th 是单个表头单元格。\n<table>\n  <thead><tr><th>Item</th><th>Qty</th></tr></thead>\n  <tbody><tr><td>Book</td><td>2</td></tr></tbody>\n  <tfoot><tr><th>Total</th><td>2</td></tr></tfoot>\n</table>"
+          ],
+          "src": "教师题库 Q108 · 教师简答 11    /    课件 Ch. 3 p.13–16",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "What are HTML forms? Explain the purpose of the action and method attributes with an example.",
+          "o": [],
+          "a": [
+            "表单收集并提交用户输入。action 指定提交地址，method 指定 HTTP 方法。GET 通常把参数放在查询串中，POST 通常把数据放在请求体中。\n<form action=\"/search\" method=\"get\">\n  <label>搜索 <input name=\"q\"></label><button>搜索</button>\n</form>"
+          ],
+          "src": "教师题库 Q109 · 教师简答 12    /    课件 Ch. 4 P1 p.4–7",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "List and explain different input types in HTML5 forms with examples.",
+          "o": [],
+          "a": [
+            "type 决定输入控件的行为。text 输入文字，password 遮蔽字符，email 检查邮箱格式，number 输入数字，date 选日期，radio 同名单选，checkbox 可多选，file 选择文件，submit 提交，reset 重置。\n<input type=\"email\" name=\"mail\" required>\n<input type=\"number\" name=\"qty\" min=\"1\">\n<input type=\"date\" name=\"day\">\n<input type=\"radio\" name=\"size\" value=\"S\">S\n<input type=\"radio\" name=\"size\" value=\"M\">M\n<input type=\"checkbox\" name=\"gift\">Gift"
+          ],
+          "src": "教师题库 Q110 · 教师简答 13    /    课件 Ch. 4 P1 p.11–20",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Explain the box model in CSS. How do margin, border and padding differ?",
+          "o": [],
+          "a": [
+            "盒模型从内向外依次为内容、内边距 padding、边框 border、外边距 margin。默认 content-box 下，内容宽 100px，左右各有 10px 内边距和 2px 边框，边框盒宽 124px。左右再各留 5px 外边距，合计占宽 134px。"
+          ],
+          "src": "教师题库 Q111 · 教师简答 14    /    补充说明",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "What are CSS selectors? Explain ID, class and element selectors with examples.",
+          "o": [],
+          "a": [
+            "选择器决定规则作用于哪些元素。ID 在同一文档中应唯一，类可复用，元素选择器按标签名匹配。\n#menu { color: navy; }\n.box  { padding: 8px; }\np     { line-height: 1.5; }"
+          ],
+          "src": "教师题库 Q112 · 教师简答 15    /    课件 Ch. 2 p.11–16",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Explain the difference between == and === in JavaScript with examples.",
+          "o": [],
+          "a": [
+            "== 在类型不同时可能先转换再比较，=== 不做类型转换。字符串 '5' 和数字 5 宽松相等，严格比较则为假。\n'5' == 5    // true\n'5' === 5   // false"
+          ],
+          "src": "教师题库 Q113 · 教师简答 16    /    补充说明",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "What are JavaScript functions? Write a function that takes two numbers and returns their sum.",
+          "o": [],
+          "a": [
+            "函数是可重复调用的代码块。参数接收输入，return 将结果交给调用者。以下函数假设两个参数都是数字。\nfunction add(a, b) { return a + b; }\nconsole.log(add(2, 3));  // 5"
+          ],
+          "src": "教师题库 Q114 · 教师简答 17    /    课件 Ch. 4 P2 p.15",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Explain the difference between var, let and const in JavaScript.",
+          "o": [],
+          "a": [
+            "var 通常具有函数作用域，允许在同一函数内重复声明。let 和 const 具有块级作用域，声明前访问会报错。let 可重新赋值，const 声明时要初始化，之后不能重新绑定，但对象内容仍可修改。\nlet count = 1;\ncount += 1;\nconst user = { name: 'Li' };\nuser.name = 'Wu';"
+          ],
+          "src": "教师题库 Q115 · 教师简答 18    /    课件 Ch. 4 P2 p.10",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "What is the DOM? How can JavaScript access and modify an element by its ID?",
+          "o": [],
+          "a": [
+            "DOM 是文档对象模型，以节点树表示网页。先通过 ID 找到元素，再用 textContent 修改文字。\n<p id=\"status\">Waiting</p>\n<script>\ndocument.getElementById('status').textContent = 'Ready';\n</script>"
+          ],
+          "src": "教师题库 Q116 · 教师简答 19    /    课件 Ch. 4 P2 p.19",
+          "why": "教师原题（带标准答案）"
+        },
+        {
+          "ty": "essay",
+          "t": "Compare and contrast HTML, CSS, JavaScript and jQuery. What role does each play in web development?",
+          "o": [],
+          "a": [
+            "HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互逻辑，jQuery 是简化常见 JavaScript 操作的库。例如，HTML 放置按钮，CSS 调整颜色，JavaScript 响应点击，jQuery 可用 $('#panel').toggle() 切换面板的显示状态。"
+          ],
+          "src": "教师题库 Q117 · 教师简答 20    /    补充说明",
+          "why": "教师原题（带标准答案）"
+        }
+      ]
+    }
+  ]
+}

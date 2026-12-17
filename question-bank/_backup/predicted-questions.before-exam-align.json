@@ -1,0 +1,3948 @@
+{
+  "meta": {
+    "generated": "2026-12-17",
+    "purpose": "Predicted questions from PPT 'Just a Minute' exercises, uncovered syllabus points and blind spots. All text in English for the English-medium exam.",
+    "types": {
+      "single": "single choice",
+      "multi": "multiple choice (select all)",
+      "tf": "true / false",
+      "blank": "fill in the blank"
+    },
+    "note": "ty field: single|multi|tf|blank. For blank, 'a' holds acceptable answers (case/punctuation insensitive). For multi, 'a' holds all correct letters."
+  },
+  "subjects": [
+    {
+      "key": "Java",
+      "questions": [
+        {
+          "ty": "single",
+          "t": "Which operator combines two boolean conditions and requires BOTH to be true?",
+          "o": [
+            "||",
+            "&&",
+            "!",
+            "%"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch2#p26 Just a Minute",
+          "why": "PPT随堂题原题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "combination": "do-while",
+          "t": "Which combination is commonly used to build a simple console menu?",
+          "o": [
+            "for loop and class loader",
+            "do-while loop and switch statement",
+            "JVM and JRE",
+            "wrapper class and bytecode verifier"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch2#p35",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "A program builds a report by appending 20 lines inside a loop. Which class is usually the better choice in a simple console program?",
+          "o": [
+            "String",
+            "StringBuilder",
+            "Integer",
+            "LocalDate"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch3#p17",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "Which collection type is the strongest choice to store registration numbers WITHOUT duplicates?",
+          "o": [
+            "List",
+            "Set",
+            "Map value only",
+            "Primitive int variable"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch7#p5",
+          "why": "Ch7 题库0题，最可能新增"
+        },
+        {
+          "ty": "single",
+          "t": "A page must show course codes in alphabetical order while preventing duplicates. Which implementation fits best?",
+          "o": [
+            "ArrayList",
+            "HashSet",
+            "TreeSet",
+            "LinkedList only"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Ch7#p8",
+          "why": "Ch7 未考"
+        },
+        {
+          "ty": "single",
+          "t": "A method must remove invalid marks while traversing an ArrayList. Which approach is safer than removing inside a for-each loop?",
+          "o": [
+            "Use Iterator and its remove() method",
+            "Use only System.out.println()",
+            "Convert the list into a string",
+            "Use a random key in a map"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch7#p10",
+          "why": "Ch7 未考"
+        },
+        {
+          "ty": "single",
+          "t": "A utility must total Integer, Double, or other numeric lists. Which parameter is most suitable?",
+          "o": [
+            "List<? extends Number>",
+            "List<String>",
+            "List<Object>",
+            "int only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch7#p13",
+          "why": "Ch7 未考"
+        },
+        {
+          "ty": "single",
+          "t": "A method receives List<?> and prints each value as Object. What is the strongest reason this is acceptable?",
+          "o": [
+            "It only reads values and does not need the exact element type",
+            "It secretly changes every value into an enum",
+            "The wildcard disables all compiler checks",
+            "The list must always contain integers"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch7#p15",
+          "why": "Ch7 未考"
+        },
+        {
+          "ty": "single",
+          "t": "A report uses 'average -> average >= 50.0' to decide approval. What role does this lambda play?",
+          "o": [
+            "It represents a condition that can be passed and executed",
+            "It creates a database table",
+            "It disables generic checks",
+            "It replaces the Java compiler"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch7#p19",
+          "why": "Ch7 未考"
+        },
+        {
+          "ty": "single",
+          "t": "A stream must keep only approved results before displaying names. Which operation removes rejected results?",
+          "o": [
+            "filter()",
+            "map()",
+            "toString() only",
+            "new only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch7#p21",
+          "why": "Ch7 未考"
+        },
+        {
+          "ty": "single",
+          "t": "A stream searches for the first student with average below 50; none may exist. Which return type represents this possibility?",
+          "o": [
+            "Optional<StudentResult>",
+            "int only",
+            "void only",
+            "HashMap with no key"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch7#p23",
+          "why": "Ch7 未考"
+        },
+        {
+          "ty": "single",
+          "t": "A portal rule reports attendance below 75 percent as a specific validation failure. Which design communicates the rule most clearly?",
+          "o": [
+            "Create a custom InvalidAttendanceException",
+            "Use a random double variable",
+            "Ignore the failed rule",
+            "Remove the method declaration"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch6#p13",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "A method divides total marks by subject count. Which defensive check should be done BEFORE division?",
+          "o": [
+            "Check that subject count is greater than zero",
+            "Convert the class into an interface",
+            "Always catch Throwable",
+            "Remove all validation rules"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch6#p20",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "A validation interface has validate(), default printValidationStatus(), static ruleInformation(), and a private helper. Which call is valid from another class?",
+          "o": [
+            "Validatable.formatMessage(true)",
+            "Validatable.ruleInformation()",
+            "Validatable.validate()",
+            "StudentRegistration.ruleInformation()"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch4#p26",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "Unrelated classes (StudentRegistration, FeePayment, CourseEnrollment) each must provide validate() but share no fields. Which design is most suitable?",
+          "o": [
+            "Put all classes in one large class",
+            "Create a Validatable interface and let each class implement it",
+            "Use only private fields and no methods",
+            "Create objects without defining any class"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch4#p28",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "A helper needs direct access to StudentReport instance fields and is meaningful only for StudentReport. Which inner class type fits?",
+          "o": [
+            "Regular inner class",
+            "Package declaration",
+            "Primitive cast",
+            "Module descriptor only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch5#p22",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "A project must expose eduserve.model to other modules but keep internal helper packages hidden. Which module declaration supports this?",
+          "o": [
+            "exports eduserve.model;",
+            "requires eduserve.model;",
+            "private eduserve.model;",
+            "new eduserve.model;"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch5#p25",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "A switch expression processes a sealed request hierarchy. Why is this safer than checking many unrelated String values?",
+          "o": [
+            "The compiler can reason about the permitted request types",
+            "Strings are always faster than objects",
+            "Records cannot be used with switch",
+            "The switch automatically creates a database table"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch5#p16",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "Two Student objects are created from the same class. Why does changing the name in one NOT change the other?",
+          "o": [
+            "Both objects share the same field values permanently",
+            "Each object has its own copy of instance fields",
+            "The class creates only one object at runtime",
+            "The main method prevents object data from changing"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch4#p5",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "single",
+          "t": "A StudentAccount declares attendancePercentage private and updates it only through setAttendancePercentage(). What is the strongest reason?",
+          "o": [
+            "It makes the program shorter",
+            "It prevents any object from being created",
+            "It allows validation before the value is changed",
+            "It removes the need for constructors"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Ch4#p13",
+          "why": "PPT随堂题，题库未收录"
+        },
+        {
+          "ty": "tf",
+          "t": "A Set collection allows duplicate values to be stored more than once.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch7 concept",
+          "why": "概念判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "In Java, the && operator requires both boolean conditions to be true.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch2#p26",
+          "why": "概念判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "A finally block runs only when the try block completes without any exception.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch6#p10",
+          "why": "易错判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "StringBuffer is mutable, while String is immutable.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch3 concept",
+          "why": "概念判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "A record is mainly used to carry immutable result data.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch5#p9",
+          "why": "概念判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "Interface private methods can be called directly from another class.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch4#p26",
+          "why": "易错判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "The exports directive makes a package available outside its module.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch5#p25",
+          "why": "概念判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "Integer.parseInt(\"82.5\") is the correct way to parse a decimal text value.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch3#p23",
+          "why": "易错：小数须用 parseDouble"
+        },
+        {
+          "ty": "multi",
+          "t": "Which of the following are VALID primitive data types in Java? (Select all that apply)",
+          "o": [
+            "int",
+            "double",
+            "boolean",
+            "String",
+            "char"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "src": "Ch2 concept",
+          "why": "多选：String不是原始类型"
+        },
+        {
+          "ty": "multi",
+          "t": "Which collections can maintain elements in SORTED order? (Select all that apply)",
+          "o": [
+            "TreeSet",
+            "TreeMap",
+            "ArrayList",
+            "HashSet"
+          ],
+          "a": [
+            "A",
+            "B"
+          ],
+          "src": "Ch7 concept",
+          "why": "多选：Tree系有序"
+        },
+        {
+          "ty": "multi",
+          "t": "Which of these are terminal (end) operations on a Java Stream? (Select all that apply)",
+          "o": [
+            "collect()",
+            "toList()",
+            "forEach()",
+            "filter()",
+            "map()"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Ch7 concept",
+          "why": "多选：filter/map是中间操作"
+        },
+        {
+          "ty": "multi",
+          "t": "Which keywords are Java keywords (reserved words)? (Select all that apply)",
+          "o": [
+            "class",
+            "final",
+            "studentName",
+            "extends",
+            "sealed"
+          ],
+          "a": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "src": "Ch2/Ch5",
+          "why": "多选：studentName是标识符"
+        },
+        {
+          "ty": "multi",
+          "t": "Which are valid ways to implement CSS in an HTML page? (Select all that apply)",
+          "o": [
+            "Inline style attribute",
+            "Internal <style> block",
+            "External stylesheet via <link>",
+            "A Java class file"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Web Ch2",
+          "why": "多选：CSS三种方式"
+        },
+        {
+          "ty": "multi",
+          "t": "Which HTML tags can insert or embed media/content? (Select all that apply)",
+          "o": [
+            "<img>",
+            "<video>",
+            "<iframe>",
+            "<table>"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Web Ch1/Ch3",
+          "why": "多选：盲区video"
+        },
+        {
+          "ty": "blank",
+          "t": "Which keyword declares a constant in Java whose value cannot be reassigned? (Type one word)",
+          "o": [],
+          "a": [
+            "final"
+          ],
+          "src": "Ch2#p12",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which collection interface stores unique values with NO duplicates? (Type one word)",
+          "o": [],
+          "a": [
+            "Set"
+          ],
+          "src": "Ch7#p5",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which stream operation keeps only elements that satisfy a condition? (Type one word)",
+          "o": [],
+          "a": [
+            "filter"
+          ],
+          "src": "Ch7#p21",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which wrapper class parses a decimal text like \"82.5\" into a double? (Type the method name, e.g. Double.______)",
+          "o": [],
+          "a": [
+            "parseDouble",
+            "Double.parseDouble"
+          ],
+          "src": "Ch3#p23",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which Java feature writes multi-line text with triple quotes? (Type two words)",
+          "o": [],
+          "a": [
+            "text block"
+          ],
+          "src": "Ch3#p19",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which loop is guaranteed to execute its body at least once? (Type with dots, e.g. do...while)",
+          "o": [],
+          "a": [
+            "do...while",
+            "do…while",
+            "do while"
+          ],
+          "src": "Ch2#p32",
+          "why": "填空"
+        },
+        {
+          "ty": "single",
+          "t": "A Java project folder initialized with 'git init' and tracked by Git is called a:",
+          "o": [
+            "Repository",
+            "Bytecode file",
+            "JAR archive",
+            "Package declaration"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "盲区 git init",
+          "why": "⚠️ PPT 0次出现，教材考点"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property controls the capitalization / uppercase transformation of text?",
+          "o": [
+            "text-transform",
+            "font-family",
+            "color",
+            "padding"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "盲区 text-transform",
+          "why": "⚠️ WEB Q28原题考点，PPT 0次"
+        },
+        {
+          "ty": "single",
+          "t": "Which HTML tag is used to embed an MP4 video in a page?",
+          "o": [
+            "<img>",
+            "<video>",
+            "<audio>",
+            "<br>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "盲区 video",
+          "why": "PPT未系统讲媒体标签"
+        },
+        {
+          "ty": "single",
+          "t": "Which Java feature means a program can run on any platform without changing the code?",
+          "o": [
+            "Simple",
+            "Portable",
+            "Robust",
+            "Multithreaded"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Part1#p5 特性",
+          "why": "PPT定义：Portable"
+        },
+        {
+          "ty": "single",
+          "t": "Which Java feature uses memory management and exception handling to reduce program failures?",
+          "o": [
+            "Simple",
+            "Portable",
+            "Robust",
+            "Dynamic"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Part1#p6 特性",
+          "why": "PPT定义：Robust"
+        },
+        {
+          "ty": "single",
+          "t": "Which Java feature allows several threads of execution to run concurrently in one program?",
+          "o": [
+            "Portable",
+            "Robust",
+            "Multithreaded",
+            "Simple"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Part1#p6 特性",
+          "why": "PPT定义：Multithreaded"
+        },
+        {
+          "ty": "single",
+          "t": "Which tool provides the complete set to develop, compile, test and run Java programs?",
+          "o": [
+            "JRE",
+            "JVM",
+            "JDK",
+            "JShell"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Part1#p9 架构",
+          "why": "JDK vs JRE 未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which component provides the runtime environment, including the JVM and standard libraries?",
+          "o": [
+            "JDK",
+            "JRE",
+            "Compiler",
+            "Source file"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Part1#p9 架构",
+          "why": "JRE 定义未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which rule must a Java constructor follow?",
+          "o": [
+            "Same name as class and no explicit return type",
+            "Must return int",
+            "Must be static",
+            "Must have one parameter"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Part2#p4 构造器",
+          "why": "构造器规则未考"
+        },
+        {
+          "ty": "single",
+          "t": "When a class declares no constructor, what does the compiler provide?",
+          "o": [
+            "No constructor",
+            "A default constructor with no parameters",
+            "A parameterized constructor",
+            "A compile error"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Part2#p3 构造器",
+          "why": "默认构造器未考"
+        },
+        {
+          "ty": "single",
+          "t": "At which moment is a constructor called?",
+          "o": [
+            "When the class is compiled",
+            "When an instance is created",
+            "When the file is saved",
+            "When the JVM starts"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Part2#p3 构造器",
+          "why": "调用时机未考"
+        },
+        {
+          "ty": "single",
+          "t": "In Java, how are studentName, StudentName and STUDENTNAME treated?",
+          "o": [
+            "As the same identifier",
+            "As three different identifiers",
+            "As keywords",
+            "As invalid names"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch2#p8 标识符",
+          "why": "大小写敏感未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which feature lets the compiler infer a local variable type from the assigned value?",
+          "o": [
+            "final",
+            "var",
+            "static",
+            "const"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch2#p11 var",
+          "why": "var 未考"
+        },
+        {
+          "ty": "single",
+          "t": "How can a programmer make the evaluation order in an expression explicit?",
+          "o": [
+            "Use parentheses",
+            "Remove operators",
+            "Use only int",
+            "Rename variables"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch2#p17 优先级",
+          "why": "优先级未考"
+        },
+        {
+          "ty": "single",
+          "t": "An int is assigned to a double automatically. What is this conversion called?",
+          "o": [
+            "Narrowing",
+            "Widening",
+            "Object casting",
+            "Unboxing"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch2#p22 转换",
+          "why": "widening定义未考"
+        },
+        {
+          "ty": "single",
+          "t": "What is unboxing in Java?",
+          "o": [
+            "Primitive becomes wrapper",
+            "Wrapper becomes primitive",
+            "Bytecode becomes source",
+            "Class becomes interface"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch2#p14 装箱拆箱",
+          "why": "真题只考autoboxing"
+        },
+        {
+          "ty": "single",
+          "t": "Which wrapper class corresponds to the primitive type char?",
+          "o": [
+            "Char",
+            "Character",
+            "String",
+            "CharacterArray"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch2#p13 包装类",
+          "why": "映射未考"
+        },
+        {
+          "ty": "single",
+          "t": "In a switch, execution continues into the next case because break is missing. What is this called?",
+          "o": [
+            "Overloading",
+            "Fall-through",
+            "Encapsulation",
+            "Autoboxing"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch2#p27 switch",
+          "why": "fall-through 未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which syntax makes a switch expression shorter by replacing colons with arrows?",
+          "o": [
+            "Arrow syntax ->",
+            "Colon syntax :",
+            "Equals syntax =",
+            "Semicolon syntax ;"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch2#p28 switch表达式",
+          "why": "arrow syntax 未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which loop checks its condition BEFORE each execution?",
+          "o": [
+            "do...while",
+            "for",
+            "while",
+            "if...else"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Ch2#p31 循环",
+          "why": "while vs do-while 未考"
+        },
+        {
+          "ty": "single",
+          "t": "What does it mean that String values are immutable?",
+          "o": [
+            "They can be resized freely",
+            "Content cannot change after creation",
+            "They store only numbers",
+            "They are always null"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch3#p14 String",
+          "why": "immutable定义未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which text class is both mutable and synchronized?",
+          "o": [
+            "String",
+            "StringBuilder",
+            "StringBuffer",
+            "Integer"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Ch3#p16 String",
+          "why": "StringBuffer 特性"
+        },
+        {
+          "ty": "single",
+          "t": "Which String method checks whether text begins with a given prefix?",
+          "o": [
+            "trim()",
+            "length()",
+            "contains()",
+            "startsWith()"
+          ],
+          "a": [
+            "D"
+          ],
+          "src": "Ch3#p31 String方法",
+          "why": "startsWith 未考"
+        },
+        {
+          "ty": "single",
+          "t": "What is a regular expression used for?",
+          "o": [
+            "Compile Java code",
+            "Check whether text follows a required structure",
+            "Create objects",
+            "Close resources"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch3#p27 regex",
+          "why": "regex定义未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which collection interface stores elements in insertion order and allows duplicates?",
+          "o": [
+            "Set",
+            "List",
+            "Map",
+            "Queue"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch7#p6 集合",
+          "why": "List定义未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which implementation is commonly used when fast random indexed access is required?",
+          "o": [
+            "LinkedList",
+            "ArrayList",
+            "HashSet",
+            "TreeSet"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch7#p7 ArrayList",
+          "why": "ArrayList 用途"
+        },
+        {
+          "ty": "single",
+          "t": "Which statement about HashMap is correct?",
+          "o": [
+            "Guarantees key ordering",
+            "Efficient key lookup, no key ordering",
+            "Stores only values without keys",
+            "Is a List implementation"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch7#p7 HashMap",
+          "why": "HashMap 未考"
+        },
+        {
+          "ty": "single",
+          "t": "When are generic type mistakes detected in Java?",
+          "o": [
+            "At runtime only",
+            "At compile time",
+            "When installed",
+            "Never"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch7#p12 泛型",
+          "why": "编译期检查"
+        },
+        {
+          "ty": "single",
+          "t": "What does type erasure mean?",
+          "o": [
+            "Checked at compile time, not kept as exact runtime type",
+            "All objects become String",
+            "Compiler removes classes",
+            "Generics stop working"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch7#p27 类型擦除",
+          "why": "未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which traversal gives more control such as safe removal during iteration?",
+          "o": [
+            "for-each loop",
+            "Iterator",
+            "System.out.println",
+            "toString"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch7#p27 Iterator",
+          "why": "对比未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which Optional method provides a fallback when the Optional is empty?",
+          "o": [
+            "of()",
+            "get()",
+            "orElse()",
+            "isPresent()"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Ch7#p22 Optional",
+          "why": "orElse 未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which statement about checked exceptions is correct?",
+          "o": [
+            "Verified by compiler, must be handled or declared",
+            "Always programming mistakes",
+            "Compiler ignores them",
+            "Cannot be caught"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch6#p7 异常",
+          "why": "分类未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which exceptions are NOT forced by the compiler to be handled or declared?",
+          "o": [
+            "Checked",
+            "Unchecked",
+            "All exceptions",
+            "Only IOException"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch6#p7 异常",
+          "why": "unchecked 未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which keyword throws an exception object from within a method?",
+          "o": [
+            "throws",
+            "throw",
+            "try",
+            "final"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch6#p11 异常",
+          "why": "throw vs throws"
+        },
+        {
+          "ty": "single",
+          "t": "Which keyword in a method declaration indicates it may propagate an exception?",
+          "o": [
+            "throw",
+            "throws",
+            "catch",
+            "finally"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch6#p11 异常",
+          "why": "throws 未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which base classes can a custom exception extend?",
+          "o": [
+            "Exception or RuntimeException",
+            "String or int",
+            "List or Set",
+            "Object only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch6#p12 自定义异常",
+          "why": "定义未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which interface must a resource implement to be closed by try-with-resources?",
+          "o": [
+            "Runnable",
+            "AutoCloseable",
+            "Comparable",
+            "Serializable"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch6#p14 资源",
+          "why": "AutoCloseable"
+        },
+        {
+          "ty": "single",
+          "t": "In Arrange-Act-Assert, what does 'Act' mean?",
+          "o": [
+            "Prepare object and input",
+            "Call the method being tested",
+            "Check the result",
+            "Report the error"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch6#p24 JUnit",
+          "why": "AAA 未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which methods does a record automatically provide?",
+          "o": [
+            "Only a constructor",
+            "Constructor, accessors, toString, equals, hashCode",
+            "Only getters",
+            "Only main"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch5#p8 record",
+          "why": "自动方法未考"
+        },
+        {
+          "ty": "single",
+          "t": "How are components declared in a record header stored?",
+          "o": [
+            "Public static fields",
+            "Private final fields",
+            "Local variables",
+            "Method parameters"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch5#p8 record",
+          "why": "字段存储未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which modifier allows a permitted subclass of a sealed class to be extended further?",
+          "o": [
+            "final",
+            "non-sealed",
+            "sealed",
+            "private"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch5#p11 sealed",
+          "why": "子类修饰符"
+        },
+        {
+          "ty": "single",
+          "t": "What is the advantage of pattern matching for instanceof?",
+          "o": [
+            "Requires a separate cast",
+            "Creates a typed variable automatically",
+            "Disables type checks",
+            "Works only with int"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch5#p13 模式匹配",
+          "why": "对比未考"
+        },
+        {
+          "ty": "single",
+          "t": "What can an unsafe object cast cause at runtime?",
+          "o": [
+            "NumberFormatException",
+            "ClassCastException",
+            "IOException",
+            "Only NullPointerException"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch5#p19 转换",
+          "why": "ClassCastException"
+        },
+        {
+          "ty": "single",
+          "t": "What is the module descriptor file called in JPMS?",
+          "o": [
+            "module.java",
+            "module-info.java",
+            "package-info.java",
+            "main.java"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch5#p24 模块",
+          "why": "描述符未考"
+        },
+        {
+          "ty": "single",
+          "t": "What does the 'this' keyword refer to in Java?",
+          "o": [
+            "The parent class",
+            "The current class object",
+            "A static method",
+            "The compiler"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch4#p10 this",
+          "why": "this 未考"
+        },
+        {
+          "ty": "single",
+          "t": "What does an import statement allow?",
+          "o": [
+            "Use a class from another package",
+            "Delete a class",
+            "Make a method private",
+            "Start the JVM"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch4#p14 import",
+          "why": "import 未考"
+        },
+        {
+          "ty": "single",
+          "t": "What is method overriding?",
+          "o": [
+            "Multiple methods with same name in one class",
+            "Redefine a superclass method in subclass with same signature",
+            "Make a field private",
+            "Create a constructor"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch4#p19 重写",
+          "why": "overriding 未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which statement about an abstract method is correct?",
+          "o": [
+            "Has a full body",
+            "Has no body and must be implemented by a concrete subclass",
+            "Must be static",
+            "Must be private"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch4#p24 抽象",
+          "why": "抽象方法未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which statement about an abstract class is correct?",
+          "o": [
+            "Can be instantiated directly",
+            "Cannot be instantiated directly",
+            "Cannot contain constructors",
+            "Must have only abstract methods"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch4#p24 抽象",
+          "why": "抽象类未考"
+        },
+        {
+          "ty": "tf",
+          "t": "A default constructor has no parameters.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Part2#p6",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "Unboxing converts a wrapper object back into its primitive value.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch2#p14",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "Checked exceptions are verified by the compiler.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch6#p7",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "The throw keyword is used in a method declaration.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch6#p11",
+          "why": "易错：throws才在声明"
+        },
+        {
+          "ty": "tf",
+          "t": "An abstract class cannot be instantiated directly.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch4#p24",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "Records represent immutable data carriers.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Ch5#p5",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "Generic type information is preserved as exact runtime type information.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Ch7#p27",
+          "why": "易错：类型擦除"
+        },
+        {
+          "ty": "multi",
+          "t": "Which are Java features listed in the introduction? (Select all)",
+          "o": [
+            "Simple",
+            "Portable",
+            "Robust",
+            "Multithreaded",
+            "Unsafe"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "src": "Part1#p4-6",
+          "why": "多选"
+        },
+        {
+          "ty": "multi",
+          "t": "Which are valid wrapper classes? (Select all)",
+          "o": [
+            "Integer",
+            "Double",
+            "Character",
+            "Boolean",
+            "Int"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "src": "Ch2#p13",
+          "why": "多选：Int非法"
+        },
+        {
+          "ty": "multi",
+          "t": "Which are Java collection interfaces? (Select all)",
+          "o": [
+            "List",
+            "Set",
+            "Map",
+            "Queue",
+            "Array"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "src": "Ch7#p6",
+          "why": "多选：Array非接口"
+        },
+        {
+          "ty": "multi",
+          "t": "Which are exception-related keywords? (Select all)",
+          "o": [
+            "try",
+            "catch",
+            "finally",
+            "throw",
+            "final"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "src": "Ch6#p9-11",
+          "why": "多选：final非异常关键字"
+        },
+        {
+          "ty": "multi",
+          "t": "Which classes are mutable text builders? (Select all)",
+          "o": [
+            "StringBuilder",
+            "StringBuffer",
+            "String",
+            "Integer"
+          ],
+          "a": [
+            "A",
+            "B"
+          ],
+          "src": "Ch3#p16",
+          "why": "多选：String不可变"
+        },
+        {
+          "ty": "multi",
+          "t": "Which JUnit assertions are mentioned for testing? (Select all)",
+          "o": [
+            "assertEquals",
+            "assertTrue",
+            "assertThrows",
+            "printLine"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Ch6#p23",
+          "why": "多选"
+        },
+        {
+          "ty": "blank",
+          "t": "Which Java feature means a program runs on any platform without changing code? (Type one word)",
+          "o": [],
+          "a": [
+            "portable"
+          ],
+          "src": "Part1#p5",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which keyword lets the compiler infer a local variable type from its value? (Type one word)",
+          "o": [],
+          "a": [
+            "var"
+          ],
+          "src": "Ch2#p11",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which conversion changes a larger primitive into a smaller type with explicit cast? (Type one word)",
+          "o": [],
+          "a": [
+            "narrowing"
+          ],
+          "src": "Ch5#p19",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which keyword throws an exception object from within a method? (Type one word)",
+          "o": [],
+          "a": [
+            "throw"
+          ],
+          "src": "Ch6#p11",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which test pattern has three parts: Arrange, Act and ___? (Type one word)",
+          "o": [],
+          "a": [
+            "assert"
+          ],
+          "src": "Ch6#p24",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which keyword declares a class that is a blueprint but cannot be instantiated? (Type one word)",
+          "o": [],
+          "a": [
+            "abstract"
+          ],
+          "src": "Ch4#p24",
+          "why": "填空"
+        }
+      ]
+    },
+    {
+      "key": "Web",
+      "questions": [
+        {
+          "ty": "single",
+          "t": "Which tag is used to define the title of a web page shown in the browser tab?",
+          "o": [
+            "<head>",
+            "<title>",
+            "<meta>",
+            "<header>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1",
+          "why": "高频基础"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute of the <img> tag provides alternative text when the image cannot be displayed?",
+          "o": [
+            "src",
+            "alt",
+            "width",
+            "href"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-2",
+          "why": "高频但题库未直接考alt"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag defines a section or division in an HTML document?",
+          "o": [
+            "<span>",
+            "<div>",
+            "<br>",
+            "<hr>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web题库Q19对应",
+          "why": "巩固"
+        },
+        {
+          "ty": "single",
+          "t": "Which HTML tag creates an ordered list?",
+          "o": [
+            "<ul>",
+            "<ol>",
+            "<li>",
+            "<dl>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "盲区 ol",
+          "why": "PPT未系统列出"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to insert a single line break?",
+          "o": [
+            "<br>",
+            "<hr>",
+            "<p>",
+            "<div>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "盲区 br",
+          "why": "题库Q7，PPT未列"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property sets the space between the table content and its cell border?",
+          "o": [
+            "margin",
+            "padding",
+            "border",
+            "spacing"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web表格 #p30",
+          "why": "易混margin/padding"
+        },
+        {
+          "ty": "single",
+          "t": "Which selector has the HIGHEST priority (specificity) in CSS?",
+          "o": [
+            "Inline style",
+            "ID selector",
+            "Class selector",
+            "Element selector"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch2",
+          "why": "题库Q33"
+        },
+        {
+          "ty": "single",
+          "t": "Which symbol is used for an ID selector in CSS?",
+          "o": [
+            ".",
+            "#",
+            ",",
+            ":"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2",
+          "why": "题库Q37"
+        },
+        {
+          "ty": "single",
+          "t": "Which of the following is the correct order of CSS hyperlink states?",
+          "o": [
+            "link, hover, visited, active",
+            "link, visited, hover, active",
+            "visited, link, active, hover",
+            "hover, link, active, visited"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2",
+          "why": "LoVe HAte"
+        },
+        {
+          "ty": "single",
+          "t": "Which HTML tag is used to add JavaScript to a document?",
+          "o": [
+            "<script>",
+            "<style>",
+            "<link>",
+            "<js>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch4-2",
+          "why": "高频"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute in the <a> tag specifies the URL of the page to open on click?",
+          "o": [
+            "src",
+            "href",
+            "alt",
+            "target"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1",
+          "why": "高频"
+        },
+        {
+          "ty": "single",
+          "t": "How many heading levels (h1 to hN) are defined in HTML?",
+          "o": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Web Ch1",
+          "why": "题库Q16"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag is used to specify a base URL for all relative links on a page?",
+          "o": [
+            "<base>",
+            "<link>",
+            "<meta>",
+            "<head>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch1#p13",
+          "why": "题库Q11"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag measures data and displays a progress bar in HTML?",
+          "o": [
+            "<progress>",
+            "<meter>",
+            "<bar>",
+            "<scale>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-2#p20",
+          "why": "题库Q12 meter"
+        },
+        {
+          "ty": "single",
+          "t": "Which form attribute specifies how data is submitted (e.g. get or post)?",
+          "o": [
+            "action",
+            "method",
+            "target",
+            "autocomplete"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1",
+          "why": "表单考点"
+        },
+        {
+          "ty": "single",
+          "t": "Which <input> type is used to enter a password that masks the characters?",
+          "o": [
+            "text",
+            "password",
+            "email",
+            "hidden"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1",
+          "why": "表单考点"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag provides alternate content for browsers that do NOT support client-side scripting?",
+          "o": [
+            "<script>",
+            "<noscript>",
+            "<canvas>",
+            "<meta>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1",
+          "why": "题库Q41"
+        },
+        {
+          "ty": "tf",
+          "t": "The <br> tag is an empty tag and does not require a closing tag.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web基础",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "An ID selector can be used on multiple elements on the same page.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2",
+          "why": "ID唯一"
+        },
+        {
+          "ty": "tf",
+          "t": "External CSS always has higher priority than inline style.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2",
+          "why": "inline最高"
+        },
+        {
+          "ty": "tf",
+          "t": "The <video> tag can be used to embed an MP4 file in HTML.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "盲区 video",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "In a table, <th> defines a header cell while <td> defines a standard data cell.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch3",
+          "why": "判断题"
+        },
+        {
+          "ty": "multi",
+          "t": "Which of the following are valid image formats for the HTML <img> tag? (Select all that apply)",
+          "o": [
+            "JPG",
+            "PNG",
+            "GIF",
+            "EXE"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Web题库Q10",
+          "why": "多选"
+        },
+        {
+          "ty": "multi",
+          "t": "Which tags are used to create lists in HTML? (Select all that apply)",
+          "o": [
+            "<ul>",
+            "<ol>",
+            "<li>",
+            "<table>"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Web Ch2/Ch4",
+          "why": "多选"
+        },
+        {
+          "ty": "multi",
+          "t": "Which are valid CSS selectors? (Select all that apply)",
+          "o": [
+            "ID selector (#)",
+            "Class selector (.)",
+            "Grouping selector (,)",
+            "Function selector ()"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Web Ch2",
+          "why": "多选"
+        },
+        {
+          "ty": "blank",
+          "t": "Which HTML attribute sets the source path of an image? (Type one word)",
+          "o": [],
+          "a": [
+            "src"
+          ],
+          "src": "Web Ch1-2",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which CSS property changes the text color? (Type one word)",
+          "o": [],
+          "a": [
+            "color"
+          ],
+          "src": "Web Ch2",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which attribute merges four rows into a single table cell? (Type one word)",
+          "o": [],
+          "a": [
+            "rowspan"
+          ],
+          "src": "Web Ch3",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which HTML tag inserts a hyperlink? (Type one word, no brackets)",
+          "o": [],
+          "a": [
+            "a"
+          ],
+          "src": "Web Ch1",
+          "why": "填空"
+        },
+        {
+          "ty": "single",
+          "t": "What does HTML stand for?",
+          "o": [
+            "HyperText Markup Language",
+            "Hyper Transfer Markup Language",
+            "High Text Markup Language",
+            "HyperText Marking Language"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch1-1#p2",
+          "why": "全称未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which type of web page has fixed content that changes only when the file is edited?",
+          "o": [
+            "Dynamic",
+            "Static",
+            "Interactive",
+            "Server-side"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p4",
+          "why": "静态动态未考"
+        },
+        {
+          "ty": "single",
+          "t": "What is the World Wide Web (WWW)?",
+          "o": [
+            "A global network of computers",
+            "A system of interlinked pages accessed over the Internet",
+            "A programming language",
+            "A web browser"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p5",
+          "why": "Internet vs WWW"
+        },
+        {
+          "ty": "single",
+          "t": "Which tool writes and edits HTML manually with syntax highlighting?",
+          "o": [
+            "Graphic editor",
+            "Text editor",
+            "Browser",
+            "Server"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p9",
+          "why": "编辑器未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which tool designs pages visually by drag and drop without manual coding?",
+          "o": [
+            "Text editor",
+            "Graphic editor",
+            "Compiler",
+            "Terminal"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p9",
+          "why": "编辑器未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag provides keywords and description for search engines?",
+          "o": [
+            "<base>",
+            "<meta>",
+            "<title>",
+            "<body>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p12",
+          "why": "meta SEO"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag connects an external CSS file to an HTML document?",
+          "o": [
+            "<style>",
+            "<script>",
+            "<link>",
+            "<meta>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Web Ch1-1#p15",
+          "why": "link 未考"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag defines CSS directly inside an HTML document?",
+          "o": [
+            "<link>",
+            "<style>",
+            "<css>",
+            "<head>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p16",
+          "why": "style 内部"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag defines a paragraph of text?",
+          "o": [
+            "<h1>",
+            "<p>",
+            "<div>",
+            "<br>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p8",
+          "why": "p 标签"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag represents the main heading of a page?",
+          "o": [
+            "<h6>",
+            "<h1>",
+            "<title>",
+            "<head>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p8",
+          "why": "h1"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag applies styles to inline elements?",
+          "o": [
+            "<div>",
+            "<span>",
+            "<p>",
+            "<br>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p19",
+          "why": "span"
+        },
+        {
+          "ty": "single",
+          "t": "How many types of lists are used in HTML?",
+          "o": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p20",
+          "why": "列表类型数"
+        },
+        {
+          "ty": "single",
+          "t": "Which statement about <img> is correct?",
+          "o": [
+            "Needs a closing </img>",
+            "Self-closing, requires src and alt",
+            "Only shows JPG",
+            "Must be inside a table"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-2#p15",
+          "why": "img 自闭合"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag specifies a scalar measurement within a known range?",
+          "o": [
+            "<progress>",
+            "<meter>",
+            "<bar>",
+            "<measure>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-2#p20",
+          "why": "meter"
+        },
+        {
+          "ty": "single",
+          "t": "What does CSS stand for?",
+          "o": [
+            "Cascading Style Sheets",
+            "Computer Style Sheets",
+            "Creative Style Script",
+            "Cascading Script Styles"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch2-1#p2",
+          "why": "CSS全称"
+        },
+        {
+          "ty": "single",
+          "t": "What is the correct basic CSS rule syntax?",
+          "o": [
+            "property: selector;",
+            "selector {property: value;}",
+            "value {selector: property;}",
+            "selector = property + value"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2-1#p2",
+          "why": "CSS语法"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property sets the size of text?",
+          "o": [
+            "font-family",
+            "font-size",
+            "font-style",
+            "color"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2-1#p18",
+          "why": "font-size"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property controls horizontal alignment of text?",
+          "o": [
+            "font-family",
+            "text-align",
+            "color",
+            "background"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2-1#p18",
+          "why": "text-align"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property specifies the background color or image of an element?",
+          "o": [
+            "color",
+            "background",
+            "border",
+            "padding"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2-1#p26",
+          "why": "background"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property specifies whether an element is visible?",
+          "o": [
+            "display",
+            "visibility",
+            "float",
+            "opacity"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2-1#p28",
+          "why": "visibility"
+        },
+        {
+          "ty": "single",
+          "t": "Which CSS property places an element to the left or right margin?",
+          "o": [
+            "display",
+            "float",
+            "visibility",
+            "position"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch2-1#p29",
+          "why": "float"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag defines the header section (column titles) of a table?",
+          "o": [
+            "<tbody>",
+            "<tfoot>",
+            "<thead>",
+            "<caption>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Web Ch3#p3",
+          "why": "thead"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag groups the main body rows of a table?",
+          "o": [
+            "<thead>",
+            "<tbody>",
+            "<tfoot>",
+            "<th>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch3#p5",
+          "why": "tbody"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag defines a footer section for a table?",
+          "o": [
+            "<thead>",
+            "<tbody>",
+            "<tfoot>",
+            "<caption>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Web Ch3#p15",
+          "why": "tfoot"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute makes a single cell span across multiple columns?",
+          "o": [
+            "rowspan",
+            "colspan",
+            "span",
+            "width"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch3#p8",
+          "why": "colspan"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag creates a row in a table?",
+          "o": [
+            "<td>",
+            "<th>",
+            "<tr>",
+            "<table>"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Web Ch3#p5",
+          "why": "tr"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag embeds one HTML page within another?",
+          "o": [
+            "<frame>",
+            "<iframe>",
+            "<embed>",
+            "<object>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch3#p23",
+          "why": "iframe"
+        },
+        {
+          "ty": "single",
+          "t": "Which form attribute specifies a unique name for the form?",
+          "o": [
+            "id",
+            "name",
+            "action",
+            "method"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p5",
+          "why": "form name"
+        },
+        {
+          "ty": "single",
+          "t": "Which form attribute specifies the URL to which contents are submitted?",
+          "o": [
+            "method",
+            "action",
+            "name",
+            "target"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p5",
+          "why": "action"
+        },
+        {
+          "ty": "single",
+          "t": "What is the default value of the form method attribute?",
+          "o": [
+            "post",
+            "get",
+            "put",
+            "send"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p6",
+          "why": "method默认"
+        },
+        {
+          "ty": "single",
+          "t": "Which form attribute tells the browser NOT to validate data on submission?",
+          "o": [
+            "autocomplete",
+            "novalidate",
+            "required",
+            "method"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p8",
+          "why": "novalidate"
+        },
+        {
+          "ty": "single",
+          "t": "Which input type creates radio buttons where only one option is selected?",
+          "o": [
+            "checkbox",
+            "radio",
+            "text",
+            "button"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p12",
+          "why": "radio"
+        },
+        {
+          "ty": "single",
+          "t": "Which input type allows multiple selections?",
+          "o": [
+            "radio",
+            "checkbox",
+            "hidden",
+            "submit"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p12",
+          "why": "checkbox"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute pre-selects a radio button or checkbox?",
+          "o": [
+            "value",
+            "checked",
+            "required",
+            "autofocus"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p12",
+          "why": "checked"
+        },
+        {
+          "ty": "single",
+          "t": "Which input type clears all fields back to default values?",
+          "o": [
+            "submit",
+            "reset",
+            "button",
+            "hidden"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p14",
+          "why": "reset"
+        },
+        {
+          "ty": "single",
+          "t": "For button/reset/submit, what does the value attribute define?",
+          "o": [
+            "Default field text",
+            "Text shown on the button",
+            "Submitted URL",
+            "Field name"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p20",
+          "why": "value"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute means an input must not be left empty when submitting?",
+          "o": [
+            "autofocus",
+            "required",
+            "autocomplete",
+            "novalidate"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p21",
+          "why": "required"
+        },
+        {
+          "ty": "single",
+          "t": "Which attribute gives focus to an element when the page loads?",
+          "o": [
+            "required",
+            "autofocus",
+            "value",
+            "checked"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p21",
+          "why": "autofocus"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag creates a list of predefined options for an input?",
+          "o": [
+            "<select>",
+            "<datalist>",
+            "<output>",
+            "<fieldset>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p31",
+          "why": "datalist"
+        },
+        {
+          "ty": "single",
+          "t": "Which tag represents the result of a calculation?",
+          "o": [
+            "<datalist>",
+            "<output>",
+            "<button>",
+            "<label>"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-1#p34",
+          "why": "output"
+        },
+        {
+          "ty": "single",
+          "t": "What kind of language is JavaScript?",
+          "o": [
+            "Compiled systems language",
+            "High-level interpreted scripting language",
+            "Markup language",
+            "Database query language"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-2#p2",
+          "why": "JS定义"
+        },
+        {
+          "ty": "single",
+          "t": "In JavaScript, what is a statement?",
+          "o": [
+            "A comment line",
+            "A complete instruction telling the browser to do something",
+            "A variable name",
+            "An HTML tag"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-2#p8",
+          "why": "statement"
+        },
+        {
+          "ty": "single",
+          "t": "What is a variable in JavaScript?",
+          "o": [
+            "A container that holds a value",
+            "A type of browser",
+            "A CSS rule",
+            "An HTML tag"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch4-2#p10",
+          "why": "variable"
+        },
+        {
+          "ty": "single",
+          "t": "Why are functions used in JavaScript?",
+          "o": [
+            "Code callable many times without repetition",
+            "To style text",
+            "To create tables",
+            "To close the browser"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch4-2#p15",
+          "why": "function"
+        },
+        {
+          "ty": "single",
+          "t": "What does DOM allow JavaScript to do?",
+          "o": [
+            "Read and manipulate page content",
+            "Compile Java code",
+            "Style with CSS only",
+            "Store databases"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch4-2#p18",
+          "why": "DOM"
+        },
+        {
+          "ty": "single",
+          "t": "What is jQuery?",
+          "o": [
+            "A JS library to enhance pages and handle events",
+            "A CSS framework",
+            "A web server",
+            "A database"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch5#p2",
+          "why": "jQuery定义"
+        },
+        {
+          "ty": "single",
+          "t": "What does the '$()' syntax in jQuery represent?",
+          "o": [
+            "A CSS property",
+            "Selecting elements and performing an action",
+            "A Java keyword",
+            "A table tag"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch5#p4",
+          "why": "jQuery语法"
+        },
+        {
+          "ty": "single",
+          "t": "Which jQuery function makes an element disappear on an event?",
+          "o": [
+            "show()",
+            "hide()",
+            "fade()",
+            "slide()"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch5#p10",
+          "why": "hide"
+        },
+        {
+          "ty": "single",
+          "t": "Which jQuery function switches between showing and hiding an element?",
+          "o": [
+            "hide()",
+            "show()",
+            "toggle()",
+            "animate()"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Web Ch5#p12",
+          "why": "toggle"
+        },
+        {
+          "ty": "single",
+          "t": "What is Vue primarily used for?",
+          "o": [
+            "Building UIs as a JS framework",
+            "Writing HTML tags only",
+            "Managing databases",
+            "Compiling Java"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch6#p11",
+          "why": "Vue定义"
+        },
+        {
+          "ty": "single",
+          "t": "Which Vue directive binds values to HTML attributes?",
+          "o": [
+            "v-on",
+            "v-bind",
+            "v-if",
+            "v-for"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch6#p4",
+          "why": "v-bind"
+        },
+        {
+          "ty": "single",
+          "t": "Which Vue directive listens to events on DOM elements?",
+          "o": [
+            "v-bind",
+            "v-on",
+            "v-show",
+            "v-html"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch6#p4",
+          "why": "v-on"
+        },
+        {
+          "ty": "single",
+          "t": "Which syntax is used for interpolation in Vue.js?",
+          "o": [
+            "{{ }}",
+            "<% %>",
+            "${}",
+            "[[ ]]"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch6#p5",
+          "why": "插值"
+        },
+        {
+          "ty": "tf",
+          "t": "The <meta> tag can provide keywords for search engines.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch1-1#p12",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "The <link> tag defines CSS directly inside an HTML document.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch1-1#p15",
+          "why": "易错：link是外部"
+        },
+        {
+          "ty": "tf",
+          "t": "The <span> tag applies styles to inline elements.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch1-1#p19",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "The <tfoot> tag defines a footer section for a table.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch3#p15",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "colspan merges a cell across multiple rows.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch3#p8",
+          "why": "易错：colspan跨列"
+        },
+        {
+          "ty": "tf",
+          "t": "The default form method is get.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web Ch4-1#p6",
+          "why": "判断题"
+        },
+        {
+          "ty": "tf",
+          "t": "JavaScript is a compiled language.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Web Ch4-2#p2",
+          "why": "易错：解释型"
+        },
+        {
+          "ty": "multi",
+          "t": "Which tags are used for table structure? (Select all)",
+          "o": [
+            "<thead>",
+            "<tbody>",
+            "<tfoot>",
+            "<caption>",
+            "<table>"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "src": "Web Ch3",
+          "why": "多选"
+        },
+        {
+          "ty": "multi",
+          "t": "Which are valid form input types? (Select all)",
+          "o": [
+            "radio",
+            "checkbox",
+            "password",
+            "email",
+            "table"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "src": "Web Ch4-1",
+          "why": "多选：table非法"
+        },
+        {
+          "ty": "multi",
+          "t": "Which are built-in Vue directives? (Select all)",
+          "o": [
+            "v-if",
+            "v-for",
+            "v-model",
+            "v-bind",
+            "v-while"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "src": "Web Ch6#p6",
+          "why": "多选：v-while不存在"
+        },
+        {
+          "ty": "multi",
+          "t": "Which jQuery effects are predefined? (Select all)",
+          "o": [
+            "hide()",
+            "show()",
+            "toggle()",
+            "fade()",
+            "compile()"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "src": "Web Ch5#p10-15",
+          "why": "多选"
+        },
+        {
+          "ty": "blank",
+          "t": "What does HTML stand for? (Type three words)",
+          "o": [],
+          "a": [
+            "hypertext markup language|hyper text markup language"
+          ],
+          "src": "Web Ch1-1#p2",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which tag connects an external CSS file? (Type one word, no brackets)",
+          "o": [],
+          "a": [
+            "link"
+          ],
+          "src": "Web Ch1-1#p15",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which CSS property sets the size of text? (Type one word)",
+          "o": [],
+          "a": [
+            "font-size"
+          ],
+          "src": "Web Ch2-1#p18",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which tag defines the header section of a table with column titles? (Type one word)",
+          "o": [],
+          "a": [
+            "thead"
+          ],
+          "src": "Web Ch3#p3",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which form attribute specifies where form data is submitted? (Type one word)",
+          "o": [],
+          "a": [
+            "action"
+          ],
+          "src": "Web Ch4-1#p5",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which jQuery function shows a hidden element? (Type one word)",
+          "o": [],
+          "a": [
+            "show|show()"
+          ],
+          "src": "Web Ch5#p11",
+          "why": "填空"
+        },
+        {
+          "ty": "blank",
+          "t": "Which Vue directive listens to events? (Type one word)",
+          "o": [],
+          "a": [
+            "v-on"
+          ],
+          "src": "Web Ch6#p4",
+          "why": "填空"
+        },
+        {
+          "ty": "single",
+          "t": "In Vue.js, which directive is added to a DOM element to handle an event?",
+          "o": [
+            "v-bind",
+            "v-on",
+            "v-if",
+            "v-for"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p2 v-on 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "What is the convenient shorthand for the v-on directive?",
+          "o": [
+            "#",
+            "@",
+            "$",
+            "&"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p2 @ 简写"
+        },
+        {
+          "ty": "multi",
+          "t": "Which of the following are common Vue.js DOM events that can be handled? (Select all that apply)",
+          "o": [
+            "Submit",
+            "keyup",
+            "mouseover",
+            "render"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p3 事件类型列表"
+        },
+        {
+          "ty": "blank",
+          "t": "Which shorthand symbol replaces 'v-on:' in a Vue template? (Type one character)",
+          "o": [],
+          "a": [
+            "@"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p2 @ 简写"
+        },
+        {
+          "ty": "single",
+          "t": "To handle a click on a button in Vue, which template code is correct?",
+          "o": [
+            "<button v-on:click='clickHandler'></button>",
+            "<button v-bind:click='clickHandler'></button>",
+            "<button v-if:click='clickHandler'></button>",
+            "<button v-for:click='clickHandler'></button>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p2 代码示例"
+        },
+        {
+          "ty": "single",
+          "t": "In Vue, you can use ____ instead of the v-on directive.",
+          "o": [
+            "the @ symbol",
+            "the # symbol",
+            "the $ symbol",
+            "the * symbol"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p2 简写定义"
+        },
+        {
+          "ty": "single",
+          "t": "In the click event example, which method is called when the button is clicked?",
+          "o": [
+            "add",
+            "total",
+            "num1",
+            "mount"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p4 v-on:click='add'"
+        },
+        {
+          "ty": "single",
+          "t": "Given num1 = 100 and num2 = 50, what value is assigned to total when add() runs?",
+          "o": [
+            "100",
+            "50",
+            "150",
+            "0"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p4 代码运算"
+        },
+        {
+          "ty": "tf",
+          "t": "In the click event example, the add() method is assigned to the button through v-on:click.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p4 事件绑定"
+        },
+        {
+          "ty": "single",
+          "t": "Which Vue method mounts the application to '#app' in the example?",
+          "o": [
+            "createApp().mount()",
+            "data()",
+            "methods()",
+            "v-on()"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p4 mount"
+        },
+        {
+          "ty": "multi",
+          "t": "Which of the following are valid event modifiers available on v-on? (Select all that apply)",
+          "o": [
+            ".once",
+            ".prevent",
+            ".stop",
+            ".sync"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p5 修饰符列表"
+        },
+        {
+          "ty": "single",
+          "t": "Which event modifier allows an event to execute only once?",
+          "o": [
+            ".prevent",
+            ".once",
+            ".stop",
+            ".self"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p5 .once 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "Which event modifier is used to call event.preventDefault() inside a handler?",
+          "o": [
+            ".once",
+            ".stop",
+            ".prevent",
+            ".capture"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p5 preventDefault"
+        },
+        {
+          "ty": "single",
+          "t": "Which event modifier is used to call event.stopPropagation() inside a handler?",
+          "o": [
+            ".stop",
+            ".once",
+            ".passive",
+            ".self"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p5 stopPropagation"
+        },
+        {
+          "ty": "tf",
+          "t": "To call an event modifier in Vue, you must add a dot operator before the modifier name.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p5 点运算符"
+        },
+        {
+          "ty": "blank",
+          "t": "Which event modifier makes a button clickable only once? (Type one word)",
+          "o": [],
+          "a": [
+            "once"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p5 .once"
+        },
+        {
+          "ty": "single",
+          "t": "The .prevent modifier is especially useful for preventing which default browser behaviors?",
+          "o": [
+            "Animations",
+            "Form submissions and link navigations",
+            "Keyboard input",
+            "CSS transitions"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p7 .prevent 用途"
+        },
+        {
+          "ty": "single",
+          "t": "Which button in the .once example can be clicked only once?",
+          "o": [
+            "Just once clickable",
+            "Click Me anytime",
+            "Both buttons",
+            "Neither button"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p6 示例"
+        },
+        {
+          "ty": "multi",
+          "t": "Which event modifiers relate to capturing, the element itself, and passive listeners? (Select all that apply)",
+          "o": [
+            ".capture",
+            ".self",
+            ".passive",
+            ".enter"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p5 修饰符 vs 按键修饰符"
+        },
+        {
+          "ty": "single",
+          "t": "Which event modifier is used when you do not want a link to open its url on click?",
+          "o": [
+            ".once",
+            ".prevent",
+            ".stop",
+            ".self"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p7 .prevent 例"
+        },
+        {
+          "ty": "single",
+          "t": "In Vue.js, key modifiers are mainly used when listening for which kind of events?",
+          "o": [
+            "Mouse events",
+            "Keyboard events",
+            "Touch events",
+            "Drag events"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p8 按键修饰符定义"
+        },
+        {
+          "ty": "single",
+          "t": "Which syntax calls a method only when the Enter key is pressed on a textbox?",
+          "o": [
+            "v-on:click.enter",
+            "v-on:keyup.enter",
+            "v-on:keyup.esc",
+            "v-bind:keyup.enter"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p8 语法"
+        },
+        {
+          "ty": "multi",
+          "t": "Which of the following are valid key modifiers in Vue.js? (Select all that apply)",
+          "o": [
+            ".enter",
+            ".tab",
+            ".delete",
+            ".hover"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p10 按键列表"
+        },
+        {
+          "ty": "single",
+          "t": "Which key modifier reads both the 'Delete' and 'Backspace' keys?",
+          "o": [
+            ".esc",
+            ".delete",
+            ".tab",
+            ".space"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p10 .delete 注释"
+        },
+        {
+          "ty": "blank",
+          "t": "Which key modifier is used to respond to the Escape key? (Type one word)",
+          "o": [],
+          "a": [
+            "esc"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p10 .esc"
+        },
+        {
+          "ty": "multi",
+          "t": "Which arrow-direction key modifiers are available in Vue? (Select all that apply)",
+          "o": [
+            ".up",
+            ".down",
+            ".left",
+            ".top"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p10 方向键"
+        },
+        {
+          "ty": "tf",
+          "t": "The keyup.enter modifier calls the handler on every keystroke regardless of which key is pressed.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p8-9 只在 enter 时触发"
+        },
+        {
+          "ty": "tf",
+          "t": "The .delete key modifier reads only the Delete key and not Backspace.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p10 注释"
+        },
+        {
+          "ty": "single",
+          "t": "What does event.target.value capture in the keyup.enter example?",
+          "o": [
+            "The button text",
+            "The textbox input value",
+            "The page title",
+            "The element id"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p8 代码"
+        },
+        {
+          "ty": "single",
+          "t": "Custom events are used when we need to tell the ____ that we want to make changes in the child component.",
+          "o": [
+            "child component",
+            "parent component",
+            "root DOM",
+            "browser"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p11 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "Which method is used in the example to call the parent component method?",
+          "o": [
+            "$emit",
+            "$on",
+            "$refs",
+            "props"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p14 $emit 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "In this.$emit('showlanguage', lng), what is lng?",
+          "o": [
+            "The event name",
+            "A parameter passed to the parent method",
+            "The component name",
+            "The prop name"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p14 参数传递"
+        },
+        {
+          "ty": "single",
+          "t": "In a child component definition, which property declares the values bound from the parent?",
+          "o": [
+            "data",
+            "methods",
+            "props",
+            "template"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p11 props"
+        },
+        {
+          "ty": "multi",
+          "t": "Which directives are used in the custom-event example template? (Select all that apply)",
+          "o": [
+            "v-for",
+            "v-bind",
+            "v-on",
+            "v-model"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p11 模板"
+        },
+        {
+          "ty": "tf",
+          "t": "In the custom event example, v-for loops over the languages array.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p13 解释"
+        },
+        {
+          "ty": "blank",
+          "t": "Which property is used by a child component to receive values from its parent? (Type one word)",
+          "o": [],
+          "a": [
+            "props"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p11 props"
+        },
+        {
+          "ty": "single",
+          "t": "Which directive conditionally renders a block only if its expression returns a true value?",
+          "o": [
+            "v-show",
+            "v-else",
+            "v-if",
+            "v-for"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p16 v-if 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "Which directive allows you to customize what happens when a condition is false?",
+          "o": [
+            "v-if",
+            "v-else",
+            "v-show",
+            "v-bind"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p18 v-else 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "What is the key difference between v-if and v-show?",
+          "o": [
+            "v-if hides with display:none; v-show removes from the DOM",
+            "v-if removes/adds the element in the DOM; v-show toggles display:none",
+            "They are identical",
+            "v-show only works with buttons"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p20 区别定义句"
+        },
+        {
+          "ty": "tf",
+          "t": "When the condition is false, v-if removes the HTML element from the DOM.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p20 v-if"
+        },
+        {
+          "ty": "tf",
+          "t": "When the condition is false, v-show removes the HTML element from the DOM.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p20 v-show 只是 display:none"
+        },
+        {
+          "ty": "blank",
+          "t": "v-show hides an element by setting its display property to ____. (Type one word)",
+          "o": [],
+          "a": [
+            "none"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p20 display:none"
+        },
+        {
+          "ty": "single",
+          "t": "Which framework is described as 'a progressive framework for building user interfaces'?",
+          "o": [
+            "Angular",
+            "Vue.js",
+            "jQuery",
+            "React"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p16 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "The core library of Vue.js is focused on which layer only?",
+          "o": [
+            "view layer",
+            "data layer",
+            "network layer",
+            "storage layer"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p16 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "Which conditional-rendering check hides an element with display:none rather than removing it?",
+          "o": [
+            "if",
+            "if-else",
+            "show",
+            "for"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p16 show"
+        },
+        {
+          "ty": "single",
+          "t": "Which directive is used to render a list of items based on an array?",
+          "o": [
+            "v-if",
+            "v-show",
+            "v-for",
+            "v-bind"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p23 v-for 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "In the v-for syntax 'item in items', what is 'items'?",
+          "o": [
+            "An alias for the element",
+            "The source data array",
+            "A CSS class",
+            "A method name"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p23 语法解释"
+        },
+        {
+          "ty": "single",
+          "t": "In the v-for syntax 'item in items', what does the alias 'item' stand for?",
+          "o": [
+            "The source array",
+            "An alias for the array element being iterated",
+            "The index only",
+            "The component name"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p23 语法解释"
+        },
+        {
+          "ty": "blank",
+          "t": "In Vue list rendering, complete the special syntax: item ___ items (Type one word)",
+          "o": [],
+          "a": [
+            "in"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p23 item in items"
+        },
+        {
+          "ty": "tf",
+          "t": "v-for is used to traverse over an object and display the required data.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p22 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "Which Vue element is used as a wrapper to apply transition effects?",
+          "o": [
+            "<transition>",
+            "<animation>",
+            "<effect>",
+            "<animate>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p27 语法"
+        },
+        {
+          "ty": "single",
+          "t": "Which transition class is called initially before the element is updated or added (the starting state)?",
+          "o": [
+            "v-enter-active",
+            "v-enter",
+            "v-leave",
+            "v-leave-active"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p29 v-enter 定义"
+        },
+        {
+          "ty": "single",
+          "t": "Which transition class defines the delay, duration, and easing curve for the entering phase?",
+          "o": [
+            "v-enter",
+            "v-leave",
+            "v-enter-active",
+            "v-leave-active"
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p29 v-enter-active 定义"
+        },
+        {
+          "ty": "single",
+          "t": "Which transition class is applied during the leaving phase and removed when the transition is done?",
+          "o": [
+            "v-enter",
+            "v-enter-active",
+            "v-leave",
+            "v-leave-active"
+          ],
+          "a": [
+            "D"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p29 v-leave-active 定义"
+        },
+        {
+          "ty": "multi",
+          "t": "Which of the following are transition classes in Vue? (Select all that apply)",
+          "o": [
+            "v-enter",
+            "v-enter-active",
+            "v-leave",
+            "v-leave-active",
+            "v-bind"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p29 类列表"
+        },
+        {
+          "ty": "single",
+          "t": "If a transition is named 'fade', what does the entering class become?",
+          "o": [
+            "v-enter",
+            "fade-enter",
+            "enter-fade",
+            "fade-enter-active"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p29 前缀规则"
+        },
+        {
+          "ty": "single",
+          "t": "Which third-party CSS animation library is mentioned as integrable with Vue transitions?",
+          "o": [
+            "Bootstrap",
+            "Animate.css",
+            "Velocity.js",
+            "jQuery UI"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p27/p36 Animate.css"
+        },
+        {
+          "ty": "single",
+          "t": "Which third-party JavaScript animation library is mentioned as integrable?",
+          "o": [
+            "Animate.css",
+            "Velocity.js",
+            "jQuery",
+            "React"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p27 Velocity.js"
+        },
+        {
+          "ty": "multi",
+          "t": "Which attributes can be added to the transition element to specify custom transition classes? (Select all that apply)",
+          "o": [
+            "enter-class",
+            "enter-active-class",
+            "leave-active-class",
+            "data-class"
+          ],
+          "a": [
+            "A",
+            "B",
+            "C"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p34 自定义类属性"
+        },
+        {
+          "ty": "single",
+          "t": "Custom transition classes are generally used when working with an external CSS library such as ____.",
+          "o": [
+            "Animate.css",
+            "Bootstrap",
+            "Normalize.css",
+            "Foundation"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p34 用途"
+        },
+        {
+          "ty": "blank",
+          "t": "In the fade transition example, how many seconds does the opacity transition take? (Type a number)",
+          "o": [],
+          "a": [
+            "3"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p28 transition: opacity 3s"
+        },
+        {
+          "ty": "tf",
+          "t": "Animation classes in Vue are applied in the same way as transition classes.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p31 定义句"
+        },
+        {
+          "ty": "single",
+          "t": "In the animation example, what does @keyframes shift-in rotate the image from and to?",
+          "o": [
+            "0 to 180 degrees",
+            "0 to 360 degrees",
+            "90 to 360 degrees",
+            "0 to 90 degrees"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Vue Part2 PPT",
+          "why": "p31-33 keyframes"
+        }
+      ]
+    }
+  ]
+}
