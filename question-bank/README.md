@@ -22,7 +22,7 @@
 
 | 文件 | 内容 |
 | :--- | :--- |
-| [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**题型完全对齐考试题型图**：单选/填空/判断/配对/简答〔描述·论述·长答〕，无多选题；填空题支持多空题逐空判分；模拟考试按图组卷计分） |
+| [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**题型完全对齐考试题型图**：单选/填空/判断/配对/简答〔描述·论述·长答〕，无多选题；填空题支持多空题逐空判分；模拟考试按图组卷计分；题目卡顶部有**复制题目**与**✦ 豆包搜题**按钮） |
 | [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 136 预测 + 179 教师 = 375 题） |
 | [web-question-bank.md](web-question-bank.md) | Web 题库（45 真题 + 166 预测 + 108 教师 = 319 题） |
 | [java-question-bank.json](java-question-bank.json) | Java 结构化数据 |
@@ -30,6 +30,7 @@
 | [teacher-questions.json](teacher-questions.json) | **287 道教师原题源数据**（docx 176 + 两份 Java 复习 PDF 111，去重后带标准答案，可编辑后再重建） |
 | [predicted-questions.json](predicted-questions.json) | **302 道英文预测题源数据**（Java 136 + Web 166；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
 | [PPT考点全解析.md](PPT考点全解析.md) | 17 个课件的考点解析 + 题号映射 |
+| [豆包搜题助手/](豆包搜题助手/) | Chrome/Edge 扩展：装好后点「✦ 豆包搜题」→ 豆包页面自动填入题目并发送（见 [安装说明](豆包搜题助手/安装说明.md)） |
 | [raw-questions-2026-12-16.json](raw-questions-2026-12-16.json) | 7 场考试接口原始返回（140 条） |
 
 ## 三、统计

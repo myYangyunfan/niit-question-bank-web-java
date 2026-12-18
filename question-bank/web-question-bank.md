@@ -2784,7 +2784,7 @@
 
 # 补充教师题
 
-> 以下 108 题为教师题（多题型），非平台真题，供冲刺练习。
+> 以下 129 题为教师题（多题型），非平台真题，供冲刺练习。
 
 
 ## 212. [单选] Which tag is used to create the largest heading?
@@ -4243,5 +4243,202 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 ```
 **来源**：教师题库 Q117 · 教师简答 20    /    补充说明
 **说明**：教师原题（带标准答案）
+
+---
+
+## 320. [判断] HTML stands for HyperText Markup Language.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web 复习 PDF · 判断 #01
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 321. [判断] The action attribute of a <form> specifies where the form data is sent.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web 复习 PDF · 判断 #02
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 322. [判断] In CSS, the padding property controls the space between the content and the border.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web 复习 PDF · 判断 #03
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 323. [判断] jQuery is a JavaScript library that simplifies HTML document traversal and manipulation.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web 复习 PDF · 判断 #04
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 324. [填空] The <________> element is used to insert a line break in an HTML document.
+
+
+**正确答案**：<br> / br
+**来源**：Web 复习 PDF · 填空 #01
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 325. [填空] The ________ attribute of the <td> tag is used to make a cell span across multiple columns.
+
+
+**正确答案**：colspan
+**来源**：Web 复习 PDF · 填空 #02
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 326. [填空] The <________> element is used to group related form elements together with a visible border and a caption.
+
+
+**正确答案**：<fieldset> / fieldset
+**来源**：Web 复习 PDF · 填空 #03
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 327. [填空] In CSS, the ________ property controls the space between the content of an element and its border.
+
+
+**正确答案**：padding
+**来源**：Web 复习 PDF · 填空 #04
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 328. [填空] The <________> tag is used to create a hyperlink that links one webpage to another.
+
+
+**正确答案**：<a> / a
+**来源**：Web 复习 PDF · 填空 #05
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 329. [填空] The <________> tag is used to define a table data/cell in a table row.
+
+
+**正确答案**：<td> / td
+**来源**：Web 复习 PDF · 填空 #06
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 330. [填空] HTML stands for ________ ________ ________ ________.
+
+
+**正确答案**：HyperText Markup Language
+**来源**：Web 复习 PDF · 填空 #07
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 331. [填空] The <________> tag is used to define a table row.
+
+
+**正确答案**：<tr> / tr
+**来源**：Web 复习 PDF · 填空 #08
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 332. [填空] The ________ attribute merges two or more rows in a table cell.
+
+
+**正确答案**：rowspan
+**来源**：Web 复习 PDF · 填空 #09
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 333. [填空] The <________> tag is used to create a dropdown list in a form.
+
+
+**正确答案**：<select> / select
+**来源**：Web 复习 PDF · 填空 #10
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 334. [填空] The ________ attribute of a form specifies where the form data is sent.
+
+
+**正确答案**：action
+**来源**：Web 复习 PDF · 填空 #11
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 335. [填空] In JavaScript, the keyword ________ is used to declare a constant variable.
+
+
+**正确答案**：const
+**来源**：Web 复习 PDF · 填空 #12
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 336. [填空] The method ________ writes a message to the browser console.
+
+
+**正确答案**：console.log() / console.log
+**来源**：Web 复习 PDF · 填空 #13
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 337. [填空] The strict equality operator in JavaScript is ________.
+
+
+**正确答案**：===
+**来源**：Web 复习 PDF · 填空 #14
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 338. [填空] The ________ symbol is used as the alias for jQuery.
+
+
+**正确答案**：$
+**来源**：Web 复习 PDF · 填空 #15
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 339. [填空] The jQuery method ________ is used to hide the selected elements.
+
+
+**正确答案**：hide() / hide
+**来源**：Web 复习 PDF · 填空 #16
+**说明**：Web 复习 PDF 原题（带官方答案）
+
+---
+
+## 340. [填空] In CSS, the ________ selector is used to target an element by its ID.
+
+
+**正确答案**：# / # (hash / id selector) / id selector
+**来源**：Web 复习 PDF · 填空 #17
+**说明**：Web 复习 PDF 原题（带官方答案）
 
 ---

@@ -73,6 +73,17 @@
   .q-no{flex:0 0 auto;min-width:38px;height:34px;padding:0 10px;border-radius:10px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
   .q-body{flex:1;min-width:0}
   .q-text{font-size:var(--fs,16px);font-weight:600;word-break:break-word}
+  .q-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .q-action{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink-2);font-family:inherit;font-size:12px;font-weight:600;line-height:1.4;cursor:pointer;transition:transform .16s var(--ease),border-color .18s,color .18s,background .18s,box-shadow .18s}
+  .q-action:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+  .q-action:active{transform:scale(.97)}
+  .q-action:disabled{opacity:.45;cursor:not-allowed}
+  .q-action.doubao:hover{border-color:#0f9d6e;color:#0a7a55;background:rgba(15,157,110,.1)}
+  .q-action.doubao:disabled:hover{border-color:var(--line);color:var(--ink-2);background:var(--card)}
+  .q-action.alt:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+  .q-action.copied{border-color:var(--ok-line);background:var(--ok-bg);color:var(--ok)}
+  .q-action .ic{font-size:12.5px;line-height:1}
+
   .badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
   .badge{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--bg-2);color:var(--ink-3)}
   .badge.warn{background:var(--warn-bg);color:var(--warn)}
@@ -389,7 +400,7 @@
   /* 打印：只留题目卡 */
   @media print{
     body{background:#fff}
-    .toolbar,.stats,aside,header .h-actions,.q-foot{display:none !important}
+    .toolbar,.stats,aside,header .h-actions,.q-foot,.q-actions{display:none !important}
     .layout{display:block}
     .card{box-shadow:none;border:1px solid #ccc}
   }
@@ -437,6 +448,10 @@
           <div class="q-no" id="qNo">1</div>
           <div class="q-body">
             <div class="q-text" id="qText">加载中…</div>
+            <div class="q-actions">
+              <button class="q-action" id="btnCopyQ" title="复制本题题干、选项与参考答案"><span class="ic">⧉</span>复制题目</button>
+              <button class="q-action doubao" id="btnDoubao" title="复制题目并打开豆包，自动填入提问"><span class="ic">✦</span>豆包搜题</button>
+            </div>
             <div class="badges" id="qBadges"></div>
           </div>
         </div>
@@ -484,6 +499,7 @@
         <p class="hint">
           快捷键：<span class="kbd">1</span>~<span class="kbd">4</span> / <span class="kbd">A</span>~<span class="kbd">D</span> 选答 ·
           <span class="kbd">←</span> <span class="kbd">→</span> 切题 · <span class="kbd">F</span> 收藏 · <span class="kbd">Enter</span> 下一题
+          <br><span class="kbd">C</span> 复制题目 · <span class="kbd">D</span> 豆包搜题
         </p>
       </div>
     </aside>
@@ -892,9 +908,11 @@ function renderQuestion(){
     $("qBadges").innerHTML = ""; $("src").innerHTML = "";
     $("prev").disabled = true; $("next").disabled = true;
     $("btnStar").disabled = true;
+    $("btnCopyQ").disabled = true; $("btnDoubao").disabled = true;
     return;
   }
   $("btnStar").disabled = false;
+  $("btnCopyQ").disabled = false; $("btnDoubao").disabled = false;
 
   const inExam = app.mode === "exam" && app.exam;
   const tyQ = qtype(q);
@@ -1516,6 +1534,8 @@ document.addEventListener("keydown", e => {
   if(/^[1-6]$/.test(k)){ const i = +k - 1; if(i < q.o.length) choose(LETTERS[i]); return; }
   if(/^[A-E]$/.test(k) && !e.shiftKey){ const i = LETTERS.indexOf(k); if(i < q.o.length) choose(k); return; }
   if(k === "F" && !e.shiftKey){ $("btnStar").click(); return; }
+  if(k === "C" && !e.shiftKey){ $("btnCopyQ").click(); return; }
+  if(k === "D" && !e.shiftKey){ $("btnDoubao").click(); return; }
   if(e.key === "ArrowLeft"){ $("prev").click(); return; }
   if(e.key === "ArrowRight" || e.key === "Enter"){ $("next").click(); return; }
 });
@@ -1534,6 +1554,146 @@ renderAll();
 function esc(s){
   return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 }
+
+/* ---------------- 一键复制 / 豆包搜题 ---------------- */
+const TYPE_CN = { single:"单项选择", multi:"多项选择", tf:"判断题", blank:"填空题", match:"配对题", essay:"简答题" };
+
+/* 把当前题拼成一份「题干 + 选项 + 参考答案」的纯文本。
+ * mode = "search"：给豆包搜题用的完整提示词（要求中英对照翻译 + 逐项解析）；
+ * mode = "copy"  ：干净的一道题，方便粘进笔记或聊天。 */
+function questionText(q, mode){
+  const ty = qtype(q);
+  const named = ty === "single" || ty === "multi" || ty === "tf";
+  const graded = q.a.length > 0;
+  const lines = [];
+
+  if(mode !== "search") lines.push("【" + subj().label + " · 第 " + q.id + " 题 · " + (TYPE_CN[ty] || "题目") + "】");
+  else lines.push("请回答下面这道" + subj().label + "考试题（" + (TYPE_CN[ty] || "题目") + "）。");
+
+  lines.push("");
+  lines.push(mode === "search" ? "题目（英文）：" : "题目：" + q.t);
+  if(mode === "search") lines.push(q.t);
+
+  if(named && q.o && q.o.length){
+    lines.push("");
+    lines.push(mode === "search" ? "选项：" : "选项：");
+    q.o.forEach((o, i) => lines.push(LETTERS[i] + ". " + o));
+  }else if(ty === "match" && q.L && q.R){
+    lines.push("");
+    lines.push("左列：");
+    q.L.forEach((x, i) => lines.push((i + 1) + ". " + x));
+    lines.push("右列：");
+    q.R.forEach((x, i) => lines.push(LETTERS[i] + ". " + x));
+  }
+
+  if(graded){
+    lines.push("");
+    if(named){
+      lines.push((q.ref ? "参考答案（非官方）" : "正确答案") + "：" + answerText(q));
+    }else if(ty === "match"){
+      lines.push((q.ref ? "参考答案（非官方）" : "正确答案") + "：");
+      q.a.forEach((r, i) => lines.push((i + 1) + ". " + q.L[i] + " → " + r + ". " + (q.R[LETTERS.indexOf(r)] || "")));
+    }else if(ty === "blank" || ty === "essay"){
+      // 填空题：nb>1 时是逐空答案；否则多个元素是「可接受的等价答案」，用斜线并列
+      if(ty === "blank" && q.nb > 1){
+        q.a.forEach((x, i) => lines.push("第 " + (i + 1) + " 空答案：" + x));
+      }else{
+        lines.push((q.ref ? "参考答案（非官方）" : "参考答案") + "：" + q.a.join(" / "));
+      }
+    }else{
+      lines.push((q.ref ? "参考答案（非官方）" : "参考答案") + "：" + q.a.join(" / "));
+    }
+    if(q.refwhy) lines.push("理由：" + q.refwhy);
+  }else{
+    lines.push("");
+    lines.push("（该题官方未公布答案）");
+  }
+
+  if(mode === "search"){
+    lines.push("");
+    lines.push("请按以下格式回答：");
+    lines.push("1. 题干的中文翻译（逐句对应）。");
+    named && q.o && q.o.length ? lines.push("2. 每个选项的中英对照翻译。") : null;
+    lines.push("3. 正确答案（给出字母）。");
+    lines.push("4. 逐项解析：每个选项为什么对、为什么错。");
+    lines.push("5. 这道题考的知识点是什么。");
+  }else{
+    lines.push("");
+    lines.push("—— 来源：" + (q.src || []).join("；") + "　题目 ID：" + (q.qid != null ? q.qid : "—"));
+  }
+  return lines.filter(x => x !== null).join("\n");
+}
+
+function copyText(text){
+  return new Promise(resolve => {
+    const fallback = () => {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.cssText = "position:fixed;left:-9999px;top:0;opacity:0";
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      let ok = false;
+      try{ ok = document.execCommand("copy"); }catch(e){ ok = false; }
+      ta.remove();
+      resolve(ok);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(() => resolve(true), fallback);
+    }else{
+      fallback();
+    }
+  });
+}
+
+/* 复制后把按钮临时变成「已复制」再回弹 */
+function flashCopied(btn){
+  const old = btn.dataset.label;
+  if(!old) btn.dataset.label = btn.innerHTML;
+  btn.classList.add("copied");
+  btn.innerHTML = '<span class="ic">✓</span>已复制';
+  clearTimeout(btn._copyT);
+  btn._copyT = setTimeout(() => {
+    btn.classList.remove("copied");
+    btn.innerHTML = btn.dataset.label;
+  }, 1500);
+}
+
+$("btnCopyQ").onclick = () => {
+  const q = currentQ(); if(!q) return;
+  const text = questionText(q, "copy");
+  copyText(text).then(ok => {
+    if(!ok){ toast("复制失败，请手动选中题干复制"); return; }
+    toast("题目已复制");
+    flashCopied($("btnCopyQ"));
+  });
+};
+
+/* 豆包搜题：先复制提示词，再打开豆包页面。
+ * 豆包网页版不认任何 URL 预填参数（实测 ?q= 只是普通查询串），
+ * 所以这里用「剪贴板预置 + 打开页面」；若用户装了「豆包搜题助手」Chrome 扩展，
+ * 扩展会自动读出剪贴板里的题目并发送。没装扩展时，在新标签页 Ctrl/⌘+V 回车即可。 */
+const DOUBAO_URL = "https://www.doubao.com/chat/";
+$("btnDoubao").onclick = () => {
+  const q = currentQ(); if(!q) return;
+  const text = questionText(q, "search");
+  copyText(text).then(ok => {
+    if(!ok){ toast("复制失败，请手动选中题干复制"); return; }
+    const w = window.open(DOUBAO_URL, "_blank", "noopener");
+    if(!w){
+      toast("已复制题目，请到豆包粘贴发送（弹窗被拦截了）");
+    }else{
+      toast("题目已复制 → 豆包已打开，粘贴发送即可");
+    }
+    flashCopied($("btnDoubao"));
+  });
+};
+
+/* 豆包搜题助手扩展（若已安装）：内容脚本在 doubao.com 页面里读剪贴板，
+ * 找到带「请回答下面这道」标记的文本就自动填入输入框并回车。
+ * 这个脚本和扩展之间只靠剪贴板传递，不依赖页面 postMessage。 */
+
 </script>
 </body>
 </html>

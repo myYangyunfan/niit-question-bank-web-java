@@ -3813,6 +3813,238 @@
           "src": "教师题库 Q117 · 教师简答 20    /    补充说明",
           "why": "教师原题（带标准答案）",
           "sub": "long"
+        },
+        {
+          "ty": "tf",
+          "t": "HTML stands for HyperText Markup Language.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web 复习 PDF · 判断 #01",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "The action attribute of a <form> specifies where the form data is sent.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web 复习 PDF · 判断 #02",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "In CSS, the padding property controls the space between the content and the border.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web 复习 PDF · 判断 #03",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "tf",
+          "t": "jQuery is a JavaScript library that simplifies HTML document traversal and manipulation.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Web 复习 PDF · 判断 #04",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The <________> element is used to insert a line break in an HTML document.",
+          "o": [],
+          "a": [
+            "<br>",
+            "br"
+          ],
+          "src": "Web 复习 PDF · 填空 #01",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ attribute of the <td> tag is used to make a cell span across multiple columns.",
+          "o": [],
+          "a": [
+            "colspan"
+          ],
+          "src": "Web 复习 PDF · 填空 #02",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The <________> element is used to group related form elements together with a visible border and a caption.",
+          "o": [],
+          "a": [
+            "<fieldset>",
+            "fieldset"
+          ],
+          "src": "Web 复习 PDF · 填空 #03",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "In CSS, the ________ property controls the space between the content of an element and its border.",
+          "o": [],
+          "a": [
+            "padding"
+          ],
+          "src": "Web 复习 PDF · 填空 #04",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The <________> tag is used to create a hyperlink that links one webpage to another.",
+          "o": [],
+          "a": [
+            "<a>",
+            "a"
+          ],
+          "src": "Web 复习 PDF · 填空 #05",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The <________> tag is used to define a table data/cell in a table row.",
+          "o": [],
+          "a": [
+            "<td>",
+            "td"
+          ],
+          "src": "Web 复习 PDF · 填空 #06",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "HTML stands for ________ ________ ________ ________.",
+          "o": [],
+          "a": [
+            "HyperText Markup Language"
+          ],
+          "src": "Web 复习 PDF · 填空 #07",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The <________> tag is used to define a table row.",
+          "o": [],
+          "a": [
+            "<tr>",
+            "tr"
+          ],
+          "src": "Web 复习 PDF · 填空 #08",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ attribute merges two or more rows in a table cell.",
+          "o": [],
+          "a": [
+            "rowspan"
+          ],
+          "src": "Web 复习 PDF · 填空 #09",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The <________> tag is used to create a dropdown list in a form.",
+          "o": [],
+          "a": [
+            "<select>",
+            "select"
+          ],
+          "src": "Web 复习 PDF · 填空 #10",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ attribute of a form specifies where the form data is sent.",
+          "o": [],
+          "a": [
+            "action"
+          ],
+          "src": "Web 复习 PDF · 填空 #11",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "In JavaScript, the keyword ________ is used to declare a constant variable.",
+          "o": [],
+          "a": [
+            "const"
+          ],
+          "src": "Web 复习 PDF · 填空 #12",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The method ________ writes a message to the browser console.",
+          "o": [],
+          "a": [
+            "console.log()",
+            "console.log"
+          ],
+          "src": "Web 复习 PDF · 填空 #13",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The strict equality operator in JavaScript is ________.",
+          "o": [],
+          "a": [
+            "==="
+          ],
+          "src": "Web 复习 PDF · 填空 #14",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The ________ symbol is used as the alias for jQuery.",
+          "o": [],
+          "a": [
+            "$"
+          ],
+          "src": "Web 复习 PDF · 填空 #15",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "The jQuery method ________ is used to hide the selected elements.",
+          "o": [],
+          "a": [
+            "hide()",
+            "hide"
+          ],
+          "src": "Web 复习 PDF · 填空 #16",
+          "why": "Web 复习 PDF 原题（带官方答案）"
+        },
+        {
+          "ty": "blank",
+          "t": "In CSS, the ________ selector is used to target an element by its ID.",
+          "o": [],
+          "a": [
+            "#",
+            "# (hash / id selector)",
+            "id selector"
+          ],
+          "src": "Web 复习 PDF · 填空 #17",
+          "why": "Web 复习 PDF 原题（带官方答案）"
         }
       ]
     }
