@@ -1697,23 +1697,26 @@ $("btnDoubao").onclick = () => {
   });
 };
 
-/* DeepSeek 搜题：同样「复制提示词 + 打开网页」。
- * 实测 chat.deepseek.com 未登录会跳转 sign_in，且不认 ?q=（登录后是否消费不确定），
- * 所以直接打开官网首页 www.deepseek.com：首页有 hero 输入框（textarea.hero-input）+
- * 发送按钮（button.ds-hero-send-btn），手动粘贴点发送后，官网会带
- * ?q=<题目>&autosend=1&source=landing 跳到 chat.deepseek.com 并自动发送。 */
-const DEEPSEEK_URL = "https://www.deepseek.com/";
+/* DeepSeek 搜题：同样「复制提示词 + 打开 chat.deepseek.com」。
+ * 实测（登录态，2026-12-18）：chat.deepseek.com 会消费 ?q=<题目>&autosend=1&source=landing
+ * 并自动发送（未登录则跳 sign_in 不消费）；所以这里把题目编进 URL，登录状态下点开即发。
+ * 若网页不认这个参数，剪贴板里也已备好提示词，手动粘贴发送即可；装了「DeepSeek 搜题助手」
+ * 扩展的话，扩展会在页面里读剪贴板自动填入并发送。 */
+function chatDeepseekUrl(text){
+  return "https://chat.deepseek.com/?q=" + encodeURIComponent(text) + "&autosend=1&source=landing";
+}
 $("btnDeepseek").onclick = () => {
   const q = currentQ(); if(!q) return;
   const text = questionText(q, "search");
   // 同豆包：window.open 必须在点击同步调用栈里，避免被当弹窗拦截
-  const w = window.open(DEEPSEEK_URL, "_blank");
+  // 题目编进 URL 一并打开（chat.deepseek.com 登录状态下会读 ?q=&autosend=1 自动发）
+  const w = window.open(chatDeepseekUrl(text), "_blank");
   copyText(text).then(ok => {
-    if(!ok){ toast("复制失败，请手动选中题干复制"); return; }
+    if(!ok && !w){ toast("复制失败，请手动选中题干复制"); return; }
     if(!w){
       toast("已复制题目，请到 DeepSeek 粘贴发送（弹窗被拦截了）");
     }else{
-      toast("题目已复制 → DeepSeek 已打开，粘贴到输入框点发送即可");
+      toast("已打开 DeepSeek 并带入题目 → 已装扩展会自动发送");
     }
     flashCopied($("btnDeepseek"));
   });

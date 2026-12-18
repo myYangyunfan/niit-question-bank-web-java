@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "NIIT DeepSeek 搜题助手",
+  "version": "1.0.0",
+  "description": "配合刷题页「DeepSeek」按钮：在 chat.deepseek.com 自动读取剪贴板里的题目，填入输入框并点击发送。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["clipboardRead"],
+  "content_scripts": [
+    {
+      "matches": ["https://chat.deepseek.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
