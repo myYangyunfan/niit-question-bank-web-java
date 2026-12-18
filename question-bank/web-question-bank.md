@@ -1849,7 +1849,7 @@
 
 ---
 
-## 144. [单选] In the click event example, which method is called when the button is clicked?
+## 144. [单选] In this Vue click-event example: <button v-on:click="add">Click Me to Add No.</button>, which method is called when the button is clicked?
 
 - **A.** add
 - **B.** total
@@ -1875,7 +1875,7 @@
 
 ---
 
-## 146. [判断] In the click event example, the add() method is assigned to the button through v-on:click.
+## 146. [判断] In this Vue click-event example: <button v-on:click="add">Click Me to Add No.</button>, the add() method is assigned to the button through v-on:click.
 
 - **A.** True
 - **B.** False
@@ -1886,7 +1886,7 @@
 
 ---
 
-## 147. [单选] Which Vue method mounts the application to '#app' in the example?
+## 147. [单选] In this Vue example: Vue.createApp({ ... }).mount('#app'). Which Vue method mounts the application to the given element '#app'?
 
 - **A.** createApp().mount()
 - **B.** data()
@@ -1971,7 +1971,7 @@
 
 ---
 
-## 154. [单选] Which button in the .once example can be clicked only once?
+## 154. [单选] In this Vue .once example: <button v-on:click.once="buttonclickedonce">Just once clickable</button> and <button v-on:click="buttonclicked">Click Me anytime</button>, which button can be clicked only once?
 
 - **A.** Just once clickable
 - **B.** Click Me anytime
@@ -2067,7 +2067,7 @@
 
 ---
 
-## 162. [单选] What does event.target.value capture in the keyup.enter example?
+## 162. [单选] In this Vue keyup example: <input type="text" v-on:keyup.enter="showinputvalue" placeholder="Type your name here..">, what does event.target.value capture?
 
 - **A.** The button text
 - **B.** The textbox input value
@@ -2093,7 +2093,7 @@
 
 ---
 
-## 164. [单选] Which method is used in the example to call the parent component method?
+## 164. [单选] In the Vue custom-event example, the child component calls the parent component method. Which method does the child use to emit a custom event to the parent?
 
 - **A.** $emit
 - **B.** $on
@@ -2132,7 +2132,7 @@
 
 ---
 
-## 167. [判断] In the custom event example, v-for loops over the languages array.
+## 167. [判断] In the Vue custom-event example, the parent template binds <button-counter v-for="(item,index) in languages">. In this example, v-for loops over the languages array.
 
 - **A.** True
 - **B.** False
@@ -2424,7 +2424,7 @@
 
 ---
 
-## 191. [填空] In the fade transition example, how many seconds does the opacity transition take? (Type a number)
+## 191. [填空] In this Vue fade transition example, .fade-enter-active and .fade-leave-active set transition: opacity ___. How many seconds does the opacity transition take? (Type a number)
 
 
 **正确答案**：3
@@ -2444,7 +2444,7 @@
 
 ---
 
-## 193. [单选] In the animation example, what does @keyframes shift-in rotate the image from and to?
+## 193. [单选] In this Vue animation example, the @keyframes rule shift-in animates transform:rotateX() through 0% to 100%. What does @keyframes shift-in rotate the image from and to?
 
 - **A.** 0 to 180 degrees
 - **B.** 0 to 360 degrees

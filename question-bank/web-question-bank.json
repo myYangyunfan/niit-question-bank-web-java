@@ -3223,7 +3223,7 @@
     },
     {
       "index": 144,
-      "title": "In the click event example, which method is called when the button is clicked?",
+      "title": "In this Vue click-event example: <button v-on:click=\"add\">Click Me to Add No.</button>, which method is called when the button is clicked?",
       "options": {
         "A": "add",
         "B": "total",
@@ -3263,7 +3263,7 @@
     },
     {
       "index": 146,
-      "title": "In the click event example, the add() method is assigned to the button through v-on:click.",
+      "title": "In this Vue click-event example: <button v-on:click=\"add\">Click Me to Add No.</button>, the add() method is assigned to the button through v-on:click.",
       "options": {
         "A": "True",
         "B": "False"
@@ -3281,7 +3281,7 @@
     },
     {
       "index": 147,
-      "title": "Which Vue method mounts the application to '#app' in the example?",
+      "title": "In this Vue example: Vue.createApp({ ... }).mount('#app'). Which Vue method mounts the application to the given element '#app'?",
       "options": {
         "A": "createApp().mount()",
         "B": "data()",
@@ -3414,7 +3414,7 @@
     },
     {
       "index": 154,
-      "title": "Which button in the .once example can be clicked only once?",
+      "title": "In this Vue .once example: <button v-on:click.once=\"buttonclickedonce\">Just once clickable</button> and <button v-on:click=\"buttonclicked\">Click Me anytime</button>, which button can be clicked only once?",
       "options": {
         "A": "Just once clickable",
         "B": "Click Me anytime",
@@ -3565,7 +3565,7 @@
     },
     {
       "index": 162,
-      "title": "What does event.target.value capture in the keyup.enter example?",
+      "title": "In this Vue keyup example: <input type=\"text\" v-on:keyup.enter=\"showinputvalue\" placeholder=\"Type your name here..\">, what does event.target.value capture?",
       "options": {
         "A": "The button text",
         "B": "The textbox input value",
@@ -3605,7 +3605,7 @@
     },
     {
       "index": 164,
-      "title": "Which method is used in the example to call the parent component method?",
+      "title": "In the Vue custom-event example, the child component calls the parent component method. Which method does the child use to emit a custom event to the parent?",
       "options": {
         "A": "$emit",
         "B": "$on",
@@ -3665,7 +3665,7 @@
     },
     {
       "index": 167,
-      "title": "In the custom event example, v-for loops over the languages array.",
+      "title": "In the Vue custom-event example, the parent template binds <button-counter v-for=\"(item,index) in languages\">. In this example, v-for loops over the languages array.",
       "options": {
         "A": "True",
         "B": "False"
@@ -4122,7 +4122,7 @@
     },
     {
       "index": 191,
-      "title": "In the fade transition example, how many seconds does the opacity transition take? (Type a number)",
+      "title": "In this Vue fade transition example, .fade-enter-active and .fade-leave-active set transition: opacity ___. How many seconds does the opacity transition take? (Type a number)",
       "options": {},
       "answer": [
         "3"
@@ -4155,7 +4155,7 @@
     },
     {
       "index": 193,
-      "title": "In the animation example, what does @keyframes shift-in rotate the image from and to?",
+      "title": "In this Vue animation example, the @keyframes rule shift-in animates transform:rotateX() through 0% to 100%. What does @keyframes shift-in rotate the image from and to?",
       "options": {
         "A": "0 to 180 degrees",
         "B": "0 to 360 degrees",
