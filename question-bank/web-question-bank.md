@@ -2572,14 +2572,15 @@
 
 **正确配对**：
 
-1. <head> → A. Visible page content
-2. <body> → B. Page title in browser tab
-3. <title> → D. Container for head elements
+1. <head> → D. Container for head elements
+2. <body> → A. Visible page content
+3. <title> → B. Page title in browser tab
 4. <meta> → C. Metadata such as charset
 
 **右列选项**：A. Visible page content；B. Page title in browser tab；C. Metadata such as charset；D. Container for head elements
 **来源**：试卷题型对齐 · Match
 **说明**：文档结构配对
+**更正说明**：原答案数组错位：<head>→A(Visible page content)、<body>→B(Page title) 均与题意不符。更正为 <head>→D(Container for head elements)、<body>→A(Visible page content)、<title>→B(Page title in browser tab)、<meta>→C(Metadata such as charset)。
 
 ---
 

@@ -42,6 +42,10 @@
 4. **Web 复习 PDF**：原文档简答题编号缺第 10 题（共 19 题），已按原样标注。
 5. **`web/web.txt`**：原文编号缺 4；第 7 条 Vue.js 是新增考点（现有 731 题库中的 Vue 题来自 Part 2 课件预测题，web.txt 标的两章仍需留意）。
 6. **已知不一致（已更正）**：Web FE MCQ #32 "Which property is used to change the background color?" — PDF 标 D（all of the above），库中标 B（background-color）。按 CSS 规范 B 才对（bgcolor 是 HTML 属性），已按 B 更正并在解析 md / 刷题页标注更正说明（教师题库 Q032 也标了 fixwhy）。
+7. **预测题 match 答案错位（已更正，2026-12-18 错题审计）**：
+   - Java「Match each exception-handling keyword with its role.」旧 `a=["A","B","D","C"]` → try→A(Always executes) 等，正确 `a=["D","B","A","C"]`。
+   - Web「Match each HTML document tag with its role.」旧 `a=["A","B","D","C"]` → head→A(Visible page content) 等，正确 `a=["D","A","B","C"]`。
+   - 用 `scripts/fix_match_answers.py` 在 `predicted-questions.json` 修正并加 `fixwhy/fixed`，重跑 build + add_predictions 后库内三处（刷题页 / 题库 JSON / MD）同步。
 
 ## 相关脚本
 
@@ -55,3 +59,4 @@
 | `scripts/add_java_oop_qa.py` | 并入 Java OOP 主观题 PDF（16 道 essay） |
 | `scripts/fix_answer_overrides.py` | 人工更正真题答案（raw 里 answerOverride），目前：Web Q36 rowspan 题 A(4) |
 | `scripts/fix_background_q.py` | 标注 Web 教师 Q032 背景色题更正说明（答案 B） |
+| `scripts/fix_match_answers.py` | 修正预测题 2 道 match 配对题答案错位（Java 异常关键词、Web 文档标签） |

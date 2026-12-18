@@ -3736,9 +3736,9 @@
       "title": "Match each exception-handling keyword with its role.",
       "options": {},
       "answer": [
-        "A",
-        "B",
         "D",
+        "B",
+        "A",
         "C"
       ],
       "userAnswers": {},
@@ -3759,6 +3759,8 @@
         "Creates and throws an exception",
         "Block of code that may throw"
       ],
+      "fixwhy": "原答案数组错位：try→A(Always executes)、finally→C(Creates and throws) 均与题意不符。更正为 try→D(Block of code that may throw)、catch→B、finally→A、throw→C。",
+      "fixed": 1,
       "predicted": true
     },
     {

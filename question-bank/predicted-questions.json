@@ -1456,13 +1456,15 @@
             "Block of code that may throw"
           ],
           "a": [
-            "A",
-            "B",
             "D",
+            "B",
+            "A",
             "C"
           ],
           "src": "试卷题型对齐 · Match",
-          "why": "异常处理配对"
+          "why": "异常处理配对",
+          "fixed": 1,
+          "fixwhy": "原答案数组错位：try→A(Always executes)、finally→C(Creates and throws) 均与题意不符。更正为 try→D(Block of code that may throw)、catch→B、finally→A、throw→C。"
         },
         {
           "ty": "match",
@@ -4296,13 +4298,15 @@
             "Container for head elements"
           ],
           "a": [
+            "D",
             "A",
             "B",
-            "D",
             "C"
           ],
           "src": "试卷题型对齐 · Match",
-          "why": "文档结构配对"
+          "why": "文档结构配对",
+          "fixed": 1,
+          "fixwhy": "原答案数组错位：<head>→A(Visible page content)、<body>→B(Page title) 均与题意不符。更正为 <head>→D(Container for head elements)、<body>→A(Visible page content)、<title>→B(Page title in browser tab)、<meta>→C(Metadata such as charset)。"
         },
         {
           "ty": "match",

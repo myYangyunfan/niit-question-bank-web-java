@@ -4358,9 +4358,9 @@
       "title": "Match each HTML document tag with its role.",
       "options": {},
       "answer": [
+        "D",
         "A",
         "B",
-        "D",
         "C"
       ],
       "userAnswers": {},
@@ -4381,6 +4381,8 @@
         "Metadata such as charset",
         "Container for head elements"
       ],
+      "fixwhy": "原答案数组错位：<head>→A(Visible page content)、<body>→B(Page title) 均与题意不符。更正为 <head>→D(Container for head elements)、<body>→A(Visible page content)、<title>→B(Page title in browser tab)、<meta>→C(Metadata such as charset)。",
+      "fixed": 1,
       "predicted": true
     },
     {

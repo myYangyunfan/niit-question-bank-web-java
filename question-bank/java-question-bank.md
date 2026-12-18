@@ -2125,14 +2125,15 @@
 
 **正确配对**：
 
-1. try → A. Always executes regardless of exception
+1. try → D. Block of code that may throw
 2. catch → B. Handles a thrown exception
-3. finally → D. Block of code that may throw
+3. finally → A. Always executes regardless of exception
 4. throw → C. Creates and throws an exception
 
 **右列选项**：A. Always executes regardless of exception；B. Handles a thrown exception；C. Creates and throws an exception；D. Block of code that may throw
 **来源**：试卷题型对齐 · Match
 **说明**：异常处理配对
+**更正说明**：原答案数组错位：try→A(Always executes)、finally→C(Creates and throws) 均与题意不符。更正为 try→D(Block of code that may throw)、catch→B、finally→A、throw→C。
 
 ---
 
