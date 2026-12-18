@@ -41,7 +41,7 @@
 3. **两份 docx**：选项被 `<w:br/>` 分隔成多个 run，已按边界拆分 A/B/C/D；判断题按答案 True/False 归类。
 4. **Web 复习 PDF**：原文档简答题编号缺第 10 题（共 19 题），已按原样标注。
 5. **`web/web.txt`**：原文编号缺 4；第 7 条 Vue.js 是新增考点（现有 731 题库中的 Vue 题来自 Part 2 课件预测题，web.txt 标的两章仍需留意）。
-6. **已知不一致**：Web FE MCQ #32 "Which property is used to change the background color?" — PDF 标 D（all of the above），库中标 B（background-color）。以 PDF 为官方答案这一点待确认。
+6. **已知不一致（已更正）**：Web FE MCQ #32 "Which property is used to change the background color?" — PDF 标 D（all of the above），库中标 B（background-color）。按 CSS 规范 B 才对（bgcolor 是 HTML 属性），已按 B 更正并在解析 md / 刷题页标注更正说明（教师题库 Q032 也标了 fixwhy）。
 
 ## 相关脚本
 
@@ -53,3 +53,5 @@
 | `scripts/add_java_review_pdfs.py` | 并入两份 Java 复习 PDF |
 | `scripts/add_web_fe_review_pdfs.py` | 并入 Web 复习 PDF 漏题（4 判断 + 17 填空） |
 | `scripts/add_java_oop_qa.py` | 并入 Java OOP 主观题 PDF（16 道 essay） |
+| `scripts/fix_answer_overrides.py` | 人工更正真题答案（raw 里 answerOverride），目前：Web Q36 rowspan 题 A(4) |
+| `scripts/fix_background_q.py` | 标注 Web 教师 Q032 背景色题更正说明（答案 B） |

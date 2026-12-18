@@ -3188,6 +3188,7 @@
 **正确答案**：`B` （background-color）
 **来源**：教师题库 Q032 · 教师选择 32    /    第 2 章
 **说明**：教师原题（带标准答案）
+**更正说明**：Web 复习 PDF 把这道题标成 D（all of the above），与 CSS 规范不符：设置背景色的属性是 background-color（B）；bgcolor 是 HTML 属性，background 是设置全部背景属性的简写。教师题库 Q032 给的答案 B 正确，以 B 为准。
 
 ---
 

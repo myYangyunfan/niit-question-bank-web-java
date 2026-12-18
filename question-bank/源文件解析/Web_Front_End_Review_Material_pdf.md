@@ -43,7 +43,7 @@
 | 29 | Which tag is used to create a multi-line text input? ( ) | A. <input type="text"><br>B. <text><br>C. <textarea><br>D. <textbox> | C · <textarea> |
 | 30 | Which element is used to group related form elements together with a visible border and caption? ( ) | A. <div><br>B. <fieldset><br>C. <group><br>D. <legend> | B · <fieldset> |
 | 31 | Which property is used to change the text color? ( ) | A. font-color<br>B. text-color<br>C. color<br>D. text-style | C · color |
-| 32 | Which property is used to change the background color? ( ) | A. bgcolor<br>B. background-color<br>C. background<br>D. all of the above | D · all of the above |
+| 32 | Which property is used to change the background color? ( ) | A. bgcolor<br>B. background-color<br>C. background<br>D. all of the above | ~~D · all of the above~~ → **B · background-color**（更正，见下） |
 | 33 | Which selector targets an element by its id? ( ) | A. .idname<br>B. #idname<br>C. *idname<br>D. @idname | B · #idname |
 | 34 | How do you select an element with id menu in CSS? ( ) | A. .menu<br>B. *menu<br>C. #menu<br>D. menu | C · #menu |
 | 35 | How do you select all elements with class="box" in CSS? ( ) | A. #box<br>B. .box<br>C. box<br>D. *box | B · .box |
@@ -62,6 +62,10 @@
 | 48 | Which symbol is used as the shortcut/alias for jQuery? ( ) | A. #<br>B. $<br>C. @<br>D. & | B · $ |
 | 49 | Which jQuery method is used to hide selected elements? ( ) | A. hide()<br>B. show()<br>C. toggle()<br>D. display() | A · hide() |
 | 50 | Which jQuery method is used to toggle between hide() and show()? ( ) | A. hideShow()<br>B. switch()<br>C. toggle()<br>D. visible() | C · toggle() |
+
+## ⚠️ 答案更正（MCQ #32）
+
+原 PDF 把第 32 题标为 **D（all of the above）**，与 CSS 规范不符 —— **`background-color` 才是设置背景色的属性**（`bgcolor` 是 HTML 属性；`background` 是设置全部背景属性的简写）。更正为 **B · background-color**，与教师题库 Q032、填空第 7 题一致。
 
 ## Section 2 · 判断题（20 题）
 

@@ -49,6 +49,9 @@ def q_to_bank(q, idx, flag):
     if q.get("R"): item["right"] = q["R"]
     if q.get("sub"): item["sub"] = q["sub"]
     if q.get("nb"): item["nb"] = q["nb"]
+    if q.get("fixwhy"):
+        item["fixwhy"] = q["fixwhy"]
+        if q.get("fixed"): item["fixed"] = 1
     if not q["a"] and q.get("refAnswers"):
         item["refAnswer"] = q["refAnswers"]
         item["refWhy"] = q.get("refWhy", "")
@@ -136,6 +139,8 @@ def merge_md(subject_key, groups, start_n):
             lines.append(f"**来源**：{q.get('src','')}")
             if q.get("why"):
                 lines.append(f"**说明**：{q.get('why','')}")
+            if q.get("fixwhy"):
+                lines.append(f"**更正说明**：{q.get('fixwhy')}")
             lines.append("\n---")
         md = md + "\n".join(lines) + "\n"
     with open(path, "w", encoding="utf-8") as f:

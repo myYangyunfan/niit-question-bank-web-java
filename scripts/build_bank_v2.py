@@ -259,6 +259,9 @@ def main():
                     if q.get("R"): extra[-1]["R"] = q["R"]   # 配对题右列
                     if q.get("sub"): extra[-1]["sub"] = q["sub"]  # descriptive/essay/long
                     if q.get("nb"): extra[-1]["nb"] = q["nb"]    # 填空题空位数量（>1 为多空题）
+                    if q.get("fixwhy"):                         # 人工答案更正说明（fix_*_q.py 写入）
+                        extra[-1]["fixwhy"] = q["fixwhy"]
+                        if q.get("fixed"): extra[-1]["fixed"] = 1
                     if not extra[-1]["a"] and q.get("refAnswers"):
                         extra[-1]["a"] = q["refAnswers"]
                         extra[-1]["ref"] = 1

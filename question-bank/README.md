@@ -30,6 +30,7 @@
 | [teacher-questions.json](teacher-questions.json) | **324 道教师原题源数据**（docx 176 + 两份 Java 复习 PDF 111 + Java OOP 主观题 16 + Web 复习 PDF 21 题，去重后带标准答案，可编辑后再重建） |
 | [predicted-questions.json](predicted-questions.json) | **302 道英文预测题源数据**（Java 136 + Web 166；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
 | [PPT考点全解析.md](PPT考点全解析.md) | 17 个课件的考点解析 + 题号映射 |
+| [niit搜题助手/](niit搜题助手/) | Chrome/Edge 扩展（**合并版，推荐**）：点「✦ 豆包搜题」或「◈ DeepSeek」→ 优先复用已打开的对应站点标签页，自动填入题目并发送，不再每道题新开窗口（见 [安装说明](niit搜题助手/安装说明.md)） |
 | [豆包搜题助手/](豆包搜题助手/) | Chrome/Edge 扩展：装好后点「✦ 豆包搜题」→ 豆包页面自动填入题目并发送（见 [安装说明](豆包搜题助手/安装说明.md)） |
 | [deepseek搜题助手/](deepseek搜题助手/) | Chrome/Edge 扩展：点「◈ DeepSeek」后，页面能自动带入时由网页发送；网页不认参数时扩展读剪贴板自动填入并点击发送（见 [安装说明](deepseek搜题助手/安装说明.md)） |
 | [raw-questions-2026-12-16.json](raw-questions-2026-12-16.json) | 7 场考试接口原始返回（140 条） |

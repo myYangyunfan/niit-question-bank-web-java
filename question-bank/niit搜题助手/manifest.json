@@ -17,6 +17,11 @@
   "background": {
     "service_worker": "background.js"
   },
+  "externally_connectable": {
+    "matches": [
+      "https://myyangyunfan.github.io/*"
+    ]
+  },
   "content_scripts": [
     {
       "matches": [
