@@ -19,6 +19,10 @@
   const MARK_HEAD = "请回答下面这道";
   const MARK_TAIL = "逐项解析";
   const VERSION = "1.0.0";
+  /* 没装扩展时刷题页会用 DeepSeek 的兜底 URL（?q=…&autosend=1）自动发送；那种页面如果剪贴板里
+   * 还是同一道题，内容脚本再自动填一次就会重复发送 → 这种 URL 进来的页面跳过剪贴板自动流程
+   * （手动点「↻ 再试一次」仍可用）。正常装扩展的路径用的是不带参数的聊天首页，不受影响。 */
+  const URL_AUTOSEND = /[?&]autosend=1(&|$)/.test(location.search);
 
   const log = (...a) => { try { console.log(TAG, ...a); } catch (e) {} };
   const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -348,6 +352,13 @@
     site: SITE,
     version: VERSION,
   };
-  window.addEventListener("load", () => setTimeout(() => autoLoop(), 800));
-  if (document.readyState === "complete") setTimeout(() => autoLoop(), 800);
+  let autoStarted = false;
+  function startAuto() {
+    if (autoStarted) return;
+    autoStarted = true;
+    if (URL_AUTOSEND) { log("URL 自带 autosend → 跳过剪贴板自动流程（避免重复发送）"); return; }
+    autoLoop();
+  }
+  window.addEventListener("load", () => setTimeout(startAuto, 800));
+  if (document.readyState === "complete") setTimeout(startAuto, 800);
 })();

@@ -2,6 +2,7 @@
   "manifest_version": 3,
   "name": "NIIT 搜题助手",
   "version": "1.0.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAttBO2xkRRSj81CdlB3tjFDiZ4jFgtd2VCaYkDQbyIKrVijxOb+fN1IS8r7juJvuqb4bXWB+Oi0fSiB03X3p2nhGVhGh/Ja6LtiwTQN85a21WklNHYlhQwMYVJrCMUoePihsUlLloQKPRqaULlvP2n9d0CpF0dn2rHKjF9SwuZVKXnX2UKVM4bbTWqa0u0cgZRU4nQDTMB3FQY2A3GAXUnRNwr5WQtqaOjazRz144g5ph3wAlxqFSdPYHdfmNG5duYkG+O7GztPeix5xTLMmTBVikQS+RWTZBRCr9TNyENSapjtL6N26sPzrA1ZzY7Clm+TM8H0V8gVNev2h46+39BQIDAQAB",
   "description": "配合刷题页的「豆包搜题」「DeepSeek」按钮：打开豆包或 DeepSeek 后，自动把剪贴板里的题目填进当前页面的输入框并发送（不重复开标签）。",
   "icons": {
     "16": "icons/icon16.png",

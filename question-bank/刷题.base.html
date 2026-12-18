@@ -452,8 +452,8 @@
             <div class="q-text" id="qText">加载中…</div>
             <div class="q-actions">
               <button class="q-action" id="btnCopyQ" title="复制本题题干、选项与参考答案"><span class="ic">⧉</span>复制题目</button>
-              <button class="q-action doubao" id="btnDoubao" title="复制题目并打开豆包，自动填入提问"><span class="ic">✦</span>豆包搜题</button>
-              <button class="q-action deepseek" id="btnDeepseek" title="复制题目并打开 DeepSeek 官网首页，点发送后自动带入对话"><span class="ic">◈</span>DeepSeek</button>
+              <button class="q-action doubao" id="btnDoubao" title="复制题目并打开豆包，自动填入提问（已开窗口时直接复用）"><span class="ic">✦</span>豆包搜题</button>
+              <button class="q-action deepseek" id="btnDeepseek" title="复制题目并打开 DeepSeek，自动填入提问（已开窗口时直接复用）"><span class="ic">◈</span>DeepSeek</button>
             </div>
             <div class="badges" id="qBadges"></div>
           </div>
@@ -1679,75 +1679,78 @@ $("btnCopyQ").onclick = () => {
   });
 };
 
-/* 豆包搜题：先复制提示词，再打开豆包页面。
- * 豆包网页版不认任何 URL 预填参数（实测 ?q= 只是普通查询串），
- * 所以这里用「剪贴板预置 + 打开页面」；若用户装了「豆包搜题助手」Chrome 扩展，
- * 扩展会自动读出剪贴板里的题目并发送。没装扩展时，在新标签页 Ctrl/⌘+V 回车即可。 */
-const DOUBAO_URL = "https://www.doubao.com/chat/";
-/* 是否装了「NIIT 搜题助手」扩展（有 chrome.runtime.sendMessage 基本就是）。
- * 注意：window.open 必须在点击的同步调用栈里，所以调用方在调用本函数之前已经同步打开兜底标签了。 */
+/* 搜题按钮（豆包 / DeepSeek）共用流程：
+ *   - 没装「NIIT 搜题助手」扩展（页面拿不到 chrome.runtime.sendMessage）→ 老办法：
+ *     复制题目 + window.open 新标签（需在点击的同步调用栈里，否则被弹窗拦截），手动粘贴发送。
+ *   - 装了扩展 → 页面不再自己开窗口，交给扩展后台：
+ *       已有同站点标签 → 复用并刷新（换新对话）→ 内容脚本读剪贴板填入发送；
+ *       没有 → chrome.tabs.create 新开（扩展开标签不受弹窗拦截）。
+ *     所以不会出现「先多开一个标签再关掉」，也不会重复发送（题目只走一条通道：内容脚本读剪贴板）。
+ *   - 装没装扩展的判断：线上刷题页在扩展 externally_connectable 名单里时，浏览器才会注入 chrome.runtime；
+ *     扩展 ID 由 manifest 的 key 固定为 NIIT_EXT_ID（换机器/换目录/重装都一样）。 */
+const NIIT_EXT_ID = "mjjahhonhcjffhencmgnekpbbcbggcaa";
+function hasHelperExt(){
+  return !!(window.chrome && chrome.runtime && chrome.runtime.sendMessage);
+}
 function extOpen(site, text){
   return new Promise(resolve => {
-    if(!(window.chrome && chrome.runtime && chrome.runtime.sendMessage)){
-      resolve({ reused: false });
-      return;
-    }
     try{
-      chrome.runtime.sendMessage({ type: "niit-open", site, text }, res => {
-        void chrome.runtime.lastError;
-        resolve({ reused: !!(res && res.reused), tabId: res && res.tabId });
+      chrome.runtime.sendMessage(NIIT_EXT_ID, { type: "niit-open", site, text }, res => {
+        const err = chrome.runtime.lastError;
+        if(err || !res || !res.ok){
+          resolve({ ok: false, error: (err && err.message) || (res && res.error) || "no response" });
+          return;
+        }
+        resolve({ ok: true, reused: !!res.reused, tabId: res.tabId });
       });
     }catch(e){
-      resolve({ reused: false });
+      resolve({ ok: false, error: String((e && e.message) || e) });
     }
   });
 }
-
-$("btnDoubao").onclick = () => {
-  const q = currentQ(); if(!q) return;
-  const text = questionText(q, "search");
-  // 先问扩展有没有已开的豆包标签：有 → 在已开标签里刷新/带入题目（不新开）；没有 → 才 window.open 新开。
-  // 注意：window.open 必须在点击的同步调用栈里（否则被当弹窗拦截）。
-  // 扩展后台是异步的，所以这里同步把「复制」做掉、同步判断是否需要开新标签——由扩展消息回调来决定是否 window.open：
-  // 为了不被拦截，先同步 window.open，如果扩展回来说「已复用」，就关掉刚多开的那个标签。
-  const opened = window.open(DOUBAO_URL, "_blank");
-  extOpen("doubao", text).then(({ reused }) => {
-    if(reused && opened && !opened.closed) opened.close();
+function searchQuestion(site, text, fallbackUrl){
+  const label = site === "doubao" ? "豆包" : "DeepSeek";
+  const btn = $(site === "doubao" ? "btnDoubao" : "btnDeepseek");
+  if(!hasHelperExt()){
+    // 没装扩展：同步新开标签（老行为），复制后手动粘贴发送
+    window.open(fallbackUrl, "_blank");
     copyText(text).then(ok => {
       if(!ok){ toast("复制失败，请手动选中题干复制"); return; }
-      toast(reused ? "题目已复制 → 已在豆包窗口，等待扩展自动发送" : "题目已复制 → 豆包已打开，已装扩展会自动发送，未装扩展请粘贴后回车");
-      flashCopied($("btnDoubao"));
+      toast("题目已复制 → " + label + " 已打开，粘贴（⌘/Ctrl+V）后发送");
+      flashCopied(btn);
     });
+    return;
+  }
+  // 装了扩展：不让页面自己开标签，只复制题目 + 请扩展复用/新开
+  const opening = extOpen(site, text);
+  const copying = copyText(text);
+  Promise.all([opening, copying]).then(([r, ok]) => {
+    if(!ok){ toast("复制失败，请手动选中题干复制"); return; }
+    if(!r.ok){ toast("题目已复制，但搜题扩展没响应——请手动打开" + label + "粘贴发送"); return; }
+    toast(r.reused ? "题目已复制 → 已在" + label + "窗口，等待扩展自动发送"
+                   : "题目已复制 → 已打开" + label + "窗口，等待扩展自动发送");
+    flashCopied(btn);
   });
-};
+}
 
-/* DeepSeek 搜题：同样「复制提示词 + 打开 chat.deepseek.com」。
- * 实测（登录态，2026-12-18）：chat.deepseek.com 会消费 ?q=<题目>&autosend=1&source=landing
- * 并自动发送（未登录则跳 sign_in 不消费）；所以这里把题目编进 URL，登录状态下点开即发。
- * 若网页不认这个参数，剪贴板里也已备好提示词，手动粘贴发送即可；装了「DeepSeek 搜题助手」
- * 扩展的话，扩展会在页面里读剪贴板自动填入并发送。 */
+const DOUBAO_URL = "https://www.doubao.com/chat/";
+/* DeepSeek：没装扩展时的兜底 URL —— chat.deepseek.com 会消费 ?q=<题目>&autosend=1 自动发送（登录态实测）；
+ * 装了扩展时不用这个 URL，改由内容脚本读剪贴板填入发送（不依赖网页参数）。 */
 function chatDeepseekUrl(text){
   return "https://chat.deepseek.com/?q=" + encodeURIComponent(text) + "&autosend=1&source=landing";
 }
+$("btnDoubao").onclick = () => {
+  const q = currentQ(); if(!q) return;
+  searchQuestion("doubao", questionText(q, "search"), DOUBAO_URL);
+};
 $("btnDeepseek").onclick = () => {
   const q = currentQ(); if(!q) return;
   const text = questionText(q, "search");
-  // 同豆包：window.open 必须在点击同步调用栈里，避免被当弹窗拦截
-  // 同豆包：先同步开新标签（防拦截）；扩展回来说「已复用已开的 DeepSeek 标签」就把刚新开的关掉。
-  const opened = window.open(chatDeepseekUrl(text), "_blank");
-  extOpen("deepseek", text).then(({ reused }) => {
-    if(reused && opened && !opened.closed) opened.close();
-    copyText(text).then(ok => {
-      if(!ok && !reused){ toast("复制失败，请手动选中题干复制"); return; }
-      toast(reused ? "题目已复制 → 已在 DeepSeek 窗口，等待扩展自动发送" : "已打开 DeepSeek 并带入题目 → 已装扩展会自动发送");
-      flashCopied($("btnDeepseek"));
-    });
-  });
+  searchQuestion("deepseek", text, chatDeepseekUrl(text));
 };
 
-/* 豆包搜题助手扩展（若已安装）：内容脚本在 doubao.com 页面里读剪贴板，
- * 找到带「请回答下面这道」标记的文本就自动填入输入框并点击发送。
- * 这个脚本和扩展之间只靠剪贴板传递，不依赖页面 postMessage。 */
+/* 扩展内容脚本在豆包 / DeepSeek 页面里读剪贴板，找到带「请回答下面这道」标记的文本
+ * 就自动填入输入框并发送。页面和扩展之间只靠剪贴板 + 扩展消息传递，不依赖页面 postMessage。 */
 
 </script>
 </body>
