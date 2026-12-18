@@ -162,6 +162,11 @@
     }
   }
 
+  /* 挂一个全局 API，方便在控制台手动排查 / 重试 */
+  window.__doubaoQuizHelper = {
+    tryPaste: () => tryPaste(true),
+    version: "1.0.1",
+  };
   window.addEventListener("load", () => setTimeout(() => tryPaste(false), 800));
   if (document.readyState === "complete") setTimeout(() => tryPaste(false), 800);
 })();

@@ -1,0 +1,1312 @@
+[
+ {
+  "stem": "Which one of the following features of Java allows a program to simultaneously execute multiple tasks?",
+  "opts": {
+   "1": "Multithreading",
+   "2": "Portability",
+   "3": "Distributed",
+   "4": "Garbage collection"
+  },
+  "page": 0
+ },
+ {
+  "stem": "Which feature of Java allows the same compiled bytecode to run on different operating systems where a compatible JVM is available",
+  "opts": {
+   "1": "Multithreading",
+   "2": "Platform independence",
+   "3": "File naming",
+   "4": "Manual compilation"
+  },
+  "page": 0
+ },
+ {
+  "stem": "Which file is created after successfully compiling HelloWorld.java?",
+  "opts": {
+   "1": "HelloWorld.exe",
+   "2": "HelloWorld.class",
+   "3": "HelloWorld.txt",
+   "4": "HelloWorld.git"
+  },
+  "page": 0
+ },
+ {
+  "stem": "A student installs Java on a Windows system. When the student runs java -version, the command works correctly. However, when the student runs javac -version, the command is not recognized. What is the most probable reason?",
+  "opts": {
+   "1": "Git is not installed on the system",
+   "2": "Only the Java runtime is available, or the JDK bin folder is not added to PATH",
+   "3": "The Java source file name is incorrect",
+   "4": "Maven is not configured properly"
+  },
+  "page": 0
+ },
+ {
+  "stem": "Which tool is most suitable for quickly testing a Java expression without creating a full project?",
+  "opts": {
+   "1": "JVM",
+   "2": "JShell",
+   "3": "JRE",
+   "4": "Git"
+  },
+  "page": 0
+ },
+ {
+  "stem": "Which one of the following options is the correct extension of a Java source file?",
+  "opts": {
+   "1": ".jav",
+   "2": ".java",
+   "3": ".JAVA",
+   "4": ".class"
+  },
+  "page": 0
+ },
+ {
+  "stem": "Which component executes Java bytecode?",
+  "opts": {
+   "1": "JDK",
+   "2": "JVM",
+   "3": "Git",
+   "4": "Maven"
+  },
+  "page": 0
+ },
+ {
+  "stem": "Which command is used to compile a Java source file from the command line?",
+  "opts": {
+   "1": "java",
+   "2": "javac",
+   "3": "git",
+   "4": "jshell"
+  },
+  "page": 0
+ },
+ {
+  "stem": "What is the main purpose of JAVA_HOME?",
+  "opts": {
+   "1": "To store source code",
+   "2": "To point to the JDK installation directory",
+   "3": "To create a Git commit",
+   "4": "To open an IDE"
+  },
+  "page": 0
+ },
+ {
+  "stem": "Which Git command saves a snapshot of staged changes?",
+  "opts": {
+   "1": "git push",
+   "2": "git init",
+   "3": "git commit",
+   "4": "git compile"
+  },
+  "page": 0
+ },
+ {
+  "stem": "Which keyword is used to declare a constant value in Java?",
+  "opts": {
+   "1": "static",
+   "2": "final",
+   "3": "var",
+   "4": "const"
+  },
+  "page": 0
+ },
+ {
+  "stem": "What is autoboxing in Java?",
+  "opts": {
+   "1": "Converting a class into an object",
+   "2": "Converting a primitive value into a wrapper object automatically",
+   "3": "Converting bytecode into machine code",
+   "4": "Converting a string into a package"
+  },
+  "page": 0
+ },
+ {
+  "stem": "Which operator is used to check whether two values are equal in Java?",
+  "opts": {
+   "1": "=",
+   "2": "==",
+   "3": "!=",
+   "4": "<="
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which Scanner method is commonly used to read a complete line of text?",
+  "opts": {
+   "1": "nextInt()",
+   "2": "nextDouble()",
+   "3": "nextLine()",
+   "4": "nextBoolean()"
+  },
+  "page": 1
+ },
+ {
+  "stem": "What happens when the double value 89.75 is cast to int?",
+  "opts": {
+   "1": "It becomes 90",
+   "2": "It becomes 89",
+   "3": "It causes a compiler error always",
+   "4": "It becomes 89.75"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which operator combines two boolean conditions and requires both to be true?",
+  "opts": {
+   "1": "||",
+   "2": "&&",
+   "3": "!",
+   "4": "%"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which part of a switch statement runs when no case value matches?",
+  "opts": {
+   "1": "break",
+   "2": "default",
+   "3": "continue",
+   "4": "return"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which loop is guaranteed to execute its body at least once?",
+  "opts": {
+   "1": "for",
+   "2": "while",
+   "3": "do...while",
+   "4": "switch"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which combination is commonly used to build a simple console menu?",
+  "opts": {
+   "1": "for loop and class loader",
+   "2": "do...while loop and switch statement",
+   "3": "JVM and JRE",
+   "4": "wrapper class and bytecode verifier"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which of the following is a valid Java keyword?",
+  "opts": {
+   "1": "studentName",
+   "2": "public",
+   "3": "variable",
+   "4": "main"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which naming convention is commonly used for Java variable names?",
+  "opts": {
+   "1": "pascalCase",
+   "2": "camelCase",
+   "3": "UPPER_SNAKE_CASE",
+   "4": "kebab-case"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which wrapper class corresponds to the primitive type int?",
+  "opts": {
+   "1": "Double",
+   "2": "Integer",
+   "3": "Boolean",
+   "4": "Character"
+  },
+  "page": 1
+ },
+ {
+  "stem": "What is unboxing?",
+  "opts": {
+   "1": "Converting a wrapper object to primitive value",
+   "2": "Converting bytecode to source code",
+   "3": "Converting class to package",
+   "4": "Converting operator to operand"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which operator is used to find the remainder after division?",
+  "opts": {
+   "1": "+",
+   "2": "/",
+   "3": "%",
+   "4": "&&"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which construct is suitable for choosing between two alternatives based on a condition?",
+  "opts": {
+   "1": "if...else",
+   "2": "class",
+   "3": "package",
+   "4": "import"
+  },
+  "page": 1
+ },
+ {
+  "stem": "Which method should usually be used to compare String content?",
+  "opts": {
+   "1": "==",
+   "2": "equals()",
+   "3": "compareKeyword()",
+   "4": "matchString()"
+  },
+  "page": 1
+ },
+ {
+  "stem": "What is a nested loop?",
+  "opts": {
+   "1": "A loop placed inside another loop",
+   "2": "A class placed inside a variable",
+   "3": "A method without return type",
+   "4": "A package inside a keyword"
+  },
+  "page": 1
+ },
+ {
+  "stem": "A program stores marks in int[] marks = 72, 38, 81, 67. Which expression correctly checks whether the second subject needs improvement?",
+  "opts": {
+   "1": "marks[2] < 40",
+   "2": "marks[1] < 40",
+   "3": "marks.length < 40",
+   "4": "marks[4] < 40"
+  },
+  "page": 2
+ },
+ {
+  "stem": "In int[][] marks = {{60, 70}, {80, 90}}, which value is returned by marks[1][0]?",
+  "opts": {
+   "1": "60",
+   "2": "70",
+   "3": "80",
+   "4": "90"
+  },
+  "page": 2
+ },
+ {
+  "stem": "A marks array is sorted using Arrays.sort(marks). Which statement is reliable after sorting in ascending order?",
+  "opts": {
+   "1": "marks[0] stores the highest mark",
+   "2": "marks[marks.length] stores the highest mark",
+   "3": "marks[marks.length - 1] stores the highest mark",
+   "4": "The original order is preserved"
+  },
+  "page": 2
+ },
+ {
+  "stem": "A user enters \"cse\" as a department value. Which expression is most suitable for checking whether it represents CSE regardless of spaces and case?",
+  "opts": {
+   "1": "department == \"CSE\"",
+   "2": "department.trim().equalsIgnoreCase(\"CSE\")",
+   "3": "department.length() == 3",
+   "4": "department.contains(\"c\")"
+  },
+  "page": 2
+ },
+ {
+  "stem": "A program builds a report by appending 20 lines of text inside a loop. Which class is usually the better choice for this operation in a simple console program?",
+  "opts": {
+   "1": "String",
+   "2": "StringBuilder",
+   "3": "Integer",
+   "4": "LocalDate"
+  },
+  "page": 2
+ },
+ {
+  "stem": "A developer needs to store a formatted JSON message that spans several lines. Which Java feature keeps the message most readable in source code?",
+  "opts": {
+   "1": "char",
+   "2": "Text block",
+   "3": "boolean",
+   "4": "StringBuffer capacity"
+  },
+  "page": 2
+ },
+ {
+  "stem": "A portal receives attendance as the text value \"82.5\"from a form. Which method should be used before comparing it with 75.0?",
+  "opts": {
+   "1": "Integer.parseInt(\"82.5\")",
+   "2": "Double.parseDouble(\"82.5\")",
+   "3": "Boolean.parseBoolean(\"82.5\")",
+   "4": "Math.round(\"82.5\")"
+  },
+  "page": 2
+ },
+ {
+  "stem": "A report must display 2026-07-15 as 15-Jul-2026. Which formatter pattern is most suitable?",
+  "opts": {
+   "1": "yyyy-MM-dd",
+   "2": "dd-MMM-yyyy",
+   "3": "MM/dd/yyyy",
+   "4": "HH:mm:ss"
+  },
+  "page": 2
+ },
+ {
+  "stem": "Which one of the following is a valid one-dimensional array declaration?",
+  "opts": {
+   "1": "int marks = new int[5];",
+   "2": "int[] marks = new int[5];",
+   "3": "array marks = int[5];",
+   "4": "int marks[] = 5;"
+  },
+  "page": 2
+ },
+ {
+  "stem": "What is the valid index range for an array with length 4?",
+  "opts": {
+   "1": "1 to 4",
+   "2": "0 to 4",
+   "3": "0 to 3",
+   "4": "1 to 3"
+  },
+  "page": 3
+ },
+ {
+  "stem": "Which utility method sorts an int array in ascending order?",
+  "opts": {
+   "1": "Arrays.display()",
+   "2": "Arrays.sort()",
+   "3": "Arrays.length()",
+   "4": "Arrays.parse()"
+  },
+  "page": 3
+ },
+ {
+  "stem": "Which String method is most suitable for removing leading and trailing spaces?",
+  "opts": {
+   "1": "remove()",
+   "2": "trim()",
+   "3": "delete()",
+   "4": "clear()"
+  },
+  "page": 3
+ },
+ {
+  "stem": "Why is StringBuilder commonly used for repeated text construction?",
+  "opts": {
+   "1": "It stores only numbers.",
+   "2": "It is mutable and supports repeated append operations.",
+   "3": "It automatically validates email addresses.",
+   "4": "It replaces all arrays."
+  },
+  "page": 3
+ },
+ {
+  "stem": "Which feature is suitable for writing multi-line SQL or JSON text in Java source code?",
+  "opts": {
+   "1": "Wrapper class",
+   "2": "Text block",
+   "3": "LocalTime",
+   "4": "Two-dimensional array"
+  },
+  "page": 3
+ },
+ {
+  "stem": "Which class stores a date without storing a time?",
+  "opts": {
+   "1": "LocalDate",
+   "2": "LocalTime",
+   "3": "LocalDateTime",
+   "4": "DateTimeFormatter"
+  },
+  "page": 3
+ },
+ {
+  "stem": "Which formatter pattern displays a date such as 15-Jul-2026?",
+  "opts": {
+   "1": "yyyy/MM/dd",
+   "2": "dd−MMM−yyyy",
+   "3": "HH:mm",
+   "4": "MM−yyyy−dd"
+  },
+  "page": 3
+ },
+ {
+  "stem": "Which method can check whether a String matches a regex pattern?",
+  "opts": {
+   "1": "equals()",
+   "2": "matches()",
+   "3": "format()",
+   "4": "append()"
+  },
+  "page": 3
+ },
+ {
+  "stem": "A developer creates two Student objects from the same Student class. Which statement best explains why changing the name in one object does not change the name in the other object?",
+  "opts": {
+   "1": "Both objects share the same field values permanently.",
+   "2": "Each object has its own copy of instance fields.",
+   "3": "The class creates only one object at runtime.",
+   "4": "The main method prevents object data from changing."
+  },
+  "page": 3
+ },
+ {
+  "stem": "A class has three constructors: one with no parameter, one with two String parameters, and one with two String parameters plus one int parameter. What concept is demonstrated?",
+  "opts": {
+   "1": "Method overriding",
+   "2": "Constructor overloading",
+   "3": "Polymorphic reference only",
+   "4": "Package importing"
+  },
+  "page": 3
+ },
+ {
+  "stem": "A StudentAccount class declares attendancePercentage as private and updates it only through setAttendancePercentage(). What is the strongest reason for this design?",
+  "opts": {
+   "1": "It makes the program shorter. changed.",
+   "2": "It prevents any object from being created.",
+   "3": "It allows validation before the value is",
+   "4": "It removes the need for constructors."
+  },
+  "page": 3
+ },
+ {
+  "stem": "A class in package eduserve.app must read a private field from a class in package eduserve.model. Which design is most appropriate?",
+  "opts": {
+   "1": "Change the private field to public.",
+   "2": "Use a public getter method provided by the model class.",
+   "3": "Remove the package declaration.",
+   "4": "Use the new keyword inside the field name."
+  },
+  "page": 3
+ },
+ {
+  "stem": "A ReportPrinter class has printReport(), printReport(String type), and printReport(String type, int semester). Which concept is shown, and why?",
+  "opts": {
+   "1": "Overriding, because the methods are in different classes.",
+   "2": "Overloading, because the same method name is used with different parameter lists.",
+   "3": "Encapsulation, because all methods must be private.",
+   "4": "Abstraction, because the class cannot be instantiated."
+  },
+  "page": 4
+ },
+ {
+  "stem": "A loop calls showDashboard() on an array of PortalMember references. The output differs for student, faculty, and admin objects. What makes this possible?",
+  "opts": {
+   "1": "The same reference type points to objects whose overridden methods run at runtime.",
+   "2": "Every object must have exactly the same field values.",
+   "3": "The compiler removes all subclasses.",
+   "4": "The array sorts the objects before calling the method."
+  },
+  "page": 4
+ },
+ {
+  "stem": "A validation interface contains validate(), a default method printValidationStatus(), a static method ruleInformation(), and a private helper method. Which call is valid from another class?",
+  "opts": {
+   "1": "Validatable.formatMessage(true)",
+   "2": "Validatable.ruleInformation()",
+   "3": "Validatable.validate()",
+   "4": "StudentRegistration.ruleInformation()"
+  },
+  "page": 4
+ },
+ {
+  "stem": "A portal has many unrelated classes such as StudentRegistration, FeePayment, and CourseEnrollment. Each must provide a validate() method, but they do not share common fields. Which design is most suitable?",
+  "opts": {
+   "1": "Put all classes in one large class.",
+   "2": "Create a Validatable interface and let each class implement it.",
+   "3": "Use only private fields and no methods.",
+   "4": "Create objects without defining any class."
+  },
+  "page": 4
+ },
+ {
+  "stem": "Which statement best describes a class in Java?",
+  "opts": {
+   "1": "A fixed-size group of values",
+   "2": "A blueprint for creating objects",
+   "3": "A keyword used only for loops",
+   "4": "A package folder only"
+  },
+  "page": 4
+ },
+ {
+  "stem": "Which operator is used to create an object?",
+  "opts": {
+   "1": "this",
+   "2": "super",
+   "3": "new",
+   "4": "extends"
+  },
+  "page": 4
+ },
+ {
+  "stem": "Which constructor receives values during object creation?",
+  "opts": {
+   "1": "Default constructor",
+   "2": "Parameterized constructor",
+   "3": "Private field",
+   "4": "Static import"
+  },
+  "page": 4
+ },
+ {
+  "stem": "Why is ‘this’ used in a constructor?",
+  "opts": {
+   "1": "To refer to the current object",
+   "2": "To delete an object",
+   "3": "To stop inheritance",
+   "4": "To create a package"
+  },
+  "page": 4
+ },
+ {
+  "stem": "Which access modifier restricts access to the same class only?",
+  "opts": {
+   "1": "public",
+   "2": "protected",
+   "3": "private",
+   "4": "default"
+  },
+  "page": 4
+ },
+ {
+  "stem": "Which keyword is used to inherit from a class?",
+  "opts": {
+   "1": "implements",
+   "2": "extends",
+   "3": "package",
+   "4": "import"
+  },
+  "page": 4
+ },
+ {
+  "stem": "What is method overriding?",
+  "opts": {
+   "1": "Same method name with different parameter lists in the same class",
+   "2": "Redefining a superclass method in a subclass",
+   "3": "Creating a constructor without parameters",
+   "4": "Importing a class from another package"
+  },
+  "page": 4
+ },
+ {
+  "stem": "Which concept allows a superclass reference to call subclass overridden methods at runtime?",
+  "opts": {
+   "1": "Encapsulation",
+   "2": "Polymorphism",
+   "3": "Parsing",
+   "4": "Localization"
+  },
+  "page": 5
+ },
+ {
+  "stem": "Which Java type can contain abstract methods and default methods?",
+  "opts": {
+   "1": "Interface",
+   "2": "int array",
+   "3": "local variable",
+   "4": "package statement"
+  },
+  "page": 5
+ },
+ {
+  "stem": "Which statement about an abstract class is correct?",
+  "opts": {
+   "1": "It can be instantiated directly",
+   "2": "It cannot contain fields",
+   "3": "It can define common behavior and abstract methods",
+   "4": "It must always be final"
+  },
+  "page": 5
+ },
+ {
+  "stem": "A portal request status must be one of NEW, UNDER_REVIEW, APPROVED, or REJECTED. Which design is most suitable?",
+  "opts": {
+   "1": "Store the status as any String value",
+   "2": "Use an enum named ServiceStatus",
+   "3": "Use a double value",
+   "4": "Store every status in a separate class."
+  },
+  "page": 5
+ },
+ {
+  "stem": "A service method must return registration number, student name, average marks, and status as one stable result object. Which Java feature gives the most concise design?",
+  "opts": {
+   "1": "An enum only",
+   "2": "A record",
+   "3": "A local variable only",
+   "4": "A package statement"
+  },
+  "page": 5
+ },
+ {
+  "stem": "A portal design should allow only LoginRequest, PaymentRequest, and ReportRequest to extend PortalRequest. Which design best communicates this restriction?",
+  "opts": {
+   "1": "Make PortalRequest a sealed class with permitted subclasses",
+   "2": "Use only public fields",
+   "3": "Use one String variable for every request",
+   "4": "Remove all subclasses"
+  },
+  "page": 5
+ },
+ {
+  "stem": "An Object variable may contain a StudentSummary record. The code must check the type and then read the record values. Which expression is most suitable?",
+  "opts": {
+   "1": "value instanceof StudentSummary summary",
+   "2": "value == StudentSummary",
+   "3": "StudentSummary instanceof value",
+   "4": "new instanceof StudentSummary"
+  },
+  "page": 5
+ },
+ {
+  "stem": "A switch expression processes a sealed request hierarchy containing LoginRequest, PaymentRequest, and ReportRequest. Why is this design safer than checking many unrelated String values?",
+  "opts": {
+   "1": "The compiler can reason about the permitted request types",
+   "2": "Strings are always faster than objects",
+   "3": "Records cannot be used with switch",
+   "4": "The switch automatically creates a database table"
+  },
+  "page": 5
+ },
+ {
+  "stem": "A PortalUser reference may point to a StudentUser object. Which approach safely calls a StudentUser-specific method?",
+  "opts": {
+   "1": "Cast without checking every time",
+   "2": "Use instanceof pattern matching before calling the method",
+   "3": "Convert the object into an int",
+   "4": "Change the superclass into a record"
+  },
+  "page": 5
+ },
+ {
+  "stem": "A helper class needs direct access to the instance fields of StudentReport and is meaningful only for StudentReport objects. Which inner class type is most suitable?",
+  "opts": {
+   "1": "Regular inner class",
+   "2": "Package declaration",
+   "3": "Primitive cast",
+   "4": "Module descriptor only"
+  },
+  "page": 5
+ },
+ {
+  "stem": "A project should expose eduserve.model to other modules but keep internal helper packages hidden. Which module declaration supports this design?",
+  "opts": {
+   "1": "exports eduserve.model;",
+   "2": "requires eduserve.model;",
+   "3": "private eduserve.model;",
+   "4": "new eduserve.model;"
+  },
+  "page": 6
+ },
+ {
+  "stem": "Which Java feature is most suitable when a variable must store one value from a fixed set such as APPROVED, REJECTED, and UNDER_REVIEW?",
+  "opts": {
+   "1": "record",
+   "2": "enum",
+   "3": "module",
+   "4": "local class"
+  },
+  "page": 6
+ },
+ {
+  "stem": "Which statement about a record is correct?",
+  "opts": {
+   "1": "A record is commonly used as an immutable data carrier",
+   "2": "A record must always extend another class",
+   "3": "A record allows direct reassignment of its components",
+   "4": "A record cannot have accessor methods"
+  },
+  "page": 6
+ },
+ {
+  "stem": "What is the main purpose of a sealed class?",
+  "opts": {
+   "1": "To restrict which classes can extend it",
+   "2": "To make every field public",
+   "3": "To delete subclasses automatically",
+   "4": "To replace all interfaces"
+  },
+  "page": 6
+ },
+ {
+  "stem": "Which expression uses pattern matching for instanceof correctly?",
+  "opts": {
+   "1": "value instanceof StudentSummary summary",
+   "2": "StudentSummary instanceof value",
+   "3": "value == instanceof StudentSummary",
+   "4": "new StudentSummary instanceof value"
+  },
+  "page": 6
+ },
+ {
+  "stem": "In a switch using request patterns, what does each case usually represent?",
+  "opts": {
+   "1": "A possible request type or pattern",
+   "2": "A database table name only",
+   "3": "A package folder only",
+   "4": "A loop counter"
+  },
+  "page": 6
+ },
+ {
+  "stem": "What does a record pattern help do?",
+  "opts": {
+   "1": "Match a record and extract its component values",
+   "2": "Create a new module automatically",
+   "3": "Convert all objects into strings",
+   "4": "Make enum constants mutable"
+  },
+  "page": 6
+ },
+ {
+  "stem": "Which casting converts an int value into a double value without an explicit cast?",
+  "opts": {
+   "1": "Widening primitive casting",
+   "2": "Downcasting without checking",
+   "3": "Anonymous class casting",
+   "4": "Module casting"
+  },
+  "page": 6
+ },
+ {
+  "stem": "Which inner class type is declared inside a method?",
+  "opts": {
+   "1": "Local class",
+   "2": "Static nested class",
+   "3": "Top-level public class",
+   "4": "Sealed class"
+  },
+  "page": 6
+ },
+ {
+  "stem": "What is the purpose of module-info.java?",
+  "opts": {
+   "1": "To describe a module and its dependencies or exported packages",
+   "2": "To store image captions",
+   "3": "To create enum constants at runtime",
+   "4": "To replace the main method"
+  },
+  "page": 6
+ },
+ {
+  "stem": "Which module directive makes a package available to other modules?",
+  "opts": {
+   "1": "exports",
+   "2": "new",
+   "3": "extends",
+   "4": "sealed"
+  },
+  "page": 6
+ },
+ {
+  "stem": "A portal program converts a text value into an integer. The text contains letters instead of digits. Which statement best explains the result?",
+  "opts": {
+   "1": "The program may throw a NumberFormatException.",
+   "2": "The JVM automatically changes the letters into zero.",
+   "3": "The class becomes abstract at runtime.",
+   "4": "The program automatically ignores the invalid value."
+  },
+  "page": 6
+ },
+ {
+  "stem": "A finally block is used after a try-catch structure. Which statement is most accurate?",
+  "opts": {
+   "1": "It is mainly used for cleanup actions that should run after the try-catch flow.",
+   "2": "It runs only when the program has no exception.",
+   "3": "It replaces all catch blocks.",
+   "4": "It changes checked exceptions into unchecked exceptions."
+  },
+  "page": 7
+ },
+ {
+  "stem": "A portal has a rule that attendance below 75 percent should be reported as a specific validation failure. Which design communicates the rule most clearly?",
+  "opts": {
+   "1": "Create a custom InvalidAttendanceException.",
+   "2": "Use a random double variable.",
+   "3": "Ignore the failed rule.",
+   "4": "Remove the method declaration."
+  },
+  "page": 7
+ },
+ {
+  "stem": "A program reads a report using a BufferedReader. Which structure is most suitable when the reader should be closed automatically?",
+  "opts": {
+   "1": "try-with-resources statement",
+   "2": "Only a switch",
+   "3": "Only an enum",
+   "4": "Only a record header"
+  },
+  "page": 7
+ },
+ {
+  "stem": "A service method may or may not find a student email address. Which return style clearly shows that the value may be absent?",
+  "opts": {
+   "1": "Optional<String>",
+   "2": "int",
+   "3": "boolean only",
+   "4": "void only"
+  },
+  "page": 7
+ },
+ {
+  "stem": "A method divides total marks by subject count. Which defensive check should be done before division?",
+  "opts": {
+   "1": "Check that subject count is greater than zero.",
+   "2": "Convert the class into an interface.",
+   "3": "Always catch Throwable.",
+   "4": "Remove all validation rules."
+  },
+  "page": 7
+ },
+ {
+  "stem": "A service method returns \"Approved\" when the average is at least 50. Which test expectation is most direct for average 78.8?",
+  "opts": {
+   "1": "assertEquals(\"Approved\", decision)",
+   "2": "assertThrows(IOException.class, ...)",
+   "3": "Use only System.out.println()",
+   "4": "Delete the test method"
+  },
+  "page": 7
+ },
+ {
+  "stem": "Which statement best describes an exception in Java?",
+  "opts": {
+   "1": "A normal loop counter",
+   "2": "An abnormal condition that occurs during program execution",
+   "3": "A package name",
+   "4": "A fixed enum constant"
+  },
+  "page": 7
+ },
+ {
+  "stem": "Which block contains code that may cause an exception?",
+  "opts": {
+   "1": "try",
+   "2": "catch",
+   "3": "import",
+   "4": "package"
+  },
+  "page": 7
+ },
+ {
+  "stem": "Which block is commonly used for cleanup code?",
+  "opts": {
+   "1": "finally",
+   "2": "record",
+   "3": "enum",
+   "4": "module"
+  },
+  "page": 7
+ },
+ {
+  "stem": "Which keyword is used to manually raise an exception object?",
+  "opts": {
+   "1": "throw",
+   "2": "throws",
+   "3": "extends",
+   "4": "exports"
+  },
+  "page": 7
+ },
+ {
+  "stem": "Which keyword declares that a method may pass an exception to its caller?",
+  "opts": {
+   "1": "throws",
+   "2": "throw",
+   "3": "new",
+   "4": "case"
+  },
+  "page": 7
+ },
+ {
+  "stem": "Which design is best when attendance validation failure needs a domain-specific name?",
+  "opts": {
+   "1": "Create a custom exception",
+   "2": "Use only public fields",
+   "3": "Ignore invalid values",
+   "4": "Convert the value into a module"
+  },
+  "page": 8
+ },
+ {
+  "stem": "What is the main benefit of try-with-resources?",
+  "opts": {
+   "1": "It automatically closes declared resources",
+   "2": "It creates enum constants",
+   "3": "It removes all checked exceptions",
+   "4": "It replaces unit tests"
+  },
+  "page": 8
+ },
+ {
+  "stem": "Which class helps represent a value that may be present or absent?",
+  "opts": {
+   "1": "Optional",
+   "2": "Scanner only",
+   "3": "StringBuilder only",
+   "4": "System"
+  },
+  "page": 8
+ },
+ {
+  "stem": "Which JUnit 5 assertion checks whether two values are equal?",
+  "opts": {
+   "1": "assertEquals",
+   "2": "assertThrows",
+   "3": "assertFalse only",
+   "4": "assertPackage"
+  },
+  "page": 8
+ },
+ {
+  "stem": "Which JUnit 5 assertion checks whether code throws a specific exception?",
+  "opts": {
+   "1": "assertThrows",
+   "2": "assertEquals",
+   "3": "assertNull only",
+   "4": "assertModule"
+  },
+  "page": 8
+ },
+ {
+  "stem": "A portal module must store registration numbers without duplicates and does not need to store the same number twice. Which collection type is the strongest choice?",
+  "opts": {
+   "1": "List",
+   "2": "Set",
+   "3": "Map value only",
+   "4": "Primitive int variable"
+  },
+  "page": 8
+ },
+ {
+  "stem": "A report page must display course codes in alphabetical order while also preventing duplicates. Which implementation communicates this requirement most clearly?",
+  "opts": {
+   "1": "ArrayList",
+   "2": "HashSet",
+   "3": "TreeSet",
+   "4": "LinkedList only"
+  },
+  "page": 8
+ },
+ {
+  "stem": "A validation method must remove invalid marks while traversing an ArrayList. Which approach is safer than removing elements directly inside a for-each loop?",
+  "opts": {
+   "1": "Use Iterator and its remove() method",
+   "2": "Use only System.out.println()",
+   "3": "Convert the list into a string",
+   "4": "Use a random key in a map"
+  },
+  "page": 8
+ },
+ {
+  "stem": "A utility method must calculate the total of Integer, Double, or other numeric lists. Which parameter is most suitable?",
+  "opts": {
+   "1": "List<? extends Number>",
+   "2": "List<String>",
+   "3": "List<Object>",
+   "4": "int only"
+  },
+  "page": 8
+ },
+ {
+  "stem": "A method receives List<?> and prints each value as Object. What is the strongest reason this is acceptable?",
+  "opts": {
+   "1": "The method only reads values and does not need the exact element type",
+   "2": "The method secretly changes every value into an enum",
+   "3": "The wildcard disables all compiler checks",
+   "4": "The list must always contain integers"
+  },
+  "page": 8
+ },
+ {
+  "stem": "A portal report uses average -> average >= 50.0 to decide whether a result is approved. What role does this lambda expression play?",
+  "opts": {
+   "1": "It represents a condition that can be passed and executed",
+   "2": "It creates a database table",
+   "3": "It disables generic checks",
+   "4": "It replaces the Java compiler"
+  },
+  "page": 8
+ },
+ {
+  "stem": "A stream pipeline must keep only approved results and then display student names. Which operation should normally remove rejected results?",
+  "opts": {
+   "1": "filter()",
+   "2": "map()",
+   "3": "toString() only",
+   "4": "new only"
+  },
+  "page": 9
+ },
+ {
+  "stem": "A stream searches for the first student with average below 50. No such student may exist. Which return type clearly represents this possibility?",
+  "opts": {
+   "1": "List",
+   "2": "Set",
+   "3": "Map",
+   "4": "Queue only"
+  },
+  "page": 9
+ },
+ {
+  "stem": "Which collection is most suitable when duplicate course codes should not be stored?",
+  "opts": {
+   "1": "Set",
+   "2": "List",
+   "3": "StringBuilder",
+   "4": "Scanner"
+  },
+  "page": 9
+ },
+ {
+  "stem": "Which interface stores key-value pairs?",
+  "opts": {
+   "1": "Map",
+   "2": "Queue",
+   "3": "List only",
+   "4": "Iterator"
+  },
+  "page": 9
+ },
+ {
+  "stem": "Which implementation stores unique values in sorted order?",
+  "opts": {
+   "1": "TreeSet",
+   "2": "HashSet",
+   "3": "ArrayList",
+   "4": "LinkedList only"
+  },
+  "page": 9
+ },
+ {
+  "stem": "Which approach is suitable for safely removing elements while traversing a collection?",
+  "opts": {
+   "1": "Iterator with remove()",
+   "2": "Direct removal inside every for-each loop",
+   "3": "Only print the collection",
+   "4": "Use no loop"
+  },
+  "page": 9
+ },
+ {
+  "stem": "What is the main benefit of generics?",
+  "opts": {
+   "1": "They improve type safety at compile time",
+   "2": "They remove all objects",
+   "3": "They prevent methods from being created",
+   "4": "They make every value a String"
+  },
+  "page": 9
+ },
+ {
+  "stem": "Which wildcard accepts a list of Number or any subclass of Number?",
+  "opts": {
+   "1": "List<? extends Number>",
+   "2": "List<String>",
+   "3": "List<int>",
+   "4": "List<void>"
+  },
+  "page": 9
+ },
+ {
+  "stem": "What is a functional interface?",
+  "opts": {
+   "1": "An interface with exactly one abstract method",
+   "2": "A class with no methods",
+   "3": "A map with duplicate keys",
+   "4": "A package declaration"
+  },
+  "page": 9
+ },
+ {
+  "stem": "Which Stream operation keeps only values that match a condition?",
+  "opts": {
+   "1": "filter()",
+   "2": "map()",
+   "3": "sorted() only",
+   "4": "reduce() only"
+  },
+  "page": 9
+ },
+ {
+  "stem": "Which Stream terminal operation may return Optional when a matching value may not exist?",
+  "opts": {
+   "1": "findFirst()",
+   "2": "forEach()",
+   "3": "toList()",
+   "4": "println()"
+  },
+  "page": 9
+ },
+ {
+  "stem": "A portal program must write a processed report to a file and later read it again. Which design concern is most important?",
+  "opts": {
+   "1": "The file operation should handle missing paths and I/O failures.",
+   "2": "The program should ignore all exceptions.",
+   "3": "The report should be stored only in a local variable.",
+   "4": "The class name should be changed after every write."
+  },
+  "page": 9
+ },
+ {
+  "stem": "A portal module must read student names and course codes from a text report. Which stream type communicates the requirement most clearly?",
+  "opts": {
+   "1": "Character stream",
+   "2": "Only byte stream",
+   "3": "Thread lifecycle state",
+   "4": "Synchronized counter"
+  },
+  "page": 10
+ },
+ {
+  "stem": "A program writes many result lines into a text file. Which choice best supports efficient text writing and line separation?",
+  "opts": {
+   "1": "BufferedWriter with newLine()",
+   "2": "Only System.out.println()",
+   "3": "A random thread name",
+   "4": "A record without fields"
+  },
+  "page": 10
+ },
+ {
+  "stem": "A report file should be created inside a folder only after the folder is available. Which NIO.2 method is most suitable for preparing the folder?",
+  "opts": {
+   "1": "Files.createDirectories()",
+   "2": "Thread.sleep()",
+   "3": "ObjectInputStream only",
+   "4": "Iterator.remove()"
+  },
+  "page": 10
+ },
+ {
+  "stem": "A portal team wants to store objects directly in a binary form. Which point should be considered before using serialization?",
+  "opts": {
+   "1": "Serialized data depends on class structure and should be handled carefully.",
+   "2": "Serialization always converts objects into SQL tables.",
+   "3": "Deserialization never needs validation.",
+   "4": "Serialization removes the need for file handling."
+  },
+  "page": 10
+ },
+ {
+  "stem": "A portal task is represented as a Runnable and passed to a Thread. Which statement best describes the Runnable?",
+  "opts": {
+   "1": "It defines the work that the thread will execute.",
+   "2": "It stores only database passwords.",
+   "3": "It is the same as a file path.",
+   "4": "It prevents all concurrency."
+  },
+  "page": 10
+ },
+ {
+  "stem": "A portal application must run several independent report tasks without manually creating a Thread for each task. Which feature is the strongest choice?",
+  "opts": {
+   "1": "ExecutorService",
+   "2": "Only StringBuilder",
+   "3": "Only a private field declaration.",
+   "4": "Only a package"
+  },
+  "page": 10
+ },
+ {
+  "stem": "Two related tasks must load student profile and fee status together. If one task fails, the related operation should be handled as one unit. Which design idea best fits this requirement?",
+  "opts": {
+   "1": "Structured concurrency awareness",
+   "2": "Ignoring task failure",
+   "3": "Using only a local variable",
+   "4": "Deleting the executor result"
+  },
+  "page": 10
+ },
+ {
+  "stem": "Which API represents the location of a file or folder in modern Java file handling?",
+  "opts": {
+   "1": "Path",
+   "2": "Thread",
+   "3": "Runnable",
+   "4": "HashSet"
+  },
+  "page": 10
+ },
+ {
+  "stem": "Which class is suitable for reading text line by line from a file?",
+  "opts": {
+   "1": "BufferedReader",
+   "2": "ObjectOutputStream only",
+   "3": "Thread",
+   "4": "ExecutorService only"
+  },
+  "page": 10
+ },
+ {
+  "stem": "Which stream type is most suitable for reading raw binary data?",
+  "opts": {
+   "1": "Byte stream only",
+   "2": "Character stream",
+   "3": "for−each loop",
+   "4": "Optional"
+  },
+  "page": 10
+ },
+ {
+  "stem": "Which method writes a line separator when using BufferedWriter?",
+  "opts": {
+   "1": "newLine()",
+   "2": "join()",
+   "3": "submit()",
+   "4": "serialize()"
+  },
+  "page": 10
+ },
+ {
+  "stem": "Which interface allows an object to be written using Java object serialization?",
+  "opts": {
+   "1": "Serializable",
+   "2": "Runnable only",
+   "3": "Map only",
+   "4": "Predicate only"
+  },
+  "page": 11
+ },
+ {
+  "stem": "Which method creates a new thread of execution?",
+  "opts": {
+   "1": "start()",
+   "2": "run() only without start",
+   "3": "readLine()",
+   "4": "toList()"
+  },
+  "page": 11
+ },
+ {
+  "stem": "Which keyword is commonly used to protect a method that updates shared mutable data?",
+  "opts": {
+   "1": "synchronized",
+   "2": "extends only",
+   "3": "exports",
+   "4": "record"
+  },
+  "page": 11
+ },
+ {
+  "stem": "Which Java feature manages submitted tasks using a pool or executor?",
+  "opts": {
+   "1": "ExecutorService",
+   "2": "StringReader only",
+   "3": "Path.of()",
+   "4": "TreeSet"
+  },
+  "page": 11
+ },
+ {
+  "stem": "Which executor method creates a virtual thread for each submitted task?",
+  "opts": {
+   "1": "Executors.newVirtualThreadPerTaskExecutor()",
+   "2": "Executors.newFixedThreadPool() only",
+   "3": "Files.readString()",
+   "4": "ObjectInputStream.readObject()"
+  },
+  "page": 11
+ }
+]
