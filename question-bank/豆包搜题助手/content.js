@@ -2,13 +2,18 @@
  * 自动填入豆包输入框并回车发送。
  *
  * 判据：文本以「请回答下面这道」开头、且包含「逐项解析」（由刷题页 questionText 生成）。
- * 只认这个格式，避免把无关剪贴板内容误发出去。 */
+ * 只认这个格式，避免把无关剪贴板内容误发出去。
+ *
+ * 调试：页面里按 F12 → Console 看 [豆包搜题助手] 开头的日志；
+ * 或粘贴内容后点页面右下角的「↻ 再试一次」按钮。 */
 (() => {
   "use strict";
 
+  const TAG = "[豆包搜题助手]";
   const MARK_HEAD = "请回答下面这道";
   const MARK_TAIL = "逐项解析";
 
+  const log = (...a) => { try { console.log(TAG, ...a); } catch (e) {} };
   const sleep = ms => new Promise(r => setTimeout(r, ms));
 
   function isPrompt(text) {
@@ -99,40 +104,64 @@
       setNativeValue(editor, text);
     }
 
-    await sleep(120);
+    await sleep(150);
     sendEnter(editor);
+    log("已发送；若没发出去，请把输入框里剩下没发的内容告诉我，我换一种发送方式");
   }
 
-  let prompted = false;
+  /* 右下角小按钮：手动重试（粘贴完题目后点一下，或自动流程没跑起来时点一下） */
+  let retryBtn = null;
+  function showRetryHint(msg) {
+    if (retryBtn) retryBtn.remove();
+    retryBtn = document.createElement("div");
+    retryBtn.id = "dbst-retry";
+    retryBtn.textContent = "↻ 再试一次" + (msg ? "：" + msg : "");
+    retryBtn.style.cssText = "position:fixed;right:16px;bottom:16px;z-index:2147483647;background:#4f5bd5;color:#fff;font-size:12.5px;font-family:inherit;padding:8px 14px;border-radius:10px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25);user-select:none";
+    retryBtn.title = "把剪贴板里的题目再填一次并发送";
+    retryBtn.addEventListener("click", () => { tryPaste(true); }, true);
+    document.body.appendChild(retryBtn);
+  }
 
-  async function tryPaste() {
-    if (prompted) return;
-    if (!navigator.clipboard || !navigator.clipboard.readText) return;
-    let text = "";
-    try { text = await navigator.clipboard.readText(); } catch (e) {
-      if (e && e.name === "NotAllowedError" && !prompted) {
-        // 浏览器要求用户手势授权读剪贴板：给个提示，用户点一下页面后再试
-        prompted = true;
-        const tip = document.createElement("div");
-        tip.textContent = "豆包搜题助手：点一下页面任意位置，自动填入剪贴板里的题目";
-        tip.style.cssText = "position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:2147483647;background:#4f5bd5;color:#fff;font-size:13px;padding:8px 14px;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.2);";
-        document.body.appendChild(tip);
-        const once = () => {
-          tip.remove();
-          document.removeEventListener("pointerdown", once, true);
-          prompted = false;
-          tryPaste();
-        };
-        document.addEventListener("pointerdown", once, true);
+  let busy = false;
+
+  async function tryPaste(manual) {
+    if (busy) return;
+    busy = true;
+    log("开始：读取剪贴板" + (manual ? "（手动重试）" : ""));
+    try {
+      if (!navigator.clipboard || !navigator.clipboard.readText) {
+        log("浏览器不支持 navigator.clipboard.readText");
+        showRetryHint("浏览器不支持读剪贴板");
+        return;
       }
-      return;
+      let text = "";
+      try {
+        text = await navigator.clipboard.readText();
+      } catch (e) {
+        log("读剪贴板被拒:", e && e.name, e && e.message);
+        showRetryHint("读剪贴板被拒，点一下页面再试");
+        return;
+      }
+      if (!isPrompt(text)) {
+        log("剪贴板内容不是刷题页的题目（开头 40 字：", text.slice(0, 40), "）");
+        showRetryHint("剪贴板内容不是题目");
+        return;
+      }
+      log("剪贴板 OK，开始找输入框");
+      const editor = await waitForEditor(10000);
+      if (!editor) {
+        log("10 秒内没找到输入框");
+        showRetryHint("没找到输入框，等页面加载完点一下");
+        return;
+      }
+      log("找到输入框:", editor.tagName, editor.className, editor.getAttribute("data-testid") || "");
+      await fillAndSend(editor, text);
+      if (retryBtn) { retryBtn.remove(); retryBtn = null; }
+    } finally {
+      busy = false;
     }
-    if (!isPrompt(text)) return;
-    const editor = await waitForEditor(8000);
-    if (!editor) return;
-    await fillAndSend(editor, text);
   }
 
-  window.addEventListener("load", () => setTimeout(tryPaste, 800));
-  if (document.readyState === "complete") setTimeout(tryPaste, 800);
+  window.addEventListener("load", () => setTimeout(() => tryPaste(false), 800));
+  if (document.readyState === "complete") setTimeout(() => tryPaste(false), 800);
 })();

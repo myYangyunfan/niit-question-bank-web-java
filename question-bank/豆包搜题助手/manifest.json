@@ -1,13 +1,14 @@
 {
   "manifest_version": 3,
   "name": "豆包搜题助手",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "配合 NIIT 刷题页「豆包搜题」按钮：打开豆包页面后自动把剪贴板里的题目填入输入框并发送。",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
+  "permissions": ["clipboardRead"],
   "content_scripts": [
     {
       "matches": ["https://www.doubao.com/*", "https://doubao.com/*"],
