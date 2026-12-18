@@ -80,6 +80,8 @@
   .q-action:disabled{opacity:.45;cursor:not-allowed}
   .q-action.doubao:hover{border-color:#0f9d6e;color:#0a7a55;background:rgba(15,157,110,.1)}
   .q-action.doubao:disabled:hover{border-color:var(--line);color:var(--ink-2);background:var(--card)}
+  .q-action.deepseek:hover{border-color:#4d6bfe;color:#3a55e0;background:rgba(77,107,254,.1)}
+  .q-action.deepseek:disabled:hover{border-color:var(--line);color:var(--ink-2);background:var(--card)}
   .q-action.alt:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
   .q-action.copied{border-color:var(--ok-line);background:var(--ok-bg);color:var(--ok)}
   .q-action .ic{font-size:12.5px;line-height:1}
@@ -451,6 +453,7 @@
             <div class="q-actions">
               <button class="q-action" id="btnCopyQ" title="复制本题题干、选项与参考答案"><span class="ic">⧉</span>复制题目</button>
               <button class="q-action doubao" id="btnDoubao" title="复制题目并打开豆包，自动填入提问"><span class="ic">✦</span>豆包搜题</button>
+              <button class="q-action deepseek" id="btnDeepseek" title="复制题目并打开 DeepSeek 官网首页，点发送后自动带入对话"><span class="ic">◈</span>DeepSeek</button>
             </div>
             <div class="badges" id="qBadges"></div>
           </div>
@@ -499,7 +502,7 @@
         <p class="hint">
           快捷键：<span class="kbd">1</span>~<span class="kbd">4</span> / <span class="kbd">A</span>~<span class="kbd">D</span> 选答 ·
           <span class="kbd">←</span> <span class="kbd">→</span> 切题 · <span class="kbd">F</span> 收藏 · <span class="kbd">Enter</span> 下一题
-          <br><span class="kbd">C</span> 复制题目 · <span class="kbd">D</span> 豆包搜题
+          <br><span class="kbd">C</span> 复制题目 · <span class="kbd">D</span> 豆包搜题 · <span class="kbd">S</span> DeepSeek
         </p>
       </div>
     </aside>
@@ -908,11 +911,11 @@ function renderQuestion(){
     $("qBadges").innerHTML = ""; $("src").innerHTML = "";
     $("prev").disabled = true; $("next").disabled = true;
     $("btnStar").disabled = true;
-    $("btnCopyQ").disabled = true; $("btnDoubao").disabled = true;
+    $("btnCopyQ").disabled = true; $("btnDoubao").disabled = true; $("btnDeepseek").disabled = true;
     return;
   }
   $("btnStar").disabled = false;
-  $("btnCopyQ").disabled = false; $("btnDoubao").disabled = false;
+  $("btnCopyQ").disabled = false; $("btnDoubao").disabled = false; $("btnDeepseek").disabled = false;
 
   const inExam = app.mode === "exam" && app.exam;
   const tyQ = qtype(q);
@@ -1538,6 +1541,7 @@ document.addEventListener("keydown", e => {
   if(k === "F" && !e.shiftKey){ $("btnStar").click(); return; }
   if(k === "C" && !e.shiftKey){ $("btnCopyQ").click(); return; }
   if(k === "D" && !e.shiftKey){ $("btnDoubao").click(); return; }
+  if(k === "S" && !e.shiftKey){ $("btnDeepseek").click(); return; }
   if(e.key === "ArrowLeft"){ $("prev").click(); return; }
   if(e.key === "ArrowRight" || e.key === "Enter"){ $("next").click(); return; }
 });
@@ -1690,6 +1694,28 @@ $("btnDoubao").onclick = () => {
       toast("题目已复制 → 豆包已打开，已装扩展会自动发送，未装扩展请粘贴后回车");
     }
     flashCopied($("btnDoubao"));
+  });
+};
+
+/* DeepSeek 搜题：同样「复制提示词 + 打开网页」。
+ * 实测 chat.deepseek.com 未登录会跳转 sign_in，且不认 ?q=（登录后是否消费不确定），
+ * 所以直接打开官网首页 www.deepseek.com：首页有 hero 输入框（textarea.hero-input）+
+ * 发送按钮（button.ds-hero-send-btn），手动粘贴点发送后，官网会带
+ * ?q=<题目>&autosend=1&source=landing 跳到 chat.deepseek.com 并自动发送。 */
+const DEEPSEEK_URL = "https://www.deepseek.com/";
+$("btnDeepseek").onclick = () => {
+  const q = currentQ(); if(!q) return;
+  const text = questionText(q, "search");
+  // 同豆包：window.open 必须在点击同步调用栈里，避免被当弹窗拦截
+  const w = window.open(DEEPSEEK_URL, "_blank");
+  copyText(text).then(ok => {
+    if(!ok){ toast("复制失败，请手动选中题干复制"); return; }
+    if(!w){
+      toast("已复制题目，请到 DeepSeek 粘贴发送（弹窗被拦截了）");
+    }else{
+      toast("题目已复制 → DeepSeek 已打开，粘贴到输入框点发送即可");
+    }
+    flashCopied($("btnDeepseek"));
   });
 };
 
