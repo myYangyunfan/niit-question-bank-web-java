@@ -270,9 +270,13 @@
   .cell:hover{transform:scale(1.08)}
   .cell.cur{box-shadow:0 0 0 2px var(--brand) inset, 0 4px 10px rgba(67,80,201,.22)}
 
-  .sheet{animation:sheetIn .24s cubic-bezier(.2,.8,.3,1)}
-  @keyframes sheetIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
-  .overlay.show{backdrop-filter:blur(3px)}
+  .sheet{animation:none}
+  .overlay.show{backdrop-filter:blur(4px)}
+  .overlay.closing{animation:ovOut .19s var(--ease-soft) both}
+  .overlay.closing .sheet{animation:sheetOut .19s var(--ease-soft) both}
+  @keyframes ovOut{to{opacity:0}}
+  .cell.cur{animation:none}
+  .cell.cur.curPulse{animation:curPulse .9s var(--ease-soft) !important}
 
   .progress > i{background:var(--brand-grad);transition:width .3s}
 
@@ -299,7 +303,85 @@
     aside{order:-1}
   }
 
+  /* ================= 丝滑动效 v3 ================= */
+  :root{
+    --ease:cubic-bezier(.22,1,.36,1);
+    --ease-soft:cubic-bezier(.4,0,.2,1);
+    --ease-spring:cubic-bezier(.34,1.56,.64,1);
+  }
+  .wrap{animation:pageIn .5s var(--ease) both}
+  @keyframes pageIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+  /* 顶部与统计数字 */
+  header{animation:fadeUp .5s var(--ease) both}
+  .toolbar{animation:fadeUp .5s var(--ease) both}
+  .stats{animation:fadeUp .5s var(--ease) both}
+  .stat{animation:fadeUp .5s var(--ease) both;animation-delay:calc(var(--i,0) * 45ms)}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+  /* 选项与题目入场 */
+  .opt{animation:optIn .32s var(--ease) both;animation-delay:calc(var(--i,0) * 38ms)}
+  @keyframes optIn{from{opacity:0;transform:translateY(9px) scale(.985)}to{opacity:1;transform:none}}
+  .q-text{transition:opacity .18s var(--ease-soft)}
+  .optsIn{animation:qEnter .3s var(--ease) both}
+  @keyframes qEnter{from{opacity:.4;transform:translateY(7px)}to{opacity:1;transform:none}}
+  .q-no{transition:transform .2s var(--ease-spring)}
+  .q-no.bump{animation:noBump .32s var(--ease-spring)}
+  @keyframes noBump{0%{transform:scale(1)}40%{transform:scale(1.16)}100%{transform:scale(1)}}
+
+  /* 反馈条：出现用动画，避免 display 跳变 */
+  .feedback.show{animation:fbIn .28s var(--ease) both}
+  @keyframes fbIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .feedback.ok{border-left:3px solid var(--ok)}
+  .feedback.bad{border-left:3px solid var(--bad)}
+  .feedback.warn{border-left:3px solid var(--warn)}
+  .feedback.info{border-left:3px solid var(--ink-3)}
+
+  /* 答案揭示/判错高亮 */
+  .opt.good{animation:optIn .32s var(--ease) both, popGood .42s var(--ease) .16s both}
+  .opt.wrong{animation:optIn .32s var(--ease) both, shake .42s var(--ease-soft) .16s both}
+  @keyframes popGood{0%{transform:scale(1)}35%{transform:scale(1.018)}100%{transform:scale(1)}}
+  @keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+
+  /* 答题卡格子 */
+  .cell{transition:transform .16s var(--ease-spring),background .16s,border-color .16s,box-shadow .16s,color .16s}
+  .cell.bump{animation:cellBump .42s var(--ease-spring)}
+  @keyframes cellBump{0%{transform:scale(1)}40%{transform:scale(1.32)}100%{transform:scale(1)}}
+  @keyframes curPulse{0%{box-shadow:0 0 0 2px var(--brand) inset,0 0 0 0 rgba(79,91,213,.42)}100%{box-shadow:0 0 0 2px var(--brand) inset,0 0 0 9px rgba(79,91,213,0)}}
+
+  /* 进度条与统计变化 */
+  .progress > i{transition:width .55s var(--ease);position:relative;overflow:hidden}
+  .progress > i::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);transform:translateX(-100%);animation:barSheen 1.8s var(--ease-soft) infinite}
+  @keyframes barSheen{0%,55%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+  .stat b{transition:transform .22s var(--ease-spring);display:inline-block;transform-origin:left center}
+  .stat b.bump{animation:numBump .34s var(--ease-spring)}
+  @keyframes numBump{0%{transform:scale(1)}45%{transform:scale(1.18)}100%{transform:scale(1)}}
+
+  /* 侧栏与按钮 */
+  aside{animation:asideIn .55s var(--ease) both}
+  @keyframes asideIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+  .icon-btn:active,.btn:active,.chip:active,.opt:active,.essay-btn:active,.match-select:active,.tabs button:active{transform:scale(.97)}
+  .icon-btn,.btn,.chip,.essay-btn{transition:transform .16s var(--ease),background .18s,border-color .18s,color .18s,box-shadow .18s,filter .18s}
+  .chip{transition:transform .16s var(--ease),background .18s var(--ease-soft),border-color .18s,color .18s,box-shadow .18s}
+  .tabs button{transition:background .22s var(--ease-soft),color .18s,box-shadow .22s,transform .16s}
+  .opt{transition:transform .18s var(--ease-soft),background .2s,border-color .2s,box-shadow .2s,color .2s}
+  .card{transition:box-shadow .25s var(--ease-soft),border-color .25s}
+
+  /* 弹窗：遮罩淡入 + 面板回弹 */
+  .overlay.show{animation:ovIn .24s var(--ease-soft) both}
+  @keyframes ovIn{from{opacity:0}to{opacity:1}}
+  .overlay.show .sheet{animation:sheetIn .38s var(--ease-spring) both}
+  @keyframes sheetIn{from{opacity:0;transform:translateY(22px) scale(.94)}to{opacity:1;transform:none}}
+  @keyframes sheetOut{to{opacity:0;transform:translateY(10px) scale(.98)}}
+  .overlay .sheet .kpi div{animation:fadeUp .4s var(--ease) both;animation-delay:calc(var(--i,0) * 60ms + 60ms)}
+
+  /* 提示条：沿用原有过渡，避免与 transition 冲突 */
+
+  /* 浅色遮罩更柔和 */
+  .overlay{background:rgba(15,18,28,.5)}
+
   /* 减少动效偏好 */
+  .no-motion *,.no-motion *::before,.no-motion *::after{animation:none !important;transition:none !important}
   @media (prefers-reduced-motion:reduce){
     *{animation:none !important;transition:none !important}
   }
@@ -524,8 +606,12 @@ function poolIds(){
   const s = subj();
   let ids = app.orders[s.key];
   if(!ids || ids.length !== s.items.length){
-    ids = s.items.map(key);
-    if(app.shuffled[s.key]) ids = shuffle(ids);
+    // 题库扩容时保留旧顺序：已有 id 原样留在前面，新题追加在后面
+    const cur = s.items.map(key), curSet = new Set(cur);
+    const oldValid = Array.isArray(ids) ? ids.filter(id => curSet.has(id)) : [];
+    const rest = cur.filter(id => oldValid.indexOf(id) < 0);
+    ids = oldValid.concat(rest);
+    if(!oldValid.length && app.shuffled[s.key]) ids = shuffle(ids);
     app.orders[s.key] = ids;
   }
   return ids;
@@ -685,7 +771,12 @@ function renderChips(){
   });
 }
 
+let _statStaggered = false;
 function renderStats(){
+  if(!_statStaggered){
+    _statStaggered = true;
+    document.querySelectorAll(".stats .stat").forEach((el, i) => el.style.setProperty("--i", String(i)));
+  }
   const ids = poolIds();
   const ans = ansMap();
   let done = 0, right = 0, wrong = 0;
@@ -696,43 +787,104 @@ function renderStats(){
     if(q.a.length){ (isRight(q, p)) ? right++ : wrong++; }
   });
   const graded = right + wrong;
-  $("sDone").textContent = done + " / " + ids.length;
-  $("sRight").textContent = right;
-  $("sWrong").textContent = wrong;
-  $("sRate").textContent = graded ? Math.round(right / graded * 100) + "%" : "—";
-  $("sStar").textContent = ids.filter(id => starMap()[id]).length;
-  $("sLeft").textContent = ids.length - done;
+  setStat("sDone", done + " / " + ids.length);
+  setStat("sRight", right);
+  setStat("sWrong", wrong);
+  setStat("sRate", graded ? Math.round(right / graded * 100) + "%" : "—");
+  setStat("sStar", ids.filter(id => starMap()[id]).length);
+  setStat("sLeft", ids.length - done);
   const pct = ids.length ? Math.round(done / ids.length * 100) : 0;
   $("progBar").style.width = pct + "%";
 }
 
+/* 统计数字变化时轻弹一下，避免生硬跳变 */
+function setStat(id, val){
+  const el = $(id);
+  if(!el) return;
+  const v = String(val);
+  const changed = el.textContent !== v;
+  el.textContent = v;
+  if(changed && !document.documentElement.classList.contains("no-motion")){
+    el.classList.remove("bump");
+    void el.offsetWidth;
+    el.classList.add("bump");
+  }
+}
+
+/* 给元素做一次性动画（重触发前先移除类、强制 reflow） */
+function pulse(el, cls){
+  if(!el || document.documentElement.classList.contains("no-motion")) return;
+  el.classList.remove(cls);
+  void el.offsetWidth;
+  el.classList.add(cls);
+  setTimeout(() => el.classList.remove(cls), 640);
+}
+
+function cellClass(q, id, i, pos){
+  let cls = "cell";
+  const pick = (app.mode === "exam" && app.exam) ? app.exam.answers[id] : ansMap()[id];
+  if(i === pos) cls += " cur";
+  if(pick){
+    if(app.mode !== "exam" && !q.a.length) cls += " na";
+    else if(q.a.length && pick && !isRight(q, pick)) cls += " bad";
+    else if(q.a.length && isRight(q, pick)) cls += " ok";
+  }
+  if(starMap()[id]) cls += " star";
+  return cls;
+}
+
+/* 答题卡增量更新：只改变化的格子，避免 300+ 节点整表重建造成闪烁/掉帧 */
 function renderPalette(){
   const list = currentList();
-  const g = $("grid"); g.innerHTML = "";
+  const g = $("grid");
   $("paletteCount").textContent = list.length ? "（" + (app.pos + 1) + "/" + list.length + "）" : "";
-  list.forEach((id, i) => {
-    const q = byId(id);
-    const pick = (app.mode === "exam" && app.exam) ? app.exam.answers[id] : ansMap()[id];
-    const b = document.createElement("button");
-    b.className = "cell";
-    b.textContent = String(i + 1);
-    if(i === app.pos) b.classList.add("cur");
-    if(pick){
-      if(app.mode !== "exam" && !q.a.length) b.classList.add("na");
-      else if(q.a.length && pick && !isRight(q, pick)) b.classList.add("bad");
-      else if(q.a.length && isRight(q, pick)) b.classList.add("ok");
+  let cells = g.children;
+  if(cells.length !== list.length || (list.length && cells[0].dataset.id !== String(list[0]))){
+    const frag = document.createDocumentFragment();
+    for(const id of list){
+      const b = document.createElement("button");
+      b.className = "cell";
+      b.dataset.id = String(id);
+      frag.appendChild(b);
     }
-    if(starMap()[id]) b.classList.add("star");
-    b.onclick = () => { app.pos = i; renderAllAndKeep(); };
-    g.appendChild(b);
-  });
+    g.innerHTML = "";
+    g.appendChild(frag);
+    cells = g.children;
+  }
+  const prevCur = g.dataset.cur;
+  for(let i = 0; i < list.length; i++){
+    const id = list[i], q = byId(id), b = cells[i];
+    const wanted = cellClass(q, id, i, app.pos);
+    if(b.textContent !== String(i + 1)) b.textContent = String(i + 1);
+    if(b.className !== wanted) b.className = wanted;
+    b.onclick = () => goTo(i);
+  }
+  g.dataset.cur = String(list[app.pos] ?? "");
+  const cur = cells[app.pos];
+  if(cur && prevCur !== String(list[app.pos])) pulse(cur, "curPulse");
 }
+
+const settle = (el, cls, ms) => {
+  el.classList.remove(cls);
+  clearTimeout(el["_t_" + cls]);
+  el["_t_" + cls] = setTimeout(() => el.classList.add(cls), ms);
+};
 
 function renderQuestion(){
   const q = currentQ();
   const optsBox = $("opts");
   const fb = $("fb");
+  const card = $("card");
+  // 进入新题：先做一次轻微淡入，避免整块内容“硬闪”
+  const qKeyNow = q ? String(q.qid != null ? q.qid : q.id) : "";
+  const isNewQ = card.dataset.q !== qKeyNow;
+  card.dataset.q = qKeyNow;
   optsBox.innerHTML = ""; fb.className = "feedback"; fb.innerHTML = "";
+
+  if(isNewQ && q){
+    pulse($("qNo"), "bump");
+    pulse(optsBox, "optsIn");
+  }
 
   if(!q){
     $("qNo").textContent = "–";
@@ -923,6 +1075,7 @@ function renderQuestion(){
       btn.innerHTML = '<span class="k">' + (isMulti ? '<span class="chk">' + letter + "</span>" : letter) + "</span><span>" + esc(text) + "</span>";
       const picked = isMulti ? (String(pick || "").indexOf(letter) >= 0) : (letter === pick);
       if(picked) btn.classList.add("sel");
+      btn.style.setProperty("--i", String(i));
       if(inExam){
         // 考试中：单选直接选，多选可切换
         if(!isMulti && picked) btn.classList.add("sel");
@@ -1036,6 +1189,12 @@ function renderAllAndKeep(){
 
 /* ---------------- actions ---------------- */
 const draft = {};  // 多选题未提交时的临时选择：qid -> "ABC"
+let autoNextId = null;  // 自动跳题的定时器（切题/切科目时要取消，避免跳到错误题目）
+function goTo(pos){
+  clearTimeout(autoNextId);
+  app.pos = pos;
+  renderAllAndKeep();
+}
 function choose(val){
   const q = currentQ();
   if(!q) return;
@@ -1067,12 +1226,14 @@ function choose(val){
   const list = currentList();
   if(app.autoNext && app.pos < list.length - 1){
     const ok = q.a.length && isRight(q, val);
-    setTimeout(() => { app.pos++; renderAllAndKeep(); }, ok ? 420 : 1100);
+    const delay = ok ? 320 : 1050;
+    clearTimeout(autoNextId);
+    autoNextId = setTimeout(() => { app.pos++; renderAllAndKeep(); }, delay);
   }
 }
 
-$("prev").onclick = () => { if(app.pos > 0){ app.pos--; renderAllAndKeep(); } };
-$("next").onclick = () => { if(app.pos < currentList().length - 1){ app.pos++; renderAllAndKeep(); } };
+$("prev").onclick = () => { if(app.pos > 0){ goTo(app.pos - 1); } };
+$("next").onclick = () => { if(app.pos < currentList().length - 1){ goTo(app.pos + 1); } };
 
 $("btnStar").onclick = () => {
   const q = currentQ(); if(!q) return;
@@ -1163,6 +1324,21 @@ $("btnSubmit").onclick = () => {
   save(); stopTimer(); showReport(); renderAll();
 };
 
+/* 弹窗开关：关闭时先播退场动画（.closing），播完再隐藏 */
+function openOverlay(el){
+  if(!el) return;
+  clearTimeout(el._hideT);
+  el.classList.remove("closing");
+  el.classList.add("show");
+}
+function closeOverlay(el){
+  if(!el || !el.classList.contains("show")) return;
+  if(document.documentElement.classList.contains("no-motion")){ el.classList.remove("show"); return; }
+  el.classList.add("closing");
+  clearTimeout(el._hideT);
+  el._hideT = setTimeout(() => { el.classList.remove("show", "closing"); }, 190);
+}
+
 function showReport(){
   const ex = app.exam; if(!ex) return;
   let right = 0, wrong = 0, score = 0, full = 0, answered = 0;
@@ -1192,13 +1368,13 @@ function showReport(){
         + '<div class="m">你选 <span class="w">' + esc(userText(q, p) || "未答") + '</span> · 正确 <span class="r">' + esc(answerText(q)) + "</span></div></div>";
     }).join("");
   }
-  $("reportOverlay").classList.add("show");
+  openOverlay($("reportOverlay"));
 }
 
-$("reportClose").onclick = () => $("reportOverlay").classList.remove("show");
-$("reportRetry").onclick = () => { $("reportOverlay").classList.remove("show"); app.exam = null; app.mode = "practice"; save(); $("btnMode").click(); };
+$("reportClose").onclick = () => closeOverlay($("reportOverlay"));
+$("reportRetry").onclick = () => { closeOverlay($("reportOverlay")); app.exam = null; app.mode = "practice"; save(); $("btnMode").click(); };
 $("reportReview").onclick = () => {
-  $("reportOverlay").classList.remove("show");
+  closeOverlay($("reportOverlay"));
   app.mode = "review"; // 用练习模式展示，但保留已写入的答案
   app.exam = null; app.pos = 0; save(); renderAll();
 };
@@ -1242,11 +1418,11 @@ function openStats(){
       }).join("") + (wrongs.length > 50 ? '<div class="empty">仅显示前 50 条，可用「导出错题」获取全部</div>' : "")
     : '<div class="empty">还没有错题，继续加油</div>';
 
-  $("statsOverlay").classList.add("show");
+  openOverlay($("statsOverlay"));
 }
 $("btnStats").onclick = openStats;
-$("statsClose").onclick = () => $("statsOverlay").classList.remove("show");
-$("btnPracticeWrong").onclick = () => { $("statsOverlay").classList.remove("show"); app.filter = "wrong"; app.pos = 0; renderAll(); };
+$("statsClose").onclick = () => closeOverlay($("statsOverlay"));
+$("btnPracticeWrong").onclick = () => { closeOverlay($("statsOverlay")); clearTimeout(autoNextId); app.filter = "wrong"; app.pos = 0; renderAll(); };
 
 /* ---------------- 导出 / 导入 ---------------- */
 function download(name, text, type){
@@ -1296,7 +1472,7 @@ $("importFile").addEventListener("change", async e => {
         app.stars[k] = Object.assign({}, d.stars[k], app.stars[k] || {});
       });
     }
-    save(); renderAll(); toast("进度已合并导入");
+    save(); clearTimeout(autoNextId); renderAll(); toast("进度已合并导入");
   }catch(err){ toast("导入失败：文件格式不正确"); }
   e.target.value = "";
 });
@@ -1350,6 +1526,8 @@ document.documentElement.dataset.theme = app.theme;
 document.documentElement.style.setProperty("--fs", app.fs + "px");
 app.subject = Math.min(app.subject, DATA.subjects.length - 1);
 if(app.mode === "exam" && !app.exam) app.mode = "practice";
+// 尊重系统「减少动效」偏好：命中时关闭全部动画（CSS 变量 + JS 类双保险）
+document.documentElement.classList.toggle("no-motion", !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches));
 $("autoToggle").textContent = "自动跳题：" + (app.autoNext ? "开" : "关");
 renderAll();
 

@@ -90,6 +90,30 @@ header h1::before{content:"📚";font-size:24px}
   .body{padding:0 13px 13px}
   .grid{grid-template-columns:1fr}
 }
+/* ================= 丝滑动效 v3 ================= */
+:root{--ease:cubic-bezier(.22,1,.36,1);--ease-spring:cubic-bezier(.34,1.56,.64,1)}
+.wrap{animation:pageIn .5s var(--ease) both}
+@keyframes pageIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+header,.stats,.note{animation:fadeUp .5s var(--ease) both}
+.note{animation-delay:80ms}
+.stats .stat{animation:fadeUp .5s var(--ease) both;animation-delay:calc(60ms + var(--i,0) * 45ms)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.tabs{animation:fadeUp .5s var(--ease) 180ms both}
+.tab{transition:transform .2s var(--ease),box-shadow .22s,border-color .2s,background .22s,color .2s}
+.tab:active{transform:translateY(-1px) scale(.985)}
+.panel.on{animation:panelIn .42s var(--ease) both}
+@keyframes panelIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sec-h{animation:fadeUp .45s var(--ease) both}
+.ch{transition:box-shadow .22s var(--ease),border-color .22s}
+.ch summary{transition:background .2s}
+.ch summary .badge{transition:transform .22s var(--ease-spring)}
+.ch summary:hover .badge{transform:scale(1.06)}
+.tools{animation:fadeUp .5s var(--ease) both}
+.lnk{transition:transform .2s var(--ease),box-shadow .22s,border-color .22s,background .22s}
+.lnk:active{transform:translateY(-1px) scale(.99)}
+.order{animation:fadeUp .5s var(--ease) both}
+footer{animation:fadeUp .5s var(--ease) both}
+.no-motion *,.no-motion *::before,.no-motion *::after{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -293,11 +317,31 @@ header h1::before{content:"📚";font-size:24px}
 <footer>本页为本地导览 · 所有链接指向同目录真实文件 · 用浏览器打开后点击即可访问</footer>
 </div>
 <script>
+var REDUCE = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(REDUCE) document.documentElement.classList.add("no-motion");
+document.querySelectorAll(".stats .stat").forEach(function(el,i){ el.style.setProperty("--i", String(i)); });
+// 点「打开课件」链接时不要顺手展开/收起章节
+document.addEventListener("click", function(e){
+  var a = e.target && e.target.closest ? e.target.closest(".ch summary a.ppt") : null;
+  if(a) e.stopPropagation();
+}, true);
+
 function sw(k){
-  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===k)});
-  document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.k===k)});
-  window.scrollTo({top:0,behavior:'smooth'});
+  var cur = document.querySelector(".panel.on");
+  if(cur && cur.id === k) return;
+  document.querySelectorAll(".panel").forEach(function(p){
+    if(p.id === k){
+      p.classList.remove("on");
+      void p.offsetWidth;           // 强制 reflow，让 panelIn 重新播放
+      p.classList.add("on");
+    } else {
+      p.classList.remove("on");
+    }
+  });
+  document.querySelectorAll(".tab").forEach(function(t){ t.classList.toggle("on", t.dataset.k === k); });
+  window.scrollTo({top:0, behavior: REDUCE ? "auto" : "smooth"});
 }
+
 </script>
 </body>
 </html>
