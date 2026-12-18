@@ -29,7 +29,7 @@
 | Java_True_or_False_pdf.md | ✅ 已并入 | 47 道入 Java 教师题 |
 | Java_Fill_in_the_blanks_pdf.md | ✅ 已并入 | 64 道入 Java 教师题（含 6 道多空填空） |
 | Web_Front_End_Review_Material_pdf.md | ✅ 已并入（部分） | 未在库的 4 判断 + 17 填空共 21 道已补入 Web 教师题 |
-| Java_OOP_Q_A_pdf.md | ⏳ **待定** | 16 道主观题；此前问过并入方式（全部并入 / 只补盲区），等你定夺 |
+| Java_OOP_Q_A_pdf.md | ✅ 已并入 | 16 道主观题全部并入 Java 教师题（`ty=essay · sub=long`，官方答案作参考答案）；Java 教师 179→195，全库 715→731 |
 | Java_MCQs_Review_pdf.md | ❌ 未并入 | 131 道单选无答案；与现有真题/教师题题干重合 ~86%，且原 PDF 无官方答案 |
 | Web_Front_End_Review_Material_old_pdf.md | — | 旧版（无答案），以带答案版为准 |
 | Web_web_txt.md | — | 非题目，是老师给的「长题重点章节」清单 |
@@ -40,7 +40,7 @@
 2. **Java OOP PDF**：16 道主观题，正文按 Question 切块，bullet（`\uf0a7`）转换成了独立段落；表格内容合并为连续文本（原 PDF 的表格列在纯文本里混在一起）。
 3. **两份 docx**：选项被 `<w:br/>` 分隔成多个 run，已按边界拆分 A/B/C/D；判断题按答案 True/False 归类。
 4. **Web 复习 PDF**：原文档简答题编号缺第 10 题（共 19 题），已按原样标注。
-5. **`web/web.txt`**：原文编号缺 4；第 7 条 Vue.js 是新增考点（现有 715 题库无任何 Vue 题）。
+5. **`web/web.txt`**：原文编号缺 4；第 7 条 Vue.js 是新增考点（现有 731 题库中的 Vue 题来自 Part 2 课件预测题，web.txt 标的两章仍需留意）。
 6. **已知不一致**：Web FE MCQ #32 "Which property is used to change the background color?" — PDF 标 D（all of the above），库中标 B（background-color）。以 PDF 为官方答案这一点待确认。
 
 ## 相关脚本
@@ -52,3 +52,4 @@
 | `scripts/build_bank_v2.py` + `scripts/add_predictions.py` | 重建刷题页（两者都要跑） |
 | `scripts/add_java_review_pdfs.py` | 并入两份 Java 复习 PDF |
 | `scripts/add_web_fe_review_pdfs.py` | 并入 Web 复习 PDF 漏题（4 判断 + 17 填空） |
+| `scripts/add_java_oop_qa.py` | 并入 Java OOP 主观题 PDF（16 道 essay） |

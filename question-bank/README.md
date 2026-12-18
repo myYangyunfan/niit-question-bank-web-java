@@ -23,11 +23,11 @@
 | 文件 | 内容 |
 | :--- | :--- |
 | [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**题型完全对齐考试题型图**：单选/填空/判断/配对/简答〔描述·论述·长答〕，无多选题；填空题支持多空题逐空判分；模拟考试按图组卷计分；题目卡顶部有**复制题目**与**✦ 豆包搜题**按钮） |
-| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 136 预测 + 179 教师 = 375 题） |
+| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 136 预测 + 195 教师 = 391 题） |
 | [web-question-bank.md](web-question-bank.md) | Web 题库（45 真题 + 166 预测 + 129 教师 = 340 题） |
 | [java-question-bank.json](java-question-bank.json) | Java 结构化数据 |
 | [web-question-bank.json](web-question-bank.json) | Web 结构化数据 |
-| [teacher-questions.json](teacher-questions.json) | **308 道教师原题源数据**（docx 176 + 两份 Java 复习 PDF 111 + Java OOP 主观题 16 + Web 复习 PDF 21 题，去重后带标准答案，可编辑后再重建） |
+| [teacher-questions.json](teacher-questions.json) | **324 道教师原题源数据**（docx 176 + 两份 Java 复习 PDF 111 + Java OOP 主观题 16 + Web 复习 PDF 21 题，去重后带标准答案，可编辑后再重建） |
 | [predicted-questions.json](predicted-questions.json) | **302 道英文预测题源数据**（Java 136 + Web 166；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
 | [PPT考点全解析.md](PPT考点全解析.md) | 17 个课件的考点解析 + 题号映射 |
 | [豆包搜题助手/](豆包搜题助手/) | Chrome/Edge 扩展：装好后点「✦ 豆包搜题」→ 豆包页面自动填入题目并发送（见 [安装说明](豆包搜题助手/安装说明.md)） |
@@ -66,9 +66,10 @@
   - **新增多空填空题支持**：6 道题含 2–3 个空（`nb` 字段），刷题页逐空一个输入框、逐空判分；单空题沿用备选答案列表（`a` 内可放多个可接受写法，支持 `or` / `|` 分隔；顺带修复了旧版含 `|` 备选与纯符号答案「@」判分失败的问题）
 
 - **并入 Java OOP 主观题 + Web 复习 PDF（2026-12-18）**：补入两份此前未入库的带答案资料
-  - `java/Object Oriented Programming in Java Question and Answers.pdf`：16 道主观问答题（JVM/JRE/JDK、JVM 内存区、Autoboxing、控制语句、数组、String/StringBuffer/StringBuilder、重载/重写、接口默认方法、Enum、Sealed、异常五关键字、Optional、集合框架、函数式接口、文件处理、NIO.2）→ Java 教师题 375 → **391**
-  - `web/Web_Front_End_Review_Material(2).pdf` 漏题补录：4 判断题 + 17 填空题（带官方答案）→ Web 教师题 319 → **340**
-  - 全库 **694 → 731**（Java 391 / Web 340）
+  - `java/Object Oriented Programming in Java Question and Answers.pdf`：16 道主观问答题（JVM/JRE/JDK、JVM 内存区、Autoboxing、控制语句、数组、String/StringBuffer/StringBuilder、重载/重写、接口默认方法、Enum、Sealed、异常五关键字、Optional、集合框架、函数式接口、文件处理、NIO.2）→ 以 `ty=essay · sub=long` 并入教师题（官方答案作参考答案），Java 教师题 179 → **195**
+  - `web/Web_Front_End_Review_Material(2).pdf` 漏题补录：4 判断题 + 17 填空题（带官方答案）→ Web 教师题 129 → **150**
+  - 全库 **694 → 731**（Java 391 / Web 340），教师题 287 → **324**；脚本 `scripts/add_java_oop_qa.py`（幂等）+ `_backup/teacher-questions.before-java-oop.json`
+  - 答案来源全在 `teacher-questions.json`（Java 195 + Web 129），`add_java_oop_qa.py` 已并入 Java 段
 - **源文件解析（`question-bank/源文件解析/`）**：每份原始资料（PDF/docx/txt）逐份解析成可检索的 Markdown，共 10 份：
   `Java_MCQs_Review_pdf.md`（131 单选，PDF 无答案）、`Java_OOP_Q_A_pdf.md`（16 主观题）、`Java_Fill_in_the_blanks_pdf.md`（64 填空）、`Java_True_or_False_pdf.md`（49 判断）、`Java_bank_docx.md`（129 题）、`Web_bank_docx.md`（117 题）、`Web_Front_End_Review_Material_pdf.md`（50/20/20/19）、`Web_Front_End_Review_Material_old_pdf.md`（旧版对照）、`Web_web_txt.md`（重点章节清单）、`Java_MCQs_Review_pdf.json`（结构化数据）；另有 `README.md` 索引
 
