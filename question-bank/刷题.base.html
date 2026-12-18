@@ -493,7 +493,7 @@
           <button class="btn" id="btnMode">进入模拟考试</button>
           <button class="btn" id="shuffle">打乱顺序</button>
           <button class="btn" id="wrongOnly">只看错题</button>
-          <button class="btn" id="autoToggle">自动跳题：开</button>
+          <button class="btn" id="autoToggle">答对自动跳题：开</button>
           <button class="btn ghost" id="reset">清空本册记录</button>
         </div>
         <p class="hint">
@@ -1244,9 +1244,11 @@ function choose(val){
   const list = currentList();
   if(app.autoNext && app.pos < list.length - 1){
     const ok = q.a.length && isRight(q, val);
-    const delay = ok ? 320 : 1050;
-    clearTimeout(autoNextId);
-    autoNextId = setTimeout(() => { app.pos++; renderAllAndKeep(); }, delay);
+    // 答对：短暂停顿后自动跳下一题；答错：停在本页，等你看解析/手动「下一题」
+    if(ok){
+      clearTimeout(autoNextId);
+      autoNextId = setTimeout(() => { app.pos++; renderAllAndKeep(); }, 320);
+    }
   }
 }
 
@@ -1274,7 +1276,7 @@ $("wrongOnly").onclick = () => {
 
 $("autoToggle").onclick = () => {
   app.autoNext = !app.autoNext; save();
-  $("autoToggle").textContent = "自动跳题：" + (app.autoNext ? "开" : "关");
+  $("autoToggle").textContent = "答对自动跳题：" + (app.autoNext ? "开" : "关");
 };
 
 $("reset").onclick = () => {
@@ -1548,7 +1550,7 @@ app.subject = Math.min(app.subject, DATA.subjects.length - 1);
 if(app.mode === "exam" && !app.exam) app.mode = "practice";
 // 尊重系统「减少动效」偏好：命中时关闭全部动画（CSS 变量 + JS 类双保险）
 document.documentElement.classList.toggle("no-motion", !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches));
-$("autoToggle").textContent = "自动跳题：" + (app.autoNext ? "开" : "关");
+$("autoToggle").textContent = "答对自动跳题：" + (app.autoNext ? "开" : "关");
 renderAll();
 
 function esc(s){
