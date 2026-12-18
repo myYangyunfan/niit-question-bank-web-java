@@ -30,7 +30,7 @@
 | Java_Fill_in_the_blanks_pdf.md | ✅ 已并入 | 64 道入 Java 教师题（含 6 道多空填空） |
 | Web_Front_End_Review_Material_pdf.md | ✅ 已并入（部分） | 未在库的 4 判断 + 17 填空共 21 道已补入 Web 教师题 |
 | Java_OOP_Q_A_pdf.md | ✅ 已并入 | 16 道主观题全部并入 Java 教师题（`ty=essay · sub=long`，官方答案作参考答案）；Java 教师 179→195，全库 715→731 |
-| Java_MCQs_Review_pdf.md | ❌ 未并入 | 131 道单选无答案；与现有真题/教师题题干重合 ~86%，且原 PDF 无官方答案 |
+| Java_MCQs_Review_pdf.md | ⚠️ 未按原文并入（扫描确认无缺失） | 131 道单选无答案；**逐字命中 115/131**，余 16 题均为措辞变体（选项重合 4/4 或 2/4，考点全部在库内）；原 PDF 无官方答案。详见「解析备注」第 8 条 |
 | Web_Front_End_Review_Material_old_pdf.md | — | 旧版（无答案），以带答案版为准 |
 | Web_web_txt.md | — | 非题目，是老师给的「长题重点章节」清单 |
 
@@ -46,6 +46,10 @@
    - Java「Match each exception-handling keyword with its role.」旧 `a=["A","B","D","C"]` → try→A(Always executes) 等，正确 `a=["D","B","A","C"]`。
    - Web「Match each HTML document tag with its role.」旧 `a=["A","B","D","C"]` → head→A(Visible page content) 等，正确 `a=["D","A","B","C"]`。
    - 用 `scripts/fix_match_answers.py` 在 `predicted-questions.json` 修正并加 `fixwhy/fixed`，重跑 build + add_predictions 后库内三处（刷题页 / 题库 JSON / MD）同步。
+8. **Java MCQs Review PDF 扫描（2026-12-18 全库扫描）**：该 PDF 131 道单选**未按原文入库**，逐字比对 Java 题库 391 题：
+   - **115/131 逐字命中** → 已入库；
+   - 余 16 题均为**措辞变体**（选项文本重合 4/4 或 2/4，考点全部在库内，如 `What is unboxing?`↔`What is unboxing in Java?`、`pattern matching for instanceof`↔真题「An Object variable may contain a StudentSummary record…」参考答案 D）；
+   - 结论：**无真正缺失的题**。其余 6 份解析 md 也全部逐条比对：Java 填空 64/64、判断 49/49、Web 复习 90/90 命中（4 条差异仅为 `(True / False)` 后缀/HTML 标签剥离/原文拼写「In th context」等归一化差异）。
 
 ## 相关脚本
 
