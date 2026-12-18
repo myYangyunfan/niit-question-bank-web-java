@@ -1968,7 +1968,11 @@
    ],
    "score": 1,
    "userScore": 0,
-   "type": 2
+   "type": 2,
+   "answerOverride": [
+    "A"
+   ],
+   "answerWhy": "rowspan 的值 = 合并的行数（含自己），4 行合成一个单元格应为 rowspan=\"4\"。平台官方答案标记 B（5）与 HTML 规范不符（与教师题库 Q095 同题变体答案 4 一致，Ch3 PPT 示例也印证 total rows = rowspan 值）。"
   },
   {
    "examId": 4724,

@@ -55,6 +55,15 @@ def merge_group(records):
     base_eid, base = ordered[0]
     opts = [norm(o) for o in (base.get("options") or [])]
     ans = [a.strip().upper() for a in (base.get("answers") or []) if a and a.strip()]
+    # 人工更正的答案（fix_answer_overrides.py 写入 answerOverride/answerWhy）：优先级最高
+    override = None
+    for _eid, _q in records:
+        if _q.get("answerOverride"):
+            override = ([x.strip().upper() for x in _q["answerOverride"] if x and x.strip()],
+                        (_q.get("answerWhy") or "").strip())
+            break
+    if override:
+        ans = override[0]
     mine = {eid: [x.strip().upper() for x in (q.get("userAnswers") or []) if x and x.strip()]
             for eid, q in records if q.get("userAnswers")}
     ex_ids = []
@@ -76,6 +85,8 @@ def merge_group(records):
         "answers": ans,
         "refAnswers": ref_ans,
         "refWhy": ref_why,
+        "answerOverride": override[0] if override else [],
+        "answerWhy": override[1] if override else "",
         "userAnswers": mine,
         "examIds": ex_ids,
         "questionIds": qids,
@@ -124,6 +135,8 @@ def markdown(subject, items, exam_ids):
                     if pos < len(it["options"]):
                         detail.append(it["options"][pos])
             L.append(f"**正确答案**：`{'、'.join(it['answers'])}`" + (f"（{'; '.join(detail)}）" if detail else ""))
+            if it.get("answerWhy"):
+                L.append(f"**更正说明**：{it['answerWhy']}")
         elif it.get("refAnswers"):
             detail = []
             for a in it["refAnswers"]:
@@ -178,6 +191,8 @@ def main():
                     "refAnswer": it.get("refAnswers") or [],
                     "refWhy": it.get("refWhy") or "",
                     "answerSource": "official" if it["answers"] else ("reference" if it.get("refAnswers") else "none"),
+                    "answerOverride": it.get("answerOverride") or [],
+                    "answerWhy": it.get("answerWhy") or "",
                     "userAnswers": {str(k): v for k, v in it["userAnswers"].items() if v},
                     "examIds": it["examIds"],
                     "questionIds": it["questionIds"],
@@ -214,6 +229,10 @@ def main():
                 item["ref"] = 1
                 if it.get("refWhy"):
                     item["refwhy"] = it["refWhy"]
+            if it.get("answerOverride"):
+                item["fixed"] = 1
+                if it.get("answerWhy"):
+                    item["fixwhy"] = it["answerWhy"]
             arr.append(item)
         # ---- 合并预测题 + 教师题（多题型）----
         def merge_extra(path, prefix, default_src):

@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "NIIT 搜题助手",
+  "version": "1.0.0",
+  "description": "配合刷题页的「豆包搜题」「DeepSeek」按钮：打开豆包或 DeepSeek 后，自动把剪贴板里的题目填进当前页面的输入框并发送（不重复开标签）。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["clipboardRead", "tabs", "storage"],
+  "host_permissions": [
+    "https://www.doubao.com/*",
+    "https://doubao.com/*",
+    "https://chat.deepseek.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.doubao.com/*",
+        "https://doubao.com/*",
+        "https://chat.deepseek.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

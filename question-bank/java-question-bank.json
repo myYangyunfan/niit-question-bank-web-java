@@ -34,7 +34,7 @@
       "publish": false
     }
   ],
-  "count": 375,
+  "count": 391,
   "questions": [
     {
       "index": 1,
@@ -51,6 +51,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "C"
@@ -80,6 +82,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "C"
@@ -107,6 +111,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "A"
@@ -136,6 +142,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "B"
@@ -165,6 +173,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "A"
@@ -192,6 +202,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "B"
@@ -221,6 +233,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "D"
@@ -250,6 +264,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "D"
@@ -279,6 +295,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "C"
@@ -308,6 +326,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "B"
@@ -337,6 +357,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "D"
@@ -366,6 +388,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "A"
@@ -395,6 +419,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "A"
@@ -422,6 +448,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "A"
@@ -451,6 +479,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "C"
@@ -480,6 +510,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "D"
@@ -509,6 +541,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "D"
@@ -538,6 +572,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "B"
@@ -567,6 +603,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "D"
@@ -596,6 +634,8 @@
       "refAnswer": [],
       "refWhy": "",
       "answerSource": "official",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4643": [
           "B"
@@ -625,6 +665,8 @@
       ],
       "refWhy": "数组适用于元素个数已知且同类型的场景（PPT 原文：when the number of values is known）；声明时即固定长度。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "B"
@@ -652,6 +694,8 @@
       ],
       "refWhy": "第二科 = 下标 1（下标从 0 开始）：marks[1] = 38 < 40。marks[4] 会越界。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "B"
@@ -679,6 +723,8 @@
       ],
       "refWhy": "二维数组先行后列：marks[1] 是第 2 行 {80, 90}，再取 [0] 得 80。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "A"
@@ -706,6 +752,8 @@
       ],
       "refWhy": "数组长度已知时用 for 循环按下标遍历最合适（PPT：for loop when number of repetitions is known）。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "C"
@@ -733,6 +781,8 @@
       ],
       "refWhy": "Arrays.sort 升序后最大值在末尾 marks[marks.length - 1]；marks[marks.length] 越界。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "A"
@@ -760,6 +810,8 @@
       ],
       "refWhy": "去首尾空格 + 忽略大小写比较：department.trim().equalsIgnoreCase(\"CSE\")。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "C"
@@ -787,6 +839,8 @@
       ],
       "refWhy": "文本转 double 用 Double.parseDouble(\"82.5\")；Integer.parseInt 不接受小数、Boolean 也不对。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "C"
@@ -814,6 +868,8 @@
       ],
       "refWhy": "super 用于调用父类构造器/访问父类成员；this 指当前对象，extends 只是声明继承。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "D"
@@ -841,6 +897,8 @@
       ],
       "refWhy": "2026-07-15 → 15-Jul-2026 即 两位日-英文月缩写-四位年 = dd-MMM-yyyy。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "A"
@@ -868,6 +926,8 @@
       ],
       "refWhy": "多行 SQL/JSON 文本用 Text Block（\"\"\" … \"\"\"）。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "D"
@@ -895,6 +955,8 @@
       ],
       "refWhy": "String.matches(regex) 判断整个字符串是否匹配正则。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "B"
@@ -920,6 +982,8 @@
       ],
       "refWhy": "「类是创建对象的结构/模板」表述正确 → True。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "B"
@@ -947,6 +1011,8 @@
       ],
       "refWhy": "同一个类中多个同名、参数列表不同的构造器 = 构造器重载（Constructor overloading）。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "D"
@@ -974,6 +1040,8 @@
       ],
       "refWhy": "把数据与操作数据的方法放在一起并控制访问 = 封装（Encapsulation）。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "C"
@@ -1001,6 +1069,8 @@
       ],
       "refWhy": "同名、参数列表不同 → 方法重载（Method Overloading），不是重写。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "C"
@@ -1028,6 +1098,8 @@
       ],
       "refWhy": "多态：父类引用指向子类对象，运行时调用被重写的方法，输出随实际对象类型而变。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "C"
@@ -1055,6 +1127,8 @@
       ],
       "refWhy": "new 运算符用于创建对象。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "C"
@@ -1082,6 +1156,8 @@
       ],
       "refWhy": "private 仅本类可见；default 同包、protected 同包+子类、public 全局。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "A"
@@ -1109,6 +1185,8 @@
       ],
       "refWhy": "extends 继承类；implements 用于实现接口。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "A"
@@ -1136,6 +1214,8 @@
       ],
       "refWhy": "跨包读取另一类的 private 字段应通过 public getter，而不是破坏封装改可见性。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4705": [
           "A"
@@ -1163,6 +1243,8 @@
       ],
       "refWhy": "固定一组常量值（APPROVED/REJECTED/UNDER_REVIEW）用 enum 最合适。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "A"
@@ -1190,6 +1272,8 @@
       ],
       "refWhy": "sealed class 的作用是限制哪些类可以继承它。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "C"
@@ -1217,6 +1301,8 @@
       ],
       "refWhy": "多个字段聚合成一个不可变结果对象 → record 最简洁。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "A"
@@ -1244,6 +1330,8 @@
       ],
       "refWhy": "int → double 属于宽化基本类型转换（widening primitive conversion），无需显式强转。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "D"
@@ -1271,6 +1359,8 @@
       ],
       "refWhy": "声明在方法体内的类叫局部类（Local class）。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "A"
@@ -1298,6 +1388,8 @@
       ],
       "refWhy": "A 说 enum 是 flexible set 错（enum 是 fixed set）；B「值来自已知列表」对 → false, true。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "A"
@@ -1325,6 +1417,8 @@
       ],
       "refWhy": "finally 放清理代码，无论是否发生异常都会执行（除 System.exit 等特例）。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "A"
@@ -1352,6 +1446,8 @@
       ],
       "refWhy": "在层/组件之间传递数据的对象 = Data Transfer Object（DTO）。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "D"
@@ -1379,6 +1475,8 @@
       ],
       "refWhy": "sealed class + permits 精确列出允许的子类。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "A"
@@ -1406,6 +1504,8 @@
       ],
       "refWhy": "instanceof 模式匹配：value instanceof StudentSummary summary，判断并绑定变量。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "D"
@@ -1433,6 +1533,8 @@
       ],
       "refWhy": "先用 instanceof 判断类型再调用子类方法，避免 ClassCastException。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "B"
@@ -1460,6 +1562,8 @@
       ],
       "refWhy": "文本含字母时 parseInt 会抛 NumberFormatException。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "D"
@@ -1487,6 +1591,8 @@
       ],
       "refWhy": "try 块包含可能抛出异常的代码；catch 负责处理。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "C"
@@ -1514,6 +1620,8 @@
       ],
       "refWhy": "throw 手动抛出异常对象；throws 只用于方法声明的异常列表。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "B"
@@ -1541,6 +1649,8 @@
       ],
       "refWhy": "try-with-resources 会自动关闭声明的资源。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "B"
@@ -1568,6 +1678,8 @@
       ],
       "refWhy": "Optional 表示一个值可能存在也可能缺失。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "A"
@@ -1595,6 +1707,8 @@
       ],
       "refWhy": "JUnit 5 用 assertEquals 断言两个值相等。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "D"
@@ -1622,6 +1736,8 @@
       ],
       "refWhy": "78.8 ≥ 50 应返回 \"Approved\"，最直接断言 assertEquals(\"Approved\", decision)。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "D"
@@ -1649,6 +1765,8 @@
       ],
       "refWhy": "可能查不到 → 返回 Optional<String> 明确表示值可能缺失。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "C"
@@ -1676,6 +1794,8 @@
       ],
       "refWhy": "BufferedReader 需关闭 → 用 try-with-resources 自动 close。",
       "answerSource": "reference",
+      "answerOverride": [],
+      "answerWhy": "",
       "userAnswers": {
         "4803": [
           "C"
@@ -7611,6 +7731,262 @@
       "type": "blank",
       "source": "教师复习 PDF · 填空 #64",
       "reason": "教师复习 PDF 原题（带官方答案）",
+      "from_teacher": true
+    },
+    {
+      "index": 376,
+      "title": "Describe JVM, JRE, JDK and Their Roles.",
+      "options": {},
+      "answer": [
+        "A Java program is written in a '.java' source file and compiled into a '.class' file containing bytecode. The JVM executes this bytecode on the target system. The JRE provides the JVM and runtime libraries required to run Java applications. The JDK includes the JRE along with development tools such as 'javac', 'java', and 'jshell'. Therefore, a learner or developer should install the JDK, not only the runtime.\n\n| Term | Full Form | Main Purpose | Important Tools / Components | When It Is Used |\n| --- | --- | --- | --- | --- |\n| JVM | Java Virtual Machine | Executes Java bytecode and converts it into instructions that can run on the operating system and hardware. | Class loader, bytecode verifier, execution engine, Just-In-Time compiler | Used whenever a compiled Java program is executed. |\n| JRE | Java Runtime Environment | Provides the environment required to run Java applications. It includes the JVM and standard runtime libraries. | JVM, core libraries, runtime support files | Used when a system needs to run Java programs but does not need to compile or develop them. |\n| JDK | Java Development Kit | Provides the complete set of tools required to develop, compile, test, and run Java programs. | javac, java, jshell, JRE, development tools, standard libraries | Used when writing, compiling, testing, and running Java programs during development. |"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q01",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 377,
+      "title": "Write about basic JVM Memory Areas",
+      "options": {},
+      "answer": [
+        "While executing a Java program, the JVM uses different memory areas to manage classes, objects, method calls, and temporary values.\n\n- The Method Area stores class-level information such as class names, method details, field details, and other metadata loaded by the JVM. When a class is loaded, its structural information is placed in this area.\n- Heap Memory stores objects created during program execution. For example, when an object is created using the new keyword, memory for that object is allocated in the heap. Heap memory is shared across the application.\n- Stack Memory stores method calls, local variables, and temporary values. Each time a method is called, a new stack frame is created. When the method finishes execution, its stack frame is removed.\n- Garbage Collection is the JVM process that automatically removes unused objects from heap memory. This helps reduce manual memory-management work and improves program reliability."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q02",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 378,
+      "title": "Write about Autoboxing and Unboxing",
+      "options": {},
+      "answer": [
+        "- Autoboxing is the automatic conversion of a primitive value into its corresponding wrapper object. Ex: Integer x = 10;\n- Unboxing is the automatic conversion of a wrapper object back into its primitive value. Ex: int y = x;\n\nThese conversions help Java work smoothly when primitive values and object-based APIs are used together. Autoboxing and unboxing reduce the amount of conversion code required."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q03",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 379,
+      "title": "Describe the below control statements",
+      "options": {},
+      "answer": [
+        "Control flow decides which statements should be executed and which statements should be skipped.\n\n1. if and if...else Constructs\nThe if statement is used when a block of code should run only if a condition is true. The if...else construct is used when one block should run if the condition is true and another block should run if the condition is false.\n\n2. the switch Statement\nThe switch statement is useful when a program must choose one action from several fixed options. Instead of writing many if...else if conditions for menu choices, a switch statement can make the code cleaner. A switch statement commonly uses break to stop execution after a matching case is completed. If break is omitted in the traditional switch statement, execution may continue into the next case. This behavior is called fall-through.\n\n3. the switch Expressions\nA switch expression is a modern form of switch that can produce a value. It uses arrow labels and reduces the need for break statements in common cases. Switch expressions are useful when a program must choose and assign a result based on a fixed set of values.\n\n4. for, while and do...while Loops\nA loop is used when a group of statements must be executed repeatedly. A program may process several student records, calculate totals for multiple subjects, allow repeated login attempts, or display a menu until the user chooses to exit.\n- a. A for loop is suitable when the number of repetitions is known.\n- b. A while loop is suitable when repetition depends on a condition checked before each execution.\n- c. A do...while loop executes the loop body at least once and then checks the condition."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q04",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 380,
+      "title": "Write about Manipulating Arrays",
+      "options": {},
+      "answer": [
+        "An array is useful when the number of values is known and the values belong to the same category. For example, five subject marks can be stored in one int array, and each mark can be accessed using an index. Java array indexes begin at 0, so the first value is stored at index 0 and the last value is stored at length - 1.\n\nCreating one-dimensional arrays\nA one-dimensional array stores values in a single row. It is commonly used for lists such as marks, student IDs, attendance percentages, or fee amounts. The array size is fixed after creation. Therefore, the programmer should decide the required number of elements before creating the array.\n\n```\ndataType[] arrayName = new dataType[size];\narrayName[index] = value;\ndataType value = arrayName[index];\n```\n\nCreating two-dimensional arrays\nA two-dimensional array stores values in rows and columns. It is useful for table-like data. In the EduServe portal, a two-dimensional array can represent marks of multiple students in multiple subjects, attendance values across students and months, or semester-wise fee status. The first index usually represents the row, and the second index represents the column.\n\n```\ndataType[][] arrayName = new dataType[rows][columns];\narrayName[rowIndex][columnIndex] = value;\n```"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q05",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 381,
+      "title": "Write about String, StringBuffer and StringBuilder classes.",
+      "options": {},
+      "answer": [
+        "Java provides the String class for text values and additional classes such as StringBuilder and StringBuffer for building or modifying text repeatedly.\n\n- String is a class used to store text. A String object represents a sequence of characters. String values are immutable, which means their content cannot be changed after creation. When a method appears to modify a String, Java actually creates a new String value.\n  ```\n  String variableName = \"text value\";\n  int size = variableName.length();\n  ```\n- StringBuffer is mutable and synchronized and is typically used to share text modification in synchronized contexts.\n- When a program repeatedly adds text, using String concatenation many times can create unnecessary temporary objects. StringBuilder provides a mutable sequence of characters and is commonly used when text must be built step by step inside a single thread.\n\nNote: StringBuffer is mutable and synchronized; StringBuilder is also mutable but its methods are not synchronized. For ordinary console programs, StringBuilder is usually sufficient."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q06",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 382,
+      "title": "Describe about Method overloading and overriding",
+      "options": {},
+      "answer": [
+        "Method overloading means defining multiple methods with the same name but different parameter lists in the same class.\n\nMethod overriding means redefining a superclass method in a subclass with the same method signature.\n\nOverloading supports different input forms, while overriding supports role-specific behavior.\n\n| Feature | Overloading | Overriding |\n| --- | --- | --- |\n| Location | Same class | Subclass redefines superclass method |\n| Parameter list | Must be different | Must be the same |\n| Purpose | Supports multiple input forms | Supports specialized behavior |\n| Example | printReport() and printReport(String type) | StudentUser.displayRole() overrides PortalUser.displayRole() |"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q07",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 383,
+      "title": "Describe Interfaces including default, static and private methods",
+      "options": {},
+      "answer": [
+        "An interface defines behavior that a class agrees to implement. Default methods provide reusable behavior to implementing classes. Static methods belong to the interface itself. Private methods support reusable logic inside the interface.\n\n| Interface Method Type | Meaning | Example |\n| --- | --- | --- |\n| abstract method | Must be implemented by the implementing class | boolean validate() |\n| default method | Provides reusable behavior to implementing classes | printValidationStatus() |\n| static method | Called using the interface name | Validatable.ruleInformation() |\n| private method | Used only inside the interface | formatMessage() |"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q08",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 384,
+      "title": "Explain Enums and their use cases",
+      "options": {},
+      "answer": [
+        "An enum is a special Java type used to define a fixed set of named constants. Enums are useful when a value must be selected from a known list.\n\nUsing enums avoids spelling mistakes that can occur with string values. Ex: A program that uses the text value \"Approved\" may also accidentally receive \"approved\", \"APPROVE\", or \"Approved\" misspelled. An enum limits the value to the constants declared inside the enum type.\n\nEnums should be used when a variable is expected to hold one value from a fixed and meaningful set. They make the program easier to read and reduce errors caused by unplanned text values."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q09",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 385,
+      "title": "Explain Sealed classes and its permitted subclasses",
+      "options": {},
+      "answer": [
+        "A sealed class restricts which classes can extend it. This is useful when a hierarchy represents a limited set of important types.\n\nA sealed superclass can make this restriction clear in the code.\n\nA permitted subclass must declare whether it is final, sealed, or non-sealed. A final subclass cannot be extended further. A sealed subclass continues the restriction. A non-sealed subclass allows other classes to extend it.\n\n| Keyword | Purpose | Example |\n| --- | --- | --- |\n| sealed | Restricts subclasses | sealed class PortalRequest permits LoginRequest |\n| permits | Lists allowed subclasses | permits LoginRequest, PaymentRequest |\n| final | Stops further inheritance | final class LoginRequest |\n| non-sealed | Reopens inheritance | non-sealed class ReportRequest |"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q10",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 386,
+      "title": "In implementing exception handling, define try, catch, finally, throw and throws",
+      "options": {},
+      "answer": [
+        "The try block contains code that may cause an exception.\n\nThe catch block handles a specific exception type.\n\nThe finally block contains cleanup code that should run whether an exception occurs or not.\n\nThis structure separates risky logic, recovery logic, and cleanup logic.\n\nThe throw keyword is used to throw an exception object from within a method.\n\nThe throws keyword is used in a method declaration to indicate that the method may propagate an exception to its caller."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q11",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 387,
+      "title": "In applying defensive programming, why do we require Optional for null-safe handling?",
+      "options": {},
+      "answer": [
+        "Defensive programming means writing code that checks assumptions before processing data. One common problem is the use of null references. Optional is a container object that may contain a value or be empty. It makes the absence of a value explicit and encourages the code to handle that absence clearly.\n\n| Optional Method | Purpose | Portal Example |\n| --- | --- | --- |\n| Optional.of(value) | Creates an Optional when the value must not be null. | Required course code |\n| Optional.ofNullable(value) | Creates an Optional that may be empty if the value is null. | Optional email address |\n| isPresent() | Checks whether a value exists. | Check if guardian contact is available |\n| orElse(defaultValue) | Provides a fallback value. | Use \"Not Provided\" when email is missing |"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q12",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 388,
+      "title": "Describe Collection framework overview",
+      "options": {},
+      "answer": [
+        "The Java Collection Framework is a set of interfaces and classes used to store and process groups of objects. It provides common operations such as adding elements, removing elements, searching for elements, iterating through values, and organizing data in different ways.\n\nThe Collection interface is the root interface for many collection types such as List, Set, and Queue. Map is also part of the collection framework, but it does not extend Collection because it stores key-value pairs instead of single elements.\n\n- A List stores elements in insertion order and allows duplicate values.\n- A Set stores only unique values.\n- A Map stores key-value pairs where each key is unique.\n- A Queue stores elements that are waiting for processing.\n\nThese interfaces allow code to be written at a higher level, while implementation classes provide the actual storage behavior. Implementation classes decide how data is stored internally.\n\n- ArrayList is commonly used when fast random (indexed) access is required.\n- HashSet stores unique values and does not guarantee iteration order.\n- TreeSet stores unique values in sorted order.\n- HashMap provides efficient key-based lookup and does not guarantee key ordering.\n- TreeMap stores key-value pairs sorted according to the natural ordering of keys (or a supplied Comparator)."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q13",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 389,
+      "title": "In applying functional programming, brief about functional interfaces.",
+      "options": {},
+      "answer": [
+        "A functional interface is an interface that has exactly one abstract method. It can be implemented using a lambda expression. Java provides commonly used functional interfaces in the java.util.function package, such as Predicate, Function, Consumer, and Supplier. These interfaces are useful when behavior must be passed as a value.\n\n| Functional Interface | Purpose | Portal Example |\n| --- | --- | --- |\n| Predicate<T> | Tests a value and returns true or false. | Check whether marks are at least 50. |\n| Function<T, R> | Converts one type of value into another. | Convert Student object into student name. |\n| Consumer<T> | Accepts a value and performs an action. | Print a report line. |\n| Supplier<T> | Supplies a value without input. | Generate a default status message. |"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q14",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 390,
+      "title": "While working with files, give overview of file handling",
+      "options": {},
+      "answer": [
+        "File handling is the process of storing data in files and retrieving data from files when required. File handling code should clearly identify the file location, open the file safely, process the data, close resources, and handle possible failures.\n\nA file operation may fail because the file does not exist, the folder is not available, permissions are missing, or the data format is not suitable for processing. For this reason, file processing is usually combined with exception handling and defensive validation.\n\n| File Task | Meaning | Student Portal Example |\n| --- | --- | --- |\n| Read file | Load existing data from a file. | Read uploaded result records. |\n| Write file | Store processed data in a file. | Write approved result summary. |\n| Append file | Add new data without removing existing content. | Add a new log entry. |\n| Check file | Verify whether a path or file is available. | Check whether upload file exists. |"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q15",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
+      "from_teacher": true
+    },
+    {
+      "index": 391,
+      "title": "Explain using the NIO.2 Path and Files API",
+      "options": {},
+      "answer": [
+        "The NIO.2 API provides the Path interface and the Files utility class for modern file and directory operations. A Path represents the location of a file or folder. Files contains static methods for reading, writing, checking, creating, copying, moving, and deleting files.\n\n| API Element | Purpose | Example Use |\n| --- | --- | --- |\n| Path.of() | Creates a path object. | Path.of(\"reports\", \"summary.txt\") |\n| Files.exists() | Checks whether a file or folder exists. | Check upload folder. |\n| Files.writeString() | Writes text to a file. | Write report summary. |\n| Files.readString() | Reads text from a file. | Read generated report. |\n| Files.createDirectories() | Creates required folders. | Create reports folder. |"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Java OOP Q&A PDF · Q16",
+      "reason": "Java OOP 主观题（带官方答案）",
+      "sub": "long",
       "from_teacher": true
     }
   ]

@@ -933,6 +933,7 @@ function renderQuestion(){
   const badges = [];
   if(!graded) badges.push('<span class="badge warn">官方未公布答案</span>');
   if(q.ref) badges.push('<span class="badge warn">参考答案 · 官方未公布</span>');
+  if(q.fixed) badges.push('<span class="badge warn">答案已更正 · 平台官方答案有误</span>');
   if(qtype(q) === "essay") badges.push('<span class="badge essay">✎ 简答题 · 自评</span>');
   if(qtype(q) === "match") badges.push('<span class="badge match">⇄ 配对题</span>');
   if(q.sub === "descriptive") badges.push('<span class="badge essay">描述题</span>');
@@ -1167,7 +1168,8 @@ function renderQuestion(){
   const mine = Object.values(q.mine || {}).flat();
   $("src").innerHTML = (mine.length && !inExam ? "考试时我的作答：" + mine.join("、") + "　·　" : "")
     + "题目 ID：" + (q.qid != null ? q.qid : "—")
-    + (q.refwhy ? '<br><span style="color:var(--ink-2)">💡 参考答案理由：' + esc(q.refwhy) + "</span>" : "");
+    + (q.refwhy ? '<br><span style="color:var(--ink-2)">💡 参考答案理由：' + esc(q.refwhy) + "</span>" : "")
+    + (q.fixwhy ? '<br><span style="color:var(--ink-2)">🔧 答案更正说明：' + esc(q.fixwhy) + "</span>" : "");
 
   const list = currentList();
   $("prev").disabled = app.pos <= 0;
@@ -1610,6 +1612,7 @@ function questionText(q, mode){
       lines.push((q.ref ? "参考答案（非官方）" : "参考答案") + "：" + q.a.join(" / "));
     }
     if(q.refwhy) lines.push("理由：" + q.refwhy);
+    if(q.fixwhy) lines.push("答案更正说明：" + q.fixwhy);
   }else{
     lines.push("");
     lines.push("（该题官方未公布答案）");
@@ -1681,19 +1684,40 @@ $("btnCopyQ").onclick = () => {
  * 所以这里用「剪贴板预置 + 打开页面」；若用户装了「豆包搜题助手」Chrome 扩展，
  * 扩展会自动读出剪贴板里的题目并发送。没装扩展时，在新标签页 Ctrl/⌘+V 回车即可。 */
 const DOUBAO_URL = "https://www.doubao.com/chat/";
+/* 是否装了「NIIT 搜题助手」扩展（有 chrome.runtime.sendMessage 基本就是）。
+ * 注意：window.open 必须在点击的同步调用栈里，所以调用方在调用本函数之前已经同步打开兜底标签了。 */
+function extOpen(site, text){
+  return new Promise(resolve => {
+    if(!(window.chrome && chrome.runtime && chrome.runtime.sendMessage)){
+      resolve({ reused: false });
+      return;
+    }
+    try{
+      chrome.runtime.sendMessage({ type: "niit-open", site, text }, res => {
+        void chrome.runtime.lastError;
+        resolve({ reused: !!(res && res.reused), tabId: res && res.tabId });
+      });
+    }catch(e){
+      resolve({ reused: false });
+    }
+  });
+}
+
 $("btnDoubao").onclick = () => {
   const q = currentQ(); if(!q) return;
   const text = questionText(q, "search");
-  // 注意：必须在点击的同步调用栈里 window.open，否则会被浏览器当成弹窗拦截
-  const w = window.open(DOUBAO_URL, "_blank");
-  copyText(text).then(ok => {
-    if(!ok){ toast("复制失败，请手动选中题干复制"); return; }
-    if(!w){
-      toast("已复制题目，请到豆包粘贴发送（弹窗被拦截了）");
-    }else{
-      toast("题目已复制 → 豆包已打开，已装扩展会自动发送，未装扩展请粘贴后回车");
-    }
-    flashCopied($("btnDoubao"));
+  // 先问扩展有没有已开的豆包标签：有 → 在已开标签里刷新/带入题目（不新开）；没有 → 才 window.open 新开。
+  // 注意：window.open 必须在点击的同步调用栈里（否则被当弹窗拦截）。
+  // 扩展后台是异步的，所以这里同步把「复制」做掉、同步判断是否需要开新标签——由扩展消息回调来决定是否 window.open：
+  // 为了不被拦截，先同步 window.open，如果扩展回来说「已复用」，就关掉刚多开的那个标签。
+  const opened = window.open(DOUBAO_URL, "_blank");
+  extOpen("doubao", text).then(({ reused }) => {
+    if(reused && opened && !opened.closed) opened.close();
+    copyText(text).then(ok => {
+      if(!ok){ toast("复制失败，请手动选中题干复制"); return; }
+      toast(reused ? "题目已复制 → 已在豆包窗口，等待扩展自动发送" : "题目已复制 → 豆包已打开，已装扩展会自动发送，未装扩展请粘贴后回车");
+      flashCopied($("btnDoubao"));
+    });
   });
 };
 
@@ -1709,16 +1733,15 @@ $("btnDeepseek").onclick = () => {
   const q = currentQ(); if(!q) return;
   const text = questionText(q, "search");
   // 同豆包：window.open 必须在点击同步调用栈里，避免被当弹窗拦截
-  // 题目编进 URL 一并打开（chat.deepseek.com 登录状态下会读 ?q=&autosend=1 自动发）
-  const w = window.open(chatDeepseekUrl(text), "_blank");
-  copyText(text).then(ok => {
-    if(!ok && !w){ toast("复制失败，请手动选中题干复制"); return; }
-    if(!w){
-      toast("已复制题目，请到 DeepSeek 粘贴发送（弹窗被拦截了）");
-    }else{
-      toast("已打开 DeepSeek 并带入题目 → 已装扩展会自动发送");
-    }
-    flashCopied($("btnDeepseek"));
+  // 同豆包：先同步开新标签（防拦截）；扩展回来说「已复用已开的 DeepSeek 标签」就把刚新开的关掉。
+  const opened = window.open(chatDeepseekUrl(text), "_blank");
+  extOpen("deepseek", text).then(({ reused }) => {
+    if(reused && opened && !opened.closed) opened.close();
+    copyText(text).then(ok => {
+      if(!ok && !reused){ toast("复制失败，请手动选中题干复制"); return; }
+      toast(reused ? "题目已复制 → 已在 DeepSeek 窗口，等待扩展自动发送" : "已打开 DeepSeek 并带入题目 → 已装扩展会自动发送");
+      flashCopied($("btnDeepseek"));
+    });
   });
 };
 

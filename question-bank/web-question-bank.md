@@ -511,7 +511,8 @@
 - **C.** 3
 - **D.** None
 
-**正确答案**：`B`（5）
+**正确答案**：`A`（4）
+**更正说明**：rowspan 的值 = 合并的行数（含自己），4 行合成一个单元格应为 rowspan="4"。平台官方答案标记 B（5）与 HTML 规范不符（与教师题库 Q095 同题变体答案 4 一致，Ch3 PPT 示例也印证 total rows = rowspan 值）。
 **我的作答**：G25-Web-Oct-B1B2-ClassTest：`A`
 **来源**：G25-Web-Oct-B1B2-ClassTest（2026-11-06）
 **题目 ID**：59011
