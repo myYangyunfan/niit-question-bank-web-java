@@ -2043,6 +2043,246 @@
           "sub": "essay",
           "src": "试卷题型对齐 · Essay",
           "why": "Error vs Exception 论述"
+        },
+        {
+          "ty": "single",
+          "t": "What is unboxing?",
+          "o": [
+            "Converting a wrapper object to primitive value",
+            "Converting bytecode to source code",
+            "Converting class to package",
+            "Converting operator to operand"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #23 (p.1)",
+          "why": "原题：What is unboxing? —— 拆箱：包装对象→基本类型（对应库内同考点 Ch2#p14 变体）"
+        },
+        {
+          "ty": "single",
+          "t": "A program builds a report by appending 20 lines of text inside a loop. Which class is usually the better choice for this operation in a simple console program?",
+          "o": [
+            "String",
+            "StringBuilder",
+            "Integer",
+            "LocalDate"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Java MCQs Review PDF · #32 (p.2)",
+          "why": "原题：循环里拼接 20 行文本用哪个类 —— StringBuilder"
+        },
+        {
+          "ty": "single",
+          "t": "Which formatter pattern displays a date such as 15-Jul-2026?",
+          "o": [
+            "yyyy/MM/dd",
+            "dd−MMM−yyyy",
+            "HH:mm",
+            "MM−yyyy−dd"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Java MCQs Review PDF · #43 (p.3)",
+          "why": "原题：日期 15-Jul-2026 的 formatter 模式 —— dd-MMM-yyyy（选项 2 原文用 U+2212 减号）"
+        },
+        {
+          "ty": "single",
+          "t": "A StudentAccount class declares attendancePercentage as private and updates it only through setAttendancePercentage(). What is the strongest reason for this design?",
+          "o": [
+            "It makes the program shorter. changed.",
+            "It prevents any object from being created.",
+            "It allows validation before the value is",
+            "It removes the need for constructors."
+          ],
+          "a": [
+            "C"
+          ],
+          "src": "Java MCQs Review PDF · #47 (p.3)",
+          "why": "原题：private + setter 的最强理由 —— 赋值前可校验（选项 1/3 为 PDF 原文断句错乱，照抄）；PDF 原文选项断句错乱，照抄未改（选项 1 原为 \"It makes the program shorter. changed.\"，选项 3 原为 \"It allows validation before the value is\"）"
+        },
+        {
+          "ty": "single",
+          "t": "A validation interface contains validate(), a default method printValidationStatus(), a static method ruleInformation(), and a private helper method. Which call is valid from another class?",
+          "o": [
+            "Validatable.formatMessage(true)",
+            "Validatable.ruleInformation()",
+            "Validatable.validate()",
+            "StudentRegistration.ruleInformation()"
+          ],
+          "a": [
+            "B"
+          ],
+          "src": "Java MCQs Review PDF · #51 (p.4)",
+          "why": "原题：接口的静态方法可从外部类调用 ruleInformation()"
+        },
+        {
+          "ty": "single",
+          "t": "A project should expose eduserve.model to other modules but keep internal helper packages hidden. Which module declaration supports this design?",
+          "o": [
+            "exports eduserve.model;",
+            "requires eduserve.model;",
+            "private eduserve.model;",
+            "new eduserve.model;"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #70 (p.6)",
+          "why": "原题：模块声明导出 eduserve.model —— exports eduserve.model;"
+        },
+        {
+          "ty": "single",
+          "t": "Which expression uses pattern matching for instanceof correctly?",
+          "o": [
+            "value instanceof StudentSummary summary",
+            "StudentSummary instanceof value",
+            "value == instanceof StudentSummary",
+            "new StudentSummary instanceof value"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #74 (p.6)",
+          "why": "原题：instanceof 模式匹配写法 —— value instanceof StudentSummary summary"
+        },
+        {
+          "ty": "single",
+          "t": "Which design is best when attendance validation failure needs a domain-specific name?",
+          "o": [
+            "Create a custom exception",
+            "Use only public fields",
+            "Ignore invalid values",
+            "Convert the value into a module"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #93 (p.8)",
+          "why": "原题：需要领域专有名称的校验失败 —— 自定义异常"
+        },
+        {
+          "ty": "single",
+          "t": "A validation method must remove invalid marks while traversing an ArrayList. Which approach is safer than removing elements directly inside a for-each loop?",
+          "o": [
+            "Use Iterator and its remove() method",
+            "Use only System.out.println()",
+            "Convert the list into a string",
+            "Use a random key in a map"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #100 (p.8)",
+          "why": "原题：遍历时删除 —— Iterator.remove()"
+        },
+        {
+          "ty": "single",
+          "t": "A utility method must calculate the total of Integer, Double, or other numeric lists. Which parameter is most suitable?",
+          "o": [
+            "List<? extends Number>",
+            "List<String>",
+            "List<Object>",
+            "int only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #101 (p.8)",
+          "why": "原题：泛型数值列表求和参数 —— List<? extends Number>"
+        },
+        {
+          "ty": "single",
+          "t": "Which collection is most suitable when duplicate course codes should not be stored?",
+          "o": [
+            "Set",
+            "List",
+            "StringBuilder",
+            "Scanner"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #106 (p.9)",
+          "why": "原题：不允许重复的课程代码 —— Set"
+        },
+        {
+          "ty": "single",
+          "t": "Which implementation stores unique values in sorted order?",
+          "o": [
+            "TreeSet",
+            "HashSet",
+            "ArrayList",
+            "LinkedList only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #108 (p.9)",
+          "why": "原题：唯一且有序 —— TreeSet"
+        },
+        {
+          "ty": "single",
+          "t": "Which approach is suitable for safely removing elements while traversing a collection?",
+          "o": [
+            "Iterator with remove()",
+            "Direct removal inside every for-each loop",
+            "Only print the collection",
+            "Use no loop"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #109 (p.9)",
+          "why": "原题：安全遍历删除 —— Iterator with remove()"
+        },
+        {
+          "ty": "single",
+          "t": "Which wildcard accepts a list of Number or any subclass of Number?",
+          "o": [
+            "List<? extends Number>",
+            "List<String>",
+            "List<int>",
+            "List<void>"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #111 (p.9)",
+          "why": "原题：接受 Number 或其子类的通配符 —— List<? extends Number>"
+        },
+        {
+          "ty": "single",
+          "t": "Which Stream operation keeps only values that match a condition?",
+          "o": [
+            "filter()",
+            "map()",
+            "sorted() only",
+            "reduce() only"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #113 (p.9)",
+          "why": "原题：Stream 只保留满足条件的值 —— filter()"
+        },
+        {
+          "ty": "single",
+          "t": "Which Java feature manages submitted tasks using a pool or executor?",
+          "o": [
+            "ExecutorService",
+            "StringReader only",
+            "Path.of()",
+            "TreeSet"
+          ],
+          "a": [
+            "A"
+          ],
+          "src": "Java MCQs Review PDF · #130 (p.11)",
+          "why": "原题：用池/执行器管理提交的任务 —— ExecutorService"
         }
       ],
       "count": 136

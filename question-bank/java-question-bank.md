@@ -891,7 +891,7 @@
 
 # 补充预测题
 
-> 以下 136 题为预测题（多题型），非平台真题，供冲刺练习。
+> 以下 152 题为预测题（多题型），非平台真题，供冲刺练习。
 
 
 ## 61. [单选] Which operator combines two boolean conditions and requires BOTH to be true?
@@ -2680,6 +2680,214 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
+## 197. [单选] What is unboxing?
+
+- **A.** Converting a wrapper object to primitive value
+- **B.** Converting bytecode to source code
+- **C.** Converting class to package
+- **D.** Converting operator to operand
+
+**正确答案**：`A` （Converting a wrapper object to primitive value）
+**来源**：Java MCQs Review PDF · #23 (p.1)
+**说明**：原题：What is unboxing? —— 拆箱：包装对象→基本类型（对应库内同考点 Ch2#p14 变体）
+
+---
+
+## 198. [单选] A program builds a report by appending 20 lines of text inside a loop. Which class is usually the better choice for this operation in a simple console program?
+
+- **A.** String
+- **B.** StringBuilder
+- **C.** Integer
+- **D.** LocalDate
+
+**正确答案**：`B` （StringBuilder）
+**来源**：Java MCQs Review PDF · #32 (p.2)
+**说明**：原题：循环里拼接 20 行文本用哪个类 —— StringBuilder
+
+---
+
+## 199. [单选] Which formatter pattern displays a date such as 15-Jul-2026?
+
+- **A.** yyyy/MM/dd
+- **B.** dd−MMM−yyyy
+- **C.** HH:mm
+- **D.** MM−yyyy−dd
+
+**正确答案**：`B` （dd−MMM−yyyy）
+**来源**：Java MCQs Review PDF · #43 (p.3)
+**说明**：原题：日期 15-Jul-2026 的 formatter 模式 —— dd-MMM-yyyy（选项 2 原文用 U+2212 减号）
+
+---
+
+## 200. [单选] A StudentAccount class declares attendancePercentage as private and updates it only through setAttendancePercentage(). What is the strongest reason for this design?
+
+- **A.** It makes the program shorter. changed.
+- **B.** It prevents any object from being created.
+- **C.** It allows validation before the value is
+- **D.** It removes the need for constructors.
+
+**正确答案**：`C` （It allows validation before the value is）
+**来源**：Java MCQs Review PDF · #47 (p.3)
+**说明**：原题：private + setter 的最强理由 —— 赋值前可校验（选项 1/3 为 PDF 原文断句错乱，照抄）；PDF 原文选项断句错乱，照抄未改（选项 1 原为 "It makes the program shorter. changed."，选项 3 原为 "It allows validation before the value is"）
+
+---
+
+## 201. [单选] A validation interface contains validate(), a default method printValidationStatus(), a static method ruleInformation(), and a private helper method. Which call is valid from another class?
+
+- **A.** Validatable.formatMessage(true)
+- **B.** Validatable.ruleInformation()
+- **C.** Validatable.validate()
+- **D.** StudentRegistration.ruleInformation()
+
+**正确答案**：`B` （Validatable.ruleInformation()）
+**来源**：Java MCQs Review PDF · #51 (p.4)
+**说明**：原题：接口的静态方法可从外部类调用 ruleInformation()
+
+---
+
+## 202. [单选] A project should expose eduserve.model to other modules but keep internal helper packages hidden. Which module declaration supports this design?
+
+- **A.** exports eduserve.model;
+- **B.** requires eduserve.model;
+- **C.** private eduserve.model;
+- **D.** new eduserve.model;
+
+**正确答案**：`A` （exports eduserve.model;）
+**来源**：Java MCQs Review PDF · #70 (p.6)
+**说明**：原题：模块声明导出 eduserve.model —— exports eduserve.model;
+
+---
+
+## 203. [单选] Which expression uses pattern matching for instanceof correctly?
+
+- **A.** value instanceof StudentSummary summary
+- **B.** StudentSummary instanceof value
+- **C.** value == instanceof StudentSummary
+- **D.** new StudentSummary instanceof value
+
+**正确答案**：`A` （value instanceof StudentSummary summary）
+**来源**：Java MCQs Review PDF · #74 (p.6)
+**说明**：原题：instanceof 模式匹配写法 —— value instanceof StudentSummary summary
+
+---
+
+## 204. [单选] Which design is best when attendance validation failure needs a domain-specific name?
+
+- **A.** Create a custom exception
+- **B.** Use only public fields
+- **C.** Ignore invalid values
+- **D.** Convert the value into a module
+
+**正确答案**：`A` （Create a custom exception）
+**来源**：Java MCQs Review PDF · #93 (p.8)
+**说明**：原题：需要领域专有名称的校验失败 —— 自定义异常
+
+---
+
+## 205. [单选] A validation method must remove invalid marks while traversing an ArrayList. Which approach is safer than removing elements directly inside a for-each loop?
+
+- **A.** Use Iterator and its remove() method
+- **B.** Use only System.out.println()
+- **C.** Convert the list into a string
+- **D.** Use a random key in a map
+
+**正确答案**：`A` （Use Iterator and its remove() method）
+**来源**：Java MCQs Review PDF · #100 (p.8)
+**说明**：原题：遍历时删除 —— Iterator.remove()
+
+---
+
+## 206. [单选] A utility method must calculate the total of Integer, Double, or other numeric lists. Which parameter is most suitable?
+
+- **A.** List<? extends Number>
+- **B.** List<String>
+- **C.** List<Object>
+- **D.** int only
+
+**正确答案**：`A` （List<? extends Number>）
+**来源**：Java MCQs Review PDF · #101 (p.8)
+**说明**：原题：泛型数值列表求和参数 —— List<? extends Number>
+
+---
+
+## 207. [单选] Which collection is most suitable when duplicate course codes should not be stored?
+
+- **A.** Set
+- **B.** List
+- **C.** StringBuilder
+- **D.** Scanner
+
+**正确答案**：`A` （Set）
+**来源**：Java MCQs Review PDF · #106 (p.9)
+**说明**：原题：不允许重复的课程代码 —— Set
+
+---
+
+## 208. [单选] Which implementation stores unique values in sorted order?
+
+- **A.** TreeSet
+- **B.** HashSet
+- **C.** ArrayList
+- **D.** LinkedList only
+
+**正确答案**：`A` （TreeSet）
+**来源**：Java MCQs Review PDF · #108 (p.9)
+**说明**：原题：唯一且有序 —— TreeSet
+
+---
+
+## 209. [单选] Which approach is suitable for safely removing elements while traversing a collection?
+
+- **A.** Iterator with remove()
+- **B.** Direct removal inside every for-each loop
+- **C.** Only print the collection
+- **D.** Use no loop
+
+**正确答案**：`A` （Iterator with remove()）
+**来源**：Java MCQs Review PDF · #109 (p.9)
+**说明**：原题：安全遍历删除 —— Iterator with remove()
+
+---
+
+## 210. [单选] Which wildcard accepts a list of Number or any subclass of Number?
+
+- **A.** List<? extends Number>
+- **B.** List<String>
+- **C.** List<int>
+- **D.** List<void>
+
+**正确答案**：`A` （List<? extends Number>）
+**来源**：Java MCQs Review PDF · #111 (p.9)
+**说明**：原题：接受 Number 或其子类的通配符 —— List<? extends Number>
+
+---
+
+## 211. [单选] Which Stream operation keeps only values that match a condition?
+
+- **A.** filter()
+- **B.** map()
+- **C.** sorted() only
+- **D.** reduce() only
+
+**正确答案**：`A` （filter()）
+**来源**：Java MCQs Review PDF · #113 (p.9)
+**说明**：原题：Stream 只保留满足条件的值 —— filter()
+
+---
+
+## 212. [单选] Which Java feature manages submitted tasks using a pool or executor?
+
+- **A.** ExecutorService
+- **B.** StringReader only
+- **C.** Path.of()
+- **D.** TreeSet
+
+**正确答案**：`A` （ExecutorService）
+**来源**：Java MCQs Review PDF · #130 (p.11)
+**说明**：原题：用池/执行器管理提交的任务 —— ExecutorService
+
+---
+
 ---
 
 # 补充教师题
@@ -2687,7 +2895,7 @@ An Error indicates a serious system problem that applications should not try to 
 > 以下 195 题为教师题（多题型），非平台真题，供冲刺练习。
 
 
-## 197. [单选] Which one of the following features of Java allows a program to simultaneously execute multiple tasks?
+## 213. [单选] Which one of the following features of Java allows a program to simultaneously execute multiple tasks?
 
 - **A.** Multithreading
 - **B.** Portability
@@ -2700,7 +2908,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 198. [单选] A student installs Java on a Windows system. When the student runs java -version, the command works correctly. However, when the student runs javac -version, the command is not recognized. What is the most probable reason?
+## 214. [单选] A student installs Java on a Windows system. When the student runs java -version, the command works correctly. However, when the student runs javac -version, the command is not recognized. What is the most probable reason?
 
 - **A.** Git is not installed on the system
 - **B.** Only the Java runtime is available, or the JDK bin folder is not added to PATH
@@ -2713,7 +2921,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 199. [单选] Which tool is most suitable for quickly testing a Java expression without creating a full project?
+## 215. [单选] Which tool is most suitable for quickly testing a Java expression without creating a full project?
 
 - **A.** JVM
 - **B.** JShell
@@ -2726,7 +2934,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 200. [单选] What is the main purpose of JAVA_HOME?
+## 216. [单选] What is the main purpose of JAVA_HOME?
 
 - **A.** To store source code
 - **B.** To point to the JDK installation directory
@@ -2739,7 +2947,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 201. [单选] Which Git command saves a snapshot of staged changes?
+## 217. [单选] Which Git command saves a snapshot of staged changes?
 
 - **A.** git push
 - **B.** git init
@@ -2752,7 +2960,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 202. [单选] Which keyword is used to declare a constant value in Java?
+## 218. [单选] Which keyword is used to declare a constant value in Java?
 
 - **A.** static
 - **B.** final
@@ -2765,7 +2973,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 203. [单选] Which of the following is a valid Java keyword?
+## 219. [单选] Which of the following is a valid Java keyword?
 
 - **A.** studentName
 - **B.** public
@@ -2778,7 +2986,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 204. [单选] Which naming convention is commonly used for Java variable names?
+## 220. [单选] Which naming convention is commonly used for Java variable names?
 
 - **A.** pascalCase
 - **B.** camelCase
@@ -2791,7 +2999,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 205. [单选] Which wrapper class corresponds to the primitive type int?
+## 221. [单选] Which wrapper class corresponds to the primitive type int?
 
 - **A.** Double
 - **B.** Integer
@@ -2804,7 +3012,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 206. [单选] Which operator is used to find the remainder after division?
+## 222. [单选] Which operator is used to find the remainder after division?
 
 - **A.** +
 - **B.** /
@@ -2817,7 +3025,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 207. [单选] Which construct is suitable for choosing between two alternatives based on a condition?
+## 223. [单选] Which construct is suitable for choosing between two alternatives based on a condition?
 
 - **A.** if...else
 - **B.** class
@@ -2830,7 +3038,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 208. [单选] Which method should usually be used to compare String content?
+## 224. [单选] Which method should usually be used to compare String content?
 
 - **A.** ==
 - **B.** equals()
@@ -2843,7 +3051,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 209. [单选] What is a nested loop?
+## 225. [单选] What is a nested loop?
 
 - **A.** A loop placed inside another loop
 - **B.** A class placed inside a variable
@@ -2856,7 +3064,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 210. [单选] A developer needs to store a formatted JSON message that spans several lines. Which Java feature keeps the message most readable in source code?
+## 226. [单选] A developer needs to store a formatted JSON message that spans several lines. Which Java feature keeps the message most readable in source code?
 
 - **A.** char
 - **B.** Text block
@@ -2869,7 +3077,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 211. [单选] Which one of the following is a valid one-dimensional array declaration?
+## 227. [单选] Which one of the following is a valid one-dimensional array declaration?
 
 - **A.** int marks = new int[5];
 - **B.** int[] marks = new int[5];
@@ -2882,7 +3090,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 212. [单选] What is the valid index range for an array with length 4?
+## 228. [单选] What is the valid index range for an array with length 4?
 
 - **A.** 1 to 4
 - **B.** 0 to 4
@@ -2895,7 +3103,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 213. [单选] Which utility method sorts an int array in ascending order?
+## 229. [单选] Which utility method sorts an int array in ascending order?
 
 - **A.** Arrays.display()
 - **B.** Arrays.sort()
@@ -2908,7 +3116,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 214. [单选] Which String method is most suitable for removing leading and trailing spaces?
+## 230. [单选] Which String method is most suitable for removing leading and trailing spaces?
 
 - **A.** remove()
 - **B.** trim()
@@ -2921,7 +3129,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 215. [单选] Why is StringBuilder commonly used for repeated text construction?
+## 231. [单选] Why is StringBuilder commonly used for repeated text construction?
 
 - **A.** It stores only numbers.
 - **B.** It is mutable and supports repeated append operations.
@@ -2934,7 +3142,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 216. [单选] Which class stores a date without storing a time?
+## 232. [单选] Which class stores a date without storing a time?
 
 - **A.** LocalDate
 - **B.** LocalTime
@@ -2947,7 +3155,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 217. [单选] A developer creates two Student objects from the same Student class. Which statement best explains why changing the name in one object does not change the name in the other object?
+## 233. [单选] A developer creates two Student objects from the same Student class. Which statement best explains why changing the name in one object does not change the name in the other object?
 
 - **A.** Both objects share the same field values permanently.
 - **B.** Each object has its own copy of instance fields.
@@ -2960,7 +3168,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 218. [单选] A ReportPrinter class has printReport(), printReport(String type), and printReport(String type, int semester). Which concept is shown, and why?
+## 234. [单选] A ReportPrinter class has printReport(), printReport(String type), and printReport(String type, int semester). Which concept is shown, and why?
 
 - **A.** Overriding, because the methods are in different classes.
 - **B.** Overloading, because the same method name is used with different parameter lists.
@@ -2973,7 +3181,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 219. [单选] A portal has many unrelated classes such as StudentRegistration, FeePayment, and CourseEnrollment. Each must provide a validate() method, but they do not share common fields. Which design is most suitable?
+## 235. [单选] A portal has many unrelated classes such as StudentRegistration, FeePayment, and CourseEnrollment. Each must provide a validate() method, but they do not share common fields. Which design is most suitable?
 
 - **A.** Put all classes in one large class.
 - **B.** Create a Validatable interface and let each class implement it.
@@ -2986,7 +3194,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 220. [单选] Which statement best describes a class in Java?
+## 236. [单选] Which statement best describes a class in Java?
 
 - **A.** A fixed-size group of values
 - **B.** A blueprint for creating objects
@@ -2999,7 +3207,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 221. [单选] Which constructor receives values during object creation?
+## 237. [单选] Which constructor receives values during object creation?
 
 - **A.** Default constructor
 - **B.** Parameterized constructor
@@ -3012,7 +3220,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 222. [单选] Why is ‘this’ used in a constructor?
+## 238. [单选] Why is ‘this’ used in a constructor?
 
 - **A.** To refer to the current object
 - **B.** To delete an object
@@ -3025,7 +3233,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 223. [单选] Which concept allows a superclass reference to call subclass overridden methods at runtime?
+## 239. [单选] Which concept allows a superclass reference to call subclass overridden methods at runtime?
 
 - **A.** Encapsulation
 - **B.** Polymorphism
@@ -3038,7 +3246,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 224. [单选] Which Java type can contain abstract methods and default methods?
+## 240. [单选] Which Java type can contain abstract methods and default methods?
 
 - **A.** Interface
 - **B.** int array
@@ -3051,7 +3259,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 225. [单选] A portal request status must be one of NEW, UNDER_REVIEW, APPROVED, or REJECTED. Which design is most suitable?
+## 241. [单选] A portal request status must be one of NEW, UNDER_REVIEW, APPROVED, or REJECTED. Which design is most suitable?
 
 - **A.** Store the status as any String value
 - **B.** Use an enum named ServiceStatus
@@ -3064,7 +3272,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 226. [单选] A switch expression processes a sealed request hierarchy containing LoginRequest, PaymentRequest, and ReportRequest. Why is this design safer than checking many unrelated String values?
+## 242. [单选] A switch expression processes a sealed request hierarchy containing LoginRequest, PaymentRequest, and ReportRequest. Why is this design safer than checking many unrelated String values?
 
 - **A.** The compiler can reason about the permitted request types
 - **B.** Strings are always faster than objects
@@ -3077,7 +3285,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 227. [单选] A helper class needs direct access to the instance fields of StudentReport and is meaningful only for StudentReport objects. Which inner class type is most suitable?
+## 243. [单选] A helper class needs direct access to the instance fields of StudentReport and is meaningful only for StudentReport objects. Which inner class type is most suitable?
 
 - **A.** Regular inner class
 - **B.** Package declaration
@@ -3090,7 +3298,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 228. [单选] Which statement about a record is correct?
+## 244. [单选] Which statement about a record is correct?
 
 - **A.** A record is commonly used as an immutable data carrier
 - **B.** A record must always extend another class
@@ -3103,7 +3311,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 229. [单选] In a switch using request patterns, what does each case usually represent?
+## 245. [单选] In a switch using request patterns, what does each case usually represent?
 
 - **A.** A possible request type or pattern
 - **B.** A database table name only
@@ -3116,7 +3324,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 230. [单选] What does a record pattern help do?
+## 246. [单选] What does a record pattern help do?
 
 - **A.** Match a record and extract its component values
 - **B.** Create a new module automatically
@@ -3129,7 +3337,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 231. [单选] What is the purpose of module-info.java?
+## 247. [单选] What is the purpose of module-info.java?
 
 - **A.** To describe a module and its dependencies or exported packages
 - **B.** To store image captions
@@ -3142,7 +3350,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 232. [单选] Which module directive makes a package available to other modules?
+## 248. [单选] Which module directive makes a package available to other modules?
 
 - **A.** exports
 - **B.** new
@@ -3155,7 +3363,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 233. [单选] A portal has a rule that attendance below 75 percent should be reported as a specific validation failure. Which design communicates the rule most clearly?
+## 249. [单选] A portal has a rule that attendance below 75 percent should be reported as a specific validation failure. Which design communicates the rule most clearly?
 
 - **A.** Create a custom InvalidAttendanceException.
 - **B.** Use a random double variable.
@@ -3168,7 +3376,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 234. [单选] Which statement best describes an exception in Java?
+## 250. [单选] Which statement best describes an exception in Java?
 
 - **A.** A normal loop counter
 - **B.** An abnormal condition that occurs during program execution
@@ -3181,7 +3389,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 235. [单选] Which block is commonly used for cleanup code?
+## 251. [单选] Which block is commonly used for cleanup code?
 
 - **A.** finally
 - **B.** record
@@ -3194,7 +3402,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 236. [单选] Which keyword declares that a method may pass an exception to its caller?
+## 252. [单选] Which keyword declares that a method may pass an exception to its caller?
 
 - **A.** throws
 - **B.** throw
@@ -3207,7 +3415,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 237. [单选] Which JUnit 5 assertion checks whether code throws a specific exception?
+## 253. [单选] Which JUnit 5 assertion checks whether code throws a specific exception?
 
 - **A.** assertThrows
 - **B.** assertEquals
@@ -3220,7 +3428,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 238. [单选] A portal module must store registration numbers without duplicates and does not need to store the same number twice. Which collection type is the strongest choice?
+## 254. [单选] A portal module must store registration numbers without duplicates and does not need to store the same number twice. Which collection type is the strongest choice?
 
 - **A.** List
 - **B.** Set
@@ -3233,7 +3441,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 239. [单选] A report page must display course codes in alphabetical order while also preventing duplicates. Which implementation communicates this requirement most clearly?
+## 255. [单选] A report page must display course codes in alphabetical order while also preventing duplicates. Which implementation communicates this requirement most clearly?
 
 - **A.** ArrayList
 - **B.** HashSet
@@ -3246,7 +3454,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 240. [单选] A portal report uses average -> average >= 50.0 to decide whether a result is approved. What role does this lambda expression play?
+## 256. [单选] A portal report uses average -> average >= 50.0 to decide whether a result is approved. What role does this lambda expression play?
 
 - **A.** It represents a condition that can be passed and executed
 - **B.** It creates a database table
@@ -3259,7 +3467,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 241. [单选] A stream pipeline must keep only approved results and then display student names. Which operation should normally remove rejected results?
+## 257. [单选] A stream pipeline must keep only approved results and then display student names. Which operation should normally remove rejected results?
 
 - **A.** filter()
 - **B.** map()
@@ -3272,7 +3480,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 242. [单选] A stream searches for the first student with average below 50. No such student may exist. Which return type clearly represents this possibility?
+## 258. [单选] A stream searches for the first student with average below 50. No such student may exist. Which return type clearly represents this possibility?
 
 - **A.** Optional<StudentResult>
 - **B.** int only
@@ -3285,7 +3493,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 243. [单选] Which interface is most suitable for storing ordered elements and allowing duplicates?
+## 259. [单选] Which interface is most suitable for storing ordered elements and allowing duplicates?
 
 - **A.** List
 - **B.** Set
@@ -3298,7 +3506,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 244. [单选] Which interface stores key-value pairs?
+## 260. [单选] Which interface stores key-value pairs?
 
 - **A.** Map
 - **B.** Queue
@@ -3311,7 +3519,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 245. [单选] What is the main benefit of generics?
+## 261. [单选] What is the main benefit of generics?
 
 - **A.** They improve type safety at compile time
 - **B.** They remove all objects
@@ -3324,7 +3532,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 246. [单选] What is a functional interface?
+## 262. [单选] What is a functional interface?
 
 - **A.** An interface with exactly one abstract method
 - **B.** A class with no methods
@@ -3337,7 +3545,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 247. [单选] Which Stream terminal operation may return Optional when a matching value may not exist?
+## 263. [单选] Which Stream terminal operation may return Optional when a matching value may not exist?
 
 - **A.** findFirst()
 - **B.** forEach()
@@ -3350,7 +3558,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 248. [单选] A portal program must write a processed report to a file and later read it again. Which design concern is most important?
+## 264. [单选] A portal program must write a processed report to a file and later read it again. Which design concern is most important?
 
 - **A.** The file operation should handle missing paths and I/O failures.
 - **B.** The program should ignore all exceptions.
@@ -3363,7 +3571,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 249. [单选] A portal module must read student names and course codes from a text report. Which stream type communicates the requirement most clearly?
+## 265. [单选] A portal module must read student names and course codes from a text report. Which stream type communicates the requirement most clearly?
 
 - **A.** Character stream
 - **B.** Only byte stream
@@ -3376,7 +3584,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 250. [单选] A program writes many result lines into a text file. Which choice best supports efficient text writing and line separation?
+## 266. [单选] A program writes many result lines into a text file. Which choice best supports efficient text writing and line separation?
 
 - **A.** BufferedWriter with newLine()
 - **B.** Only System.out.println()
@@ -3389,7 +3597,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 251. [单选] A report file should be created inside a folder only after the folder is available. Which NIO.2 method is most suitable for preparing the folder?
+## 267. [单选] A report file should be created inside a folder only after the folder is available. Which NIO.2 method is most suitable for preparing the folder?
 
 - **A.** Files.createDirectories()
 - **B.** Thread.sleep()
@@ -3402,7 +3610,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 252. [单选] A portal team wants to store objects directly in a binary form. Which point should be considered before using serialization?
+## 268. [单选] A portal team wants to store objects directly in a binary form. Which point should be considered before using serialization?
 
 - **A.** Serialized data depends on class structure and should be handled carefully.
 - **B.** Serialization always converts objects into SQL tables.
@@ -3415,7 +3623,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 253. [单选] A portal task is represented as a Runnable and passed to a Thread. Which statement best describes the Runnable?
+## 269. [单选] A portal task is represented as a Runnable and passed to a Thread. Which statement best describes the Runnable?
 
 - **A.** It defines the work that the thread will execute.
 - **B.** It stores only database passwords.
@@ -3428,7 +3636,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 254. [单选] A portal application must run several independent report tasks without manually creating a Thread for each task. Which feature is the strongest choice?
+## 270. [单选] A portal application must run several independent report tasks without manually creating a Thread for each task. Which feature is the strongest choice?
 
 - **A.** ExecutorService
 - **B.** Only StringBuilder
@@ -3441,7 +3649,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 255. [单选] Two related tasks must load student profile and fee status together. If one task fails, the related operation should be handled as one unit. Which design idea best fits this requirement?
+## 271. [单选] Two related tasks must load student profile and fee status together. If one task fails, the related operation should be handled as one unit. Which design idea best fits this requirement?
 
 - **A.** Structured concurrency awareness
 - **B.** Ignoring task failure
@@ -3454,7 +3662,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 256. [单选] Which API represents the location of a file or folder in modern Java file handling?
+## 272. [单选] Which API represents the location of a file or folder in modern Java file handling?
 
 - **A.** Path
 - **B.** Thread
@@ -3467,7 +3675,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 257. [单选] Which class is suitable for reading text line by line from a file?
+## 273. [单选] Which class is suitable for reading text line by line from a file?
 
 - **A.** BufferedReader
 - **B.** ObjectOutputStream only
@@ -3480,7 +3688,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 258. [单选] Which stream type is most suitable for reading raw binary data?
+## 274. [单选] Which stream type is most suitable for reading raw binary data?
 
 - **A.** Byte stream
 - **B.** Character stream only
@@ -3493,7 +3701,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 259. [单选] Which method writes a line separator when using BufferedWriter?
+## 275. [单选] Which method writes a line separator when using BufferedWriter?
 
 - **A.** newLine()
 - **B.** join()
@@ -3506,7 +3714,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 260. [单选] Which interface allows an object to be written using Java object serialization?
+## 276. [单选] Which interface allows an object to be written using Java object serialization?
 
 - **A.** Serializable
 - **B.** Runnable only
@@ -3519,7 +3727,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 261. [单选] Which method creates a new thread of execution?
+## 277. [单选] Which method creates a new thread of execution?
 
 - **A.** start()
 - **B.** run() only without start
@@ -3532,7 +3740,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 262. [单选] Which keyword is commonly used to protect a method that updates shared mutable data?
+## 278. [单选] Which keyword is commonly used to protect a method that updates shared mutable data?
 
 - **A.** synchronized
 - **B.** extends only
@@ -3545,7 +3753,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 263. [单选] Which executor method creates a virtual thread for each submitted task?
+## 279. [单选] Which executor method creates a virtual thread for each submitted task?
 
 - **A.** Executors.newVirtualThreadPerTaskExecutor()
 - **B.** Executors.newFixedThreadPool() only
@@ -3558,7 +3766,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 264. [单选] An IDE simplifies development, but it does not replace the Java compiler or JVM.
+## 280. [单选] An IDE simplifies development, but it does not replace the Java compiler or JVM.
 
 - **A.** True
 - **B.** False
@@ -3569,7 +3777,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 265. [判断] The JIT compiler converts frequently executed bytecode into native machine code during program execution.
+## 281. [判断] The JIT compiler converts frequently executed bytecode into native machine code during program execution.
 
 - **A.** True
 - **B.** False
@@ -3580,7 +3788,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 266. [判断] Java is case-insensitive language.
+## 282. [判断] Java is case-insensitive language.
 
 - **A.** True
 - **B.** False
@@ -3591,7 +3799,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 267. [判断] A constant is a value that should not change after it is assigned.
+## 283. [判断] A constant is a value that should not change after it is assigned.
 
 - **A.** True
 - **B.** False
@@ -3602,7 +3810,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 268. [判断] Primitive types in Java are not objects.
+## 284. [判断] Primitive types in Java are not objects.
 
 - **A.** True
 - **B.** False
@@ -3613,7 +3821,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 269. [判断] Unboxing is the automatic conversion of a wrapper object back into its primitive value.
+## 285. [判断] Unboxing is the automatic conversion of a wrapper object back into its primitive value.
 
 - **A.** True
 - **B.** False
@@ -3624,7 +3832,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 270. [判断] The Scanner class cannot be used to read input from the keyboard.
+## 286. [判断] The Scanner class cannot be used to read input from the keyboard.
 
 - **A.** True
 - **B.** False
@@ -3635,7 +3843,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 271. [判断] Casting is required when a value is converted from a narrower type to a wider type.
+## 287. [判断] Casting is required when a value is converted from a narrower type to a wider type.
 
 - **A.** True
 - **B.** False
@@ -3646,7 +3854,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 272. [判断] Control flow decides which statements should be executed and which statements should be skipped.
+## 288. [判断] Control flow decides which statements should be executed and which statements should be skipped.
 
 - **A.** True
 - **B.** False
@@ -3657,7 +3865,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 273. [判断] The switch statement is useful when a program must choose one action from several fixed options.
+## 289. [判断] The switch statement is useful when a program must choose one action from several fixed options.
 
 - **A.** True
 - **B.** False
@@ -3668,7 +3876,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 274. [判断] A switch statement commonly uses break to stop execution after a matching case is completed.
+## 290. [判断] A switch statement commonly uses break to stop execution after a matching case is completed.
 
 - **A.** True
 - **B.** False
@@ -3679,7 +3887,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 275. [判断] A switch expression is a modern form of switch that can produce a value.
+## 291. [判断] A switch expression is a modern form of switch that can produce a value.
 
 - **A.** True
 - **B.** False
@@ -3690,7 +3898,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 276. [判断] Switch expressions are useful when a program must choose and assign a result based on a fixed set of values.
+## 292. [判断] Switch expressions are useful when a program must choose and assign a result based on a fixed set of values.
 
 - **A.** True
 - **B.** False
@@ -3701,7 +3909,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 277. [判断] A for loop is suitable when the number of repetitions is unknown.
+## 293. [判断] A for loop is suitable when the number of repetitions is unknown.
 
 - **A.** True
 - **B.** False
@@ -3712,7 +3920,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 278. [判断] A while loop is suitable when repetition depends on a condition checked before each execution.
+## 294. [判断] A while loop is suitable when repetition depends on a condition checked before each execution.
 
 - **A.** True
 - **B.** False
@@ -3723,7 +3931,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 279. [判断] A do...while loop executes the loop body at least once and then checks the condition.
+## 295. [判断] A do...while loop executes the loop body at least once and then checks the condition.
 
 - **A.** True
 - **B.** False
@@ -3734,7 +3942,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 280. [判断] A nested loop is a loop written outside another loop.
+## 296. [判断] A nested loop is a loop written outside another loop.
 
 - **A.** True
 - **B.** False
@@ -3745,7 +3953,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 281. [判断] Array traversal means visiting each element in an array.
+## 297. [判断] Array traversal means visiting each element in an array.
 
 - **A.** True
 - **B.** False
@@ -3756,7 +3964,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 282. [判断] A wrapper class represents a primitive value as an object.
+## 298. [判断] A wrapper class represents a primitive value as an object.
 
 - **A.** True
 - **B.** False
@@ -3767,7 +3975,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 283. [判断] A default constructor does receive arguments.
+## 299. [判断] A default constructor does receive arguments.
 
 - **A.** True
 - **B.** False
@@ -3778,7 +3986,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 284. [判断] The 'this' keyword refers to the current object.
+## 300. [判断] The 'this' keyword refers to the current object.
 
 - **A.** True
 - **B.** False
@@ -3789,7 +3997,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 285. [判断] Method overloading means defining multiple methods with the same name but different parameter lists in the same class.
+## 301. [判断] Method overloading means defining multiple methods with the same name but different parameter lists in the same class.
 
 - **A.** True
 - **B.** False
@@ -3800,7 +4008,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 286. [判断] Method overriding means redefining a superclass method in a subclass with the same method signature.
+## 302. [判断] Method overriding means redefining a superclass method in a subclass with the same method signature.
 
 - **A.** True
 - **B.** False
@@ -3811,7 +4019,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 287. [判断] An abstract class can contain fields, constructors, concrete methods, and abstract methods.
+## 303. [判断] An abstract class can contain fields, constructors, concrete methods, and abstract methods.
 
 - **A.** True
 - **B.** False
@@ -3822,7 +4030,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 288. [判断] An abstract method has no body and must be implemented by a concrete subclass.
+## 304. [判断] An abstract method has no body and must be implemented by a concrete subclass.
 
 - **A.** True
 - **B.** False
@@ -3833,7 +4041,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 289. [判断] An abstract class can be instantiated directly.
+## 305. [判断] An abstract class can be instantiated directly.
 
 - **A.** True
 - **B.** False
@@ -3844,7 +4052,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 290. [判断] A DTO (Data Transfer Object) carries data between different layers or components of an application.
+## 306. [判断] A DTO (Data Transfer Object) carries data between different layers or components of an application.
 
 - **A.** True
 - **B.** False
@@ -3855,7 +4063,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 291. [判断] A non-sealed subclass does not allow other classes to extend it.
+## 307. [判断] A non-sealed subclass does not allow other classes to extend it.
 
 - **A.** True
 - **B.** False
@@ -3866,7 +4074,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 292. [判断] Pattern matching for switch allows a switch expression or statement to select behavior based on the runtime type of a value.
+## 308. [判断] Pattern matching for switch allows a switch expression or statement to select behavior based on the runtime type of a value.
 
 - **A.** True
 - **B.** False
@@ -3877,7 +4085,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 293. [判断] Casting should be used carefully because an unsafe object cast can cause a ClassCastException at runtime.
+## 309. [判断] Casting should be used carefully because an unsafe object cast can cause a ClassCastException at runtime.
 
 - **A.** True
 - **B.** False
@@ -3888,7 +4096,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 294. [判断] Local classes are declared inside a method.
+## 310. [判断] Local classes are declared inside a method.
 
 - **A.** True
 - **B.** False
@@ -3899,7 +4107,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 295. [判断] Checked exceptions are not verified by the compiler.
+## 311. [判断] Checked exceptions are not verified by the compiler.
 
 - **A.** True
 - **B.** False
@@ -3910,7 +4118,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 296. [判断] The try block contains code that may cause an exception.
+## 312. [判断] The try block contains code that may cause an exception.
 
 - **A.** True
 - **B.** False
@@ -3921,7 +4129,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 297. [判断] The catch block handles a generic exception type.
+## 313. [判断] The catch block handles a generic exception type.
 
 - **A.** True
 - **B.** False
@@ -3932,7 +4140,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 298. [判断] The throws keyword is used in a method declaration to indicate that the method may propagate an exception to its caller.
+## 314. [判断] The throws keyword is used in a method declaration to indicate that the method may propagate an exception to its caller.
 
 - **A.** True
 - **B.** False
@@ -3943,7 +4151,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 299. [判断] A try-with-resources statement automatically closes resources that implement AutoCloseable.
+## 315. [判断] A try-with-resources statement automatically closes resources that implement AutoCloseable.
 
 - **A.** True
 - **B.** False
@@ -3954,7 +4162,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 300. [判断] Optional is a container object that may contain a value or be empty.
+## 316. [判断] Optional is a container object that may contain a value or be empty.
 
 - **A.** True
 - **B.** False
@@ -3965,7 +4173,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 301. [判断] A simple test case normally follows three parts: arrange, act, and assert.
+## 317. [判断] A simple test case normally follows three parts: arrange, act, and assert.
 
 - **A.** True
 - **B.** False
@@ -3976,7 +4184,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 302. [判断] In collection framework, Queue stores elements waiting to be processed.
+## 318. [判断] In collection framework, Queue stores elements waiting to be processed.
 
 - **A.** True
 - **B.** False
@@ -3987,7 +4195,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 303. [判断] An Iterator gives more control and can be useful when elements need to be removed safely during traversal.
+## 319. [判断] An Iterator gives more control and can be useful when elements need to be removed safely during traversal.
 
 - **A.** True
 - **B.** False
@@ -3998,7 +4206,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 304. [判断] Generics allow classes, interfaces, and methods to work with a specific type while still keeping the design reusable.
+## 320. [判断] Generics allow classes, interfaces, and methods to work with a specific type while still keeping the design reusable.
 
 - **A.** True
 - **B.** False
@@ -4009,7 +4217,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 305. [判断] Functional interfaces cannot be implemented using a lambda expression.
+## 321. [判断] Functional interfaces cannot be implemented using a lambda expression.
 
 - **A.** True
 - **B.** False
@@ -4020,7 +4228,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 306. [判断] Lambdas are commonly used with collection processing and streams because they make conditions, transformations, and actions direct.
+## 322. [判断] Lambdas are commonly used with collection processing and streams because they make conditions, transformations, and actions direct.
 
 - **A.** True
 - **B.** False
@@ -4031,7 +4239,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 307. [判断] A stream is created from a source such as a collection.
+## 323. [判断] A stream is created from a source such as a collection.
 
 - **A.** True
 - **B.** False
@@ -4042,7 +4250,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 308. [判断] A file operation may fail because the file does not exist, the folder is not available, permissions are missing, or the data format is not suitable for processing.
+## 324. [判断] A file operation may fail because the file does not exist, the folder is not available, permissions are missing, or the data format is not suitable for processing.
 
 - **A.** True
 - **B.** False
@@ -4053,7 +4261,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 309. [判断] A byte stream reads one or more bytes.
+## 325. [判断] A byte stream reads one or more bytes.
 
 - **A.** True
 - **B.** False
@@ -4064,7 +4272,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 310. [判断] A Path represents the location of a file or folder.
+## 326. [判断] A Path represents the location of a file or folder.
 
 - **A.** True
 - **B.** False
@@ -4075,7 +4283,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 311. [判断] Files contains static methods for reading, writing, checking, creating, copying, moving, and deleting files.
+## 327. [判断] Files contains static methods for reading, writing, checking, creating, copying, moving, and deleting files.
 
 - **A.** True
 - **B.** False
@@ -4086,7 +4294,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 312. [填空] A ________ defines the structure and behavior of an entity, while an ________ represents a real instance of that class.
+## 328. [填空] A ________ defines the structure and behavior of an entity, while an ________ represents a real instance of that class.
 
 
 **正确答案**：class / object
@@ -4095,7 +4303,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 313. [填空] Java programs are compiled into an intermediate form known as ________.
+## 329. [填空] Java programs are compiled into an intermediate form known as ________.
 
 
 **正确答案**：bytecode
@@ -4104,7 +4312,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 314. [填空] A Java program is written in a ________ source file and compiled into a ________ file containing bytecode.
+## 330. [填空] A Java program is written in a ________ source file and compiled into a ________ file containing bytecode.
 
 
 **正确答案**：.java / .class
@@ -4113,7 +4321,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 315. [填空] To improve performance, the JVM uses a ________ compiler.
+## 331. [填空] To improve performance, the JVM uses a ________ compiler.
 
 
 **正确答案**：Just-In-Time
@@ -4122,7 +4330,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 316. [填空] ________ stores objects created during program execution.
+## 332. [填空] ________ stores objects created during program execution.
 
 
 **正确答案**：Heap Memory
@@ -4131,7 +4339,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 317. [填空] A reserved word with a predefined language meaning is called ________.
+## 333. [填空] A reserved word with a predefined language meaning is called ________.
 
 
 **正确答案**：keywords / keyword
@@ -4140,7 +4348,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 318. [填空] A ________ is a named memory location that stores a value.
+## 334. [填空] A ________ is a named memory location that stores a value.
 
 
 **正确答案**：variable
@@ -4149,7 +4357,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 319. [填空] Java uses the ________ keyword to create constants.
+## 335. [填空] Java uses the ________ keyword to create constants.
 
 
 **正确答案**：final
@@ -4158,7 +4366,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 320. [填空] ________ are object-based versions of primitive types.
+## 336. [填空] ________ are object-based versions of primitive types.
 
 
 **正确答案**：Wrapper classes / Wrapper class
@@ -4167,7 +4375,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 321. [填空] ________ is the automatic conversion of a primitive value into its corresponding wrapper object.
+## 337. [填空] ________ is the automatic conversion of a primitive value into its corresponding wrapper object.
 
 
 **正确答案**：Autoboxing
@@ -4176,7 +4384,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 322. [填空] ________ decides the order in which operators are evaluated in an expression.
+## 338. [填空] ________ decides the order in which operators are evaluated in an expression.
 
 
 **正确答案**：Operator precedence
@@ -4185,7 +4393,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 323. [填空] ________ is a fixed-size group of values of the same data type.
+## 339. [填空] ________ is a fixed-size group of values of the same data type.
 
 
 **正确答案**：Array
@@ -4194,7 +4402,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 324. [填空] ________ sorts values in ascending order.
+## 340. [填空] ________ sorts values in ascending order.
 
 
 **正确答案**：Arrays.sort(array) / Arrays.sort() / Arrays.sort
@@ -4203,7 +4411,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 325. [填空] A ________ object represents a sequence of characters and its values are immutable.
+## 341. [填空] A ________ object represents a sequence of characters and its values are immutable.
 
 
 **正确答案**：String
@@ -4212,7 +4420,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 326. [填空] ________ stores a date without time, ________ stores time without date, and ________ stores both date and time.
+## 342. [填空] ________ stores a date without time, ________ stores time without date, and ________ stores both date and time.
 
 
 **正确答案**：LocalDate or Local Date / LocalTime or Local Time / LocalDateTime or Local Date Time
@@ -4221,7 +4429,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 327. [填空] ________ are patterns used to check whether text follows a required structure
+## 343. [填空] ________ are patterns used to check whether text follows a required structure
 
 
 **正确答案**：Regular expressions / Regular expression
@@ -4230,7 +4438,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 328. [填空] An ________ is an actual instance created from a class.
+## 344. [填空] An ________ is an actual instance created from a class.
 
 
 **正确答案**：object
@@ -4239,7 +4447,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 329. [填空] ________ hold object data, while ________ perform operations using that data.
+## 345. [填空] ________ hold object data, while ________ perform operations using that data.
 
 
 **正确答案**：Fields or field / methods or method
@@ -4248,7 +4456,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 330. [填空] The ________ creates an object in memory and returns a reference to that object.
+## 346. [填空] The ________ creates an object in memory and returns a reference to that object.
 
 
 **正确答案**：new operator / new
@@ -4257,7 +4465,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 331. [填空] ________ means defining more than one constructor in the same class with different parameter lists.
+## 347. [填空] ________ means defining more than one constructor in the same class with different parameter lists.
 
 
 **正确答案**：Constructor overloading
@@ -4266,7 +4474,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 332. [填空] ________ control where a class, field, constructor, or method can be accessed.
+## 348. [填空] ________ control where a class, field, constructor, or method can be accessed.
 
 
 **正确答案**：Access modifiers / Access modifier
@@ -4275,7 +4483,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 333. [填空] ________ allows one class to reuse fields and methods from another class.
+## 349. [填空] ________ allows one class to reuse fields and methods from another class.
 
 
 **正确答案**：Inheritance
@@ -4284,7 +4492,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 334. [填空] ________ means one reference type can point to different object types, and the method that runs depends on the actual object.
+## 350. [填空] ________ means one reference type can point to different object types, and the method that runs depends on the actual object.
 
 
 **正确答案**：Polymorphism
@@ -4293,7 +4501,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 335. [填空] An ________ defines behavior that a class agrees to implement
+## 351. [填空] An ________ defines behavior that a class agrees to implement
 
 
 **正确答案**：interface
@@ -4302,7 +4510,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 336. [填空] An ________ is a special Java type used to define a fixed set of named constants.
+## 352. [填空] An ________ is a special Java type used to define a fixed set of named constants.
 
 
 **正确答案**：enum
@@ -4311,7 +4519,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 337. [填空] A ________ is a compact Java type designed to model immutable data.
+## 353. [填空] A ________ is a compact Java type designed to model immutable data.
 
 
 **正确答案**：record
@@ -4320,7 +4528,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 338. [填空] A ________ restricts which classes can extend it.
+## 354. [填空] A ________ restricts which classes can extend it.
 
 
 **正确答案**：sealed class / sealed classes
@@ -4329,7 +4537,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 339. [填空] A ________ must declare whether it is final, sealed, or non-sealed.
+## 355. [填空] A ________ must declare whether it is final, sealed, or non-sealed.
 
 
 **正确答案**：permitted subclass / permitted subclasses
@@ -4338,7 +4546,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 340. [填空] Pattern matching for ________ checks whether an object is of a certain type and, when the check succeeds, creates a variable of that type.
+## 356. [填空] Pattern matching for ________ checks whether an object is of a certain type and, when the check succeeds, creates a variable of that type.
 
 
 **正确答案**：instanceof
@@ -4347,7 +4555,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 341. [填空] A ________ allows code to match a record and extract its component values in the same operation.
+## 357. [填空] A ________ allows code to match a record and extract its component values in the same operation.
 
 
 **正确答案**：record pattern / record patterns
@@ -4356,7 +4564,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 342. [填空] ________ works with reference types and is commonly used in inheritance hierarchies.
+## 358. [填空] ________ works with reference types and is commonly used in inheritance hierarchies.
 
 
 **正确答案**：Object casting / casting
@@ -4365,7 +4573,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 343. [填空] ________ is declared inside another class and is not static.
+## 359. [填空] ________ is declared inside another class and is not static.
 
 
 **正确答案**：Regular inner class
@@ -4374,7 +4582,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 344. [填空] An ________ is a serious problem usually outside normal application control.
+## 360. [填空] An ________ is a serious problem usually outside normal application control.
 
 
 **正确答案**：error
@@ -4383,7 +4591,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 345. [填空] An ________ is a condition that occurs during program execution and can be handled by application code.
+## 361. [填空] An ________ is a condition that occurs during program execution and can be handled by application code.
 
 
 **正确答案**：exception
@@ -4392,7 +4600,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 346. [填空] ________ are usually caused by programming mistakes or invalid runtime conditions and are not forced by the compiler.
+## 362. [填空] ________ are usually caused by programming mistakes or invalid runtime conditions and are not forced by the compiler.
 
 
 **正确答案**：Unchecked exceptions / Unchecked exception
@@ -4401,7 +4609,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 347. [填空] The ________ contains clean-up code that should run whether an exception occurs or not.
+## 363. [填空] The ________ contains clean-up code that should run whether an exception occurs or not.
 
 
 **正确答案**：finally block
@@ -4410,7 +4618,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 348. [填空] The ________ keyword is used to throw an exception object from within a method.
+## 364. [填空] The ________ keyword is used to throw an exception object from within a method.
 
 
 **正确答案**：throw
@@ -4419,7 +4627,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 349. [填空] A ________ is a user-defined exception class.
+## 365. [填空] A ________ is a user-defined exception class.
 
 
 **正确答案**：custom exception / user-defined exception
@@ -4428,7 +4636,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 350. [填空] A ________ verifies a small unit of program behavior, typically a single method or class.
+## 366. [填空] A ________ verifies a small unit of program behavior, typically a single method or class.
 
 
 **正确答案**：unit test / unittest
@@ -4437,7 +4645,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 351. [填空] The ________ is a set of interfaces and classes used to store and process groups of objects.
+## 367. [填空] The ________ is a set of interfaces and classes used to store and process groups of objects.
 
 
 **正确答案**：Java Collection Framework / Collection Framework
@@ -4446,7 +4654,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 352. [填空] The ________ is the root interface for many collection types such as List, Set, and Queue.
+## 368. [填空] The ________ is the root interface for many collection types such as List, Set, and Queue.
 
 
 **正确答案**：Collection interface
@@ -4455,7 +4663,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 353. [填空] A ________ stores elements in insertion order and allows duplicate values.
+## 369. [填空] A ________ stores elements in insertion order and allows duplicate values.
 
 
 **正确答案**：List
@@ -4464,7 +4672,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 354. [填空] ________ is commonly used when fast random (indexed) access is required.
+## 370. [填空] ________ is commonly used when fast random (indexed) access is required.
 
 
 **正确答案**：ArrayList
@@ -4473,7 +4681,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 355. [填空] ________ stores unique values and does not guarantee iteration order.
+## 371. [填空] ________ stores unique values and does not guarantee iteration order.
 
 
 **正确答案**：HashSet
@@ -4482,7 +4690,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 356. [填空] ________ stores unique values in sorted order.
+## 372. [填空] ________ stores unique values in sorted order.
 
 
 **正确答案**：TreeSet
@@ -4491,7 +4699,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 357. [填空] ________ provides efficient key-based lookup and does not guarantee key ordering.
+## 373. [填空] ________ provides efficient key-based lookup and does not guarantee key ordering.
 
 
 **正确答案**：HashMap
@@ -4500,7 +4708,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 358. [填空] ________ stores key-value pairs sorted according to the natural ordering of keys (or a supplied Comparator).
+## 374. [填空] ________ stores key-value pairs sorted according to the natural ordering of keys (or a supplied Comparator).
 
 
 **正确答案**：TreeMap
@@ -4509,7 +4717,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 359. [填空] Collections can be traversed using a ________ when every element needs to be read.
+## 375. [填空] Collections can be traversed using a ________ when every element needs to be read.
 
 
 **正确答案**：for-each loop / enhanced for loop
@@ -4518,7 +4726,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 360. [填空] ________ is a class that works with a type parameter.
+## 376. [填空] ________ is a class that works with a type parameter.
 
 
 **正确答案**：Generic class / generic classes
@@ -4527,7 +4735,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 361. [填空] In the context of generics, ________ limits the unknown type to a range of types.
+## 377. [填空] In the context of generics, ________ limits the unknown type to a range of types.
 
 
 **正确答案**：Bounded wildcard / Bounded wildcards
@@ -4536,7 +4744,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 362. [填空] A ________ is an interface that has exactly one abstract method.
+## 378. [填空] A ________ is an interface that has exactly one abstract method.
 
 
 **正确答案**：functional interface
@@ -4545,7 +4753,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 363. [填空] A ________ provides a short way to write behavior for a functional interface.
+## 379. [填空] A ________ provides a short way to write behavior for a functional interface.
 
 
 **正确答案**：lambda expression
@@ -4554,7 +4762,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 364. [填空] The ________ processes data as a sequence of operations.
+## 380. [填空] The ________ processes data as a sequence of operations.
 
 
 **正确答案**：Stream API
@@ -4563,7 +4771,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 365. [填空] ________ such as filter(), map(), and sorted() describe processing steps.
+## 381. [填空] ________ such as filter(), map(), and sorted() describe processing steps.
 
 
 **正确答案**：Intermediate operations / Intermediate operation
@@ -4572,7 +4780,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 366. [填空] ________ such as collect(), toList(), forEach(), and reduce() produce the final result or action.
+## 382. [填空] ________ such as collect(), toList(), forEach(), and reduce() produce the final result or action.
 
 
 **正确答案**：Terminal operations / Terminal operation
@@ -4581,7 +4789,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 367. [填空] ________ is the process of storing data in files and retrieving data from files when required.
+## 383. [填空] ________ is the process of storing data in files and retrieving data from files when required.
 
 
 **正确答案**：File handling / file handling or file I/O
@@ -4590,7 +4798,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 368. [填空] ________ will add new data without removing existing content.
+## 384. [填空] ________ will add new data without removing existing content.
 
 
 **正确答案**：Append file / append mode
@@ -4599,7 +4807,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 369. [填空] ________ will verify whether a path or file is available.
+## 385. [填空] ________ will verify whether a path or file is available.
 
 
 **正确答案**：Check file / exists check
@@ -4608,7 +4816,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 370. [填空] ________ and ________ improve text processing by reading and writing larger blocks internally.
+## 386. [填空] ________ and ________ improve text processing by reading and writing larger blocks internally.
 
 
 **正确答案**：BufferedReader or Buffered Reader / BufferedWriter or Buffered Writer
@@ -4617,7 +4825,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 371. [填空] The NIO.2 API provides the ________ interface and the ________ utility class for modern file and directory operations.
+## 387. [填空] The NIO.2 API provides the ________ interface and the ________ utility class for modern file and directory operations.
 
 
 **正确答案**：Path / Files
@@ -4626,7 +4834,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 372. [填空] ________ is the process of converting an object into a byte form so that it can be stored or transferred.
+## 388. [填空] ________ is the process of converting an object into a byte form so that it can be stored or transferred.
 
 
 **正确答案**：Serialization
@@ -4635,7 +4843,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 373. [填空] ________ class writes objects to an output stream.
+## 389. [填空] ________ class writes objects to an output stream.
 
 
 **正确答案**：ObjectOutputStream
@@ -4644,7 +4852,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 374. [填空] A ________ is a path of execution inside a program.
+## 390. [填空] A ________ is a path of execution inside a program.
 
 
 **正确答案**：Thread
@@ -4653,7 +4861,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 375. [填空] ________ is a task that can be given to a thread.
+## 391. [填空] ________ is a task that can be given to a thread.
 
 
 **正确答案**：Runnable
@@ -4662,7 +4870,7 @@ An Error indicates a serious system problem that applications should not try to 
 
 ---
 
-## 376. [长答题] Describe JVM, JRE, JDK and Their Roles.
+## 392. [长答题] Describe JVM, JRE, JDK and Their Roles.
 
 
 **参考答案**：
@@ -4681,7 +4889,7 @@ A Java program is written in a '.java' source file and compiled into a '.class' 
 
 ---
 
-## 377. [长答题] Write about basic JVM Memory Areas
+## 393. [长答题] Write about basic JVM Memory Areas
 
 
 **参考答案**：
@@ -4699,7 +4907,7 @@ While executing a Java program, the JVM uses different memory areas to manage cl
 
 ---
 
-## 378. [长答题] Write about Autoboxing and Unboxing
+## 394. [长答题] Write about Autoboxing and Unboxing
 
 
 **参考答案**：
@@ -4715,7 +4923,7 @@ These conversions help Java work smoothly when primitive values and object-based
 
 ---
 
-## 379. [长答题] Describe the below control statements
+## 395. [长答题] Describe the below control statements
 
 
 **参考答案**：
@@ -4743,7 +4951,7 @@ A loop is used when a group of statements must be executed repeatedly. A program
 
 ---
 
-## 380. [长答题] Write about Manipulating Arrays
+## 396. [长答题] Write about Manipulating Arrays
 
 
 **参考答案**：
@@ -4773,7 +4981,7 @@ arrayName[rowIndex][columnIndex] = value;
 
 ---
 
-## 381. [长答题] Write about String, StringBuffer and StringBuilder classes.
+## 397. [长答题] Write about String, StringBuffer and StringBuilder classes.
 
 
 **参考答案**：
@@ -4796,7 +5004,7 @@ Note: StringBuffer is mutable and synchronized; StringBuilder is also mutable bu
 
 ---
 
-## 382. [长答题] Describe about Method overloading and overriding
+## 398. [长答题] Describe about Method overloading and overriding
 
 
 **参考答案**：
@@ -4820,7 +5028,7 @@ Overloading supports different input forms, while overriding supports role-speci
 
 ---
 
-## 383. [长答题] Describe Interfaces including default, static and private methods
+## 399. [长答题] Describe Interfaces including default, static and private methods
 
 
 **参考答案**：
@@ -4840,7 +5048,7 @@ An interface defines behavior that a class agrees to implement. Default methods 
 
 ---
 
-## 384. [长答题] Explain Enums and their use cases
+## 400. [长答题] Explain Enums and their use cases
 
 
 **参考答案**：
@@ -4857,7 +5065,7 @@ Enums should be used when a variable is expected to hold one value from a fixed 
 
 ---
 
-## 385. [长答题] Explain Sealed classes and its permitted subclasses
+## 401. [长答题] Explain Sealed classes and its permitted subclasses
 
 
 **参考答案**：
@@ -4881,7 +5089,7 @@ A permitted subclass must declare whether it is final, sealed, or non-sealed. A 
 
 ---
 
-## 386. [长答题] In implementing exception handling, define try, catch, finally, throw and throws
+## 402. [长答题] In implementing exception handling, define try, catch, finally, throw and throws
 
 
 **参考答案**：
@@ -4904,7 +5112,7 @@ The throws keyword is used in a method declaration to indicate that the method m
 
 ---
 
-## 387. [长答题] In applying defensive programming, why do we require Optional for null-safe handling?
+## 403. [长答题] In applying defensive programming, why do we require Optional for null-safe handling?
 
 
 **参考答案**：
@@ -4924,7 +5132,7 @@ Defensive programming means writing code that checks assumptions before processi
 
 ---
 
-## 388. [长答题] Describe Collection framework overview
+## 404. [长答题] Describe Collection framework overview
 
 
 **参考答案**：
@@ -4952,7 +5160,7 @@ These interfaces allow code to be written at a higher level, while implementatio
 
 ---
 
-## 389. [长答题] In applying functional programming, brief about functional interfaces.
+## 405. [长答题] In applying functional programming, brief about functional interfaces.
 
 
 **参考答案**：
@@ -4972,7 +5180,7 @@ A functional interface is an interface that has exactly one abstract method. It 
 
 ---
 
-## 390. [长答题] While working with files, give overview of file handling
+## 406. [长答题] While working with files, give overview of file handling
 
 
 **参考答案**：
@@ -4994,7 +5202,7 @@ A file operation may fail because the file does not exist, the folder is not ava
 
 ---
 
-## 391. [长答题] Explain using the NIO.2 Path and Files API
+## 407. [长答题] Explain using the NIO.2 Path and Files API
 
 
 **参考答案**：

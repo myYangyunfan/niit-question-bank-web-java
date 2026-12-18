@@ -23,12 +23,12 @@
 | 文件 | 内容 |
 | :--- | :--- |
 | [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**题型完全对齐考试题型图**：单选/填空/判断/配对/简答〔描述·论述·长答〕，无多选题；填空题支持多空题逐空判分；模拟考试按图组卷计分；题目卡顶部有**复制题目**、**✦ 豆包搜题**、**◈ DeepSeek** 按钮） |
-| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 136 预测 + 195 教师 = 391 题） |
+| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 152 预测 + 195 教师 = 407 题） |
 | [web-question-bank.md](web-question-bank.md) | Web 题库（45 真题 + 166 预测 + 129 教师 = 340 题） |
 | [java-question-bank.json](java-question-bank.json) | Java 结构化数据 |
 | [web-question-bank.json](web-question-bank.json) | Web 结构化数据 |
 | [teacher-questions.json](teacher-questions.json) | **324 道教师原题源数据**（docx 176 + 两份 Java 复习 PDF 111 + Java OOP 主观题 16 + Web 复习 PDF 21 题，去重后带标准答案，可编辑后再重建） |
-| [predicted-questions.json](predicted-questions.json) | **302 道英文预测题源数据**（Java 136 + Web 166；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
+| [predicted-questions.json](predicted-questions.json) | **318 道英文预测题源数据**（Java 152 + Web 166；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
 | [PPT考点全解析.md](PPT考点全解析.md) | 17 个课件的考点解析 + 题号映射 |
 | [niit搜题助手/](niit搜题助手/) | Chrome/Edge 扩展（**合并版，推荐**）：点「✦ 豆包搜题」或「◈ DeepSeek」→ 优先复用已打开的对应站点标签页，自动填入题目并发送，不再每道题新开窗口（见 [安装说明](niit搜题助手/安装说明.md)） |
 | [豆包搜题助手/](豆包搜题助手/) | ⚠️ 旧版独立扩展（已被 `niit搜题助手/` 合并版替代）：装好后点「✦ 豆包搜题」→ 豆包页面自动填入题目并发送（见 [安装说明](豆包搜题助手/安装说明.md)） |
@@ -59,7 +59,7 @@
   - 去重口径：题干归一化精确匹配 + 前 10 词前缀 + Jaccard ≥0.82；9 道高相似题人工复核确认为真重复，无漏删
   - 简答题在刷题页为「折叠参考答案 + 掌握/需复习自评」模式；参考答案含中文讲解与代码块，已处理 `</script>` 转义避免破坏页面
   - **题型对齐考试图**：模拟考试按试卷结构组卷——Java：单选20×2 + 填空5×2 + 判断6×2 + 配对6×2 + 描述5×2 + 论述4×5；Web：单选20×2 + 填空5×2 + 判断5×2 + 配对5×2 + 长答6×5。配对题下拉选择左右映射、按位判分；简答按自评计分
-  - 合计题库：**Java 391 / Web 340（共 731 题）**；源数据见 `teacher-questions.json` + `predicted-questions.json`
+  - 合计题库：**Java 407 / Web 340（共 747 题）**；源数据见 `teacher-questions.json` + `predicted-questions.json`
   - 重建命令：编辑源数据后依次跑 `scripts/build_bank_v2.py` + `scripts/add_predictions.py`（两者均幂等）
   - ⚠️ Java 文档注明 11.06、12.04 试卷未开放回顾，教师题可能不含最新考法
 - **并入 Java 复习 PDF（2026-12-17 追加）**：`java/Java Review - Fill in the blanks - for Final Exam.pdf`（64 题）与 `java/Java Review Questions - True or False.pdf`（49 题），均为**带官方答案**的教师复习题
@@ -72,6 +72,8 @@
   - `web/Web_Front_End_Review_Material(2).pdf` 漏题补录：4 判断题 + 17 填空题（带官方答案）→ Web 教师题 129 → **150**
   - 全库 **694 → 731**（Java 391 / Web 340），教师题 287 → **324**；脚本 `scripts/add_java_oop_qa.py`（幂等）+ `_backup/teacher-questions.before-java-oop.json`
   - 答案来源全在 `teacher-questions.json`（Java 195 + Web 129），`add_java_oop_qa.py` 已并入 Java 段
+- **Java MCQs Review PDF 16 题按原文补入（2026-12-18）**：全库扫描发现该 PDF 131 题里 115 题逐字命中、16 题为措辞变体 → 按用户要求把这 16 题以 PDF 原文补进 Java 预测题（`pred-java-137~152`，`ty=single`，答案按考点推导，`src="Java MCQs Review PDF · #n (p.x)"`）
+  - Java 预测 136 → **152**，Java 总 391 → **407**，全库 731 → **747**；PDF 原文的断句/减号照抄（仅 `why` 标注）
 - **源文件解析（`question-bank/源文件解析/`）**：每份原始资料（PDF/docx/txt）逐份解析成可检索的 Markdown，共 10 份：
   `Java_MCQs_Review_pdf.md`（131 单选，PDF 无答案）、`Java_OOP_Q_A_pdf.md`（16 主观题）、`Java_Fill_in_the_blanks_pdf.md`（64 填空）、`Java_True_or_False_pdf.md`（49 判断）、`Java_bank_docx.md`（129 题）、`Web_bank_docx.md`（117 题）、`Web_Front_End_Review_Material_pdf.md`（50/20/20/19）、`Web_Front_End_Review_Material_old_pdf.md`（旧版对照）、`Web_web_txt.md`（重点章节清单）、`Java_MCQs_Review_pdf.json`（结构化数据）；另有 `README.md` 索引
 

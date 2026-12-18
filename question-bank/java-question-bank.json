@@ -34,7 +34,7 @@
       "publish": false
     }
   ],
-  "count": 391,
+  "count": 407,
   "questions": [
     {
       "index": 1,
@@ -4537,6 +4537,326 @@
     },
     {
       "index": 197,
+      "title": "What is unboxing?",
+      "options": {
+        "A": "Converting a wrapper object to primitive value",
+        "B": "Converting bytecode to source code",
+        "C": "Converting class to package",
+        "D": "Converting operator to operand"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #23 (p.1)",
+      "reason": "原题：What is unboxing? —— 拆箱：包装对象→基本类型（对应库内同考点 Ch2#p14 变体）",
+      "predicted": true
+    },
+    {
+      "index": 198,
+      "title": "A program builds a report by appending 20 lines of text inside a loop. Which class is usually the better choice for this operation in a simple console program?",
+      "options": {
+        "A": "String",
+        "B": "StringBuilder",
+        "C": "Integer",
+        "D": "LocalDate"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #32 (p.2)",
+      "reason": "原题：循环里拼接 20 行文本用哪个类 —— StringBuilder",
+      "predicted": true
+    },
+    {
+      "index": 199,
+      "title": "Which formatter pattern displays a date such as 15-Jul-2026?",
+      "options": {
+        "A": "yyyy/MM/dd",
+        "B": "dd−MMM−yyyy",
+        "C": "HH:mm",
+        "D": "MM−yyyy−dd"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #43 (p.3)",
+      "reason": "原题：日期 15-Jul-2026 的 formatter 模式 —— dd-MMM-yyyy（选项 2 原文用 U+2212 减号）",
+      "predicted": true
+    },
+    {
+      "index": 200,
+      "title": "A StudentAccount class declares attendancePercentage as private and updates it only through setAttendancePercentage(). What is the strongest reason for this design?",
+      "options": {
+        "A": "It makes the program shorter. changed.",
+        "B": "It prevents any object from being created.",
+        "C": "It allows validation before the value is",
+        "D": "It removes the need for constructors."
+      },
+      "answer": [
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #47 (p.3)",
+      "reason": "原题：private + setter 的最强理由 —— 赋值前可校验（选项 1/3 为 PDF 原文断句错乱，照抄）；PDF 原文选项断句错乱，照抄未改（选项 1 原为 \"It makes the program shorter. changed.\"，选项 3 原为 \"It allows validation before the value is\"）",
+      "predicted": true
+    },
+    {
+      "index": 201,
+      "title": "A validation interface contains validate(), a default method printValidationStatus(), a static method ruleInformation(), and a private helper method. Which call is valid from another class?",
+      "options": {
+        "A": "Validatable.formatMessage(true)",
+        "B": "Validatable.ruleInformation()",
+        "C": "Validatable.validate()",
+        "D": "StudentRegistration.ruleInformation()"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #51 (p.4)",
+      "reason": "原题：接口的静态方法可从外部类调用 ruleInformation()",
+      "predicted": true
+    },
+    {
+      "index": 202,
+      "title": "A project should expose eduserve.model to other modules but keep internal helper packages hidden. Which module declaration supports this design?",
+      "options": {
+        "A": "exports eduserve.model;",
+        "B": "requires eduserve.model;",
+        "C": "private eduserve.model;",
+        "D": "new eduserve.model;"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #70 (p.6)",
+      "reason": "原题：模块声明导出 eduserve.model —— exports eduserve.model;",
+      "predicted": true
+    },
+    {
+      "index": 203,
+      "title": "Which expression uses pattern matching for instanceof correctly?",
+      "options": {
+        "A": "value instanceof StudentSummary summary",
+        "B": "StudentSummary instanceof value",
+        "C": "value == instanceof StudentSummary",
+        "D": "new StudentSummary instanceof value"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #74 (p.6)",
+      "reason": "原题：instanceof 模式匹配写法 —— value instanceof StudentSummary summary",
+      "predicted": true
+    },
+    {
+      "index": 204,
+      "title": "Which design is best when attendance validation failure needs a domain-specific name?",
+      "options": {
+        "A": "Create a custom exception",
+        "B": "Use only public fields",
+        "C": "Ignore invalid values",
+        "D": "Convert the value into a module"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #93 (p.8)",
+      "reason": "原题：需要领域专有名称的校验失败 —— 自定义异常",
+      "predicted": true
+    },
+    {
+      "index": 205,
+      "title": "A validation method must remove invalid marks while traversing an ArrayList. Which approach is safer than removing elements directly inside a for-each loop?",
+      "options": {
+        "A": "Use Iterator and its remove() method",
+        "B": "Use only System.out.println()",
+        "C": "Convert the list into a string",
+        "D": "Use a random key in a map"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #100 (p.8)",
+      "reason": "原题：遍历时删除 —— Iterator.remove()",
+      "predicted": true
+    },
+    {
+      "index": 206,
+      "title": "A utility method must calculate the total of Integer, Double, or other numeric lists. Which parameter is most suitable?",
+      "options": {
+        "A": "List<? extends Number>",
+        "B": "List<String>",
+        "C": "List<Object>",
+        "D": "int only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #101 (p.8)",
+      "reason": "原题：泛型数值列表求和参数 —— List<? extends Number>",
+      "predicted": true
+    },
+    {
+      "index": 207,
+      "title": "Which collection is most suitable when duplicate course codes should not be stored?",
+      "options": {
+        "A": "Set",
+        "B": "List",
+        "C": "StringBuilder",
+        "D": "Scanner"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #106 (p.9)",
+      "reason": "原题：不允许重复的课程代码 —— Set",
+      "predicted": true
+    },
+    {
+      "index": 208,
+      "title": "Which implementation stores unique values in sorted order?",
+      "options": {
+        "A": "TreeSet",
+        "B": "HashSet",
+        "C": "ArrayList",
+        "D": "LinkedList only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #108 (p.9)",
+      "reason": "原题：唯一且有序 —— TreeSet",
+      "predicted": true
+    },
+    {
+      "index": 209,
+      "title": "Which approach is suitable for safely removing elements while traversing a collection?",
+      "options": {
+        "A": "Iterator with remove()",
+        "B": "Direct removal inside every for-each loop",
+        "C": "Only print the collection",
+        "D": "Use no loop"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #109 (p.9)",
+      "reason": "原题：安全遍历删除 —— Iterator with remove()",
+      "predicted": true
+    },
+    {
+      "index": 210,
+      "title": "Which wildcard accepts a list of Number or any subclass of Number?",
+      "options": {
+        "A": "List<? extends Number>",
+        "B": "List<String>",
+        "C": "List<int>",
+        "D": "List<void>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #111 (p.9)",
+      "reason": "原题：接受 Number 或其子类的通配符 —— List<? extends Number>",
+      "predicted": true
+    },
+    {
+      "index": 211,
+      "title": "Which Stream operation keeps only values that match a condition?",
+      "options": {
+        "A": "filter()",
+        "B": "map()",
+        "C": "sorted() only",
+        "D": "reduce() only"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #113 (p.9)",
+      "reason": "原题：Stream 只保留满足条件的值 —— filter()",
+      "predicted": true
+    },
+    {
+      "index": 212,
+      "title": "Which Java feature manages submitted tasks using a pool or executor?",
+      "options": {
+        "A": "ExecutorService",
+        "B": "StringReader only",
+        "C": "Path.of()",
+        "D": "TreeSet"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Java MCQs Review PDF · #130 (p.11)",
+      "reason": "原题：用池/执行器管理提交的任务 —— ExecutorService",
+      "predicted": true
+    },
+    {
+      "index": 213,
       "title": "Which one of the following features of Java allows a program to simultaneously execute multiple tasks?",
       "options": {
         "A": "Multithreading",
@@ -4556,7 +4876,7 @@
       "from_teacher": true
     },
     {
-      "index": 198,
+      "index": 214,
       "title": "A student installs Java on a Windows system. When the student runs java -version, the command works correctly. However, when the student runs javac -version, the command is not recognized. What is the most probable reason?",
       "options": {
         "A": "Git is not installed on the system",
@@ -4576,7 +4896,7 @@
       "from_teacher": true
     },
     {
-      "index": 199,
+      "index": 215,
       "title": "Which tool is most suitable for quickly testing a Java expression without creating a full project?",
       "options": {
         "A": "JVM",
@@ -4596,7 +4916,7 @@
       "from_teacher": true
     },
     {
-      "index": 200,
+      "index": 216,
       "title": "What is the main purpose of JAVA_HOME?",
       "options": {
         "A": "To store source code",
@@ -4616,7 +4936,7 @@
       "from_teacher": true
     },
     {
-      "index": 201,
+      "index": 217,
       "title": "Which Git command saves a snapshot of staged changes?",
       "options": {
         "A": "git push",
@@ -4636,7 +4956,7 @@
       "from_teacher": true
     },
     {
-      "index": 202,
+      "index": 218,
       "title": "Which keyword is used to declare a constant value in Java?",
       "options": {
         "A": "static",
@@ -4656,7 +4976,7 @@
       "from_teacher": true
     },
     {
-      "index": 203,
+      "index": 219,
       "title": "Which of the following is a valid Java keyword?",
       "options": {
         "A": "studentName",
@@ -4676,7 +4996,7 @@
       "from_teacher": true
     },
     {
-      "index": 204,
+      "index": 220,
       "title": "Which naming convention is commonly used for Java variable names?",
       "options": {
         "A": "pascalCase",
@@ -4696,7 +5016,7 @@
       "from_teacher": true
     },
     {
-      "index": 205,
+      "index": 221,
       "title": "Which wrapper class corresponds to the primitive type int?",
       "options": {
         "A": "Double",
@@ -4716,7 +5036,7 @@
       "from_teacher": true
     },
     {
-      "index": 206,
+      "index": 222,
       "title": "Which operator is used to find the remainder after division?",
       "options": {
         "A": "+",
@@ -4736,7 +5056,7 @@
       "from_teacher": true
     },
     {
-      "index": 207,
+      "index": 223,
       "title": "Which construct is suitable for choosing between two alternatives based on a condition?",
       "options": {
         "A": "if...else",
@@ -4756,7 +5076,7 @@
       "from_teacher": true
     },
     {
-      "index": 208,
+      "index": 224,
       "title": "Which method should usually be used to compare String content?",
       "options": {
         "A": "==",
@@ -4776,7 +5096,7 @@
       "from_teacher": true
     },
     {
-      "index": 209,
+      "index": 225,
       "title": "What is a nested loop?",
       "options": {
         "A": "A loop placed inside another loop",
@@ -4796,7 +5116,7 @@
       "from_teacher": true
     },
     {
-      "index": 210,
+      "index": 226,
       "title": "A developer needs to store a formatted JSON message that spans several lines. Which Java feature keeps the message most readable in source code?",
       "options": {
         "A": "char",
@@ -4816,7 +5136,7 @@
       "from_teacher": true
     },
     {
-      "index": 211,
+      "index": 227,
       "title": "Which one of the following is a valid one-dimensional array declaration?",
       "options": {
         "A": "int marks = new int[5];",
@@ -4836,7 +5156,7 @@
       "from_teacher": true
     },
     {
-      "index": 212,
+      "index": 228,
       "title": "What is the valid index range for an array with length 4?",
       "options": {
         "A": "1 to 4",
@@ -4856,7 +5176,7 @@
       "from_teacher": true
     },
     {
-      "index": 213,
+      "index": 229,
       "title": "Which utility method sorts an int array in ascending order?",
       "options": {
         "A": "Arrays.display()",
@@ -4876,7 +5196,7 @@
       "from_teacher": true
     },
     {
-      "index": 214,
+      "index": 230,
       "title": "Which String method is most suitable for removing leading and trailing spaces?",
       "options": {
         "A": "remove()",
@@ -4896,7 +5216,7 @@
       "from_teacher": true
     },
     {
-      "index": 215,
+      "index": 231,
       "title": "Why is StringBuilder commonly used for repeated text construction?",
       "options": {
         "A": "It stores only numbers.",
@@ -4916,7 +5236,7 @@
       "from_teacher": true
     },
     {
-      "index": 216,
+      "index": 232,
       "title": "Which class stores a date without storing a time?",
       "options": {
         "A": "LocalDate",
@@ -4936,7 +5256,7 @@
       "from_teacher": true
     },
     {
-      "index": 217,
+      "index": 233,
       "title": "A developer creates two Student objects from the same Student class. Which statement best explains why changing the name in one object does not change the name in the other object?",
       "options": {
         "A": "Both objects share the same field values permanently.",
@@ -4956,7 +5276,7 @@
       "from_teacher": true
     },
     {
-      "index": 218,
+      "index": 234,
       "title": "A ReportPrinter class has printReport(), printReport(String type), and printReport(String type, int semester). Which concept is shown, and why?",
       "options": {
         "A": "Overriding, because the methods are in different classes.",
@@ -4976,7 +5296,7 @@
       "from_teacher": true
     },
     {
-      "index": 219,
+      "index": 235,
       "title": "A portal has many unrelated classes such as StudentRegistration, FeePayment, and CourseEnrollment. Each must provide a validate() method, but they do not share common fields. Which design is most suitable?",
       "options": {
         "A": "Put all classes in one large class.",
@@ -4996,7 +5316,7 @@
       "from_teacher": true
     },
     {
-      "index": 220,
+      "index": 236,
       "title": "Which statement best describes a class in Java?",
       "options": {
         "A": "A fixed-size group of values",
@@ -5016,7 +5336,7 @@
       "from_teacher": true
     },
     {
-      "index": 221,
+      "index": 237,
       "title": "Which constructor receives values during object creation?",
       "options": {
         "A": "Default constructor",
@@ -5036,7 +5356,7 @@
       "from_teacher": true
     },
     {
-      "index": 222,
+      "index": 238,
       "title": "Why is ‘this’ used in a constructor?",
       "options": {
         "A": "To refer to the current object",
@@ -5056,7 +5376,7 @@
       "from_teacher": true
     },
     {
-      "index": 223,
+      "index": 239,
       "title": "Which concept allows a superclass reference to call subclass overridden methods at runtime?",
       "options": {
         "A": "Encapsulation",
@@ -5076,7 +5396,7 @@
       "from_teacher": true
     },
     {
-      "index": 224,
+      "index": 240,
       "title": "Which Java type can contain abstract methods and default methods?",
       "options": {
         "A": "Interface",
@@ -5096,7 +5416,7 @@
       "from_teacher": true
     },
     {
-      "index": 225,
+      "index": 241,
       "title": "A portal request status must be one of NEW, UNDER_REVIEW, APPROVED, or REJECTED. Which design is most suitable?",
       "options": {
         "A": "Store the status as any String value",
@@ -5116,7 +5436,7 @@
       "from_teacher": true
     },
     {
-      "index": 226,
+      "index": 242,
       "title": "A switch expression processes a sealed request hierarchy containing LoginRequest, PaymentRequest, and ReportRequest. Why is this design safer than checking many unrelated String values?",
       "options": {
         "A": "The compiler can reason about the permitted request types",
@@ -5136,7 +5456,7 @@
       "from_teacher": true
     },
     {
-      "index": 227,
+      "index": 243,
       "title": "A helper class needs direct access to the instance fields of StudentReport and is meaningful only for StudentReport objects. Which inner class type is most suitable?",
       "options": {
         "A": "Regular inner class",
@@ -5156,7 +5476,7 @@
       "from_teacher": true
     },
     {
-      "index": 228,
+      "index": 244,
       "title": "Which statement about a record is correct?",
       "options": {
         "A": "A record is commonly used as an immutable data carrier",
@@ -5176,7 +5496,7 @@
       "from_teacher": true
     },
     {
-      "index": 229,
+      "index": 245,
       "title": "In a switch using request patterns, what does each case usually represent?",
       "options": {
         "A": "A possible request type or pattern",
@@ -5196,7 +5516,7 @@
       "from_teacher": true
     },
     {
-      "index": 230,
+      "index": 246,
       "title": "What does a record pattern help do?",
       "options": {
         "A": "Match a record and extract its component values",
@@ -5216,7 +5536,7 @@
       "from_teacher": true
     },
     {
-      "index": 231,
+      "index": 247,
       "title": "What is the purpose of module-info.java?",
       "options": {
         "A": "To describe a module and its dependencies or exported packages",
@@ -5236,7 +5556,7 @@
       "from_teacher": true
     },
     {
-      "index": 232,
+      "index": 248,
       "title": "Which module directive makes a package available to other modules?",
       "options": {
         "A": "exports",
@@ -5256,7 +5576,7 @@
       "from_teacher": true
     },
     {
-      "index": 233,
+      "index": 249,
       "title": "A portal has a rule that attendance below 75 percent should be reported as a specific validation failure. Which design communicates the rule most clearly?",
       "options": {
         "A": "Create a custom InvalidAttendanceException.",
@@ -5276,7 +5596,7 @@
       "from_teacher": true
     },
     {
-      "index": 234,
+      "index": 250,
       "title": "Which statement best describes an exception in Java?",
       "options": {
         "A": "A normal loop counter",
@@ -5296,7 +5616,7 @@
       "from_teacher": true
     },
     {
-      "index": 235,
+      "index": 251,
       "title": "Which block is commonly used for cleanup code?",
       "options": {
         "A": "finally",
@@ -5316,7 +5636,7 @@
       "from_teacher": true
     },
     {
-      "index": 236,
+      "index": 252,
       "title": "Which keyword declares that a method may pass an exception to its caller?",
       "options": {
         "A": "throws",
@@ -5336,7 +5656,7 @@
       "from_teacher": true
     },
     {
-      "index": 237,
+      "index": 253,
       "title": "Which JUnit 5 assertion checks whether code throws a specific exception?",
       "options": {
         "A": "assertThrows",
@@ -5356,7 +5676,7 @@
       "from_teacher": true
     },
     {
-      "index": 238,
+      "index": 254,
       "title": "A portal module must store registration numbers without duplicates and does not need to store the same number twice. Which collection type is the strongest choice?",
       "options": {
         "A": "List",
@@ -5376,7 +5696,7 @@
       "from_teacher": true
     },
     {
-      "index": 239,
+      "index": 255,
       "title": "A report page must display course codes in alphabetical order while also preventing duplicates. Which implementation communicates this requirement most clearly?",
       "options": {
         "A": "ArrayList",
@@ -5396,7 +5716,7 @@
       "from_teacher": true
     },
     {
-      "index": 240,
+      "index": 256,
       "title": "A portal report uses average -> average >= 50.0 to decide whether a result is approved. What role does this lambda expression play?",
       "options": {
         "A": "It represents a condition that can be passed and executed",
@@ -5416,7 +5736,7 @@
       "from_teacher": true
     },
     {
-      "index": 241,
+      "index": 257,
       "title": "A stream pipeline must keep only approved results and then display student names. Which operation should normally remove rejected results?",
       "options": {
         "A": "filter()",
@@ -5436,7 +5756,7 @@
       "from_teacher": true
     },
     {
-      "index": 242,
+      "index": 258,
       "title": "A stream searches for the first student with average below 50. No such student may exist. Which return type clearly represents this possibility?",
       "options": {
         "A": "Optional<StudentResult>",
@@ -5456,7 +5776,7 @@
       "from_teacher": true
     },
     {
-      "index": 243,
+      "index": 259,
       "title": "Which interface is most suitable for storing ordered elements and allowing duplicates?",
       "options": {
         "A": "List",
@@ -5476,7 +5796,7 @@
       "from_teacher": true
     },
     {
-      "index": 244,
+      "index": 260,
       "title": "Which interface stores key-value pairs?",
       "options": {
         "A": "Map",
@@ -5496,7 +5816,7 @@
       "from_teacher": true
     },
     {
-      "index": 245,
+      "index": 261,
       "title": "What is the main benefit of generics?",
       "options": {
         "A": "They improve type safety at compile time",
@@ -5516,7 +5836,7 @@
       "from_teacher": true
     },
     {
-      "index": 246,
+      "index": 262,
       "title": "What is a functional interface?",
       "options": {
         "A": "An interface with exactly one abstract method",
@@ -5536,7 +5856,7 @@
       "from_teacher": true
     },
     {
-      "index": 247,
+      "index": 263,
       "title": "Which Stream terminal operation may return Optional when a matching value may not exist?",
       "options": {
         "A": "findFirst()",
@@ -5556,7 +5876,7 @@
       "from_teacher": true
     },
     {
-      "index": 248,
+      "index": 264,
       "title": "A portal program must write a processed report to a file and later read it again. Which design concern is most important?",
       "options": {
         "A": "The file operation should handle missing paths and I/O failures.",
@@ -5576,7 +5896,7 @@
       "from_teacher": true
     },
     {
-      "index": 249,
+      "index": 265,
       "title": "A portal module must read student names and course codes from a text report. Which stream type communicates the requirement most clearly?",
       "options": {
         "A": "Character stream",
@@ -5596,7 +5916,7 @@
       "from_teacher": true
     },
     {
-      "index": 250,
+      "index": 266,
       "title": "A program writes many result lines into a text file. Which choice best supports efficient text writing and line separation?",
       "options": {
         "A": "BufferedWriter with newLine()",
@@ -5616,7 +5936,7 @@
       "from_teacher": true
     },
     {
-      "index": 251,
+      "index": 267,
       "title": "A report file should be created inside a folder only after the folder is available. Which NIO.2 method is most suitable for preparing the folder?",
       "options": {
         "A": "Files.createDirectories()",
@@ -5636,7 +5956,7 @@
       "from_teacher": true
     },
     {
-      "index": 252,
+      "index": 268,
       "title": "A portal team wants to store objects directly in a binary form. Which point should be considered before using serialization?",
       "options": {
         "A": "Serialized data depends on class structure and should be handled carefully.",
@@ -5656,7 +5976,7 @@
       "from_teacher": true
     },
     {
-      "index": 253,
+      "index": 269,
       "title": "A portal task is represented as a Runnable and passed to a Thread. Which statement best describes the Runnable?",
       "options": {
         "A": "It defines the work that the thread will execute.",
@@ -5676,7 +5996,7 @@
       "from_teacher": true
     },
     {
-      "index": 254,
+      "index": 270,
       "title": "A portal application must run several independent report tasks without manually creating a Thread for each task. Which feature is the strongest choice?",
       "options": {
         "A": "ExecutorService",
@@ -5696,7 +6016,7 @@
       "from_teacher": true
     },
     {
-      "index": 255,
+      "index": 271,
       "title": "Two related tasks must load student profile and fee status together. If one task fails, the related operation should be handled as one unit. Which design idea best fits this requirement?",
       "options": {
         "A": "Structured concurrency awareness",
@@ -5716,7 +6036,7 @@
       "from_teacher": true
     },
     {
-      "index": 256,
+      "index": 272,
       "title": "Which API represents the location of a file or folder in modern Java file handling?",
       "options": {
         "A": "Path",
@@ -5736,7 +6056,7 @@
       "from_teacher": true
     },
     {
-      "index": 257,
+      "index": 273,
       "title": "Which class is suitable for reading text line by line from a file?",
       "options": {
         "A": "BufferedReader",
@@ -5756,7 +6076,7 @@
       "from_teacher": true
     },
     {
-      "index": 258,
+      "index": 274,
       "title": "Which stream type is most suitable for reading raw binary data?",
       "options": {
         "A": "Byte stream",
@@ -5776,7 +6096,7 @@
       "from_teacher": true
     },
     {
-      "index": 259,
+      "index": 275,
       "title": "Which method writes a line separator when using BufferedWriter?",
       "options": {
         "A": "newLine()",
@@ -5796,7 +6116,7 @@
       "from_teacher": true
     },
     {
-      "index": 260,
+      "index": 276,
       "title": "Which interface allows an object to be written using Java object serialization?",
       "options": {
         "A": "Serializable",
@@ -5816,7 +6136,7 @@
       "from_teacher": true
     },
     {
-      "index": 261,
+      "index": 277,
       "title": "Which method creates a new thread of execution?",
       "options": {
         "A": "start()",
@@ -5836,7 +6156,7 @@
       "from_teacher": true
     },
     {
-      "index": 262,
+      "index": 278,
       "title": "Which keyword is commonly used to protect a method that updates shared mutable data?",
       "options": {
         "A": "synchronized",
@@ -5856,7 +6176,7 @@
       "from_teacher": true
     },
     {
-      "index": 263,
+      "index": 279,
       "title": "Which executor method creates a virtual thread for each submitted task?",
       "options": {
         "A": "Executors.newVirtualThreadPerTaskExecutor()",
@@ -5876,7 +6196,7 @@
       "from_teacher": true
     },
     {
-      "index": 264,
+      "index": 280,
       "title": "An IDE simplifies development, but it does not replace the Java compiler or JVM.",
       "options": {
         "A": "True",
@@ -5894,7 +6214,7 @@
       "from_teacher": true
     },
     {
-      "index": 265,
+      "index": 281,
       "title": "The JIT compiler converts frequently executed bytecode into native machine code during program execution.",
       "options": {
         "A": "True",
@@ -5912,7 +6232,7 @@
       "from_teacher": true
     },
     {
-      "index": 266,
+      "index": 282,
       "title": "Java is case-insensitive language.",
       "options": {
         "A": "True",
@@ -5930,7 +6250,7 @@
       "from_teacher": true
     },
     {
-      "index": 267,
+      "index": 283,
       "title": "A constant is a value that should not change after it is assigned.",
       "options": {
         "A": "True",
@@ -5948,7 +6268,7 @@
       "from_teacher": true
     },
     {
-      "index": 268,
+      "index": 284,
       "title": "Primitive types in Java are not objects.",
       "options": {
         "A": "True",
@@ -5966,7 +6286,7 @@
       "from_teacher": true
     },
     {
-      "index": 269,
+      "index": 285,
       "title": "Unboxing is the automatic conversion of a wrapper object back into its primitive value.",
       "options": {
         "A": "True",
@@ -5984,7 +6304,7 @@
       "from_teacher": true
     },
     {
-      "index": 270,
+      "index": 286,
       "title": "The Scanner class cannot be used to read input from the keyboard.",
       "options": {
         "A": "True",
@@ -6002,7 +6322,7 @@
       "from_teacher": true
     },
     {
-      "index": 271,
+      "index": 287,
       "title": "Casting is required when a value is converted from a narrower type to a wider type.",
       "options": {
         "A": "True",
@@ -6020,7 +6340,7 @@
       "from_teacher": true
     },
     {
-      "index": 272,
+      "index": 288,
       "title": "Control flow decides which statements should be executed and which statements should be skipped.",
       "options": {
         "A": "True",
@@ -6038,7 +6358,7 @@
       "from_teacher": true
     },
     {
-      "index": 273,
+      "index": 289,
       "title": "The switch statement is useful when a program must choose one action from several fixed options.",
       "options": {
         "A": "True",
@@ -6056,7 +6376,7 @@
       "from_teacher": true
     },
     {
-      "index": 274,
+      "index": 290,
       "title": "A switch statement commonly uses break to stop execution after a matching case is completed.",
       "options": {
         "A": "True",
@@ -6074,7 +6394,7 @@
       "from_teacher": true
     },
     {
-      "index": 275,
+      "index": 291,
       "title": "A switch expression is a modern form of switch that can produce a value.",
       "options": {
         "A": "True",
@@ -6092,7 +6412,7 @@
       "from_teacher": true
     },
     {
-      "index": 276,
+      "index": 292,
       "title": "Switch expressions are useful when a program must choose and assign a result based on a fixed set of values.",
       "options": {
         "A": "True",
@@ -6110,7 +6430,7 @@
       "from_teacher": true
     },
     {
-      "index": 277,
+      "index": 293,
       "title": "A for loop is suitable when the number of repetitions is unknown.",
       "options": {
         "A": "True",
@@ -6128,7 +6448,7 @@
       "from_teacher": true
     },
     {
-      "index": 278,
+      "index": 294,
       "title": "A while loop is suitable when repetition depends on a condition checked before each execution.",
       "options": {
         "A": "True",
@@ -6146,7 +6466,7 @@
       "from_teacher": true
     },
     {
-      "index": 279,
+      "index": 295,
       "title": "A do...while loop executes the loop body at least once and then checks the condition.",
       "options": {
         "A": "True",
@@ -6164,7 +6484,7 @@
       "from_teacher": true
     },
     {
-      "index": 280,
+      "index": 296,
       "title": "A nested loop is a loop written outside another loop.",
       "options": {
         "A": "True",
@@ -6182,7 +6502,7 @@
       "from_teacher": true
     },
     {
-      "index": 281,
+      "index": 297,
       "title": "Array traversal means visiting each element in an array.",
       "options": {
         "A": "True",
@@ -6200,7 +6520,7 @@
       "from_teacher": true
     },
     {
-      "index": 282,
+      "index": 298,
       "title": "A wrapper class represents a primitive value as an object.",
       "options": {
         "A": "True",
@@ -6218,7 +6538,7 @@
       "from_teacher": true
     },
     {
-      "index": 283,
+      "index": 299,
       "title": "A default constructor does receive arguments.",
       "options": {
         "A": "True",
@@ -6236,7 +6556,7 @@
       "from_teacher": true
     },
     {
-      "index": 284,
+      "index": 300,
       "title": "The 'this' keyword refers to the current object.",
       "options": {
         "A": "True",
@@ -6254,7 +6574,7 @@
       "from_teacher": true
     },
     {
-      "index": 285,
+      "index": 301,
       "title": "Method overloading means defining multiple methods with the same name but different parameter lists in the same class.",
       "options": {
         "A": "True",
@@ -6272,7 +6592,7 @@
       "from_teacher": true
     },
     {
-      "index": 286,
+      "index": 302,
       "title": "Method overriding means redefining a superclass method in a subclass with the same method signature.",
       "options": {
         "A": "True",
@@ -6290,7 +6610,7 @@
       "from_teacher": true
     },
     {
-      "index": 287,
+      "index": 303,
       "title": "An abstract class can contain fields, constructors, concrete methods, and abstract methods.",
       "options": {
         "A": "True",
@@ -6308,7 +6628,7 @@
       "from_teacher": true
     },
     {
-      "index": 288,
+      "index": 304,
       "title": "An abstract method has no body and must be implemented by a concrete subclass.",
       "options": {
         "A": "True",
@@ -6326,7 +6646,7 @@
       "from_teacher": true
     },
     {
-      "index": 289,
+      "index": 305,
       "title": "An abstract class can be instantiated directly.",
       "options": {
         "A": "True",
@@ -6344,7 +6664,7 @@
       "from_teacher": true
     },
     {
-      "index": 290,
+      "index": 306,
       "title": "A DTO (Data Transfer Object) carries data between different layers or components of an application.",
       "options": {
         "A": "True",
@@ -6362,7 +6682,7 @@
       "from_teacher": true
     },
     {
-      "index": 291,
+      "index": 307,
       "title": "A non-sealed subclass does not allow other classes to extend it.",
       "options": {
         "A": "True",
@@ -6380,7 +6700,7 @@
       "from_teacher": true
     },
     {
-      "index": 292,
+      "index": 308,
       "title": "Pattern matching for switch allows a switch expression or statement to select behavior based on the runtime type of a value.",
       "options": {
         "A": "True",
@@ -6398,7 +6718,7 @@
       "from_teacher": true
     },
     {
-      "index": 293,
+      "index": 309,
       "title": "Casting should be used carefully because an unsafe object cast can cause a ClassCastException at runtime.",
       "options": {
         "A": "True",
@@ -6416,7 +6736,7 @@
       "from_teacher": true
     },
     {
-      "index": 294,
+      "index": 310,
       "title": "Local classes are declared inside a method.",
       "options": {
         "A": "True",
@@ -6434,7 +6754,7 @@
       "from_teacher": true
     },
     {
-      "index": 295,
+      "index": 311,
       "title": "Checked exceptions are not verified by the compiler.",
       "options": {
         "A": "True",
@@ -6452,7 +6772,7 @@
       "from_teacher": true
     },
     {
-      "index": 296,
+      "index": 312,
       "title": "The try block contains code that may cause an exception.",
       "options": {
         "A": "True",
@@ -6470,7 +6790,7 @@
       "from_teacher": true
     },
     {
-      "index": 297,
+      "index": 313,
       "title": "The catch block handles a generic exception type.",
       "options": {
         "A": "True",
@@ -6488,7 +6808,7 @@
       "from_teacher": true
     },
     {
-      "index": 298,
+      "index": 314,
       "title": "The throws keyword is used in a method declaration to indicate that the method may propagate an exception to its caller.",
       "options": {
         "A": "True",
@@ -6506,7 +6826,7 @@
       "from_teacher": true
     },
     {
-      "index": 299,
+      "index": 315,
       "title": "A try-with-resources statement automatically closes resources that implement AutoCloseable.",
       "options": {
         "A": "True",
@@ -6524,7 +6844,7 @@
       "from_teacher": true
     },
     {
-      "index": 300,
+      "index": 316,
       "title": "Optional is a container object that may contain a value or be empty.",
       "options": {
         "A": "True",
@@ -6542,7 +6862,7 @@
       "from_teacher": true
     },
     {
-      "index": 301,
+      "index": 317,
       "title": "A simple test case normally follows three parts: arrange, act, and assert.",
       "options": {
         "A": "True",
@@ -6560,7 +6880,7 @@
       "from_teacher": true
     },
     {
-      "index": 302,
+      "index": 318,
       "title": "In collection framework, Queue stores elements waiting to be processed.",
       "options": {
         "A": "True",
@@ -6578,7 +6898,7 @@
       "from_teacher": true
     },
     {
-      "index": 303,
+      "index": 319,
       "title": "An Iterator gives more control and can be useful when elements need to be removed safely during traversal.",
       "options": {
         "A": "True",
@@ -6596,7 +6916,7 @@
       "from_teacher": true
     },
     {
-      "index": 304,
+      "index": 320,
       "title": "Generics allow classes, interfaces, and methods to work with a specific type while still keeping the design reusable.",
       "options": {
         "A": "True",
@@ -6614,7 +6934,7 @@
       "from_teacher": true
     },
     {
-      "index": 305,
+      "index": 321,
       "title": "Functional interfaces cannot be implemented using a lambda expression.",
       "options": {
         "A": "True",
@@ -6632,7 +6952,7 @@
       "from_teacher": true
     },
     {
-      "index": 306,
+      "index": 322,
       "title": "Lambdas are commonly used with collection processing and streams because they make conditions, transformations, and actions direct.",
       "options": {
         "A": "True",
@@ -6650,7 +6970,7 @@
       "from_teacher": true
     },
     {
-      "index": 307,
+      "index": 323,
       "title": "A stream is created from a source such as a collection.",
       "options": {
         "A": "True",
@@ -6668,7 +6988,7 @@
       "from_teacher": true
     },
     {
-      "index": 308,
+      "index": 324,
       "title": "A file operation may fail because the file does not exist, the folder is not available, permissions are missing, or the data format is not suitable for processing.",
       "options": {
         "A": "True",
@@ -6686,7 +7006,7 @@
       "from_teacher": true
     },
     {
-      "index": 309,
+      "index": 325,
       "title": "A byte stream reads one or more bytes.",
       "options": {
         "A": "True",
@@ -6704,7 +7024,7 @@
       "from_teacher": true
     },
     {
-      "index": 310,
+      "index": 326,
       "title": "A Path represents the location of a file or folder.",
       "options": {
         "A": "True",
@@ -6722,7 +7042,7 @@
       "from_teacher": true
     },
     {
-      "index": 311,
+      "index": 327,
       "title": "Files contains static methods for reading, writing, checking, creating, copying, moving, and deleting files.",
       "options": {
         "A": "True",
@@ -6740,7 +7060,7 @@
       "from_teacher": true
     },
     {
-      "index": 312,
+      "index": 328,
       "title": "A ________ defines the structure and behavior of an entity, while an ________ represents a real instance of that class.",
       "options": {},
       "answer": [
@@ -6757,7 +7077,7 @@
       "from_teacher": true
     },
     {
-      "index": 313,
+      "index": 329,
       "title": "Java programs are compiled into an intermediate form known as ________.",
       "options": {},
       "answer": [
@@ -6772,7 +7092,7 @@
       "from_teacher": true
     },
     {
-      "index": 314,
+      "index": 330,
       "title": "A Java program is written in a ________ source file and compiled into a ________ file containing bytecode.",
       "options": {},
       "answer": [
@@ -6789,7 +7109,7 @@
       "from_teacher": true
     },
     {
-      "index": 315,
+      "index": 331,
       "title": "To improve performance, the JVM uses a ________ compiler.",
       "options": {},
       "answer": [
@@ -6804,7 +7124,7 @@
       "from_teacher": true
     },
     {
-      "index": 316,
+      "index": 332,
       "title": "________ stores objects created during program execution.",
       "options": {},
       "answer": [
@@ -6819,7 +7139,7 @@
       "from_teacher": true
     },
     {
-      "index": 317,
+      "index": 333,
       "title": "A reserved word with a predefined language meaning is called ________.",
       "options": {},
       "answer": [
@@ -6835,7 +7155,7 @@
       "from_teacher": true
     },
     {
-      "index": 318,
+      "index": 334,
       "title": "A ________ is a named memory location that stores a value.",
       "options": {},
       "answer": [
@@ -6850,7 +7170,7 @@
       "from_teacher": true
     },
     {
-      "index": 319,
+      "index": 335,
       "title": "Java uses the ________ keyword to create constants.",
       "options": {},
       "answer": [
@@ -6865,7 +7185,7 @@
       "from_teacher": true
     },
     {
-      "index": 320,
+      "index": 336,
       "title": "________ are object-based versions of primitive types.",
       "options": {},
       "answer": [
@@ -6881,7 +7201,7 @@
       "from_teacher": true
     },
     {
-      "index": 321,
+      "index": 337,
       "title": "________ is the automatic conversion of a primitive value into its corresponding wrapper object.",
       "options": {},
       "answer": [
@@ -6896,7 +7216,7 @@
       "from_teacher": true
     },
     {
-      "index": 322,
+      "index": 338,
       "title": "________ decides the order in which operators are evaluated in an expression.",
       "options": {},
       "answer": [
@@ -6911,7 +7231,7 @@
       "from_teacher": true
     },
     {
-      "index": 323,
+      "index": 339,
       "title": "________ is a fixed-size group of values of the same data type.",
       "options": {},
       "answer": [
@@ -6926,7 +7246,7 @@
       "from_teacher": true
     },
     {
-      "index": 324,
+      "index": 340,
       "title": "________ sorts values in ascending order.",
       "options": {},
       "answer": [
@@ -6943,7 +7263,7 @@
       "from_teacher": true
     },
     {
-      "index": 325,
+      "index": 341,
       "title": "A ________ object represents a sequence of characters and its values are immutable.",
       "options": {},
       "answer": [
@@ -6958,7 +7278,7 @@
       "from_teacher": true
     },
     {
-      "index": 326,
+      "index": 342,
       "title": "________ stores a date without time, ________ stores time without date, and ________ stores both date and time.",
       "options": {},
       "answer": [
@@ -6976,7 +7296,7 @@
       "from_teacher": true
     },
     {
-      "index": 327,
+      "index": 343,
       "title": "________ are patterns used to check whether text follows a required structure",
       "options": {},
       "answer": [
@@ -6992,7 +7312,7 @@
       "from_teacher": true
     },
     {
-      "index": 328,
+      "index": 344,
       "title": "An ________ is an actual instance created from a class.",
       "options": {},
       "answer": [
@@ -7007,7 +7327,7 @@
       "from_teacher": true
     },
     {
-      "index": 329,
+      "index": 345,
       "title": "________ hold object data, while ________ perform operations using that data.",
       "options": {},
       "answer": [
@@ -7024,7 +7344,7 @@
       "from_teacher": true
     },
     {
-      "index": 330,
+      "index": 346,
       "title": "The ________ creates an object in memory and returns a reference to that object.",
       "options": {},
       "answer": [
@@ -7040,7 +7360,7 @@
       "from_teacher": true
     },
     {
-      "index": 331,
+      "index": 347,
       "title": "________ means defining more than one constructor in the same class with different parameter lists.",
       "options": {},
       "answer": [
@@ -7055,7 +7375,7 @@
       "from_teacher": true
     },
     {
-      "index": 332,
+      "index": 348,
       "title": "________ control where a class, field, constructor, or method can be accessed.",
       "options": {},
       "answer": [
@@ -7071,7 +7391,7 @@
       "from_teacher": true
     },
     {
-      "index": 333,
+      "index": 349,
       "title": "________ allows one class to reuse fields and methods from another class.",
       "options": {},
       "answer": [
@@ -7086,7 +7406,7 @@
       "from_teacher": true
     },
     {
-      "index": 334,
+      "index": 350,
       "title": "________ means one reference type can point to different object types, and the method that runs depends on the actual object.",
       "options": {},
       "answer": [
@@ -7101,7 +7421,7 @@
       "from_teacher": true
     },
     {
-      "index": 335,
+      "index": 351,
       "title": "An ________ defines behavior that a class agrees to implement",
       "options": {},
       "answer": [
@@ -7116,7 +7436,7 @@
       "from_teacher": true
     },
     {
-      "index": 336,
+      "index": 352,
       "title": "An ________ is a special Java type used to define a fixed set of named constants.",
       "options": {},
       "answer": [
@@ -7131,7 +7451,7 @@
       "from_teacher": true
     },
     {
-      "index": 337,
+      "index": 353,
       "title": "A ________ is a compact Java type designed to model immutable data.",
       "options": {},
       "answer": [
@@ -7146,7 +7466,7 @@
       "from_teacher": true
     },
     {
-      "index": 338,
+      "index": 354,
       "title": "A ________ restricts which classes can extend it.",
       "options": {},
       "answer": [
@@ -7162,7 +7482,7 @@
       "from_teacher": true
     },
     {
-      "index": 339,
+      "index": 355,
       "title": "A ________ must declare whether it is final, sealed, or non-sealed.",
       "options": {},
       "answer": [
@@ -7178,7 +7498,7 @@
       "from_teacher": true
     },
     {
-      "index": 340,
+      "index": 356,
       "title": "Pattern matching for ________ checks whether an object is of a certain type and, when the check succeeds, creates a variable of that type.",
       "options": {},
       "answer": [
@@ -7193,7 +7513,7 @@
       "from_teacher": true
     },
     {
-      "index": 341,
+      "index": 357,
       "title": "A ________ allows code to match a record and extract its component values in the same operation.",
       "options": {},
       "answer": [
@@ -7209,7 +7529,7 @@
       "from_teacher": true
     },
     {
-      "index": 342,
+      "index": 358,
       "title": "________ works with reference types and is commonly used in inheritance hierarchies.",
       "options": {},
       "answer": [
@@ -7225,7 +7545,7 @@
       "from_teacher": true
     },
     {
-      "index": 343,
+      "index": 359,
       "title": "________ is declared inside another class and is not static.",
       "options": {},
       "answer": [
@@ -7240,7 +7560,7 @@
       "from_teacher": true
     },
     {
-      "index": 344,
+      "index": 360,
       "title": "An ________ is a serious problem usually outside normal application control.",
       "options": {},
       "answer": [
@@ -7255,7 +7575,7 @@
       "from_teacher": true
     },
     {
-      "index": 345,
+      "index": 361,
       "title": "An ________ is a condition that occurs during program execution and can be handled by application code.",
       "options": {},
       "answer": [
@@ -7270,7 +7590,7 @@
       "from_teacher": true
     },
     {
-      "index": 346,
+      "index": 362,
       "title": "________ are usually caused by programming mistakes or invalid runtime conditions and are not forced by the compiler.",
       "options": {},
       "answer": [
@@ -7286,7 +7606,7 @@
       "from_teacher": true
     },
     {
-      "index": 347,
+      "index": 363,
       "title": "The ________ contains clean-up code that should run whether an exception occurs or not.",
       "options": {},
       "answer": [
@@ -7301,7 +7621,7 @@
       "from_teacher": true
     },
     {
-      "index": 348,
+      "index": 364,
       "title": "The ________ keyword is used to throw an exception object from within a method.",
       "options": {},
       "answer": [
@@ -7316,7 +7636,7 @@
       "from_teacher": true
     },
     {
-      "index": 349,
+      "index": 365,
       "title": "A ________ is a user-defined exception class.",
       "options": {},
       "answer": [
@@ -7332,7 +7652,7 @@
       "from_teacher": true
     },
     {
-      "index": 350,
+      "index": 366,
       "title": "A ________ verifies a small unit of program behavior, typically a single method or class.",
       "options": {},
       "answer": [
@@ -7348,7 +7668,7 @@
       "from_teacher": true
     },
     {
-      "index": 351,
+      "index": 367,
       "title": "The ________ is a set of interfaces and classes used to store and process groups of objects.",
       "options": {},
       "answer": [
@@ -7364,7 +7684,7 @@
       "from_teacher": true
     },
     {
-      "index": 352,
+      "index": 368,
       "title": "The ________ is the root interface for many collection types such as List, Set, and Queue.",
       "options": {},
       "answer": [
@@ -7379,7 +7699,7 @@
       "from_teacher": true
     },
     {
-      "index": 353,
+      "index": 369,
       "title": "A ________ stores elements in insertion order and allows duplicate values.",
       "options": {},
       "answer": [
@@ -7394,7 +7714,7 @@
       "from_teacher": true
     },
     {
-      "index": 354,
+      "index": 370,
       "title": "________ is commonly used when fast random (indexed) access is required.",
       "options": {},
       "answer": [
@@ -7409,7 +7729,7 @@
       "from_teacher": true
     },
     {
-      "index": 355,
+      "index": 371,
       "title": "________ stores unique values and does not guarantee iteration order.",
       "options": {},
       "answer": [
@@ -7424,7 +7744,7 @@
       "from_teacher": true
     },
     {
-      "index": 356,
+      "index": 372,
       "title": "________ stores unique values in sorted order.",
       "options": {},
       "answer": [
@@ -7439,7 +7759,7 @@
       "from_teacher": true
     },
     {
-      "index": 357,
+      "index": 373,
       "title": "________ provides efficient key-based lookup and does not guarantee key ordering.",
       "options": {},
       "answer": [
@@ -7454,7 +7774,7 @@
       "from_teacher": true
     },
     {
-      "index": 358,
+      "index": 374,
       "title": "________ stores key-value pairs sorted according to the natural ordering of keys (or a supplied Comparator).",
       "options": {},
       "answer": [
@@ -7469,7 +7789,7 @@
       "from_teacher": true
     },
     {
-      "index": 359,
+      "index": 375,
       "title": "Collections can be traversed using a ________ when every element needs to be read.",
       "options": {},
       "answer": [
@@ -7485,7 +7805,7 @@
       "from_teacher": true
     },
     {
-      "index": 360,
+      "index": 376,
       "title": "________ is a class that works with a type parameter.",
       "options": {},
       "answer": [
@@ -7501,7 +7821,7 @@
       "from_teacher": true
     },
     {
-      "index": 361,
+      "index": 377,
       "title": "In the context of generics, ________ limits the unknown type to a range of types.",
       "options": {},
       "answer": [
@@ -7517,7 +7837,7 @@
       "from_teacher": true
     },
     {
-      "index": 362,
+      "index": 378,
       "title": "A ________ is an interface that has exactly one abstract method.",
       "options": {},
       "answer": [
@@ -7532,7 +7852,7 @@
       "from_teacher": true
     },
     {
-      "index": 363,
+      "index": 379,
       "title": "A ________ provides a short way to write behavior for a functional interface.",
       "options": {},
       "answer": [
@@ -7547,7 +7867,7 @@
       "from_teacher": true
     },
     {
-      "index": 364,
+      "index": 380,
       "title": "The ________ processes data as a sequence of operations.",
       "options": {},
       "answer": [
@@ -7562,7 +7882,7 @@
       "from_teacher": true
     },
     {
-      "index": 365,
+      "index": 381,
       "title": "________ such as filter(), map(), and sorted() describe processing steps.",
       "options": {},
       "answer": [
@@ -7578,7 +7898,7 @@
       "from_teacher": true
     },
     {
-      "index": 366,
+      "index": 382,
       "title": "________ such as collect(), toList(), forEach(), and reduce() produce the final result or action.",
       "options": {},
       "answer": [
@@ -7594,7 +7914,7 @@
       "from_teacher": true
     },
     {
-      "index": 367,
+      "index": 383,
       "title": "________ is the process of storing data in files and retrieving data from files when required.",
       "options": {},
       "answer": [
@@ -7610,7 +7930,7 @@
       "from_teacher": true
     },
     {
-      "index": 368,
+      "index": 384,
       "title": "________ will add new data without removing existing content.",
       "options": {},
       "answer": [
@@ -7626,7 +7946,7 @@
       "from_teacher": true
     },
     {
-      "index": 369,
+      "index": 385,
       "title": "________ will verify whether a path or file is available.",
       "options": {},
       "answer": [
@@ -7642,7 +7962,7 @@
       "from_teacher": true
     },
     {
-      "index": 370,
+      "index": 386,
       "title": "________ and ________ improve text processing by reading and writing larger blocks internally.",
       "options": {},
       "answer": [
@@ -7659,7 +7979,7 @@
       "from_teacher": true
     },
     {
-      "index": 371,
+      "index": 387,
       "title": "The NIO.2 API provides the ________ interface and the ________ utility class for modern file and directory operations.",
       "options": {},
       "answer": [
@@ -7676,7 +7996,7 @@
       "from_teacher": true
     },
     {
-      "index": 372,
+      "index": 388,
       "title": "________ is the process of converting an object into a byte form so that it can be stored or transferred.",
       "options": {},
       "answer": [
@@ -7691,7 +8011,7 @@
       "from_teacher": true
     },
     {
-      "index": 373,
+      "index": 389,
       "title": "________ class writes objects to an output stream.",
       "options": {},
       "answer": [
@@ -7706,7 +8026,7 @@
       "from_teacher": true
     },
     {
-      "index": 374,
+      "index": 390,
       "title": "A ________ is a path of execution inside a program.",
       "options": {},
       "answer": [
@@ -7721,7 +8041,7 @@
       "from_teacher": true
     },
     {
-      "index": 375,
+      "index": 391,
       "title": "________ is a task that can be given to a thread.",
       "options": {},
       "answer": [
@@ -7736,7 +8056,7 @@
       "from_teacher": true
     },
     {
-      "index": 376,
+      "index": 392,
       "title": "Describe JVM, JRE, JDK and Their Roles.",
       "options": {},
       "answer": [
@@ -7752,7 +8072,7 @@
       "from_teacher": true
     },
     {
-      "index": 377,
+      "index": 393,
       "title": "Write about basic JVM Memory Areas",
       "options": {},
       "answer": [
@@ -7768,7 +8088,7 @@
       "from_teacher": true
     },
     {
-      "index": 378,
+      "index": 394,
       "title": "Write about Autoboxing and Unboxing",
       "options": {},
       "answer": [
@@ -7784,7 +8104,7 @@
       "from_teacher": true
     },
     {
-      "index": 379,
+      "index": 395,
       "title": "Describe the below control statements",
       "options": {},
       "answer": [
@@ -7800,7 +8120,7 @@
       "from_teacher": true
     },
     {
-      "index": 380,
+      "index": 396,
       "title": "Write about Manipulating Arrays",
       "options": {},
       "answer": [
@@ -7816,7 +8136,7 @@
       "from_teacher": true
     },
     {
-      "index": 381,
+      "index": 397,
       "title": "Write about String, StringBuffer and StringBuilder classes.",
       "options": {},
       "answer": [
@@ -7832,7 +8152,7 @@
       "from_teacher": true
     },
     {
-      "index": 382,
+      "index": 398,
       "title": "Describe about Method overloading and overriding",
       "options": {},
       "answer": [
@@ -7848,7 +8168,7 @@
       "from_teacher": true
     },
     {
-      "index": 383,
+      "index": 399,
       "title": "Describe Interfaces including default, static and private methods",
       "options": {},
       "answer": [
@@ -7864,7 +8184,7 @@
       "from_teacher": true
     },
     {
-      "index": 384,
+      "index": 400,
       "title": "Explain Enums and their use cases",
       "options": {},
       "answer": [
@@ -7880,7 +8200,7 @@
       "from_teacher": true
     },
     {
-      "index": 385,
+      "index": 401,
       "title": "Explain Sealed classes and its permitted subclasses",
       "options": {},
       "answer": [
@@ -7896,7 +8216,7 @@
       "from_teacher": true
     },
     {
-      "index": 386,
+      "index": 402,
       "title": "In implementing exception handling, define try, catch, finally, throw and throws",
       "options": {},
       "answer": [
@@ -7912,7 +8232,7 @@
       "from_teacher": true
     },
     {
-      "index": 387,
+      "index": 403,
       "title": "In applying defensive programming, why do we require Optional for null-safe handling?",
       "options": {},
       "answer": [
@@ -7928,7 +8248,7 @@
       "from_teacher": true
     },
     {
-      "index": 388,
+      "index": 404,
       "title": "Describe Collection framework overview",
       "options": {},
       "answer": [
@@ -7944,7 +8264,7 @@
       "from_teacher": true
     },
     {
-      "index": 389,
+      "index": 405,
       "title": "In applying functional programming, brief about functional interfaces.",
       "options": {},
       "answer": [
@@ -7960,7 +8280,7 @@
       "from_teacher": true
     },
     {
-      "index": 390,
+      "index": 406,
       "title": "While working with files, give overview of file handling",
       "options": {},
       "answer": [
@@ -7976,7 +8296,7 @@
       "from_teacher": true
     },
     {
-      "index": 391,
+      "index": 407,
       "title": "Explain using the NIO.2 Path and Files API",
       "options": {},
       "answer": [
