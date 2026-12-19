@@ -891,7 +891,7 @@
 
 # 补充预测题
 
-> 以下 174 题为预测题（多题型），非平台真题，供冲刺练习。
+> 以下 205 题为预测题（多题型），非平台真题，供冲刺练习。
 
 
 ## 61. [单选] Which operator combines two boolean conditions and requires BOTH to be true?
@@ -3164,6 +3164,373 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
+## 235. [单选] Which Java feature allows a switch to test the runtime type of a sealed class hierarchy?
+
+- **A.** Pattern matching for switch
+- **B.** Switch expression with arrows
+- **C.** Generic method
+- **D.** Enum switch
+
+**正确答案**：`A` （Pattern matching for switch）
+**来源**：Ch5 全覆盖·模式匹配 switch
+**说明**：PPT Ch5 类型模式匹配
+
+---
+
+## 236. [单选] What is a record pattern in Java?
+
+- **A.** A pattern that matches a record and extracts its component values
+- **B.** A switch statement that only accepts records
+- **C.** A generic type that stores records
+- **D.** A loop that iterates over record components
+
+**正确答案**：`A` （A pattern that matches a record and extracts its component values）
+**来源**：Ch5 全覆盖·record pattern
+**说明**：PPT Ch5 record pattern，题库此前 0 题
+
+---
+
+## 237. [单选] Which inner class type is declared as a static member of an enclosing class?
+
+- **A.** Static nested class
+- **B.** Local inner class
+- **C.** Anonymous class
+- **D.** Member inner class
+
+**正确答案**：`A` （Static nested class）
+**来源**：Ch5 全覆盖·inner class
+**说明**：PPT Ch5 内部类四类
+
+---
+
+## 238. [单选] Which inner class is declared inside a method body?
+
+- **A.** Local inner class
+- **B.** Anonymous class
+- **C.** Static nested class
+- **D.** Member inner class
+
+**正确答案**：`A` （Local inner class）
+**来源**：Ch5 全覆盖·local class
+**说明**：PPT Ch5 局部内部类
+
+---
+
+## 239. [单选] Which conversion requires an explicit cast in Java?
+
+- **A.** Narrowing conversion
+- **B.** Widening conversion
+- **C.** Autoboxing
+- **D.** String concatenation
+
+**正确答案**：`A` （Narrowing conversion）
+**来源**：Ch5 全覆盖·narrowing
+**说明**：PPT Ch5 类型转换
+
+---
+
+## 240. [单选] Which functional interface in java.util.function has the abstract method `test`?
+
+- **A.** Predicate
+- **B.** Consumer
+- **C.** Supplier
+- **D.** Function
+
+**正确答案**：`A` （Predicate）
+**来源**：Ch7 全覆盖·Predicate
+**说明**：PPT Ch7 函数式接口
+
+---
+
+## 241. [单选] Which functional interface has the abstract method `accept` and returns no value?
+
+- **A.** Consumer
+- **B.** Function
+- **C.** Supplier
+- **D.** Predicate
+
+**正确答案**：`A` （Consumer）
+**来源**：Ch7 全覆盖·Consumer
+**说明**：PPT Ch7 函数式接口
+
+---
+
+## 242. [单选] Which functional interface has the abstract method `get` and takes no arguments?
+
+- **A.** Supplier
+- **B.** Consumer
+- **C.** Function
+- **D.** Predicate
+
+**正确答案**：`A` （Supplier）
+**来源**：Ch7 全覆盖·Supplier
+**说明**：PPT Ch7 函数式接口
+
+---
+
+## 243. [单选] Which functional interface has the abstract method `apply` that takes one argument and returns a result?
+
+- **A.** Function
+- **B.** Consumer
+- **C.** Supplier
+- **D.** Predicate
+
+**正确答案**：`A` （Function）
+**来源**：Ch7 全覆盖·Function
+**说明**：PPT Ch7 函数式接口
+
+---
+
+## 244. [单选] Which statement about a functional interface is correct?
+
+- **A.** It contains exactly one abstract method
+- **B.** It must be declared abstract class
+- **C.** It cannot have default methods
+- **D.** It cannot be implemented by lambdas
+
+**正确答案**：`A` （It contains exactly one abstract method）
+**来源**：Ch7 全覆盖·@FunctionalInterface
+**说明**：PPT Ch7 函数式接口定义
+
+---
+
+## 245. [单选] Which stream terminal operation returns a single value by repeatedly applying an operation?
+
+- **A.** reduce()
+- **B.** filter()
+- **C.** map()
+- **D.** sorted()
+
+**正确答案**：`A` （reduce()）
+**来源**：Ch7 全覆盖·reduce
+**说明**：PPT Ch7 Stream terminal reduce
+
+---
+
+## 246. [单选] Which stream operation removes duplicate elements?
+
+- **A.** distinct()
+- **B.** unique()
+- **C.** dedupe()
+- **D.** distinctValues()
+
+**正确答案**：`A` （distinct()）
+**来源**：Ch7 全覆盖·distinct
+**说明**：Stream 中间操作
+
+---
+
+## 247. [单选] Which annotation tells the compiler to check that an interface has exactly one abstract method?
+
+- **A.** @FunctionalInterface
+- **B.** @Override
+- **C.** @Security
+- **D.** @SuppressWarnings
+
+**正确答案**：`A` （@FunctionalInterface）
+**来源**：Ch7 全覆盖·FunctionalInterface
+**说明**：函数式接口注解
+
+---
+
+## 248. [判断] In Java, a switch expression can be matched against a pattern such as a type or a record.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Ch5 全覆盖·switch pattern
+**说明**：模式匹配
+
+---
+
+## 249. [判断] An anonymous inner class is a local class that is declared and instantiated at the same time.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Ch5 全覆盖·anonymous
+**说明**：匿名内部类
+
+---
+
+## 250. [判断] A static nested class has no implicit reference to an instance of its enclosing class.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Ch5 全覆盖·static nested
+**说明**：静态嵌套类
+
+---
+
+## 251. [判断] A widening conversion from int to double requires an explicit cast in Java.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Ch5 全覆盖·widening
+**说明**：拓宽自动
+
+---
+
+## 252. [判断] A local inner class is declared inside the body of a method or constructor.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Ch5 全覆盖·local
+**说明**：局部内部类
+
+---
+
+## 253. [判断] The Predicate functional interface returns a boolean result.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Ch7 全覆盖·Predicate
+**说明**：Predicate 返回 boolean
+
+---
+
+## 254. [判断] The Consumer functional interface returns a result of type T.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Ch7 全覆盖·Consumer
+**说明**：Consumer 无返回值
+
+---
+
+## 255. [判断] A method reference like String::length is a shorter form of a lambda expression.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Ch7 全覆盖·method reference
+**说明**：方法引用
+
+---
+
+## 256. [判断] Streams change the original collection when you call filter() on them.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Ch7 全覆盖·stream lazy
+**说明**：Stream 不修改源
+
+---
+
+## 257. [填空] Which Java keyword declares a class that can be nested inside another class? (Type one word)
+
+
+**正确答案**：class
+**来源**：Ch5 全覆盖·inner
+**说明**：内部类声明
+
+---
+
+## 258. [填空] Which functional interface has `test` as its single abstract method? (Type the interface name)
+
+
+**正确答案**：Predicate / java.util.function.Predicate
+**来源**：Ch7 全覆盖·Predicate
+**说明**：函数式接口
+
+---
+
+## 259. [填空] Which stream terminal operation combines elements into a single value? (Type one word)
+
+
+**正确答案**：reduce / reduce()
+**来源**：Ch7 全覆盖·reduce
+**说明**：reduce
+
+---
+
+## 260. [填空] Which Java annotation checks that an interface has exactly one abstract method? (Include the @ sign)
+
+
+**正确答案**：@FunctionalInterface
+**来源**：Ch7 全覆盖·FunctionalInterface
+**说明**：函数式接口注解
+
+---
+
+## 261. [填空] Which Java keyword refers to the enclosing class instance from an inner class? (Type one word)
+
+
+**正确答案**：OuterClass.this / OuterClass.this
+**来源**：Ch5 全覆盖·this
+**说明**：内部类 this
+
+---
+
+## 262. [填空] Which Java operator is used to refer to the class of an object? (Type one word)
+
+
+**正确答案**：instanceof
+**来源**：Ch5 全覆盖·instanceof
+**说明**：instanceof
+
+---
+
+## 263. [填空] Which kind of inner class is declared inside a method body? (Type two words)
+
+
+**正确答案**：local inner / local class
+**来源**：Ch5 全覆盖·local
+**说明**：局部内部类
+
+---
+
+## 264. [配对] Match each functional interface with its abstract method.
+
+**左列**：1. Predicate；2. Consumer；3. Supplier；4. Function
+**右列**：A. T get()；B. void accept(T t)；C. boolean test(T t)；D. R apply(T t)
+
+**正确配对**：
+
+1. Predicate → C. boolean test(T t)
+2. Consumer → B. void accept(T t)
+3. Supplier → A. T get()
+4. Function → D. R apply(T t)
+
+**右列选项**：A. T get()；B. void accept(T t)；C. boolean test(T t)；D. R apply(T t)
+**来源**：Ch7 配对全覆盖
+**说明**：函数式接口
+
+---
+
+## 265. [配对] Match each Java type with its category.
+
+**左列**：1. Record pattern；2. Sealed class；3. Local inner class；4. Anonymous class
+**右列**：A. Created and used at the same place；B. Declared inside a method body；C. Extracts components of a record；D. Limits which classes can extend it
+
+**正确配对**：
+
+1. Record pattern → D. Limits which classes can extend it
+2. Sealed class → A. Created and used at the same place
+3. Local inner class → C. Extracts components of a record
+4. Anonymous class → B. Declared inside a method body
+
+**右列选项**：A. Created and used at the same place；B. Declared inside a method body；C. Extracts components of a record；D. Limits which classes can extend it
+**来源**：Ch5 配对全覆盖
+**说明**：现代 Java 类型
+
+---
+
 ---
 
 # 补充教师题
@@ -3171,7 +3538,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 > 以下 195 题为教师题（多题型），非平台真题，供冲刺练习。
 
 
-## 235. [单选] Which one of the following features of Java allows a program to simultaneously execute multiple tasks?
+## 266. [单选] Which one of the following features of Java allows a program to simultaneously execute multiple tasks?
 
 - **A.** Multithreading
 - **B.** Portability
@@ -3184,7 +3551,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 236. [单选] A student installs Java on a Windows system. When the student runs java -version, the command works correctly. However, when the student runs javac -version, the command is not recognized. What is the most probable reason?
+## 267. [单选] A student installs Java on a Windows system. When the student runs java -version, the command works correctly. However, when the student runs javac -version, the command is not recognized. What is the most probable reason?
 
 - **A.** Git is not installed on the system
 - **B.** Only the Java runtime is available, or the JDK bin folder is not added to PATH
@@ -3197,7 +3564,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 237. [单选] Which tool is most suitable for quickly testing a Java expression without creating a full project?
+## 268. [单选] Which tool is most suitable for quickly testing a Java expression without creating a full project?
 
 - **A.** JVM
 - **B.** JShell
@@ -3210,7 +3577,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 238. [单选] What is the main purpose of JAVA_HOME?
+## 269. [单选] What is the main purpose of JAVA_HOME?
 
 - **A.** To store source code
 - **B.** To point to the JDK installation directory
@@ -3223,7 +3590,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 239. [单选] Which Git command saves a snapshot of staged changes?
+## 270. [单选] Which Git command saves a snapshot of staged changes?
 
 - **A.** git push
 - **B.** git init
@@ -3236,7 +3603,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 240. [单选] Which keyword is used to declare a constant value in Java?
+## 271. [单选] Which keyword is used to declare a constant value in Java?
 
 - **A.** static
 - **B.** final
@@ -3249,7 +3616,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 241. [单选] Which of the following is a valid Java keyword?
+## 272. [单选] Which of the following is a valid Java keyword?
 
 - **A.** studentName
 - **B.** public
@@ -3262,7 +3629,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 242. [单选] Which naming convention is commonly used for Java variable names?
+## 273. [单选] Which naming convention is commonly used for Java variable names?
 
 - **A.** pascalCase
 - **B.** camelCase
@@ -3275,7 +3642,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 243. [单选] Which wrapper class corresponds to the primitive type int?
+## 274. [单选] Which wrapper class corresponds to the primitive type int?
 
 - **A.** Double
 - **B.** Integer
@@ -3288,7 +3655,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 244. [单选] Which operator is used to find the remainder after division?
+## 275. [单选] Which operator is used to find the remainder after division?
 
 - **A.** +
 - **B.** /
@@ -3301,7 +3668,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 245. [单选] Which construct is suitable for choosing between two alternatives based on a condition?
+## 276. [单选] Which construct is suitable for choosing between two alternatives based on a condition?
 
 - **A.** if...else
 - **B.** class
@@ -3314,7 +3681,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 246. [单选] Which method should usually be used to compare String content?
+## 277. [单选] Which method should usually be used to compare String content?
 
 - **A.** ==
 - **B.** equals()
@@ -3327,7 +3694,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 247. [单选] What is a nested loop?
+## 278. [单选] What is a nested loop?
 
 - **A.** A loop placed inside another loop
 - **B.** A class placed inside a variable
@@ -3340,7 +3707,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 248. [单选] A developer needs to store a formatted JSON message that spans several lines. Which Java feature keeps the message most readable in source code?
+## 279. [单选] A developer needs to store a formatted JSON message that spans several lines. Which Java feature keeps the message most readable in source code?
 
 - **A.** char
 - **B.** Text block
@@ -3353,7 +3720,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 249. [单选] Which one of the following is a valid one-dimensional array declaration?
+## 280. [单选] Which one of the following is a valid one-dimensional array declaration?
 
 - **A.** int marks = new int[5];
 - **B.** int[] marks = new int[5];
@@ -3366,7 +3733,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 250. [单选] What is the valid index range for an array with length 4?
+## 281. [单选] What is the valid index range for an array with length 4?
 
 - **A.** 1 to 4
 - **B.** 0 to 4
@@ -3379,7 +3746,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 251. [单选] Which utility method sorts an int array in ascending order?
+## 282. [单选] Which utility method sorts an int array in ascending order?
 
 - **A.** Arrays.display()
 - **B.** Arrays.sort()
@@ -3392,7 +3759,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 252. [单选] Which String method is most suitable for removing leading and trailing spaces?
+## 283. [单选] Which String method is most suitable for removing leading and trailing spaces?
 
 - **A.** remove()
 - **B.** trim()
@@ -3405,7 +3772,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 253. [单选] Why is StringBuilder commonly used for repeated text construction?
+## 284. [单选] Why is StringBuilder commonly used for repeated text construction?
 
 - **A.** It stores only numbers.
 - **B.** It is mutable and supports repeated append operations.
@@ -3418,7 +3785,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 254. [单选] Which class stores a date without storing a time?
+## 285. [单选] Which class stores a date without storing a time?
 
 - **A.** LocalDate
 - **B.** LocalTime
@@ -3431,7 +3798,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 255. [单选] A developer creates two Student objects from the same Student class. Which statement best explains why changing the name in one object does not change the name in the other object?
+## 286. [单选] A developer creates two Student objects from the same Student class. Which statement best explains why changing the name in one object does not change the name in the other object?
 
 - **A.** Both objects share the same field values permanently.
 - **B.** Each object has its own copy of instance fields.
@@ -3444,7 +3811,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 256. [单选] A ReportPrinter class has printReport(), printReport(String type), and printReport(String type, int semester). Which concept is shown, and why?
+## 287. [单选] A ReportPrinter class has printReport(), printReport(String type), and printReport(String type, int semester). Which concept is shown, and why?
 
 - **A.** Overriding, because the methods are in different classes.
 - **B.** Overloading, because the same method name is used with different parameter lists.
@@ -3457,7 +3824,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 257. [单选] A portal has many unrelated classes such as StudentRegistration, FeePayment, and CourseEnrollment. Each must provide a validate() method, but they do not share common fields. Which design is most suitable?
+## 288. [单选] A portal has many unrelated classes such as StudentRegistration, FeePayment, and CourseEnrollment. Each must provide a validate() method, but they do not share common fields. Which design is most suitable?
 
 - **A.** Put all classes in one large class.
 - **B.** Create a Validatable interface and let each class implement it.
@@ -3470,7 +3837,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 258. [单选] Which statement best describes a class in Java?
+## 289. [单选] Which statement best describes a class in Java?
 
 - **A.** A fixed-size group of values
 - **B.** A blueprint for creating objects
@@ -3483,7 +3850,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 259. [单选] Which constructor receives values during object creation?
+## 290. [单选] Which constructor receives values during object creation?
 
 - **A.** Default constructor
 - **B.** Parameterized constructor
@@ -3496,7 +3863,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 260. [单选] Why is ‘this’ used in a constructor?
+## 291. [单选] Why is ‘this’ used in a constructor?
 
 - **A.** To refer to the current object
 - **B.** To delete an object
@@ -3509,7 +3876,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 261. [单选] Which concept allows a superclass reference to call subclass overridden methods at runtime?
+## 292. [单选] Which concept allows a superclass reference to call subclass overridden methods at runtime?
 
 - **A.** Encapsulation
 - **B.** Polymorphism
@@ -3522,7 +3889,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 262. [单选] Which Java type can contain abstract methods and default methods?
+## 293. [单选] Which Java type can contain abstract methods and default methods?
 
 - **A.** Interface
 - **B.** int array
@@ -3535,7 +3902,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 263. [单选] A portal request status must be one of NEW, UNDER_REVIEW, APPROVED, or REJECTED. Which design is most suitable?
+## 294. [单选] A portal request status must be one of NEW, UNDER_REVIEW, APPROVED, or REJECTED. Which design is most suitable?
 
 - **A.** Store the status as any String value
 - **B.** Use an enum named ServiceStatus
@@ -3548,7 +3915,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 264. [单选] A switch expression processes a sealed request hierarchy containing LoginRequest, PaymentRequest, and ReportRequest. Why is this design safer than checking many unrelated String values?
+## 295. [单选] A switch expression processes a sealed request hierarchy containing LoginRequest, PaymentRequest, and ReportRequest. Why is this design safer than checking many unrelated String values?
 
 - **A.** The compiler can reason about the permitted request types
 - **B.** Strings are always faster than objects
@@ -3561,7 +3928,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 265. [单选] A helper class needs direct access to the instance fields of StudentReport and is meaningful only for StudentReport objects. Which inner class type is most suitable?
+## 296. [单选] A helper class needs direct access to the instance fields of StudentReport and is meaningful only for StudentReport objects. Which inner class type is most suitable?
 
 - **A.** Regular inner class
 - **B.** Package declaration
@@ -3574,7 +3941,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 266. [单选] Which statement about a record is correct?
+## 297. [单选] Which statement about a record is correct?
 
 - **A.** A record is commonly used as an immutable data carrier
 - **B.** A record must always extend another class
@@ -3587,7 +3954,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 267. [单选] In a switch using request patterns, what does each case usually represent?
+## 298. [单选] In a switch using request patterns, what does each case usually represent?
 
 - **A.** A possible request type or pattern
 - **B.** A database table name only
@@ -3600,7 +3967,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 268. [单选] What does a record pattern help do?
+## 299. [单选] What does a record pattern help do?
 
 - **A.** Match a record and extract its component values
 - **B.** Create a new module automatically
@@ -3613,7 +3980,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 269. [单选] What is the purpose of module-info.java?
+## 300. [单选] What is the purpose of module-info.java?
 
 - **A.** To describe a module and its dependencies or exported packages
 - **B.** To store image captions
@@ -3626,7 +3993,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 270. [单选] Which module directive makes a package available to other modules?
+## 301. [单选] Which module directive makes a package available to other modules?
 
 - **A.** exports
 - **B.** new
@@ -3639,7 +4006,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 271. [单选] A portal has a rule that attendance below 75 percent should be reported as a specific validation failure. Which design communicates the rule most clearly?
+## 302. [单选] A portal has a rule that attendance below 75 percent should be reported as a specific validation failure. Which design communicates the rule most clearly?
 
 - **A.** Create a custom InvalidAttendanceException.
 - **B.** Use a random double variable.
@@ -3652,7 +4019,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 272. [单选] Which statement best describes an exception in Java?
+## 303. [单选] Which statement best describes an exception in Java?
 
 - **A.** A normal loop counter
 - **B.** An abnormal condition that occurs during program execution
@@ -3665,7 +4032,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 273. [单选] Which block is commonly used for cleanup code?
+## 304. [单选] Which block is commonly used for cleanup code?
 
 - **A.** finally
 - **B.** record
@@ -3678,7 +4045,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 274. [单选] Which keyword declares that a method may pass an exception to its caller?
+## 305. [单选] Which keyword declares that a method may pass an exception to its caller?
 
 - **A.** throws
 - **B.** throw
@@ -3691,7 +4058,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 275. [单选] Which JUnit 5 assertion checks whether code throws a specific exception?
+## 306. [单选] Which JUnit 5 assertion checks whether code throws a specific exception?
 
 - **A.** assertThrows
 - **B.** assertEquals
@@ -3704,7 +4071,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 276. [单选] A portal module must store registration numbers without duplicates and does not need to store the same number twice. Which collection type is the strongest choice?
+## 307. [单选] A portal module must store registration numbers without duplicates and does not need to store the same number twice. Which collection type is the strongest choice?
 
 - **A.** List
 - **B.** Set
@@ -3717,7 +4084,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 277. [单选] A report page must display course codes in alphabetical order while also preventing duplicates. Which implementation communicates this requirement most clearly?
+## 308. [单选] A report page must display course codes in alphabetical order while also preventing duplicates. Which implementation communicates this requirement most clearly?
 
 - **A.** ArrayList
 - **B.** HashSet
@@ -3730,7 +4097,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 278. [单选] A portal report uses average -> average >= 50.0 to decide whether a result is approved. What role does this lambda expression play?
+## 309. [单选] A portal report uses average -> average >= 50.0 to decide whether a result is approved. What role does this lambda expression play?
 
 - **A.** It represents a condition that can be passed and executed
 - **B.** It creates a database table
@@ -3743,7 +4110,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 279. [单选] A stream pipeline must keep only approved results and then display student names. Which operation should normally remove rejected results?
+## 310. [单选] A stream pipeline must keep only approved results and then display student names. Which operation should normally remove rejected results?
 
 - **A.** filter()
 - **B.** map()
@@ -3756,7 +4123,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 280. [单选] A stream searches for the first student with average below 50. No such student may exist. Which return type clearly represents this possibility?
+## 311. [单选] A stream searches for the first student with average below 50. No such student may exist. Which return type clearly represents this possibility?
 
 - **A.** Optional<StudentResult>
 - **B.** int only
@@ -3769,7 +4136,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 281. [单选] Which interface is most suitable for storing ordered elements and allowing duplicates?
+## 312. [单选] Which interface is most suitable for storing ordered elements and allowing duplicates?
 
 - **A.** List
 - **B.** Set
@@ -3782,7 +4149,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 282. [单选] Which interface stores key-value pairs?
+## 313. [单选] Which interface stores key-value pairs?
 
 - **A.** Map
 - **B.** Queue
@@ -3795,7 +4162,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 283. [单选] What is the main benefit of generics?
+## 314. [单选] What is the main benefit of generics?
 
 - **A.** They improve type safety at compile time
 - **B.** They remove all objects
@@ -3808,7 +4175,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 284. [单选] What is a functional interface?
+## 315. [单选] What is a functional interface?
 
 - **A.** An interface with exactly one abstract method
 - **B.** A class with no methods
@@ -3821,7 +4188,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 285. [单选] Which Stream terminal operation may return Optional when a matching value may not exist?
+## 316. [单选] Which Stream terminal operation may return Optional when a matching value may not exist?
 
 - **A.** findFirst()
 - **B.** forEach()
@@ -3834,7 +4201,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 286. [单选] A portal program must write a processed report to a file and later read it again. Which design concern is most important?
+## 317. [单选] A portal program must write a processed report to a file and later read it again. Which design concern is most important?
 
 - **A.** The file operation should handle missing paths and I/O failures.
 - **B.** The program should ignore all exceptions.
@@ -3847,7 +4214,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 287. [单选] A portal module must read student names and course codes from a text report. Which stream type communicates the requirement most clearly?
+## 318. [单选] A portal module must read student names and course codes from a text report. Which stream type communicates the requirement most clearly?
 
 - **A.** Character stream
 - **B.** Only byte stream
@@ -3860,7 +4227,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 288. [单选] A program writes many result lines into a text file. Which choice best supports efficient text writing and line separation?
+## 319. [单选] A program writes many result lines into a text file. Which choice best supports efficient text writing and line separation?
 
 - **A.** BufferedWriter with newLine()
 - **B.** Only System.out.println()
@@ -3873,7 +4240,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 289. [单选] A report file should be created inside a folder only after the folder is available. Which NIO.2 method is most suitable for preparing the folder?
+## 320. [单选] A report file should be created inside a folder only after the folder is available. Which NIO.2 method is most suitable for preparing the folder?
 
 - **A.** Files.createDirectories()
 - **B.** Thread.sleep()
@@ -3886,7 +4253,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 290. [单选] A portal team wants to store objects directly in a binary form. Which point should be considered before using serialization?
+## 321. [单选] A portal team wants to store objects directly in a binary form. Which point should be considered before using serialization?
 
 - **A.** Serialized data depends on class structure and should be handled carefully.
 - **B.** Serialization always converts objects into SQL tables.
@@ -3899,7 +4266,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 291. [单选] A portal task is represented as a Runnable and passed to a Thread. Which statement best describes the Runnable?
+## 322. [单选] A portal task is represented as a Runnable and passed to a Thread. Which statement best describes the Runnable?
 
 - **A.** It defines the work that the thread will execute.
 - **B.** It stores only database passwords.
@@ -3912,7 +4279,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 292. [单选] A portal application must run several independent report tasks without manually creating a Thread for each task. Which feature is the strongest choice?
+## 323. [单选] A portal application must run several independent report tasks without manually creating a Thread for each task. Which feature is the strongest choice?
 
 - **A.** ExecutorService
 - **B.** Only StringBuilder
@@ -3925,7 +4292,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 293. [单选] Two related tasks must load student profile and fee status together. If one task fails, the related operation should be handled as one unit. Which design idea best fits this requirement?
+## 324. [单选] Two related tasks must load student profile and fee status together. If one task fails, the related operation should be handled as one unit. Which design idea best fits this requirement?
 
 - **A.** Structured concurrency awareness
 - **B.** Ignoring task failure
@@ -3938,7 +4305,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 294. [单选] Which API represents the location of a file or folder in modern Java file handling?
+## 325. [单选] Which API represents the location of a file or folder in modern Java file handling?
 
 - **A.** Path
 - **B.** Thread
@@ -3951,7 +4318,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 295. [单选] Which class is suitable for reading text line by line from a file?
+## 326. [单选] Which class is suitable for reading text line by line from a file?
 
 - **A.** BufferedReader
 - **B.** ObjectOutputStream only
@@ -3964,7 +4331,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 296. [单选] Which stream type is most suitable for reading raw binary data?
+## 327. [单选] Which stream type is most suitable for reading raw binary data?
 
 - **A.** Byte stream
 - **B.** Character stream only
@@ -3977,7 +4344,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 297. [单选] Which method writes a line separator when using BufferedWriter?
+## 328. [单选] Which method writes a line separator when using BufferedWriter?
 
 - **A.** newLine()
 - **B.** join()
@@ -3990,7 +4357,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 298. [单选] Which interface allows an object to be written using Java object serialization?
+## 329. [单选] Which interface allows an object to be written using Java object serialization?
 
 - **A.** Serializable
 - **B.** Runnable only
@@ -4003,7 +4370,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 299. [单选] Which method creates a new thread of execution?
+## 330. [单选] Which method creates a new thread of execution?
 
 - **A.** start()
 - **B.** run() only without start
@@ -4016,7 +4383,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 300. [单选] Which keyword is commonly used to protect a method that updates shared mutable data?
+## 331. [单选] Which keyword is commonly used to protect a method that updates shared mutable data?
 
 - **A.** synchronized
 - **B.** extends only
@@ -4029,7 +4396,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 301. [单选] Which executor method creates a virtual thread for each submitted task?
+## 332. [单选] Which executor method creates a virtual thread for each submitted task?
 
 - **A.** Executors.newVirtualThreadPerTaskExecutor()
 - **B.** Executors.newFixedThreadPool() only
@@ -4042,7 +4409,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 302. [单选] An IDE simplifies development, but it does not replace the Java compiler or JVM.
+## 333. [单选] An IDE simplifies development, but it does not replace the Java compiler or JVM.
 
 - **A.** True
 - **B.** False
@@ -4053,7 +4420,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 303. [判断] The JIT compiler converts frequently executed bytecode into native machine code during program execution.
+## 334. [判断] The JIT compiler converts frequently executed bytecode into native machine code during program execution.
 
 - **A.** True
 - **B.** False
@@ -4064,7 +4431,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 304. [判断] Java is case-insensitive language.
+## 335. [判断] Java is case-insensitive language.
 
 - **A.** True
 - **B.** False
@@ -4075,7 +4442,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 305. [判断] A constant is a value that should not change after it is assigned.
+## 336. [判断] A constant is a value that should not change after it is assigned.
 
 - **A.** True
 - **B.** False
@@ -4086,7 +4453,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 306. [判断] Primitive types in Java are not objects.
+## 337. [判断] Primitive types in Java are not objects.
 
 - **A.** True
 - **B.** False
@@ -4097,7 +4464,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 307. [判断] Unboxing is the automatic conversion of a wrapper object back into its primitive value.
+## 338. [判断] Unboxing is the automatic conversion of a wrapper object back into its primitive value.
 
 - **A.** True
 - **B.** False
@@ -4108,7 +4475,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 308. [判断] The Scanner class cannot be used to read input from the keyboard.
+## 339. [判断] The Scanner class cannot be used to read input from the keyboard.
 
 - **A.** True
 - **B.** False
@@ -4119,7 +4486,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 309. [判断] Casting is required when a value is converted from a narrower type to a wider type.
+## 340. [判断] Casting is required when a value is converted from a narrower type to a wider type.
 
 - **A.** True
 - **B.** False
@@ -4130,7 +4497,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 310. [判断] Control flow decides which statements should be executed and which statements should be skipped.
+## 341. [判断] Control flow decides which statements should be executed and which statements should be skipped.
 
 - **A.** True
 - **B.** False
@@ -4141,7 +4508,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 311. [判断] The switch statement is useful when a program must choose one action from several fixed options.
+## 342. [判断] The switch statement is useful when a program must choose one action from several fixed options.
 
 - **A.** True
 - **B.** False
@@ -4152,7 +4519,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 312. [判断] A switch statement commonly uses break to stop execution after a matching case is completed.
+## 343. [判断] A switch statement commonly uses break to stop execution after a matching case is completed.
 
 - **A.** True
 - **B.** False
@@ -4163,7 +4530,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 313. [判断] A switch expression is a modern form of switch that can produce a value.
+## 344. [判断] A switch expression is a modern form of switch that can produce a value.
 
 - **A.** True
 - **B.** False
@@ -4174,7 +4541,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 314. [判断] Switch expressions are useful when a program must choose and assign a result based on a fixed set of values.
+## 345. [判断] Switch expressions are useful when a program must choose and assign a result based on a fixed set of values.
 
 - **A.** True
 - **B.** False
@@ -4185,7 +4552,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 315. [判断] A for loop is suitable when the number of repetitions is unknown.
+## 346. [判断] A for loop is suitable when the number of repetitions is unknown.
 
 - **A.** True
 - **B.** False
@@ -4196,7 +4563,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 316. [判断] A while loop is suitable when repetition depends on a condition checked before each execution.
+## 347. [判断] A while loop is suitable when repetition depends on a condition checked before each execution.
 
 - **A.** True
 - **B.** False
@@ -4207,7 +4574,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 317. [判断] A do...while loop executes the loop body at least once and then checks the condition.
+## 348. [判断] A do...while loop executes the loop body at least once and then checks the condition.
 
 - **A.** True
 - **B.** False
@@ -4218,7 +4585,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 318. [判断] A nested loop is a loop written outside another loop.
+## 349. [判断] A nested loop is a loop written outside another loop.
 
 - **A.** True
 - **B.** False
@@ -4229,7 +4596,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 319. [判断] Array traversal means visiting each element in an array.
+## 350. [判断] Array traversal means visiting each element in an array.
 
 - **A.** True
 - **B.** False
@@ -4240,7 +4607,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 320. [判断] A wrapper class represents a primitive value as an object.
+## 351. [判断] A wrapper class represents a primitive value as an object.
 
 - **A.** True
 - **B.** False
@@ -4251,7 +4618,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 321. [判断] A default constructor does receive arguments.
+## 352. [判断] A default constructor does receive arguments.
 
 - **A.** True
 - **B.** False
@@ -4262,7 +4629,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 322. [判断] The 'this' keyword refers to the current object.
+## 353. [判断] The 'this' keyword refers to the current object.
 
 - **A.** True
 - **B.** False
@@ -4273,7 +4640,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 323. [判断] Method overloading means defining multiple methods with the same name but different parameter lists in the same class.
+## 354. [判断] Method overloading means defining multiple methods with the same name but different parameter lists in the same class.
 
 - **A.** True
 - **B.** False
@@ -4284,7 +4651,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 324. [判断] Method overriding means redefining a superclass method in a subclass with the same method signature.
+## 355. [判断] Method overriding means redefining a superclass method in a subclass with the same method signature.
 
 - **A.** True
 - **B.** False
@@ -4295,7 +4662,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 325. [判断] An abstract class can contain fields, constructors, concrete methods, and abstract methods.
+## 356. [判断] An abstract class can contain fields, constructors, concrete methods, and abstract methods.
 
 - **A.** True
 - **B.** False
@@ -4306,7 +4673,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 326. [判断] An abstract method has no body and must be implemented by a concrete subclass.
+## 357. [判断] An abstract method has no body and must be implemented by a concrete subclass.
 
 - **A.** True
 - **B.** False
@@ -4317,7 +4684,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 327. [判断] An abstract class can be instantiated directly.
+## 358. [判断] An abstract class can be instantiated directly.
 
 - **A.** True
 - **B.** False
@@ -4328,7 +4695,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 328. [判断] A DTO (Data Transfer Object) carries data between different layers or components of an application.
+## 359. [判断] A DTO (Data Transfer Object) carries data between different layers or components of an application.
 
 - **A.** True
 - **B.** False
@@ -4339,7 +4706,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 329. [判断] A non-sealed subclass does not allow other classes to extend it.
+## 360. [判断] A non-sealed subclass does not allow other classes to extend it.
 
 - **A.** True
 - **B.** False
@@ -4350,7 +4717,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 330. [判断] Pattern matching for switch allows a switch expression or statement to select behavior based on the runtime type of a value.
+## 361. [判断] Pattern matching for switch allows a switch expression or statement to select behavior based on the runtime type of a value.
 
 - **A.** True
 - **B.** False
@@ -4361,7 +4728,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 331. [判断] Casting should be used carefully because an unsafe object cast can cause a ClassCastException at runtime.
+## 362. [判断] Casting should be used carefully because an unsafe object cast can cause a ClassCastException at runtime.
 
 - **A.** True
 - **B.** False
@@ -4372,7 +4739,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 332. [判断] Local classes are declared inside a method.
+## 363. [判断] Local classes are declared inside a method.
 
 - **A.** True
 - **B.** False
@@ -4383,7 +4750,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 333. [判断] Checked exceptions are not verified by the compiler.
+## 364. [判断] Checked exceptions are not verified by the compiler.
 
 - **A.** True
 - **B.** False
@@ -4394,7 +4761,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 334. [判断] The try block contains code that may cause an exception.
+## 365. [判断] The try block contains code that may cause an exception.
 
 - **A.** True
 - **B.** False
@@ -4405,7 +4772,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 335. [判断] The catch block handles a generic exception type.
+## 366. [判断] The catch block handles a generic exception type.
 
 - **A.** True
 - **B.** False
@@ -4416,7 +4783,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 336. [判断] The throws keyword is used in a method declaration to indicate that the method may propagate an exception to its caller.
+## 367. [判断] The throws keyword is used in a method declaration to indicate that the method may propagate an exception to its caller.
 
 - **A.** True
 - **B.** False
@@ -4427,7 +4794,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 337. [判断] A try-with-resources statement automatically closes resources that implement AutoCloseable.
+## 368. [判断] A try-with-resources statement automatically closes resources that implement AutoCloseable.
 
 - **A.** True
 - **B.** False
@@ -4438,7 +4805,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 338. [判断] Optional is a container object that may contain a value or be empty.
+## 369. [判断] Optional is a container object that may contain a value or be empty.
 
 - **A.** True
 - **B.** False
@@ -4449,7 +4816,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 339. [判断] A simple test case normally follows three parts: arrange, act, and assert.
+## 370. [判断] A simple test case normally follows three parts: arrange, act, and assert.
 
 - **A.** True
 - **B.** False
@@ -4460,7 +4827,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 340. [判断] In collection framework, Queue stores elements waiting to be processed.
+## 371. [判断] In collection framework, Queue stores elements waiting to be processed.
 
 - **A.** True
 - **B.** False
@@ -4471,7 +4838,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 341. [判断] An Iterator gives more control and can be useful when elements need to be removed safely during traversal.
+## 372. [判断] An Iterator gives more control and can be useful when elements need to be removed safely during traversal.
 
 - **A.** True
 - **B.** False
@@ -4482,7 +4849,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 342. [判断] Generics allow classes, interfaces, and methods to work with a specific type while still keeping the design reusable.
+## 373. [判断] Generics allow classes, interfaces, and methods to work with a specific type while still keeping the design reusable.
 
 - **A.** True
 - **B.** False
@@ -4493,7 +4860,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 343. [判断] Functional interfaces cannot be implemented using a lambda expression.
+## 374. [判断] Functional interfaces cannot be implemented using a lambda expression.
 
 - **A.** True
 - **B.** False
@@ -4504,7 +4871,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 344. [判断] Lambdas are commonly used with collection processing and streams because they make conditions, transformations, and actions direct.
+## 375. [判断] Lambdas are commonly used with collection processing and streams because they make conditions, transformations, and actions direct.
 
 - **A.** True
 - **B.** False
@@ -4515,7 +4882,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 345. [判断] A stream is created from a source such as a collection.
+## 376. [判断] A stream is created from a source such as a collection.
 
 - **A.** True
 - **B.** False
@@ -4526,7 +4893,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 346. [判断] A file operation may fail because the file does not exist, the folder is not available, permissions are missing, or the data format is not suitable for processing.
+## 377. [判断] A file operation may fail because the file does not exist, the folder is not available, permissions are missing, or the data format is not suitable for processing.
 
 - **A.** True
 - **B.** False
@@ -4537,7 +4904,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 347. [判断] A byte stream reads one or more bytes.
+## 378. [判断] A byte stream reads one or more bytes.
 
 - **A.** True
 - **B.** False
@@ -4548,7 +4915,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 348. [判断] A Path represents the location of a file or folder.
+## 379. [判断] A Path represents the location of a file or folder.
 
 - **A.** True
 - **B.** False
@@ -4559,7 +4926,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 349. [判断] Files contains static methods for reading, writing, checking, creating, copying, moving, and deleting files.
+## 380. [判断] Files contains static methods for reading, writing, checking, creating, copying, moving, and deleting files.
 
 - **A.** True
 - **B.** False
@@ -4570,7 +4937,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 350. [填空] A ________ defines the structure and behavior of an entity, while an ________ represents a real instance of that class.
+## 381. [填空] A ________ defines the structure and behavior of an entity, while an ________ represents a real instance of that class.
 
 
 **正确答案**：class / object
@@ -4579,7 +4946,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 351. [填空] Java programs are compiled into an intermediate form known as ________.
+## 382. [填空] Java programs are compiled into an intermediate form known as ________.
 
 
 **正确答案**：bytecode
@@ -4588,7 +4955,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 352. [填空] A Java program is written in a ________ source file and compiled into a ________ file containing bytecode.
+## 383. [填空] A Java program is written in a ________ source file and compiled into a ________ file containing bytecode.
 
 
 **正确答案**：.java / .class
@@ -4597,7 +4964,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 353. [填空] To improve performance, the JVM uses a ________ compiler.
+## 384. [填空] To improve performance, the JVM uses a ________ compiler.
 
 
 **正确答案**：Just-In-Time
@@ -4606,7 +4973,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 354. [填空] ________ stores objects created during program execution.
+## 385. [填空] ________ stores objects created during program execution.
 
 
 **正确答案**：Heap Memory
@@ -4615,7 +4982,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 355. [填空] A reserved word with a predefined language meaning is called ________.
+## 386. [填空] A reserved word with a predefined language meaning is called ________.
 
 
 **正确答案**：keywords / keyword
@@ -4624,7 +4991,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 356. [填空] A ________ is a named memory location that stores a value.
+## 387. [填空] A ________ is a named memory location that stores a value.
 
 
 **正确答案**：variable
@@ -4633,7 +5000,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 357. [填空] Java uses the ________ keyword to create constants.
+## 388. [填空] Java uses the ________ keyword to create constants.
 
 
 **正确答案**：final
@@ -4642,7 +5009,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 358. [填空] ________ are object-based versions of primitive types.
+## 389. [填空] ________ are object-based versions of primitive types.
 
 
 **正确答案**：Wrapper classes / Wrapper class
@@ -4651,7 +5018,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 359. [填空] ________ is the automatic conversion of a primitive value into its corresponding wrapper object.
+## 390. [填空] ________ is the automatic conversion of a primitive value into its corresponding wrapper object.
 
 
 **正确答案**：Autoboxing
@@ -4660,7 +5027,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 360. [填空] ________ decides the order in which operators are evaluated in an expression.
+## 391. [填空] ________ decides the order in which operators are evaluated in an expression.
 
 
 **正确答案**：Operator precedence
@@ -4669,7 +5036,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 361. [填空] ________ is a fixed-size group of values of the same data type.
+## 392. [填空] ________ is a fixed-size group of values of the same data type.
 
 
 **正确答案**：Array
@@ -4678,7 +5045,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 362. [填空] ________ sorts values in ascending order.
+## 393. [填空] ________ sorts values in ascending order.
 
 
 **正确答案**：Arrays.sort(array) / Arrays.sort() / Arrays.sort
@@ -4687,7 +5054,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 363. [填空] A ________ object represents a sequence of characters and its values are immutable.
+## 394. [填空] A ________ object represents a sequence of characters and its values are immutable.
 
 
 **正确答案**：String
@@ -4696,7 +5063,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 364. [填空] ________ stores a date without time, ________ stores time without date, and ________ stores both date and time.
+## 395. [填空] ________ stores a date without time, ________ stores time without date, and ________ stores both date and time.
 
 
 **正确答案**：LocalDate or Local Date / LocalTime or Local Time / LocalDateTime or Local Date Time
@@ -4705,7 +5072,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 365. [填空] ________ are patterns used to check whether text follows a required structure
+## 396. [填空] ________ are patterns used to check whether text follows a required structure
 
 
 **正确答案**：Regular expressions / Regular expression
@@ -4714,7 +5081,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 366. [填空] An ________ is an actual instance created from a class.
+## 397. [填空] An ________ is an actual instance created from a class.
 
 
 **正确答案**：object
@@ -4723,7 +5090,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 367. [填空] ________ hold object data, while ________ perform operations using that data.
+## 398. [填空] ________ hold object data, while ________ perform operations using that data.
 
 
 **正确答案**：Fields or field / methods or method
@@ -4732,7 +5099,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 368. [填空] The ________ creates an object in memory and returns a reference to that object.
+## 399. [填空] The ________ creates an object in memory and returns a reference to that object.
 
 
 **正确答案**：new operator / new
@@ -4741,7 +5108,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 369. [填空] ________ means defining more than one constructor in the same class with different parameter lists.
+## 400. [填空] ________ means defining more than one constructor in the same class with different parameter lists.
 
 
 **正确答案**：Constructor overloading
@@ -4750,7 +5117,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 370. [填空] ________ control where a class, field, constructor, or method can be accessed.
+## 401. [填空] ________ control where a class, field, constructor, or method can be accessed.
 
 
 **正确答案**：Access modifiers / Access modifier
@@ -4759,7 +5126,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 371. [填空] ________ allows one class to reuse fields and methods from another class.
+## 402. [填空] ________ allows one class to reuse fields and methods from another class.
 
 
 **正确答案**：Inheritance
@@ -4768,7 +5135,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 372. [填空] ________ means one reference type can point to different object types, and the method that runs depends on the actual object.
+## 403. [填空] ________ means one reference type can point to different object types, and the method that runs depends on the actual object.
 
 
 **正确答案**：Polymorphism
@@ -4777,7 +5144,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 373. [填空] An ________ defines behavior that a class agrees to implement
+## 404. [填空] An ________ defines behavior that a class agrees to implement
 
 
 **正确答案**：interface
@@ -4786,7 +5153,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 374. [填空] An ________ is a special Java type used to define a fixed set of named constants.
+## 405. [填空] An ________ is a special Java type used to define a fixed set of named constants.
 
 
 **正确答案**：enum
@@ -4795,7 +5162,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 375. [填空] A ________ is a compact Java type designed to model immutable data.
+## 406. [填空] A ________ is a compact Java type designed to model immutable data.
 
 
 **正确答案**：record
@@ -4804,7 +5171,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 376. [填空] A ________ restricts which classes can extend it.
+## 407. [填空] A ________ restricts which classes can extend it.
 
 
 **正确答案**：sealed class / sealed classes
@@ -4813,7 +5180,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 377. [填空] A ________ must declare whether it is final, sealed, or non-sealed.
+## 408. [填空] A ________ must declare whether it is final, sealed, or non-sealed.
 
 
 **正确答案**：permitted subclass / permitted subclasses
@@ -4822,7 +5189,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 378. [填空] Pattern matching for ________ checks whether an object is of a certain type and, when the check succeeds, creates a variable of that type.
+## 409. [填空] Pattern matching for ________ checks whether an object is of a certain type and, when the check succeeds, creates a variable of that type.
 
 
 **正确答案**：instanceof
@@ -4831,7 +5198,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 379. [填空] A ________ allows code to match a record and extract its component values in the same operation.
+## 410. [填空] A ________ allows code to match a record and extract its component values in the same operation.
 
 
 **正确答案**：record pattern / record patterns
@@ -4840,7 +5207,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 380. [填空] ________ works with reference types and is commonly used in inheritance hierarchies.
+## 411. [填空] ________ works with reference types and is commonly used in inheritance hierarchies.
 
 
 **正确答案**：Object casting / casting
@@ -4849,7 +5216,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 381. [填空] ________ is declared inside another class and is not static.
+## 412. [填空] ________ is declared inside another class and is not static.
 
 
 **正确答案**：Regular inner class
@@ -4858,7 +5225,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 382. [填空] An ________ is a serious problem usually outside normal application control.
+## 413. [填空] An ________ is a serious problem usually outside normal application control.
 
 
 **正确答案**：error
@@ -4867,7 +5234,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 383. [填空] An ________ is a condition that occurs during program execution and can be handled by application code.
+## 414. [填空] An ________ is a condition that occurs during program execution and can be handled by application code.
 
 
 **正确答案**：exception
@@ -4876,7 +5243,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 384. [填空] ________ are usually caused by programming mistakes or invalid runtime conditions and are not forced by the compiler.
+## 415. [填空] ________ are usually caused by programming mistakes or invalid runtime conditions and are not forced by the compiler.
 
 
 **正确答案**：Unchecked exceptions / Unchecked exception
@@ -4885,7 +5252,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 385. [填空] The ________ contains clean-up code that should run whether an exception occurs or not.
+## 416. [填空] The ________ contains clean-up code that should run whether an exception occurs or not.
 
 
 **正确答案**：finally block
@@ -4894,7 +5261,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 386. [填空] The ________ keyword is used to throw an exception object from within a method.
+## 417. [填空] The ________ keyword is used to throw an exception object from within a method.
 
 
 **正确答案**：throw
@@ -4903,7 +5270,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 387. [填空] A ________ is a user-defined exception class.
+## 418. [填空] A ________ is a user-defined exception class.
 
 
 **正确答案**：custom exception / user-defined exception
@@ -4912,7 +5279,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 388. [填空] A ________ verifies a small unit of program behavior, typically a single method or class.
+## 419. [填空] A ________ verifies a small unit of program behavior, typically a single method or class.
 
 
 **正确答案**：unit test / unittest
@@ -4921,7 +5288,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 389. [填空] The ________ is a set of interfaces and classes used to store and process groups of objects.
+## 420. [填空] The ________ is a set of interfaces and classes used to store and process groups of objects.
 
 
 **正确答案**：Java Collection Framework / Collection Framework
@@ -4930,7 +5297,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 390. [填空] The ________ is the root interface for many collection types such as List, Set, and Queue.
+## 421. [填空] The ________ is the root interface for many collection types such as List, Set, and Queue.
 
 
 **正确答案**：Collection interface
@@ -4939,7 +5306,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 391. [填空] A ________ stores elements in insertion order and allows duplicate values.
+## 422. [填空] A ________ stores elements in insertion order and allows duplicate values.
 
 
 **正确答案**：List
@@ -4948,7 +5315,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 392. [填空] ________ is commonly used when fast random (indexed) access is required.
+## 423. [填空] ________ is commonly used when fast random (indexed) access is required.
 
 
 **正确答案**：ArrayList
@@ -4957,7 +5324,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 393. [填空] ________ stores unique values and does not guarantee iteration order.
+## 424. [填空] ________ stores unique values and does not guarantee iteration order.
 
 
 **正确答案**：HashSet
@@ -4966,7 +5333,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 394. [填空] ________ stores unique values in sorted order.
+## 425. [填空] ________ stores unique values in sorted order.
 
 
 **正确答案**：TreeSet
@@ -4975,7 +5342,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 395. [填空] ________ provides efficient key-based lookup and does not guarantee key ordering.
+## 426. [填空] ________ provides efficient key-based lookup and does not guarantee key ordering.
 
 
 **正确答案**：HashMap
@@ -4984,7 +5351,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 396. [填空] ________ stores key-value pairs sorted according to the natural ordering of keys (or a supplied Comparator).
+## 427. [填空] ________ stores key-value pairs sorted according to the natural ordering of keys (or a supplied Comparator).
 
 
 **正确答案**：TreeMap
@@ -4993,7 +5360,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 397. [填空] Collections can be traversed using a ________ when every element needs to be read.
+## 428. [填空] Collections can be traversed using a ________ when every element needs to be read.
 
 
 **正确答案**：for-each loop / enhanced for loop
@@ -5002,7 +5369,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 398. [填空] ________ is a class that works with a type parameter.
+## 429. [填空] ________ is a class that works with a type parameter.
 
 
 **正确答案**：Generic class / generic classes
@@ -5011,7 +5378,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 399. [填空] In the context of generics, ________ limits the unknown type to a range of types.
+## 430. [填空] In the context of generics, ________ limits the unknown type to a range of types.
 
 
 **正确答案**：Bounded wildcard / Bounded wildcards
@@ -5020,7 +5387,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 400. [填空] A ________ is an interface that has exactly one abstract method.
+## 431. [填空] A ________ is an interface that has exactly one abstract method.
 
 
 **正确答案**：functional interface
@@ -5029,7 +5396,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 401. [填空] A ________ provides a short way to write behavior for a functional interface.
+## 432. [填空] A ________ provides a short way to write behavior for a functional interface.
 
 
 **正确答案**：lambda expression
@@ -5038,7 +5405,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 402. [填空] The ________ processes data as a sequence of operations.
+## 433. [填空] The ________ processes data as a sequence of operations.
 
 
 **正确答案**：Stream API
@@ -5047,7 +5414,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 403. [填空] ________ such as filter(), map(), and sorted() describe processing steps.
+## 434. [填空] ________ such as filter(), map(), and sorted() describe processing steps.
 
 
 **正确答案**：Intermediate operations / Intermediate operation
@@ -5056,7 +5423,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 404. [填空] ________ such as collect(), toList(), forEach(), and reduce() produce the final result or action.
+## 435. [填空] ________ such as collect(), toList(), forEach(), and reduce() produce the final result or action.
 
 
 **正确答案**：Terminal operations / Terminal operation
@@ -5065,7 +5432,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 405. [填空] ________ is the process of storing data in files and retrieving data from files when required.
+## 436. [填空] ________ is the process of storing data in files and retrieving data from files when required.
 
 
 **正确答案**：File handling / file handling or file I/O
@@ -5074,7 +5441,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 406. [填空] ________ will add new data without removing existing content.
+## 437. [填空] ________ will add new data without removing existing content.
 
 
 **正确答案**：Append file / append mode
@@ -5083,7 +5450,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 407. [填空] ________ will verify whether a path or file is available.
+## 438. [填空] ________ will verify whether a path or file is available.
 
 
 **正确答案**：Check file / exists check
@@ -5092,7 +5459,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 408. [填空] ________ and ________ improve text processing by reading and writing larger blocks internally.
+## 439. [填空] ________ and ________ improve text processing by reading and writing larger blocks internally.
 
 
 **正确答案**：BufferedReader or Buffered Reader / BufferedWriter or Buffered Writer
@@ -5101,7 +5468,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 409. [填空] The NIO.2 API provides the ________ interface and the ________ utility class for modern file and directory operations.
+## 440. [填空] The NIO.2 API provides the ________ interface and the ________ utility class for modern file and directory operations.
 
 
 **正确答案**：Path / Files
@@ -5110,7 +5477,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 410. [填空] ________ is the process of converting an object into a byte form so that it can be stored or transferred.
+## 441. [填空] ________ is the process of converting an object into a byte form so that it can be stored or transferred.
 
 
 **正确答案**：Serialization
@@ -5119,7 +5486,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 411. [填空] ________ class writes objects to an output stream.
+## 442. [填空] ________ class writes objects to an output stream.
 
 
 **正确答案**：ObjectOutputStream
@@ -5128,7 +5495,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 412. [填空] A ________ is a path of execution inside a program.
+## 443. [填空] A ________ is a path of execution inside a program.
 
 
 **正确答案**：Thread
@@ -5137,7 +5504,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 413. [填空] ________ is a task that can be given to a thread.
+## 444. [填空] ________ is a task that can be given to a thread.
 
 
 **正确答案**：Runnable
@@ -5146,7 +5513,7 @@ To create a thread in Java you can extend Thread and override run(), or implemen
 
 ---
 
-## 414. [长答题] Describe JVM, JRE, JDK and Their Roles.
+## 445. [长答题] Describe JVM, JRE, JDK and Their Roles.
 
 
 **参考答案**：
@@ -5165,7 +5532,7 @@ A Java program is written in a '.java' source file and compiled into a '.class' 
 
 ---
 
-## 415. [长答题] Write about basic JVM Memory Areas
+## 446. [长答题] Write about basic JVM Memory Areas
 
 
 **参考答案**：
@@ -5183,7 +5550,7 @@ While executing a Java program, the JVM uses different memory areas to manage cl
 
 ---
 
-## 416. [长答题] Write about Autoboxing and Unboxing
+## 447. [长答题] Write about Autoboxing and Unboxing
 
 
 **参考答案**：
@@ -5199,7 +5566,7 @@ These conversions help Java work smoothly when primitive values and object-based
 
 ---
 
-## 417. [长答题] Describe the below control statements
+## 448. [长答题] Describe the below control statements
 
 
 **参考答案**：
@@ -5227,7 +5594,7 @@ A loop is used when a group of statements must be executed repeatedly. A program
 
 ---
 
-## 418. [长答题] Write about Manipulating Arrays
+## 449. [长答题] Write about Manipulating Arrays
 
 
 **参考答案**：
@@ -5257,7 +5624,7 @@ arrayName[rowIndex][columnIndex] = value;
 
 ---
 
-## 419. [长答题] Write about String, StringBuffer and StringBuilder classes.
+## 450. [长答题] Write about String, StringBuffer and StringBuilder classes.
 
 
 **参考答案**：
@@ -5280,7 +5647,7 @@ Note: StringBuffer is mutable and synchronized; StringBuilder is also mutable bu
 
 ---
 
-## 420. [长答题] Describe about Method overloading and overriding
+## 451. [长答题] Describe about Method overloading and overriding
 
 
 **参考答案**：
@@ -5304,7 +5671,7 @@ Overloading supports different input forms, while overriding supports role-speci
 
 ---
 
-## 421. [长答题] Describe Interfaces including default, static and private methods
+## 452. [长答题] Describe Interfaces including default, static and private methods
 
 
 **参考答案**：
@@ -5324,7 +5691,7 @@ An interface defines behavior that a class agrees to implement. Default methods 
 
 ---
 
-## 422. [长答题] Explain Enums and their use cases
+## 453. [长答题] Explain Enums and their use cases
 
 
 **参考答案**：
@@ -5341,7 +5708,7 @@ Enums should be used when a variable is expected to hold one value from a fixed 
 
 ---
 
-## 423. [长答题] Explain Sealed classes and its permitted subclasses
+## 454. [长答题] Explain Sealed classes and its permitted subclasses
 
 
 **参考答案**：
@@ -5365,7 +5732,7 @@ A permitted subclass must declare whether it is final, sealed, or non-sealed. A 
 
 ---
 
-## 424. [长答题] In implementing exception handling, define try, catch, finally, throw and throws
+## 455. [长答题] In implementing exception handling, define try, catch, finally, throw and throws
 
 
 **参考答案**：
@@ -5388,7 +5755,7 @@ The throws keyword is used in a method declaration to indicate that the method m
 
 ---
 
-## 425. [长答题] In applying defensive programming, why do we require Optional for null-safe handling?
+## 456. [长答题] In applying defensive programming, why do we require Optional for null-safe handling?
 
 
 **参考答案**：
@@ -5408,7 +5775,7 @@ Defensive programming means writing code that checks assumptions before processi
 
 ---
 
-## 426. [长答题] Describe Collection framework overview
+## 457. [长答题] Describe Collection framework overview
 
 
 **参考答案**：
@@ -5436,7 +5803,7 @@ These interfaces allow code to be written at a higher level, while implementatio
 
 ---
 
-## 427. [长答题] In applying functional programming, brief about functional interfaces.
+## 458. [长答题] In applying functional programming, brief about functional interfaces.
 
 
 **参考答案**：
@@ -5456,7 +5823,7 @@ A functional interface is an interface that has exactly one abstract method. It 
 
 ---
 
-## 428. [长答题] While working with files, give overview of file handling
+## 459. [长答题] While working with files, give overview of file handling
 
 
 **参考答案**：
@@ -5478,7 +5845,7 @@ A file operation may fail because the file does not exist, the folder is not ava
 
 ---
 
-## 429. [长答题] Explain using the NIO.2 Path and Files API
+## 460. [长答题] Explain using the NIO.2 Path and Files API
 
 
 **参考答案**：
