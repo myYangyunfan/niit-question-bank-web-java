@@ -90,6 +90,7 @@
   .badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
   .badge{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--bg-2);color:var(--ink-3)}
   .badge.warn{background:var(--warn-bg);color:var(--warn)}
+  .badge.bad{background:var(--bad-bg);color:var(--bad)}
   .badge.star{background:var(--warn-bg);color:var(--warn)}
 
   .options{padding:14px 22px 2px;display:grid;gap:9px}
@@ -202,7 +203,7 @@
   .sheet h2{margin:0 0 4px;font-size:19px}
   .sheet .sub{color:var(--ink-3);font-size:12.5px;margin:0 0 18px}
   .sheet .close{float:right}
-  .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+  .kpi{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:18px}
   @media(max-width:640px){ .kpi{grid-template-columns:repeat(2,1fr)} }
   .kpi div{background:var(--bg-2);border-radius:11px;padding:11px 13px}
   .kpi b{display:block;font-size:19px}
@@ -487,9 +488,10 @@
           <div id="paperSpec" class="paper-spec"></div>
           <div class="tools">
             <button class="btn primary" id="jumpUndone" title="一键跳到下一道还没作答的题">⏭ 跳到未刷题</button>
+            <button class="btn" id="drillWrong" title="错题训练：只刷做错的题，可反复重做，答对后自动移出错题本，答错会累计次数">✍ 刷错题</button>
+            <button class="btn" id="drillStar" title="收藏题训练：只刷已收藏的题，可反复重做">★ 刷收藏题</button>
             <button class="btn" id="btnMode">进入模拟考试</button>
             <button class="btn" id="shuffle">打乱顺序</button>
-            <button class="btn" id="wrongOnly">只看错题</button>
             <button class="btn" id="autoToggle">答对自动跳题：开</button>
             <button class="btn ghost" id="reset">清空本册记录</button>
           </div>
@@ -533,15 +535,17 @@
       <div><b id="kDone">0</b><span>已答题数</span></div>
       <div><b id="kRate">—</b><span>正确率</span></div>
       <div><b id="kWrong">0</b><span>错题数</span></div>
+      <div><b id="kWrongTotal">0</b><span>累计答错</span></div>
       <div><b id="kStar">0</b><span>收藏数</span></div>
     </div>
     <h3 style="font-size:12px;color:var(--ink-3);margin:0 0 8px">按来源考试</h3>
     <table class="src-table" id="srcTable"></table>
-    <h3 style="font-size:12px;color:var(--ink-3);margin:16px 0 8px">错题清单</h3>
+    <h3 style="font-size:12px;color:var(--ink-3);margin:16px 0 8px">错题清单 <span style="font-weight:400">（按答错次数从高到低）</span></h3>
     <div id="wrongList"></div>
     <div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap">
       <button class="btn" id="btnExportWrong">导出错题（Markdown）</button>
-      <button class="btn" id="btnPracticeWrong">去练错题</button>
+      <button class="btn" id="btnPracticeWrong">去刷错题</button>
+      <button class="btn" id="btnPracticeStar">去刷收藏题</button>
     </div>
   </div>
 </div>
@@ -591,6 +595,7 @@ const app = {
   fs: 16,
   answers: {},                // subjectKey -> { qid: letter }
   stars: {},                  // subjectKey -> { qid: true }
+  wrongCounts: {},            // subjectKey -> { qid: 累计答错次数 }
   orders: {},                 // subjectKey -> [ids] (打乱后)
   shuffled: {},               // subjectKey -> bool
   exam: null                  // { subjectKey, ids:[], answers:{}, startedAt, submitted, finishedAt }
@@ -606,6 +611,7 @@ function load(){
         subject: s.subject ?? 0,
         answers: s.answers || {},
         stars: s.stars || {},
+        wrongCounts: s.wrongCounts || {},
         orders: s.orders || {},
         shuffled: s.shuffled || {},
         autoNext: s.autoNext !== false,
@@ -619,7 +625,7 @@ function load(){
 function save(){
   try{
     localStorage.setItem(LS, JSON.stringify({
-      subject: app.subject, answers: app.answers, stars: app.stars,
+      subject: app.subject, answers: app.answers, stars: app.stars, wrongCounts: app.wrongCounts,
       orders: app.orders, shuffled: app.shuffled, autoNext: app.autoNext,
       theme: app.theme, fs: app.fs, exam: app.exam
     }));
@@ -635,6 +641,9 @@ const key = q => String(q.qid != null ? q.qid : q.id);
 const qno = q => (q.qid != null ? q.qid : q.id);
 const ansMap = () => (app.answers[subj().key] || (app.answers[subj().key] = {}));
 const starMap = () => (app.stars[subj().key] || (app.stars[subj().key] = {}));
+const wrongMap = () => (app.wrongCounts[subj().key] || (app.wrongCounts[subj().key] = {}));
+// 错题/收藏训练：这两个筛选下，已答过的题允许重新作答（覆盖原答案），答错累计次数
+const redoMode = () => !(app.mode === "exam" && app.exam) && (app.filter === "wrong" || app.filter === "star");
 
 function poolIds(){
   // 当前科目下按顺序（可打乱）的 id 列表
@@ -657,6 +666,19 @@ function shuffle(a){
   return b;
 }
 const byId = id => items().find(q => key(q) === id);  // id 为稳定题号（qid）
+
+// 旧数据迁移：练习记录里已是「答错」状态、但还没有次数记录的题，先记 1 次
+function seedWrong(){
+  DATA.subjects.forEach(s => {
+    const wm = app.wrongCounts[s.key] || (app.wrongCounts[s.key] = {});
+    const ans = app.answers[s.key] || {};
+    s.items.forEach(q => {
+      const k = String(q.qid != null ? q.qid : q.id);
+      const p = ans[k];
+      if(p && q.a && q.a.length && !isRight(q, p) && wm[k] == null) wm[k] = 1;
+    });
+  });
+}
 
 /* ---------------- 题型（single / multi / tf / blank）---------------- */
 const qtype = q => q.ty || "single";
@@ -708,7 +730,8 @@ function matchPick(q, inExam){
   const k = key(q);
   const blank = ".".repeat((q.L || []).length);
   if(inExam) return app.exam.answers[k] || blank;
-  return ansMap()[k] || draft[k] || blank;
+  // 训练模式重新编辑时 draft 优先，其次才是已提交的作答
+  return draft[k] != null ? draft[k] : (ansMap()[k] || blank);
 }
 function matchText(s){
   return String(s == null ? "" : s).split("").map((c, i) => c === "." ? "-" : (i + 1) + "→" + c).join("  ");
@@ -892,6 +915,9 @@ function renderPalette(){
     const wanted = cellClass(q, id, i, app.pos);
     if(b.textContent !== String(i + 1)) b.textContent = String(i + 1);
     if(b.className !== wanted) b.className = wanted;
+    const _wc = wrongMap()[id] || 0;
+    const _tip = "题号 " + qno(q) + " · 第 " + (i + 1) + " 题" + (_wc ? " · 已答错 " + _wc + " 次" : "");
+    if(b.title !== _tip) b.title = _tip;
     b.onclick = () => goTo(i);
   }
   g.dataset.cur = String(list[app.pos] ?? "");
@@ -924,7 +950,9 @@ function renderQuestion(){
   if(!q){
     $("qNo").textContent = "–";
     const _qs = $("qSeq"); if(_qs) _qs.textContent = "–";
-    $("qText").textContent = app.filter === "wrong" ? "这里没有错题 🎉" : (app.search ? "没有匹配的题目" : "暂无题目");
+    $("qText").textContent = app.filter === "wrong"
+      ? "错题本清空了，没有错题 🎉"
+      : (app.filter === "star" ? "还没有收藏题，点「☆ 收藏」把想复习的题收进来" : (app.search ? "没有匹配的题目" : "暂无题目"));
     $("qBadges").innerHTML = ""; $("src").innerHTML = "";
     $("prev").disabled = true; $("next").disabled = true;
     $("btnStar").disabled = true;
@@ -936,8 +964,11 @@ function renderQuestion(){
 
   const inExam = app.mode === "exam" && app.exam;
   const tyQ = qtype(q);
+  const redo = redoMode();   // 错题/收藏训练：已答过的题可重新作答
+  // 训练模式下多选/配对重新勾选中的暂存草稿优先于旧答案
+  const editingDraft = !inExam && (tyQ === "multi" || tyQ === "match") && draft[key(q)] != null;
   // 多选/配对未提交时用 draft 暂存；其余用正式作答
-  const pick = ((tyQ === "multi" || tyQ === "match") && !ansMap()[key(q)])
+  const pick = (editingDraft || (!inExam && (tyQ === "multi" || tyQ === "match") && !ansMap()[key(q)]))
     ? (inExam ? app.exam.answers[key(q)] : draft[key(q)])
     : (inExam ? app.exam.answers[key(q)] : ansMap()[key(q)]);
   const graded = q.a.length > 0;
@@ -963,6 +994,8 @@ function renderQuestion(){
   if(q.sub === "descriptive") badges.push('<span class="badge essay">描述题</span>');
   if(q.sub === "essay") badges.push('<span class="badge essay">论述题</span>');
   if(q.sub === "long") badges.push('<span class="badge essay">长答题</span>');
+  const _wrongN = wrongMap()[key(q)] || 0;
+  if(_wrongN > 0) badges.push('<span class="badge bad">❌ 累计答错 ' + _wrongN + " 次</span>");
   if(starMap()[key(q)]) badges.push('<span class="badge star">★ 已收藏</span>');
   q.src.forEach(s => badges.push('<span class="badge">' + esc(s) + "</span>"));
   $("qBadges").innerHTML = badges.join("");
@@ -974,7 +1007,7 @@ function renderQuestion(){
     // 配对题：每个左侧项配一个下拉选右侧项，全部选完提交
     const wrap = document.createElement("div");
     wrap.className = "match-wrap";
-    const committed = !inExam && !!ansMap()[key(q)];
+    const committed = !inExam && !!ansMap()[key(q)] && !redo && !editingDraft;
     const cur = String(mp || ".".repeat(q.L.length)).split("");
     q.L.forEach((left, i) => {
       const row = document.createElement("div");
@@ -1044,7 +1077,7 @@ function renderQuestion(){
     };
     wrap.appendChild(toggle);
     wrap.appendChild(ansBox);
-    const committed = !inExam && !!ansMap()[key(q)];
+    const committed = !inExam && !!ansMap()[key(q)] && !redo;
     const rate = document.createElement("div");
     rate.className = "essay-rate";
     rate.innerHTML = '<span class="lbl">对照答案后自评：</span>';
@@ -1064,7 +1097,7 @@ function renderQuestion(){
     // 填空题：文本输入框 + 提交按钮（nb>1 为多空题，逐空一个输入框）
     const wrap = document.createElement("div");
     wrap.className = "blank-wrap";
-    const locked = !inExam && !!ansMap()[key(q)];
+    const locked = !inExam && !!ansMap()[key(q)] && !redo;
     const submit = document.createElement("button");
     submit.className = "btn primary sm";
     submit.textContent = "提交答案";
@@ -1125,8 +1158,9 @@ function renderQuestion(){
       if(inExam){
         // 考试中：单选直接选，多选可切换
         if(!isMulti && picked) btn.classList.add("sel");
-      }else if(ansMap()[key(q)]){
-        btn.disabled = true;
+      }else if(ansMap()[key(q)] && !editingDraft){
+        // 错题/收藏训练模式下不锁定，点选项即可重新作答（仍保留上次对错配色）
+        if(!redo) btn.disabled = true;
         if(graded){
           if(isMulti){
             if(q.a.indexOf(letter) >= 0) btn.classList.add("good");
@@ -1143,20 +1177,24 @@ function renderQuestion(){
     if(isMulti){
       const hint = document.createElement("div");
       hint.className = "multi-hint";
-      const locked = !inExam && !!ansMap()[key(q)];
+      const locked = !inExam && !!ansMap()[key(q)] && !redo;
       hint.textContent = locked ? "多选题 · 已提交" : "多选题 · 可多选，选好后点「提交多选」";
       optsBox.appendChild(hint);
       if(!locked){
         const submit = document.createElement("button");
         submit.className = "btn primary sm multi-submit";
         submit.textContent = "提交多选";
-        submit.onclick = () => { const p = String(inExam ? (app.exam.answers[key(q)] || "") : (draft[key(q)] || "")); if(p) choose(p); };
+        submit.onclick = () => {
+          const p = String(inExam ? (app.exam.answers[key(q)] || "")
+            : (draft[key(q)] != null ? draft[key(q)] : ((redo && ansMap()[key(q)]) || "")));
+          if(p) choose(p);
+        };
         optsBox.appendChild(submit);
       }
     }
   }
 
-  const committed = inExam ? !!app.exam.answers[key(q)] : !!ansMap()[key(q)];
+  const committed = inExam ? !!app.exam.answers[key(q)] : (!!ansMap()[key(q)] && !editingDraft);
   if(pick && reveal && committed){
     if(qtype(q) === "essay"){
       if(pick === "ok"){
@@ -1164,25 +1202,33 @@ function renderQuestion(){
         fb.innerHTML = "✅ 已标记掌握。简答题靠自评，记得用自己的话复述要点。";
       }else{
         fb.className = "feedback bad show";
-        fb.innerHTML = "📌 已标记需复习。参考答案已展开，建议对照代码和讲解再过一遍。";
+        fb.innerHTML = "📌 已标记需复习。参考答案已展开，建议对照代码和讲解再过一遍。"
+          + (_wrongN ? "　·　累计需复习 <b>" + _wrongN + "</b> 次" : "");
       }
     }else if(!graded){
       fb.className = "feedback warn show";
       fb.innerHTML = "你选了 <b>" + pick + "</b>。该场考试未公布成绩，平台没有回传标准答案，本题不计入正确率。";
     }else if(isRight(q, pick)){
       fb.className = "feedback ok show";
-      fb.innerHTML = (q.ref ? "回答正确 ✅ 参考答案（非官方）：<b>" : "回答正确 ✅ 正确答案：<b>") + esc(answerText(q)) + "</b>";
+      fb.innerHTML = (q.ref ? "回答正确 ✅ 参考答案（非官方）：<b>" : "回答正确 ✅ 正确答案：<b>") + esc(answerText(q)) + "</b>"
+        + (_wrongN ? "　·　曾答错 <b>" + _wrongN + "</b> 次，已攻克 💪" : "");
     }else{
       fb.className = "feedback bad show";
-      fb.innerHTML = "回答错误 ❌ 你的作答：<b>" + esc(userText(q, pick)) + "</b>，" + (q.ref ? "参考答案（非官方）是 <b>" : "正确答案是 <b>") + esc(answerText(q)) + "</b>";
+      fb.innerHTML = "回答错误 ❌ 你的作答：<b>" + esc(userText(q, pick)) + "</b>，" + (q.ref ? "参考答案（非官方）是 <b>" : "正确答案是 <b>") + esc(answerText(q)) + "</b>"
+        + (_wrongN ? "　·　累计答错 <b>" + _wrongN + "</b> 次" : "");
     }
-    if(!inExam){
-      const redo = document.createElement("button");
-      redo.className = "btn sm";
-      redo.style.marginLeft = "10px";
-      redo.textContent = "重做本题";
-      redo.onclick = () => { delete ansMap()[key(q)]; save(); renderAllAndKeep(); toast("已重置本题"); };
-      fb.appendChild(redo);
+    if(!inExam && !redo){
+      const redoBtn = document.createElement("button");
+      redoBtn.className = "btn sm";
+      redoBtn.style.marginLeft = "10px";
+      redoBtn.textContent = "重做本题";
+      redoBtn.onclick = () => { delete ansMap()[key(q)]; save(); renderAllAndKeep(); toast("已重置本题"); };
+      fb.appendChild(redoBtn);
+    }else if(redo){
+      const note = document.createElement("span");
+      note.style.marginLeft = "10px"; note.style.fontSize = "12px"; note.style.opacity = ".85";
+      note.textContent = "🔁 训练模式：直接重新作答即可，答错次数会累计";
+      fb.appendChild(note);
     }
   }else if(pick && inExam){
     fb.className = "feedback info show";
@@ -1225,6 +1271,10 @@ function renderModeUI(){
   $("btnMode").classList.toggle("danger", !!inExam);
   if(inExam) startTimer(); else stopTimer();
   $("btnSubmit").textContent = (app.exam && app.exam.submitted) ? "查看本次成绩" : "交卷并查看成绩";
+  $("drillWrong").textContent = app.filter === "wrong" ? "✕ 退出错题训练" : "✍ 刷错题";
+  $("drillStar").textContent = app.filter === "star" ? "✕ 退出收藏训练" : "★ 刷收藏题";
+  $("drillWrong").classList.toggle("primary", !inExam && app.filter === "wrong");
+  $("drillStar").classList.toggle("primary", !inExam && app.filter === "star");
 }
 
 function renderAll(){
@@ -1252,7 +1302,8 @@ function choose(val){
   // 多选题：点单个字母 = 切换暂存（不提交）；提交按钮传入整串字母 = 锁定
   if(ty === "multi" && val.length === 1 && LETTERS.indexOf(val) >= 0){
     const store = inExam ? app.exam.answers : draft;
-    let cur = String(store[k] || "");
+    // 训练模式重做已提交的多选题：从上次作答继续勾选
+    let cur = (!inExam && draft[k] == null && ansMap()[k]) ? String(ansMap()[k]) : String(store[k] || "");
     if(cur.indexOf(val) >= 0) cur = cur.split("").filter(c => c !== val).join("");
     else cur = (cur + val).split("").sort().join("");
     store[k] = cur;
@@ -1265,19 +1316,35 @@ function choose(val){
     app.exam.answers[k] = val;
     save(); renderAllAndKeep(); return;
   }
-  if(ansMap()[k]) return;
+  const redo = redoMode();
+  if(ansMap()[k] && !redo) return;
   ansMap()[k] = val;
   delete draft[k];
+  const ok = q.a.length > 0 && isRight(q, val);
+  // 每次答错累计一次（错题训练里重做再错也会继续累加）
+  if(q.a.length > 0 && !ok){
+    const wm = wrongMap();
+    wm[k] = (wm[k] || 0) + 1;
+  }
   save();
   renderAllAndKeep();
-  const list = currentList();
-  if(app.autoNext && app.pos < list.length - 1){
-    const ok = q.a.length && isRight(q, val);
-    // 答对：短暂停顿后自动跳下一题；答错：停在本页，等你看解析/手动「下一题」
-    if(ok){
-      clearTimeout(autoNextId);
-      autoNextId = setTimeout(() => { app.pos++; renderAllAndKeep(); }, 320);
-    }
+  if(ok && redo && app.filter === "wrong"){
+    // 错题训练把错题刷对了：本题自动移出错题本
+    const nl = currentList();
+    if(app.pos > nl.length - 1){ app.pos = Math.max(0, nl.length - 1); renderAllAndKeep(); }
+    toast("答对了，已移出错题本 🎉");
+  }
+  // 答对：短暂停顿后自动跳下一题；答错：停在本页，等你看解析/手动「下一题」
+  clearTimeout(autoNextId);
+  if(app.autoNext && ok){
+    autoNextId = setTimeout(() => {
+      const list = currentList();
+      const idx = list.indexOf(k);
+      if(idx < 0) return;                        // 已移出当前列表（错题刷对），原位即下一题
+      if(idx >= list.length - 1) return;         // 已是最后一题
+      app.pos = idx + 1;
+      renderAllAndKeep();
+    }, 320);
   }
 }
 
@@ -1298,10 +1365,24 @@ $("shuffle").onclick = () => {
   app.pos = 0; save(); renderAll(); toast(app.shuffled[s.key] ? "已打乱" : "已恢复原顺序");
 };
 
-$("wrongOnly").onclick = () => {
-  app.filter = app.filter === "wrong" ? "all" : "wrong";
-  app.pos = 0; renderAll();
-};
+/* 错题训练 / 收藏题训练：进入对应筛选；这两类列表里已答过的题可以反复重做，答错累计次数 */
+function startDrill(type){
+  clearTimeout(autoNextId);
+  const isW = type === "wrong", name = isW ? "错题" : "收藏题";
+  if(app.mode === "exam" && app.exam){ toast("模拟考试中，交卷后再刷" + name); return; }
+  if(app.filter === type){ app.filter = "all"; app.pos = 0; renderAll(); toast("已退出" + name + "训练"); return; }
+  const ids = poolIds().filter(id => {
+    if(isW){ const q = byId(id); const p = ansMap()[id]; return q.a.length && p && !isRight(q, p); }
+    return !!starMap()[id];
+  });
+  if(!ids.length){ toast(isW ? "暂时没有错题，继续加油 💪" : "还没有收藏题，点「☆ 收藏」把想复习的题收进来"); return; }
+  app.filter = type; app.pos = 0; app.search = "";
+  $("search").value = "";
+  renderAll();
+  toast(name + "训练：共 " + ids.length + " 题" + (isW ? "，答对自动移出，答错累计次数" : "，可反复重做"));
+}
+$("drillWrong").onclick = () => startDrill("wrong");
+$("drillStar").onclick = () => startDrill("star");
 
 /* 一键跳到下一道未刷题：从当前题往后找（找不到就绕回开头）；
  * 若当前筛选/搜索把未刷题藏起来了（做错、收藏或搜索不匹配），先自动放宽到「全部」并清空搜索 */
@@ -1334,9 +1415,11 @@ $("autoToggle").onclick = () => {
 };
 
 $("reset").onclick = () => {
-  if(!confirm("清空「" + subj().label + "」的作答与收藏记录？")) return;
+  if(!confirm("清空「" + subj().label + "」的作答、错题次数与收藏记录？")) return;
   delete app.answers[subj().key];
   delete app.stars[subj().key];
+  delete app.wrongCounts[subj().key];
+  app.filter = "all";
   app.pos = 0; save(); renderAll(); toast("已清空");
 };
 
@@ -1392,9 +1475,14 @@ $("btnSubmit").onclick = () => {
   if(unanswered && !confirm("还有 " + unanswered + " 题未作答，确定交卷？")) return;
   app.exam.submitted = true;
   app.exam.finishedAt = Date.now();
-  // 写入练习记录（仅覆盖未做过的题，避免覆盖历史作答）
-  const ans = ansMap();
-  app.exam.ids.forEach(id => { if(!ans[id] && app.exam.answers[id]) ans[id] = app.exam.answers[id]; });
+  // 写入练习记录（仅覆盖未做过的题，避免覆盖历史作答），并累计本次考试答错的次数
+  const ans = ansMap(), wm = wrongMap();
+  app.exam.ids.forEach(id => {
+    const p = app.exam.answers[id];
+    if(!ans[id] && p) ans[id] = p;
+    const q = byId(id);
+    if(p && q && q.a.length && !isRight(q, p)) wm[id] = (wm[id] || 0) + 1;
+  });
   save(); stopTimer(); showReport(); renderAll();
 };
 
@@ -1472,6 +1560,7 @@ function openStats(){
   $("kDone").textContent = done;
   $("kRate").textContent = graded ? Math.round(right / graded * 100) + "%" : "—";
   $("kWrong").textContent = wrong;
+  $("kWrongTotal").textContent = ids.reduce((sum, id) => sum + (wrongMap()[id] || 0), 0);
   $("kStar").textContent = ids.filter(id => starMap()[id]).length;
   $("statsSub").textContent = subj().label + " · 共 " + ids.length + " 题";
 
@@ -1483,11 +1572,13 @@ function openStats(){
   }).join("");
   $("srcTable").innerHTML = "<tr><th>来源考试</th><th>已答/题数</th><th>正确率</th><th></th></tr>" + rows;
 
-  const wrongs = ids.map(id => ({ q: byId(id), p: ans[id] }))
-    .filter(x => x.q.a.length && x.p && !isRight(x.q, x.p));
+  const wm = wrongMap();
+  const wrongs = ids.map((id, i) => ({ q: byId(id), p: ans[id], n: wm[id] || 0, i }))
+    .filter(x => x.q.a.length && x.p && !isRight(x.q, x.p))
+    .sort((a, b) => (b.n - a.n) || (a.i - b.i));
   $("wrongList").innerHTML = wrongs.length
-    ? wrongs.slice(0, 50).map(({q, p}) => {
-        return '<div class="review-item"><div class="t">' + esc(q.t) + '</div>'
+    ? wrongs.slice(0, 50).map(({q, p, n}) => {
+        return '<div class="review-item"><div class="t">' + esc(q.t) + (n ? ' <span class="badge bad">答错 ' + n + " 次</span>" : "") + '</div>'
           + '<div class="m">你选 <span class="w">' + esc(userText(q, p)) + '</span> · 正确 <span class="r">' + esc(answerText(q)) + "</span></div></div>";
       }).join("") + (wrongs.length > 50 ? '<div class="empty">仅显示前 50 条，可用「导出错题」获取全部</div>' : "")
     : '<div class="empty">还没有错题，继续加油</div>';
@@ -1496,7 +1587,8 @@ function openStats(){
 }
 $("btnStats").onclick = openStats;
 $("statsClose").onclick = () => closeOverlay($("statsOverlay"));
-$("btnPracticeWrong").onclick = () => { closeOverlay($("statsOverlay")); clearTimeout(autoNextId); app.filter = "wrong"; app.pos = 0; renderAll(); };
+$("btnPracticeWrong").onclick = () => { closeOverlay($("statsOverlay")); clearTimeout(autoNextId); app.filter = "wrong"; app.pos = 0; app.search = ""; $("search").value = ""; renderAll(); };
+$("btnPracticeStar").onclick = () => { closeOverlay($("statsOverlay")); clearTimeout(autoNextId); app.filter = "star"; app.pos = 0; app.search = ""; $("search").value = ""; renderAll(); };
 
 /* ---------------- 导出 / 导入 ---------------- */
 function download(name, text, type){
@@ -1510,7 +1602,7 @@ function download(name, text, type){
 
 $("btnExport").onclick = () => {
   download("niit-quiz-progress.json", JSON.stringify({
-    answers: app.answers, stars: app.stars, exportedAt: new Date().toISOString()
+    answers: app.answers, stars: app.stars, wrongCounts: app.wrongCounts, exportedAt: new Date().toISOString()
   }, null, 2), "application/json");
   toast("进度已导出");
 };
@@ -1523,7 +1615,8 @@ $("btnExportWrong").onclick = () => {
     if(!q.a.length || !p || isRight(q, p)) return;
     lines.push("## " + q.t + "\n");
     q.o.forEach((o, i) => lines.push("- " + LETTERS[i] + ". " + o));
-    lines.push("\n**我的作答**：" + userText(q, p) + "　**正确答案**：" + answerText(q));
+    const wn = wrongMap()[id] || 0;
+    lines.push("\n**我的作答**：" + userText(q, p) + "　**正确答案**：" + answerText(q) + (wn ? "　**累计答错**：" + wn + " 次" : ""));
     lines.push("**来源**：" + q.src.join("；") + "\n");
   });
   download("错题-" + subj().label + ".md", lines.join("\n"), "text/markdown;charset=utf-8");
@@ -1546,6 +1639,14 @@ $("importFile").addEventListener("change", async e => {
         app.stars[k] = Object.assign({}, d.stars[k], app.stars[k] || {});
       });
     }
+    if(d.wrongCounts){
+      Object.keys(d.wrongCounts).forEach(k => {
+        const src = d.wrongCounts[k] || {};
+        const dst = app.wrongCounts[k] || (app.wrongCounts[k] = {});
+        Object.keys(src).forEach(qid => { dst[qid] = Math.max(dst[qid] || 0, Number(src[qid]) || 0); });
+      });
+    }
+    seedWrong();
     save(); clearTimeout(autoNextId); renderAll(); toast("进度已合并导入");
   }catch(err){ toast("导入失败：文件格式不正确"); }
   e.target.value = "";
@@ -1599,6 +1700,7 @@ document.addEventListener("keydown", e => {
 
 /* ---------------- boot ---------------- */
 load();
+seedWrong();
 document.documentElement.dataset.theme = app.theme;
 document.documentElement.style.setProperty("--fs", app.fs + "px");
 app.subject = Math.min(app.subject, DATA.subjects.length - 1);
