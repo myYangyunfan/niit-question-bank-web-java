@@ -281,7 +281,7 @@
   .panel:hover{box-shadow:var(--shadow-lift)}
 
   /* 题干下方的操作台（原侧栏面板移入题目卡） */
-  .ops-panel{margin:14px 22px 0;padding:12px 14px;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;box-shadow:none}
+  .ops-panel{margin:0 22px 18px;padding:12px 14px;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;box-shadow:none}
   .ops-panel:hover{box-shadow:none}
   .ops-panel h3{margin:0 0 8px}
   .ops-panel .paper-spec{margin-top:0}
@@ -315,7 +315,7 @@
     .opt{padding:11px 12px}
     .q-foot{padding:12px 14px 15px}
     .feedback{margin:12px 14px 0}
-    .ops-panel{margin:12px 14px 0;padding:11px 12px}
+    .ops-panel{margin:0 14px 16px;padding:11px 12px}
     .search input{width:100%}
     .search{flex:1 1 100%}
     .toolbar{gap:8px}
@@ -473,6 +473,15 @@
         <div class="options" id="opts"></div>
         <div class="feedback" id="fb"></div>
 
+        <div class="q-foot">
+          <div class="src" id="src"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn" id="btnStar">☆ 收藏</button>
+            <button class="btn" id="prev">← 上一题</button>
+            <button class="btn primary" id="next">下一题 →</button>
+          </div>
+        </div>
+
         <div class="panel ops-panel" id="opsPanel">
           <h3>操作</h3>
           <div id="paperSpec" class="paper-spec"></div>
@@ -489,15 +498,6 @@
             <span class="kbd">←</span> <span class="kbd">→</span> 切题 · <span class="kbd">F</span> 收藏 · <span class="kbd">Enter</span> 下一题
             <br><span class="kbd">C</span> 复制题目 · <span class="kbd">D</span> 豆包搜题 · <span class="kbd">S</span> DeepSeek
           </p>
-        </div>
-
-        <div class="q-foot">
-          <div class="src" id="src"></div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <button class="btn" id="btnStar">☆ 收藏</button>
-            <button class="btn" id="prev">← 上一题</button>
-            <button class="btn primary" id="next">下一题 →</button>
-          </div>
         </div>
       </div>
     </main>
