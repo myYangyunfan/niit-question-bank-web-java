@@ -72,6 +72,7 @@
   .q-head{display:flex;gap:12px;align-items:flex-start;padding:20px 22px 0}
   .q-no{flex:0 0 auto;min-width:38px;height:34px;padding:0 10px;border-radius:10px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
   .q-body{flex:1;min-width:0}
+  .q-seq{font-size:11.5px;color:var(--ink-3);font-weight:600;letter-spacing:.02em;margin-bottom:3px;min-height:16px}
   .q-text{font-size:var(--fs,16px);font-weight:600;word-break:break-word}
   .q-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
   .q-action{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink-2);font-family:inherit;font-size:12px;font-weight:600;line-height:1.4;cursor:pointer;transition:transform .16s var(--ease),border-color .18s,color .18s,background .18s,box-shadow .18s}
@@ -459,6 +460,7 @@
         <div class="q-head">
           <div class="q-no" id="qNo">1</div>
           <div class="q-body">
+            <div class="q-seq" id="qSeq"></div>
             <div class="q-text" id="qText">加载中…</div>
             <div class="q-actions">
               <button class="q-action" id="btnCopyQ" title="复制本题题干、选项与参考答案"><span class="ic">⧉</span>复制题目</button>
@@ -629,6 +631,8 @@ const $ = id => document.getElementById(id);
 const subj = () => DATA.subjects[app.subject];
 const items = () => subj().items;
 const key = q => String(q.qid != null ? q.qid : q.id);
+// 显示用题号：全站统一用稳定 ID（qid，如 57637 / pred-web-237），与答题卡 data-id、底部「题目 ID」一致
+const qno = q => (q.qid != null ? q.qid : q.id);
 const ansMap = () => (app.answers[subj().key] || (app.answers[subj().key] = {}));
 const starMap = () => (app.stars[subj().key] || (app.stars[subj().key] = {}));
 
@@ -652,7 +656,7 @@ function shuffle(a){
   for(let i = b.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
   return b;
 }
-const byId = id => items().find(q => key(q) === id);
+const byId = id => items().find(q => key(q) === id);  // id 为稳定题号（qid）
 
 /* ---------------- 题型（single / multi / tf / blank）---------------- */
 const qtype = q => q.ty || "single";
@@ -919,6 +923,7 @@ function renderQuestion(){
 
   if(!q){
     $("qNo").textContent = "–";
+    const _qs = $("qSeq"); if(_qs) _qs.textContent = "–";
     $("qText").textContent = app.filter === "wrong" ? "这里没有错题 🎉" : (app.search ? "没有匹配的题目" : "暂无题目");
     $("qBadges").innerHTML = ""; $("src").innerHTML = "";
     $("prev").disabled = true; $("next").disabled = true;
@@ -939,7 +944,14 @@ function renderQuestion(){
   const reveal = !inExam || (app.exam && app.exam.submitted);   // 交卷后展示答案
   const mp = tyQ === "match" ? matchPick(q, !!inExam) : null;
 
-  $("qNo").textContent = q.id;
+  // 题号统一按稳定 qid 显示；旁边附「第 n / 总数」顺序号，避免与答题卡序号混淆
+  const _list = currentList();
+  const _pos = _list.indexOf(key(q));
+  const _no = String(qno(q));
+  $("qNo").textContent = _no;
+  $("qNo").title = "题号 " + _no + "（稳定 ID，与答题卡序号无关）" + (_pos >= 0 ? " · 第 " + (_pos + 1) + " / " + _list.length + " 题" : "");
+  const _qseq = $("qSeq");
+  if(_qseq) _qseq.textContent = _pos >= 0 ? ("第 " + (_pos + 1) + " / " + _list.length + " 题") : "";
   $("qText").textContent = q.t;
 
   const badges = [];
@@ -1612,7 +1624,7 @@ function questionText(q, mode){
   const graded = q.a.length > 0;
   const lines = [];
 
-  if(mode !== "search") lines.push("【" + subj().label + " · 第 " + q.id + " 题 · " + (TYPE_CN[ty] || "题目") + "】");
+  if(mode !== "search") lines.push("【" + subj().label + " · 题号 " + qno(q) + " · " + (TYPE_CN[ty] || "题目") + "】");
   else lines.push("请回答下面这道" + subj().label + "考试题（" + (TYPE_CN[ty] || "题目") + "）。");
 
   lines.push("");
