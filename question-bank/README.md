@@ -23,12 +23,12 @@
 | 文件 | 内容 |
 | :--- | :--- |
 | [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**题型完全对齐考试题型图**：单选/填空/判断/配对/简答〔描述·论述·长答〕，无多选题；填空题支持多空题逐空判分；模拟考试按图组卷计分；题目卡顶部有**复制题目**、**✦ 豆包搜题**、**◈ DeepSeek** 按钮） |
-| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 152 预测 + 195 教师 = 407 题） |
-| [web-question-bank.md](web-question-bank.md) | Web 题库（45 真题 + 166 预测 + 129 教师 = 340 题） |
+| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 174 预测 + 195 教师 = 429 题） |
+| [web-question-bank.md](web-question-bank.md) | Web 题库（45 真题 + 225 预测 + 129 教师 = 399 题） |
 | [java-question-bank.json](java-question-bank.json) | Java 结构化数据 |
 | [web-question-bank.json](web-question-bank.json) | Web 结构化数据 |
 | [teacher-questions.json](teacher-questions.json) | **324 道教师原题源数据**（docx 176 + 两份 Java 复习 PDF 111 + Java OOP 主观题 16 + Web 复习 PDF 21 题，去重后带标准答案，可编辑后再重建） |
-| [predicted-questions.json](predicted-questions.json) | **318 道英文预测题源数据**（Java 152 + Web 166；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
+| [predicted-questions.json](predicted-questions.json) | **399 道英文预测题源数据**（Java 174 + Web 225；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
 | [PPT考点全解析.md](PPT考点全解析.md) | 17 个课件的考点解析 + 题号映射 |
 | [niit搜题助手/](niit搜题助手/) | Chrome/Edge 扩展（**合并版，推荐**）：点「✦ 豆包搜题」或「◈ DeepSeek」→ 优先复用已打开的对应站点标签页，自动填入题目并发送，不再每道题新开窗口（见 [安装说明](niit搜题助手/安装说明.md)） |
 | [豆包搜题助手/](豆包搜题助手/) | ⚠️ 旧版独立扩展（已被 `niit搜题助手/` 合并版替代）：装好后点「✦ 豆包搜题」→ 豆包页面自动填入题目并发送（见 [安装说明](豆包搜题助手/安装说明.md)） |
@@ -59,7 +59,7 @@
   - 去重口径：题干归一化精确匹配 + 前 10 词前缀 + Jaccard ≥0.82；9 道高相似题人工复核确认为真重复，无漏删
   - 简答题在刷题页为「折叠参考答案 + 掌握/需复习自评」模式；参考答案含中文讲解与代码块，已处理 `</script>` 转义避免破坏页面
   - **题型对齐考试图**：模拟考试按试卷结构组卷——Java：单选20×2 + 填空5×2 + 判断6×2 + 配对6×2 + 描述5×2 + 论述4×5；Web：单选20×2 + 填空5×2 + 判断5×2 + 配对5×2 + 长答6×5。配对题下拉选择左右映射、按位判分；简答按自评计分
-  - 合计题库：**Java 407 / Web 340（共 747 题）**；源数据见 `teacher-questions.json` + `predicted-questions.json`
+  - 合计题库：**Java 429 / Web 399（共 828 题）**；源数据见 `teacher-questions.json` + `predicted-questions.json`
   - 重建命令：编辑源数据后依次跑 `scripts/build_bank_v2.py` + `scripts/add_predictions.py`（两者均幂等）
   - ⚠️ Java 文档注明 11.06、12.04 试卷未开放回顾，教师题可能不含最新考法
 - **并入 Java 复习 PDF（2026-12-17 追加）**：`java/Java Review - Fill in the blanks - for Final Exam.pdf`（64 题）与 `java/Java Review Questions - True or False.pdf`（49 题），均为**带官方答案**的教师复习题
@@ -82,3 +82,16 @@
 1. 「官方答案」取自平台答卷接口的 `answers` 字段；未公布成绩的场次该字段为空，题库中明确标注「暂无官方答案」，未自行编造。
 2. 「我的作答」来自 `userAnswers`，仅本人参加过的场次有值。各场选项顺序可能不同，作答字母仅对应所在场的选项顺序。
 3. 未公布成绩的 Java 场次（10 月、11 月）题目来自本人实际作答的试卷，题干与选项均为原题，可用于练习，只是无标准答案可判分。
+- **题型缺口补题（2026-12-19）**：按「各题型还能加什么」的评估结论补预测题 **81 道**（Web +58 / Java +23）→ 预测题 318 → **399**，全库 747 → **828**（Java 429 + Web 399）
+  - Web 填空 +18：HTML5 语义标签（`nav`/`article`/`header`/`footer`/`main`）、CSS `display`/`position`/盒模型、JS `===`/`==`/`const`/`typeof`、Vue `v-bind`/`v-if`/`v-show`、jQuery `fadeOut` —— 此前 Web 填空 18 道几乎全在 Vue，HTML/CSS/JS 是空白
+  - Web 单选 +13：Ch3 表格（`<caption>`/`border-collapse`/`border-spacing`/caption 位置）、Ch5 jQuery（`on()`/`$.get()`/`fadeTo()`/选择器/`<select>`/`<option value>`）、Ch6 响应式（viewport/媒体查询/`rem`/`vw`）
+  - Web 判断 +10：`v-show`/`v-model`/`.lazy`、`display:none`/`visibility:hidden`、`let`/`const`/`var`/`===`/`typeof null`/media query
+  - Web 配对 +5：CSS 盒模型、Vue 生命周期、jQuery 方法、响应式设计概念
+  - Web 长答 +13（此前 19 道长答全是教师题、0 预测题）：Vue 组件通信/生命周期、`v-if` vs `v-show`、SPA 路由 hash vs history、事件冒泡与委托、防抖节流、`var/let/const`、盒模型、jQuery vs 原生 DOM、响应式、待办清单、HTML5、CSS 优先级
+  - Java 单选 +8（Ch3 薄弱章）：运算符优先级/整数除法/取余/位运算/三元/逻辑优先级/字符串拼接/`charAt`
+  - Java 判断 +10：`static` 无 `this`、接口 default/static、单继承、`var` 不可换类型、`switch` default 可选、`throws`、`super`、`String` 不可变、`HashMap` 键唯一、`ArrayList`
+  - Java 配对 +2：String 家族 + `LocalDate`、集合 `add/get/remove/put`
+  - Java 论述 +2：`Comparable` vs `Comparator`、`Thread` vs `Runnable`
+  - 脚本 `scripts/add_topup_predictions.py`（幂等，按归一化题干去重）；备份 `_backup/predicted-questions.before-topup.json`
+  - 审计：全库 828 题自判 828/828；结构审计仅 1 条已知误报（Java 57511 `.jav/.JAVA/.class/.java`）；同题干异答案 0；新增题严格结构（single 四选项、tf 选项 True/False、match 4↔4 且答案不重复、essay 答案非空）0 问题
+  - 已知取舍：新增单选/判断大多答案偏 A，用刷题页「选项打乱」抵消位置偏差

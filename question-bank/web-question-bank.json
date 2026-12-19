@@ -26,7 +26,7 @@
       "publish": true
     }
   ],
-  "count": 340,
+  "count": 399,
   "questions": [
     {
       "index": 1,
@@ -4717,6 +4717,1052 @@
     },
     {
       "index": 212,
+      "title": "Which HTML5 semantic tag defines navigation links? (Type one word, no brackets)",
+      "options": {},
+      "answer": [
+        "nav"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1 补盲区",
+      "reason": "HTML5 语义标签",
+      "predicted": true
+    },
+    {
+      "index": 213,
+      "title": "Which HTML5 semantic tag defines independent, self-contained content? (Type one word, no brackets)",
+      "options": {},
+      "answer": [
+        "article"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1 补盲区",
+      "reason": "HTML5 语义标签",
+      "predicted": true
+    },
+    {
+      "index": 214,
+      "title": "Which HTML5 semantic tag defines a self-contained item such as a blog post? (Type one word, no brackets)",
+      "options": {},
+      "answer": [
+        "article"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1 补盲区",
+      "reason": "补同类问法",
+      "predicted": true
+    },
+    {
+      "index": 215,
+      "title": "Which HTML5 semantic tag defines introductory content or a group of navigational aids? (Type one word, no brackets)",
+      "options": {},
+      "answer": [
+        "header"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1 补盲区",
+      "reason": "HTML5 语义标签",
+      "predicted": true
+    },
+    {
+      "index": 216,
+      "title": "Which HTML5 semantic tag defines footer content such as author or copyright? (Type one word, no brackets)",
+      "options": {},
+      "answer": [
+        "footer"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1 补盲区",
+      "reason": "HTML5 语义标签",
+      "predicted": true
+    },
+    {
+      "index": 217,
+      "title": "Which HTML5 semantic tag defines the main content of a document? (Type one word, no brackets)",
+      "options": {},
+      "answer": [
+        "main"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch1 补盲区",
+      "reason": "HTML5 语义标签",
+      "predicted": true
+    },
+    {
+      "index": 218,
+      "title": "Which CSS property specifies the type of box an element generates (e.g. block, inline, flex)? (Type one word)",
+      "options": {},
+      "answer": [
+        "display"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch2 补盲区",
+      "reason": "CSS 显示属性",
+      "predicted": true
+    },
+    {
+      "index": 219,
+      "title": "Which CSS property sets the positioning method of an element (static, relative, absolute, fixed)? (Type one word)",
+      "options": {},
+      "answer": [
+        "position"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch2 补盲区",
+      "reason": "CSS 定位",
+      "predicted": true
+    },
+    {
+      "index": 220,
+      "title": "Which CSS property sets the space OUTSIDE an element's border? (Type one word)",
+      "options": {},
+      "answer": [
+        "margin"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch2 补盲区",
+      "reason": "盒模型",
+      "predicted": true
+    },
+    {
+      "index": 221,
+      "title": "Which CSS property sets the space INSIDE an element's border? (Type one word)",
+      "options": {},
+      "answer": [
+        "padding"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch2 补盲区",
+      "reason": "盒模型",
+      "predicted": true
+    },
+    {
+      "index": 222,
+      "title": "In JavaScript, which operator checks both value and type equality (strict equality)? (Type the operator, two or three chars)",
+      "options": {},
+      "answer": [
+        "==="
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch4-2 补盲区",
+      "reason": "JS 严格相等",
+      "predicted": true
+    },
+    {
+      "index": 223,
+      "title": "In JavaScript, which operator checks equality after type coercion? (Type the operator)",
+      "options": {},
+      "answer": [
+        "=="
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch4-2 补盲区",
+      "reason": "JS 松散相等",
+      "predicted": true
+    },
+    {
+      "index": 224,
+      "title": "Which JavaScript keyword declares a block-scoped variable whose value cannot be reassigned? (Type one word)",
+      "options": {},
+      "answer": [
+        "const"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch4-2 补盲区",
+      "reason": "let/const/var",
+      "predicted": true
+    },
+    {
+      "index": 225,
+      "title": "Which JavaScript keyword returns the data type of a value, e.g. typeof 5? (Type one word)",
+      "options": {},
+      "answer": [
+        "typeof"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch4-2 补盲区",
+      "reason": "JS 类型检测",
+      "predicted": true
+    },
+    {
+      "index": 226,
+      "title": "Which Vue directive binds an HTML attribute to an expression, e.g. v-bind:href? (Type one word)",
+      "options": {},
+      "answer": [
+        "v-bind"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part1 补盲区",
+      "reason": "Vue 指令",
+      "predicted": true
+    },
+    {
+      "index": 227,
+      "title": "Which Vue directive conditionally renders an element and removes it from the DOM when false? (Type one word)",
+      "options": {},
+      "answer": [
+        "v-if"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part2 补盲区",
+      "reason": "条件渲染",
+      "predicted": true
+    },
+    {
+      "index": 228,
+      "title": "Which Vue directive hides an element with display:none without removing it from the DOM? (Type one word)",
+      "options": {},
+      "answer": [
+        "v-show"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Vue Part2 补盲区",
+      "reason": "条件渲染",
+      "predicted": true
+    },
+    {
+      "index": 229,
+      "title": "Which jQuery method fades elements out to hidden opacity? (Type one word, no parentheses)",
+      "options": {},
+      "answer": [
+        "fadeOut",
+        "fadeOut()"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "blank",
+      "source": "Web Ch5 补盲区",
+      "reason": "jQuery 特效",
+      "predicted": true
+    },
+    {
+      "index": 230,
+      "title": "Which HTML tag defines a table caption shown above the table?",
+      "options": {
+        "A": "<caption>",
+        "B": "<thead>",
+        "C": "<legend>",
+        "D": "<label>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3 薄弱章",
+      "reason": "表格标签",
+      "predicted": true
+    },
+    {
+      "index": 231,
+      "title": "Which CSS property collapses the borders between table cells into a single border?",
+      "options": {
+        "A": "border-collapse",
+        "B": "border-spacing",
+        "C": "border-style",
+        "D": "table-layout"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3 薄弱章",
+      "reason": "表格边框合并",
+      "predicted": true
+    },
+    {
+      "index": 232,
+      "title": "Which CSS property sets the space BETWEEN table cell borders (when not collapsed)?",
+      "options": {
+        "A": "border-spacing",
+        "B": "border-collapse",
+        "C": "padding",
+        "D": "cell-spacing"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3 薄弱章",
+      "reason": "表格间距",
+      "predicted": true
+    },
+    {
+      "index": 233,
+      "title": "By default, where are table captions positioned?",
+      "options": {
+        "A": "Above the table (top)",
+        "B": "Below the table",
+        "C": "Inside the first row",
+        "D": "To the right of the table"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch3 薄弱章",
+      "reason": "caption 默认位置",
+      "predicted": true
+    },
+    {
+      "index": 234,
+      "title": "Which jQuery method is used to attach one or more event handlers to selected elements?",
+      "options": {
+        "A": "on()",
+        "B": "bind()",
+        "C": "attach()",
+        "D": "listen()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5 薄弱章",
+      "reason": "jQuery 事件绑定",
+      "predicted": true
+    },
+    {
+      "index": 235,
+      "title": "Which jQuery method sends an HTTP GET request to load data asynchronously from a server?",
+      "options": {
+        "A": "$.get()",
+        "B": "$.post()",
+        "C": "$.load()",
+        "D": "$.ajaxGet()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5 薄弱章",
+      "reason": "jQuery AJAX",
+      "predicted": true
+    },
+    {
+      "index": 236,
+      "title": "Which jQuery method gradually changes the opacity of the selected elements to a given value?",
+      "options": {
+        "A": "fadeTo()",
+        "B": "fadeIn()",
+        "C": "fadeOut()",
+        "D": "fadeToggle()"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5 薄弱章",
+      "reason": "jQuery 特效",
+      "predicted": true
+    },
+    {
+      "index": 237,
+      "title": "What does the jQuery selector $('.box') select?",
+      "options": {
+        "A": "All elements with class 'box'",
+        "B": "The element with id 'box'",
+        "C": "The first <box> element",
+        "D": "All <box> tags"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5 薄弱章",
+      "reason": "jQuery 选择器",
+      "predicted": true
+    },
+    {
+      "index": 238,
+      "title": "In a responsive design, which meta viewport value lets the page width match the device width?",
+      "options": {
+        "A": "width=device-width",
+        "B": "width=100%",
+        "C": "width=screen",
+        "D": "width=device"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch6 薄弱章",
+      "reason": "响应式设计",
+      "predicted": true
+    },
+    {
+      "index": 239,
+      "title": "What is the main purpose of a CSS media query?",
+      "options": {
+        "A": "Apply styles only when certain device conditions (screen size, orientation) are met",
+        "B": "Load a CSS file faster",
+        "C": "Compress images for mobile",
+        "D": "Hide CSS from search engines"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch6 薄弱章",
+      "reason": "响应式设计",
+      "predicted": true
+    },
+    {
+      "index": 240,
+      "title": "Which CSS unit is relative to the root element's font size?",
+      "options": {
+        "A": "rem",
+        "B": "px",
+        "C": "%",
+        "D": "pt"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch6 薄弱章",
+      "reason": "响应式单位",
+      "predicted": true
+    },
+    {
+      "index": 241,
+      "title": "Which CSS unit is relative to the VIEWPORT width?",
+      "options": {
+        "A": "vw",
+        "B": "em",
+        "C": "rem",
+        "D": "px"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch6 薄弱章",
+      "reason": "响应式单位",
+      "predicted": true
+    },
+    {
+      "index": 242,
+      "title": "v-show keeps the element in the DOM and simply toggles its display CSS property.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part2 补盲区",
+      "reason": "v-show 机制",
+      "predicted": true
+    },
+    {
+      "index": 243,
+      "title": "The v-model directive is used for two-way data binding on form inputs.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue Part1 补盲区",
+      "reason": "v-model",
+      "predicted": true
+    },
+    {
+      "index": 244,
+      "title": "The .lazy modifier of v-model syncs the input with the data on every keystroke.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Vue 补盲区",
+      "reason": ".lazy 是 change 时同步",
+      "predicted": true
+    },
+    {
+      "index": 245,
+      "title": "The CSS property display:none removes the element from the normal document flow.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch2 补盲区",
+      "reason": "display none",
+      "predicted": true
+    },
+    {
+      "index": 246,
+      "title": "The CSS property visibility:hidden still reserves the element's space in the layout.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch2 补盲区",
+      "reason": "visibility hidden",
+      "predicted": true
+    },
+    {
+      "index": 247,
+      "title": "In JavaScript, let and const declarations are block-scoped.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch4-2 补盲区",
+      "reason": "let/const 作用域",
+      "predicted": true
+    },
+    {
+      "index": 248,
+      "title": "In JavaScript, var declarations are block-scoped like let.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch4-2 补盲区",
+      "reason": "var 是函数作用域",
+      "predicted": true
+    },
+    {
+      "index": 249,
+      "title": "In JavaScript, the === operator compares values without performing type conversion.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch4-2 补盲区",
+      "reason": "严格相等",
+      "predicted": true
+    },
+    {
+      "index": 250,
+      "title": "In JavaScript, typeof null returns 'object'.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch4-2 补盲区",
+      "reason": "typeof null 历史遗留",
+      "predicted": true
+    },
+    {
+      "index": 251,
+      "title": "A CSS rule using a media query must always be placed in an external CSS file.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "tf",
+      "source": "Web Ch6 补盲区",
+      "reason": "media query 可放任意位置",
+      "predicted": true
+    },
+    {
+      "index": 252,
+      "title": "Match each Vue lifecycle hook with when it runs.",
+      "options": {},
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "Vue 生命周期配对补盲区",
+      "reason": "Vue 生命周期",
+      "left": [
+        "created",
+        "mounted",
+        "updated",
+        "unmounted"
+      ],
+      "right": [
+        "After the component is destroyed",
+        "After the reactive data is set up",
+        "When the component is inserted into the DOM",
+        "After reactive data causes a re-render"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 253,
+      "title": "Match each jQuery method with its action.",
+      "options": {},
+      "answer": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "Web Ch5 配对补盲区",
+      "reason": "jQuery DOM 操作 + 特效",
+      "left": [
+        "append()",
+        "prepend()",
+        "fadeIn()",
+        "fadeOut()"
+      ],
+      "right": [
+        "Inserts content at the beginning of the selected elements",
+        "Shows matching elements by fading them to opaque",
+        "Inserts content at the end of the selected elements",
+        "Hides matching elements by fading them to transparent"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 254,
+      "title": "Match each responsive-design concept with its meaning.",
+      "options": {},
+      "answer": [
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "Web Ch6 配对补盲区",
+      "reason": "响应式设计",
+      "left": [
+        "viewport",
+        "media query",
+        "rem",
+        "vw"
+      ],
+      "right": [
+        "Unit relative to the root font size",
+        "The visible area of the web page",
+        "Unit relative to the viewport width",
+        "Applies CSS only when conditions match"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 255,
+      "title": "Explain how components communicate in Vue.js (props, $emit, and custom events).",
+      "options": {},
+      "answer": [
+        "props pass data from parent to child (one-way down). In a child component, declare props to receive the values bound by the parent. To send data back, the child calls this.$emit('eventName', payload) to emit a custom event; the parent listens with v-on:eventName (or @eventName) and runs its handler. So data flows down with props and events flow up with $emit. provide/inject can also share data with deep descendants."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "Vue 组件通信",
+      "predicted": true
+    },
+    {
+      "index": 256,
+      "title": "Explain the difference between v-if and v-show in Vue.js.",
+      "options": {},
+      "answer": [
+        "Both control whether an element is displayed. v-if conditionally renders the element: when the condition is false the element is removed from the DOM entirely, so it is re-created when the condition becomes true. v-show always renders the element but toggles its display CSS property (display:none when false), so the DOM node stays. Use v-if when the condition rarely changes, v-show when it toggles frequently."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "v-if vs v-show",
+      "predicted": true
+    },
+    {
+      "index": 257,
+      "title": "Explain the difference between hash mode and history mode in Vue Router, and how SPA routing works.",
+      "options": {},
+      "answer": [
+        "A single-page application (SPA) loads one HTML page and updates the view without full page reloads; routing maps URL paths to components on the client side. Hash mode puts the route after '#' (e.g. /#/about); the browser does not send the hash to the server, so no server configuration is needed. History mode uses the HTML5 History API (pushState) so URLs look normal (/about); the server must be configured to fall back to index.html for unknown paths, otherwise refreshing gives 404."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "SPA 路由原理",
+      "predicted": true
+    },
+    {
+      "index": 258,
+      "title": "Explain event bubbling and event capturing and how event delegation works.",
+      "options": {},
+      "answer": [
+        "When an event fires on an element it propagates in three phases: capture (from document down to the target), target, then bubbling (from the target back up to document). addEventListener's third argument true (or useCapture) listens in the capture phase; false (default) listens in bubbling. Event delegation attaches one listener to a common parent and uses event.target to identify which child triggered it; this reduces the number of listeners and works for dynamically added children."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "事件冒泡/捕获与委托",
+      "predicted": true
+    },
+    {
+      "index": 259,
+      "title": "Explain debounce and throttling in JavaScript with one example each.",
+      "options": {},
+      "answer": [
+        "Debounce delays the handler until the event has stopped firing for a given time; it is used for search suggestions so the request goes out only after typing pauses. Throttling limits the handler to execute at most once per period; it is used for scroll or resize handlers to avoid running on every event. Both reduce unnecessary calls and improve performance; debounce waits for silence, throttling executes regularly."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "防抖/节流",
+      "predicted": true
+    },
+    {
+      "index": 260,
+      "title": "Compare var, let and const in JavaScript.",
+      "options": {},
+      "answer": [
+        "var is function-scoped (or global) and hoisted with an initial value of undefined; it can be redeclared and reassigned. let is block-scoped, hoisted but in the temporal dead zone until initialized, and cannot be redeclared but can be reassigned. const is also block-scoped and cannot be reassigned after initialization, but the contents of objects or arrays it holds may still be mutated. Modern code prefers const by default and let when reassignment is needed."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "var/let/const 对比",
+      "predicted": true
+    },
+    {
+      "index": 261,
+      "title": "Explain the CSS box model and the difference between content-box and border-box.",
+      "options": {},
+      "answer": [
+        "Every element is a box made of content, padding (space inside the border), border, and margin (space outside the border). With box-sizing: content-box (the default), width and height apply to the content only, so padding and border add to the rendered size. With box-sizing: border-box, width and height include padding and border, making layouts easier to predict. Many developers apply border-box globally."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "CSS 盒模型",
+      "predicted": true
+    },
+    {
+      "index": 262,
+      "title": "Explain the difference between jQuery and plain JavaScript DOM manipulation.",
+      "options": {},
+      "answer": [
+        "Plain JavaScript uses the standard DOM API (document.getElementById, querySelector, addEventListener) directly. jQuery is a library that wraps this API with shorter methods such as $('selector').hide(), .on() and .css(), and it handles browser differences and AJAX with concise syntax. jQuery writes less code and has chaining but adds a dependency; modern browsers support most features natively so vanilla JavaScript is often enough."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "jQuery vs 原生 JS",
+      "predicted": true
+    },
+    {
+      "index": 263,
+      "title": "Explain why responsive web design is important and list three techniques used to achieve it.",
+      "options": {},
+      "answer": [
+        "Responsive design makes one page adapt to different screen sizes and devices, improving usability and maintenance compared with separate mobile sites. Techniques: (1) the viewport meta tag with width=device-width; (2) media queries that apply CSS only under conditions such as max-width, so layouts stack on small screens; (3) flexible layouts using relative units (%, rem, vw) and flexbox/grid; (4) flexible images with max-width:100%."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "响应式设计长答",
+      "predicted": true
+    },
+    {
+      "index": 264,
+      "title": "Explain the Vue component lifecycle and name four hook methods.",
+      "options": {},
+      "answer": [
+        "A Vue component goes through: create the instance and set up reactive data, mount the component into the DOM, update it when reactive data changes, and finally unmount it. Common hooks: beforeCreate/created (after data setup), beforeMount/mounted (after the DOM is inserted), beforeUpdate/updated (after re-render), and beforeUnmount/unmounted (cleanup). Use mounted for DOM or data fetching and unmounted for removing timers or listeners."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "Vue 生命周期长答",
+      "predicted": true
+    },
+    {
+      "index": 265,
+      "title": "Explain how To-Do List functionality is implemented using Vue.js (data, v-for, v-model, and event handling).",
+      "options": {},
+      "answer": [
+        "Keep the to-do items in a reactive array in data, e.g. todos: ['Learn Vue', 'Practice CSS']. Use v-for to render one <li> per todo, v-model on an input to bind the new item text, and v-on:click (or @click) on a button to push the new item with todos.push(newItem) or remove one with splice. The UI updates automatically when the array changes, while v-if can hide the list or a message when it is empty."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "Vue 实现待办清单",
+      "predicted": true
+    },
+    {
+      "index": 266,
+      "title": "Explain the difference between HTML and HTML5, and list four new HTML5 features.",
+      "options": {},
+      "answer": [
+        "HTML is the markup language for structuring web pages; HTML5 is its modern version. HTML5 adds: (1) semantic elements such as header, nav, section, article and footer; (2) native audio and video elements without plugins; (3) form input types and attributes such as email, date, required and placeholder; (4) the canvas and SVG APIs for graphics; (5) local storage (localStorage/sessionStorage) and better support for web applications. It uses a simpler doctype and parses errors more consistently."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "HTML5 新特性",
+      "predicted": true
+    },
+    {
+      "index": 267,
+      "title": "Explain CSS specificity and how the cascade determines which declaration wins.",
+      "options": {},
+      "answer": [
+        "When several rules target the same element, the cascade chooses the winner. Inline styles have the highest priority, followed by ID selectors, class/attribute/pseudo-class selectors, and element selectors; the universal selector adds none. The rule with the higher specificity wins; if specificity ties, the later rule in source order wins. !important overrides normal declarations. Inheritance only fills in properties with no declared value."
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "essay",
+      "source": "Web 长答预测补盲区",
+      "reason": "CSS 优先级与层叠",
+      "predicted": true
+    },
+    {
+      "index": 268,
+      "title": "Match each CSS box-model property with its role.",
+      "options": {},
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "match",
+      "source": "Web Ch2 配对补盲区",
+      "reason": "盒模型 + box-sizing",
+      "left": [
+        "margin",
+        "padding",
+        "border",
+        "box-sizing"
+      ],
+      "right": [
+        "Space outside the border",
+        "Space between content and border",
+        "Line drawn around the padding",
+        "Controls whether width includes padding and border"
+      ],
+      "predicted": true
+    },
+    {
+      "index": 269,
+      "title": "Which HTML tag creates a drop-down list of predefined options?",
+      "options": {
+        "A": "<select>",
+        "B": "<datalist>",
+        "C": "<option>",
+        "D": "<combobox>"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5 薄弱章 回填原草案",
+      "reason": "表单下拉列表",
+      "predicted": true
+    },
+    {
+      "index": 270,
+      "title": "Which attribute of <option> defines the value sent to the server when the option is chosen?",
+      "options": {
+        "A": "value",
+        "B": "label",
+        "C": "text",
+        "D": "selected"
+      },
+      "answer": [
+        "A"
+      ],
+      "userAnswers": {},
+      "examIds": [],
+      "questionIds": [],
+      "type": "single",
+      "source": "Web Ch5 薄弱章 回填原草案",
+      "reason": "option 的 value",
+      "predicted": true
+    },
+    {
+      "index": 271,
       "title": "Which tag is used to create the largest heading?",
       "options": {
         "A": "<h6>",
@@ -4736,7 +5782,7 @@
       "from_teacher": true
     },
     {
-      "index": 213,
+      "index": 272,
       "title": "Which tag is used to insert an image?",
       "options": {
         "A": "<image>",
@@ -4756,7 +5802,7 @@
       "from_teacher": true
     },
     {
-      "index": 214,
+      "index": 273,
       "title": "Which tag creates a hyperlink?",
       "options": {
         "A": "<link>",
@@ -4776,7 +5822,7 @@
       "from_teacher": true
     },
     {
-      "index": 215,
+      "index": 274,
       "title": "Which tag is used to create a paragraph?",
       "options": {
         "A": "<p>",
@@ -4796,7 +5842,7 @@
       "from_teacher": true
     },
     {
-      "index": 216,
+      "index": 275,
       "title": "Which attribute is used to provide alternative text for an image?",
       "options": {
         "A": "title",
@@ -4816,7 +5862,7 @@
       "from_teacher": true
     },
     {
-      "index": 217,
+      "index": 276,
       "title": "Which tag is used to define the title of a webpage shown in the browser tab?",
       "options": {
         "A": "<header>",
@@ -4836,7 +5882,7 @@
       "from_teacher": true
     },
     {
-      "index": 218,
+      "index": 277,
       "title": "Which HTML attribute is used to apply inline CSS?",
       "options": {
         "A": "class",
@@ -4856,7 +5902,7 @@
       "from_teacher": true
     },
     {
-      "index": 219,
+      "index": 278,
       "title": "Which tag is used to insert a line break in an HTML document?",
       "options": {
         "A": "<lb>",
@@ -4876,7 +5922,7 @@
       "from_teacher": true
     },
     {
-      "index": 220,
+      "index": 279,
       "title": "Which tag is used to group flow content in an HTML document?",
       "options": {
         "A": "<div>",
@@ -4896,7 +5942,7 @@
       "from_teacher": true
     },
     {
-      "index": 221,
+      "index": 280,
       "title": "Which tag was traditionally used to create an inline frame?",
       "options": {
         "A": "<frame>",
@@ -4916,7 +5962,7 @@
       "from_teacher": true
     },
     {
-      "index": 222,
+      "index": 281,
       "title": "Which tag is used to define an unordered list?",
       "options": {
         "A": "<ol>",
@@ -4936,7 +5982,7 @@
       "from_teacher": true
     },
     {
-      "index": 223,
+      "index": 282,
       "title": "Which tag is used to create an HTML table?",
       "options": {
         "A": "<tbl>",
@@ -4956,7 +6002,7 @@
       "from_teacher": true
     },
     {
-      "index": 224,
+      "index": 283,
       "title": "Which tag is used to define a table row?",
       "options": {
         "A": "<td>",
@@ -4976,7 +6022,7 @@
       "from_teacher": true
     },
     {
-      "index": 225,
+      "index": 284,
       "title": "Which tag is used to define a table cell that contains data?",
       "options": {
         "A": "<th>",
@@ -4996,7 +6042,7 @@
       "from_teacher": true
     },
     {
-      "index": 226,
+      "index": 285,
       "title": "Which tag is used to define a header cell in a table?",
       "options": {
         "A": "<td>",
@@ -5016,7 +6062,7 @@
       "from_teacher": true
     },
     {
-      "index": 227,
+      "index": 286,
       "title": "Which tag is used to group the body content in an HTML table?",
       "options": {
         "A": "<tbody>",
@@ -5036,7 +6082,7 @@
       "from_teacher": true
     },
     {
-      "index": 228,
+      "index": 287,
       "title": "Which attribute merges two or more columns in a table cell?",
       "options": {
         "A": "colspan",
@@ -5056,7 +6102,7 @@
       "from_teacher": true
     },
     {
-      "index": 229,
+      "index": 288,
       "title": "Which attribute is used to merge two or more rows in a table cell?",
       "options": {
         "A": "colspan",
@@ -5076,7 +6122,7 @@
       "from_teacher": true
     },
     {
-      "index": 230,
+      "index": 289,
       "title": "Which tag is used to add a caption/title to an HTML table?",
       "options": {
         "A": "<title>",
@@ -5096,7 +6142,7 @@
       "from_teacher": true
     },
     {
-      "index": 231,
+      "index": 290,
       "title": "Which tag is used to create an HTML form?",
       "options": {
         "A": "<input>",
@@ -5116,7 +6162,7 @@
       "from_teacher": true
     },
     {
-      "index": 232,
+      "index": 291,
       "title": "Which attribute in an HTML form specifies where the form data should be sent?",
       "options": {
         "A": "action",
@@ -5136,7 +6182,7 @@
       "from_teacher": true
     },
     {
-      "index": 233,
+      "index": 292,
       "title": "Which tag is used to create a single-line text input field?",
       "options": {
         "A": "<text>",
@@ -5156,7 +6202,7 @@
       "from_teacher": true
     },
     {
-      "index": 234,
+      "index": 293,
       "title": "Which input type creates a clickable button that submits the form?",
       "options": {
         "A": "type=\"button\"",
@@ -5176,7 +6222,7 @@
       "from_teacher": true
     },
     {
-      "index": 235,
+      "index": 294,
       "title": "Which button type is used to clear all the fields in a form?",
       "options": {
         "A": "type=\"button\"",
@@ -5196,7 +6242,7 @@
       "from_teacher": true
     },
     {
-      "index": 236,
+      "index": 295,
       "title": "Which tag is used to create a dropdown list?",
       "options": {
         "A": "<list>",
@@ -5216,7 +6262,7 @@
       "from_teacher": true
     },
     {
-      "index": 237,
+      "index": 296,
       "title": "Which input type is used to hide the characters entered by the user?",
       "options": {
         "A": "text",
@@ -5236,7 +6282,7 @@
       "from_teacher": true
     },
     {
-      "index": 238,
+      "index": 297,
       "title": "Which input type allows the user to select a date from a calendar picker?",
       "options": {
         "A": "type=\"calendar\"",
@@ -5256,7 +6302,7 @@
       "from_teacher": true
     },
     {
-      "index": 239,
+      "index": 298,
       "title": "Which tag is used to create a multi-line text input?",
       "options": {
         "A": "<input type=\"text\">",
@@ -5276,7 +6322,7 @@
       "from_teacher": true
     },
     {
-      "index": 240,
+      "index": 299,
       "title": "Which element is used to group related form elements together with a visible border and caption?",
       "options": {
         "A": "<div>",
@@ -5296,7 +6342,7 @@
       "from_teacher": true
     },
     {
-      "index": 241,
+      "index": 300,
       "title": "Which property is used to change the text color?",
       "options": {
         "A": "font-color",
@@ -5316,7 +6362,7 @@
       "from_teacher": true
     },
     {
-      "index": 242,
+      "index": 301,
       "title": "Which property is used to change the background color?",
       "options": {
         "A": "bgcolor",
@@ -5338,7 +6384,7 @@
       "from_teacher": true
     },
     {
-      "index": 243,
+      "index": 302,
       "title": "Which selector targets an element by its id?",
       "options": {
         "A": ".idname",
@@ -5358,7 +6404,7 @@
       "from_teacher": true
     },
     {
-      "index": 244,
+      "index": 303,
       "title": "How do you select an element with id menu in CSS?",
       "options": {
         "A": ".menu",
@@ -5378,7 +6424,7 @@
       "from_teacher": true
     },
     {
-      "index": 245,
+      "index": 304,
       "title": "How do you select all elements with class=\"box\" in CSS?",
       "options": {
         "A": "#box",
@@ -5398,7 +6444,7 @@
       "from_teacher": true
     },
     {
-      "index": 246,
+      "index": 305,
       "title": "Which CSS property controls the space between the border and the content inside an element?",
       "options": {
         "A": "margin",
@@ -5418,7 +6464,7 @@
       "from_teacher": true
     },
     {
-      "index": 247,
+      "index": 306,
       "title": "Which CSS property is used to make text bold?",
       "options": {
         "A": "font-weight",
@@ -5438,7 +6484,7 @@
       "from_teacher": true
     },
     {
-      "index": 248,
+      "index": 307,
       "title": "Which CSS property controls the space outside an element's border?",
       "options": {
         "A": "padding",
@@ -5458,7 +6504,7 @@
       "from_teacher": true
     },
     {
-      "index": 249,
+      "index": 308,
       "title": "Which CSS property is used to change the font of an element?",
       "options": {
         "A": "font",
@@ -5478,7 +6524,7 @@
       "from_teacher": true
     },
     {
-      "index": 250,
+      "index": 309,
       "title": "In CSS, which property is used to control the layout direction (row/column) of flex items?",
       "options": {
         "A": "flex-direction",
@@ -5498,7 +6544,7 @@
       "from_teacher": true
     },
     {
-      "index": 251,
+      "index": 310,
       "title": "Which keyword is used to declare a variable that cannot be reassigned?",
       "options": {
         "A": "var",
@@ -5518,7 +6564,7 @@
       "from_teacher": true
     },
     {
-      "index": 252,
+      "index": 311,
       "title": "Which symbol is used for strict equality comparison?",
       "options": {
         "A": "=",
@@ -5538,7 +6584,7 @@
       "from_teacher": true
     },
     {
-      "index": 253,
+      "index": 312,
       "title": "Which method writes a message to the browser console?",
       "options": {
         "A": "document.write()",
@@ -5558,7 +6604,7 @@
       "from_teacher": true
     },
     {
-      "index": 254,
+      "index": 313,
       "title": "Which keyword is used to define a function in JavaScript?",
       "options": {
         "A": "fun",
@@ -5578,7 +6624,7 @@
       "from_teacher": true
     },
     {
-      "index": 255,
+      "index": 314,
       "title": "Which method is used to select an element by its ID in JavaScript?",
       "options": {
         "A": "document.getElementsByClassName()",
@@ -5598,7 +6644,7 @@
       "from_teacher": true
     },
     {
-      "index": 256,
+      "index": 315,
       "title": "What is the correct way to write a single-line comment in JavaScript?",
       "options": {
         "A": "<!-- Comment -->",
@@ -5618,7 +6664,7 @@
       "from_teacher": true
     },
     {
-      "index": 257,
+      "index": 316,
       "title": "Which symbol is used as the shortcut/alias for jQuery?",
       "options": {
         "A": "#",
@@ -5638,7 +6684,7 @@
       "from_teacher": true
     },
     {
-      "index": 258,
+      "index": 317,
       "title": "Which jQuery method is used to hide selected elements?",
       "options": {
         "A": "hide()",
@@ -5658,7 +6704,7 @@
       "from_teacher": true
     },
     {
-      "index": 259,
+      "index": 318,
       "title": "Which jQuery method is used to toggle between hide() and show()?",
       "options": {
         "A": "hideShow()",
@@ -5678,7 +6724,7 @@
       "from_teacher": true
     },
     {
-      "index": 260,
+      "index": 319,
       "title": "The <title> element is used to display the main heading of a webpage inside the browser window. (True / False)",
       "options": {
         "A": "True",
@@ -5696,7 +6742,7 @@
       "from_teacher": true
     },
     {
-      "index": 261,
+      "index": 320,
       "title": "By default, HTML tables do not have visible borders unless CSS or the border attribute is applied. (True / False)",
       "options": {
         "A": "True",
@@ -5714,7 +6760,7 @@
       "from_teacher": true
     },
     {
-      "index": 262,
+      "index": 321,
       "title": "The placeholder attribute in an <input> element provides a hint and disappears when the user starts typing. (True / False)",
       "options": {
         "A": "True",
@@ -5732,7 +6778,7 @@
       "from_teacher": true
     },
     {
-      "index": 263,
+      "index": 322,
       "title": "The <textarea> element requires a type attribute, just like the <input> element. (True / False)",
       "options": {
         "A": "True",
@@ -5750,7 +6796,7 @@
       "from_teacher": true
     },
     {
-      "index": 264,
+      "index": 323,
       "title": "The margin property in CSS controls the space inside an element, between the content and the border. (True / False)",
       "options": {
         "A": "True",
@@ -5768,7 +6814,7 @@
       "from_teacher": true
     },
     {
-      "index": 265,
+      "index": 324,
       "title": "The required attribute in an <input> field ensures the form can be submitted even if that field is empty. (True / False)",
       "options": {
         "A": "True",
@@ -5786,7 +6832,7 @@
       "from_teacher": true
     },
     {
-      "index": 266,
+      "index": 325,
       "title": "In CSS, display: none removes the element from the page layout, while visibility: hidden hides it but keeps its space. (True / False)",
       "options": {
         "A": "True",
@@ -5804,7 +6850,7 @@
       "from_teacher": true
     },
     {
-      "index": 267,
+      "index": 326,
       "title": "In JavaScript, == compares both value and type strictly, while === only compares values. (True / False)",
       "options": {
         "A": "True",
@@ -5822,7 +6868,7 @@
       "from_teacher": true
     },
     {
-      "index": 268,
+      "index": 327,
       "title": "The JavaScript method event.preventDefault() stops the browser's default action. (True / False)",
       "options": {
         "A": "True",
@@ -5840,7 +6886,7 @@
       "from_teacher": true
     },
     {
-      "index": 269,
+      "index": 328,
       "title": "The <br> tag is a block-level element used to create paragraphs. (True / False)",
       "options": {
         "A": "True",
@@ -5858,7 +6904,7 @@
       "from_teacher": true
     },
     {
-      "index": 270,
+      "index": 329,
       "title": "In an HTML table, <th> cells are typically displayed as bold and centered by default. (True / False)",
       "options": {
         "A": "True",
@@ -5876,7 +6922,7 @@
       "from_teacher": true
     },
     {
-      "index": 271,
+      "index": 330,
       "title": "The <select> tag is used to create a multi-line text area. (True / False)",
       "options": {
         "A": "True",
@@ -5894,7 +6940,7 @@
       "from_teacher": true
     },
     {
-      "index": 272,
+      "index": 331,
       "title": "The # symbol is used in CSS to select elements by class name. (True / False)",
       "options": {
         "A": "True",
@@ -5912,7 +6958,7 @@
       "from_teacher": true
     },
     {
-      "index": 273,
+      "index": 332,
       "title": "const and let are modern JavaScript keywords for variable declaration. (True / False)",
       "options": {
         "A": "True",
@@ -5930,7 +6976,7 @@
       "from_teacher": true
     },
     {
-      "index": 274,
+      "index": 333,
       "title": "console.log() is used to display a popup alert box to the user. (True / False)",
       "options": {
         "A": "True",
@@ -5948,7 +6994,7 @@
       "from_teacher": true
     },
     {
-      "index": 275,
+      "index": 334,
       "title": "In jQuery, the $() function is used to select HTML elements. (True / False)",
       "options": {
         "A": "True",
@@ -5966,7 +7012,7 @@
       "from_teacher": true
     },
     {
-      "index": 276,
+      "index": 335,
       "title": "The ________ attribute of an <input> element specifies the type of data the user should enter.",
       "options": {},
       "answer": [
@@ -5981,7 +7027,7 @@
       "from_teacher": true
     },
     {
-      "index": 277,
+      "index": 336,
       "title": "The CSS ________ property is used to set the background color of an element.",
       "options": {},
       "answer": [
@@ -5996,7 +7042,7 @@
       "from_teacher": true
     },
     {
-      "index": 278,
+      "index": 337,
       "title": "The ________ attribute in a radio button group ensures only one option can be selected.",
       "options": {},
       "answer": [
@@ -6011,7 +7057,7 @@
       "from_teacher": true
     },
     {
-      "index": 279,
+      "index": 338,
       "title": "Which declaration instructs the browser about the version of HTML?",
       "options": {
         "A": "<html>",
@@ -6031,7 +7077,7 @@
       "from_teacher": true
     },
     {
-      "index": 280,
+      "index": 339,
       "title": "You need to embed an mp4 file in your HTML document. Which tag will you use?",
       "options": {
         "A": "<audio>",
@@ -6051,7 +7097,7 @@
       "from_teacher": true
     },
     {
-      "index": 281,
+      "index": 340,
       "title": "Which one of the following tags is used in an HTML document to add inline CSS?",
       "options": {
         "A": "<script>",
@@ -6073,7 +7119,7 @@
       "from_teacher": true
     },
     {
-      "index": 282,
+      "index": 341,
       "title": "Which one of the following tags is used to create a menu in HTML?",
       "options": {
         "A": "<nav>",
@@ -6095,7 +7141,7 @@
       "from_teacher": true
     },
     {
-      "index": 283,
+      "index": 342,
       "title": "Which tag specifies a base URL or address for all the relative links on a page?",
       "options": {
         "A": "<base>",
@@ -6115,7 +7161,7 @@
       "from_teacher": true
     },
     {
-      "index": 284,
+      "index": 343,
       "title": "Which one of the following tags is used to define a section in a document?",
       "options": {
         "A": "<aside>",
@@ -6135,7 +7181,7 @@
       "from_teacher": true
     },
     {
-      "index": 285,
+      "index": 344,
       "title": "Which tag can be used to insert items in a list?",
       "options": {
         "A": "<ul>",
@@ -6155,7 +7201,7 @@
       "from_teacher": true
     },
     {
-      "index": 286,
+      "index": 345,
       "title": "Which tag displays alternate content on browsers that do not support client-side scripting?",
       "options": {
         "A": "<script>",
@@ -6175,7 +7221,7 @@
       "from_teacher": true
     },
     {
-      "index": 287,
+      "index": 346,
       "title": "Which HTML tag holds the content displayed on the web page?",
       "options": {
         "A": "<head>",
@@ -6195,7 +7241,7 @@
       "from_teacher": true
     },
     {
-      "index": 288,
+      "index": 347,
       "title": "How many ways are there to implement CSS in HTML?",
       "options": {
         "A": "2",
@@ -6215,7 +7261,7 @@
       "from_teacher": true
     },
     {
-      "index": 289,
+      "index": 348,
       "title": "Which CSS property sets the color of the border and text in a table?",
       "options": {
         "A": "border-color",
@@ -6235,7 +7281,7 @@
       "from_teacher": true
     },
     {
-      "index": 290,
+      "index": 349,
       "title": "Which tag can be used to implement internal CSS?",
       "options": {
         "A": "<link>",
@@ -6255,7 +7301,7 @@
       "from_teacher": true
     },
     {
-      "index": 291,
+      "index": 350,
       "title": "Which order should we follow for hyperlink states?",
       "options": {
         "A": "a:link → a:visited → a:hover → a:active",
@@ -6275,7 +7321,7 @@
       "from_teacher": true
     },
     {
-      "index": 292,
+      "index": 351,
       "title": "Which one of the following CSS types has highest priority?",
       "options": {
         "A": "External CSS",
@@ -6295,7 +7341,7 @@
       "from_teacher": true
     },
     {
-      "index": 293,
+      "index": 352,
       "title": "Which CSS property is used to set the appearance of an element on a Web page?",
       "options": {
         "A": "display",
@@ -6315,7 +7361,7 @@
       "from_teacher": true
     },
     {
-      "index": 294,
+      "index": 353,
       "title": "Which symbol is used for grouping selectors?",
       "options": {
         "A": "#",
@@ -6335,7 +7381,7 @@
       "from_teacher": true
     },
     {
-      "index": 295,
+      "index": 354,
       "title": "Which tag can be used for the table header section?",
       "options": {
         "A": "<table>",
@@ -6355,7 +7401,7 @@
       "from_teacher": true
     },
     {
-      "index": 296,
+      "index": 355,
       "title": "Which tag can divide a web page into sections?",
       "options": {
         "A": "<iframe>",
@@ -6375,7 +7421,7 @@
       "from_teacher": true
     },
     {
-      "index": 297,
+      "index": 356,
       "title": "In a table with 4 rows, we want a single cell spanning all rows. What value do we need for rowspan?",
       "options": {
         "A": "4",
@@ -6395,7 +7441,7 @@
       "from_teacher": true
     },
     {
-      "index": 298,
+      "index": 357,
       "title": "Which attribute implements a class selector in an HTML tag?",
       "options": {
         "A": "id",
@@ -6415,7 +7461,7 @@
       "from_teacher": true
     },
     {
-      "index": 299,
+      "index": 358,
       "title": "Which CSS property can be used to change the type of the list marker?",
       "options": {
         "A": "list-style",
@@ -6435,7 +7481,7 @@
       "from_teacher": true
     },
     {
-      "index": 300,
+      "index": 359,
       "title": "Which property sets table borders to collapse into a single border?",
       "options": {
         "A": "text-align",
@@ -6455,7 +7501,7 @@
       "from_teacher": true
     },
     {
-      "index": 301,
+      "index": 360,
       "title": "Create a Student Registration Form using HTML Form concepts with 5 input fields and labels and Submit & Reset buttons.",
       "options": {},
       "answer": [
@@ -6471,7 +7517,7 @@
       "from_teacher": true
     },
     {
-      "index": 302,
+      "index": 361,
       "title": "Create a Student Marks Table using HTML Table concepts. Display student records. Use <thead> and <tbody>, add a caption 'Semester 1 Examination Results'.",
       "options": {},
       "answer": [
@@ -6487,7 +7533,7 @@
       "from_teacher": true
     },
     {
-      "index": 303,
+      "index": 362,
       "title": "What is JavaScript? Create a login screen with username and password and validate with JavaScript.",
       "options": {},
       "answer": [
@@ -6503,7 +7549,7 @@
       "from_teacher": true
     },
     {
-      "index": 304,
+      "index": 363,
       "title": "What is jQuery? Write jQuery code to show and hide function.",
       "options": {},
       "answer": [
@@ -6519,7 +7565,7 @@
       "from_teacher": true
     },
     {
-      "index": 305,
+      "index": 364,
       "title": "In jQuery, how many types of selectors are there? Describe all selectors with proper examples.",
       "options": {},
       "answer": [
@@ -6535,7 +7581,7 @@
       "from_teacher": true
     },
     {
-      "index": 306,
+      "index": 365,
       "title": "Describe Vue.js. Write a program to use a click event in Vue.js.",
       "options": {},
       "answer": [
@@ -6551,7 +7597,7 @@
       "from_teacher": true
     },
     {
-      "index": 307,
+      "index": 366,
       "title": "Design an Online Food Delivery Form using HTML Form concepts with input fields, labels, a <select> tag, and Submit & Reset buttons.",
       "options": {},
       "answer": [
@@ -6567,7 +7613,7 @@
       "from_teacher": true
     },
     {
-      "index": 308,
+      "index": 367,
       "title": "Write jQuery code to implement a toggle effect function.",
       "options": {},
       "answer": [
@@ -6583,7 +7629,7 @@
       "from_teacher": true
     },
     {
-      "index": 309,
+      "index": 368,
       "title": "What is CSS? How many types of style sheets are there in CSS? Describe all with examples.",
       "options": {},
       "answer": [
@@ -6599,7 +7645,7 @@
       "from_teacher": true
     },
     {
-      "index": 310,
+      "index": 369,
       "title": "Explain the difference between <thead>, <tbody> and <tfoot> in HTML tables with an example.",
       "options": {},
       "answer": [
@@ -6615,7 +7661,7 @@
       "from_teacher": true
     },
     {
-      "index": 311,
+      "index": 370,
       "title": "What are HTML forms? Explain the purpose of the action and method attributes with an example.",
       "options": {},
       "answer": [
@@ -6631,7 +7677,7 @@
       "from_teacher": true
     },
     {
-      "index": 312,
+      "index": 371,
       "title": "List and explain different input types in HTML5 forms with examples.",
       "options": {},
       "answer": [
@@ -6647,7 +7693,7 @@
       "from_teacher": true
     },
     {
-      "index": 313,
+      "index": 372,
       "title": "Explain the box model in CSS. How do margin, border and padding differ?",
       "options": {},
       "answer": [
@@ -6663,7 +7709,7 @@
       "from_teacher": true
     },
     {
-      "index": 314,
+      "index": 373,
       "title": "What are CSS selectors? Explain ID, class and element selectors with examples.",
       "options": {},
       "answer": [
@@ -6679,7 +7725,7 @@
       "from_teacher": true
     },
     {
-      "index": 315,
+      "index": 374,
       "title": "Explain the difference between == and === in JavaScript with examples.",
       "options": {},
       "answer": [
@@ -6695,7 +7741,7 @@
       "from_teacher": true
     },
     {
-      "index": 316,
+      "index": 375,
       "title": "What are JavaScript functions? Write a function that takes two numbers and returns their sum.",
       "options": {},
       "answer": [
@@ -6711,7 +7757,7 @@
       "from_teacher": true
     },
     {
-      "index": 317,
+      "index": 376,
       "title": "Explain the difference between var, let and const in JavaScript.",
       "options": {},
       "answer": [
@@ -6727,7 +7773,7 @@
       "from_teacher": true
     },
     {
-      "index": 318,
+      "index": 377,
       "title": "What is the DOM? How can JavaScript access and modify an element by its ID?",
       "options": {},
       "answer": [
@@ -6743,7 +7789,7 @@
       "from_teacher": true
     },
     {
-      "index": 319,
+      "index": 378,
       "title": "Compare and contrast HTML, CSS, JavaScript and jQuery. What role does each play in web development?",
       "options": {},
       "answer": [
@@ -6759,7 +7805,7 @@
       "from_teacher": true
     },
     {
-      "index": 320,
+      "index": 379,
       "title": "HTML stands for HyperText Markup Language.",
       "options": {
         "A": "True",
@@ -6777,7 +7823,7 @@
       "from_teacher": true
     },
     {
-      "index": 321,
+      "index": 380,
       "title": "The action attribute of a <form> specifies where the form data is sent.",
       "options": {
         "A": "True",
@@ -6795,7 +7841,7 @@
       "from_teacher": true
     },
     {
-      "index": 322,
+      "index": 381,
       "title": "In CSS, the padding property controls the space between the content and the border.",
       "options": {
         "A": "True",
@@ -6813,7 +7859,7 @@
       "from_teacher": true
     },
     {
-      "index": 323,
+      "index": 382,
       "title": "jQuery is a JavaScript library that simplifies HTML document traversal and manipulation.",
       "options": {
         "A": "True",
@@ -6831,7 +7877,7 @@
       "from_teacher": true
     },
     {
-      "index": 324,
+      "index": 383,
       "title": "The <________> element is used to insert a line break in an HTML document.",
       "options": {},
       "answer": [
@@ -6847,7 +7893,7 @@
       "from_teacher": true
     },
     {
-      "index": 325,
+      "index": 384,
       "title": "The ________ attribute of the <td> tag is used to make a cell span across multiple columns.",
       "options": {},
       "answer": [
@@ -6862,7 +7908,7 @@
       "from_teacher": true
     },
     {
-      "index": 326,
+      "index": 385,
       "title": "The <________> element is used to group related form elements together with a visible border and a caption.",
       "options": {},
       "answer": [
@@ -6878,7 +7924,7 @@
       "from_teacher": true
     },
     {
-      "index": 327,
+      "index": 386,
       "title": "In CSS, the ________ property controls the space between the content of an element and its border.",
       "options": {},
       "answer": [
@@ -6893,7 +7939,7 @@
       "from_teacher": true
     },
     {
-      "index": 328,
+      "index": 387,
       "title": "The <________> tag is used to create a hyperlink that links one webpage to another.",
       "options": {},
       "answer": [
@@ -6909,7 +7955,7 @@
       "from_teacher": true
     },
     {
-      "index": 329,
+      "index": 388,
       "title": "The <________> tag is used to define a table data/cell in a table row.",
       "options": {},
       "answer": [
@@ -6925,7 +7971,7 @@
       "from_teacher": true
     },
     {
-      "index": 330,
+      "index": 389,
       "title": "HTML stands for ________ ________ ________ ________.",
       "options": {},
       "answer": [
@@ -6940,7 +7986,7 @@
       "from_teacher": true
     },
     {
-      "index": 331,
+      "index": 390,
       "title": "The <________> tag is used to define a table row.",
       "options": {},
       "answer": [
@@ -6956,7 +8002,7 @@
       "from_teacher": true
     },
     {
-      "index": 332,
+      "index": 391,
       "title": "The ________ attribute merges two or more rows in a table cell.",
       "options": {},
       "answer": [
@@ -6971,7 +8017,7 @@
       "from_teacher": true
     },
     {
-      "index": 333,
+      "index": 392,
       "title": "The <________> tag is used to create a dropdown list in a form.",
       "options": {},
       "answer": [
@@ -6987,7 +8033,7 @@
       "from_teacher": true
     },
     {
-      "index": 334,
+      "index": 393,
       "title": "The ________ attribute of a form specifies where the form data is sent.",
       "options": {},
       "answer": [
@@ -7002,7 +8048,7 @@
       "from_teacher": true
     },
     {
-      "index": 335,
+      "index": 394,
       "title": "In JavaScript, the keyword ________ is used to declare a constant variable.",
       "options": {},
       "answer": [
@@ -7017,7 +8063,7 @@
       "from_teacher": true
     },
     {
-      "index": 336,
+      "index": 395,
       "title": "The method ________ writes a message to the browser console.",
       "options": {},
       "answer": [
@@ -7033,7 +8079,7 @@
       "from_teacher": true
     },
     {
-      "index": 337,
+      "index": 396,
       "title": "The strict equality operator in JavaScript is ________.",
       "options": {},
       "answer": [
@@ -7048,7 +8094,7 @@
       "from_teacher": true
     },
     {
-      "index": 338,
+      "index": 397,
       "title": "The ________ symbol is used as the alias for jQuery.",
       "options": {},
       "answer": [
@@ -7063,7 +8109,7 @@
       "from_teacher": true
     },
     {
-      "index": 339,
+      "index": 398,
       "title": "The jQuery method ________ is used to hide the selected elements.",
       "options": {},
       "answer": [
@@ -7079,7 +8125,7 @@
       "from_teacher": true
     },
     {
-      "index": 340,
+      "index": 399,
       "title": "In CSS, the ________ selector is used to target an element by its ID.",
       "options": {},
       "answer": [

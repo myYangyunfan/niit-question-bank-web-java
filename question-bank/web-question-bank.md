@@ -644,7 +644,7 @@
 
 # 补充预测题
 
-> 以下 166 题为预测题（多题型），非平台真题，供冲刺练习。
+> 以下 225 题为预测题（多题型），非平台真题，供冲刺练习。
 
 
 ## 46. [单选] Which tag is used to define the title of a web page shown in the browser tab?
@@ -2782,6 +2782,701 @@
 
 ---
 
+## 212. [填空] Which HTML5 semantic tag defines navigation links? (Type one word, no brackets)
+
+
+**正确答案**：nav
+**来源**：Web Ch1 补盲区
+**说明**：HTML5 语义标签
+
+---
+
+## 213. [填空] Which HTML5 semantic tag defines independent, self-contained content? (Type one word, no brackets)
+
+
+**正确答案**：article
+**来源**：Web Ch1 补盲区
+**说明**：HTML5 语义标签
+
+---
+
+## 214. [填空] Which HTML5 semantic tag defines a self-contained item such as a blog post? (Type one word, no brackets)
+
+
+**正确答案**：article
+**来源**：Web Ch1 补盲区
+**说明**：补同类问法
+
+---
+
+## 215. [填空] Which HTML5 semantic tag defines introductory content or a group of navigational aids? (Type one word, no brackets)
+
+
+**正确答案**：header
+**来源**：Web Ch1 补盲区
+**说明**：HTML5 语义标签
+
+---
+
+## 216. [填空] Which HTML5 semantic tag defines footer content such as author or copyright? (Type one word, no brackets)
+
+
+**正确答案**：footer
+**来源**：Web Ch1 补盲区
+**说明**：HTML5 语义标签
+
+---
+
+## 217. [填空] Which HTML5 semantic tag defines the main content of a document? (Type one word, no brackets)
+
+
+**正确答案**：main
+**来源**：Web Ch1 补盲区
+**说明**：HTML5 语义标签
+
+---
+
+## 218. [填空] Which CSS property specifies the type of box an element generates (e.g. block, inline, flex)? (Type one word)
+
+
+**正确答案**：display
+**来源**：Web Ch2 补盲区
+**说明**：CSS 显示属性
+
+---
+
+## 219. [填空] Which CSS property sets the positioning method of an element (static, relative, absolute, fixed)? (Type one word)
+
+
+**正确答案**：position
+**来源**：Web Ch2 补盲区
+**说明**：CSS 定位
+
+---
+
+## 220. [填空] Which CSS property sets the space OUTSIDE an element's border? (Type one word)
+
+
+**正确答案**：margin
+**来源**：Web Ch2 补盲区
+**说明**：盒模型
+
+---
+
+## 221. [填空] Which CSS property sets the space INSIDE an element's border? (Type one word)
+
+
+**正确答案**：padding
+**来源**：Web Ch2 补盲区
+**说明**：盒模型
+
+---
+
+## 222. [填空] In JavaScript, which operator checks both value and type equality (strict equality)? (Type the operator, two or three chars)
+
+
+**正确答案**：===
+**来源**：Web Ch4-2 补盲区
+**说明**：JS 严格相等
+
+---
+
+## 223. [填空] In JavaScript, which operator checks equality after type coercion? (Type the operator)
+
+
+**正确答案**：==
+**来源**：Web Ch4-2 补盲区
+**说明**：JS 松散相等
+
+---
+
+## 224. [填空] Which JavaScript keyword declares a block-scoped variable whose value cannot be reassigned? (Type one word)
+
+
+**正确答案**：const
+**来源**：Web Ch4-2 补盲区
+**说明**：let/const/var
+
+---
+
+## 225. [填空] Which JavaScript keyword returns the data type of a value, e.g. typeof 5? (Type one word)
+
+
+**正确答案**：typeof
+**来源**：Web Ch4-2 补盲区
+**说明**：JS 类型检测
+
+---
+
+## 226. [填空] Which Vue directive binds an HTML attribute to an expression, e.g. v-bind:href? (Type one word)
+
+
+**正确答案**：v-bind
+**来源**：Vue Part1 补盲区
+**说明**：Vue 指令
+
+---
+
+## 227. [填空] Which Vue directive conditionally renders an element and removes it from the DOM when false? (Type one word)
+
+
+**正确答案**：v-if
+**来源**：Vue Part2 补盲区
+**说明**：条件渲染
+
+---
+
+## 228. [填空] Which Vue directive hides an element with display:none without removing it from the DOM? (Type one word)
+
+
+**正确答案**：v-show
+**来源**：Vue Part2 补盲区
+**说明**：条件渲染
+
+---
+
+## 229. [填空] Which jQuery method fades elements out to hidden opacity? (Type one word, no parentheses)
+
+
+**正确答案**：fadeOut / fadeOut()
+**来源**：Web Ch5 补盲区
+**说明**：jQuery 特效
+
+---
+
+## 230. [单选] Which HTML tag defines a table caption shown above the table?
+
+- **A.** <caption>
+- **B.** <thead>
+- **C.** <legend>
+- **D.** <label>
+
+**正确答案**：`A` （<caption>）
+**来源**：Web Ch3 薄弱章
+**说明**：表格标签
+
+---
+
+## 231. [单选] Which CSS property collapses the borders between table cells into a single border?
+
+- **A.** border-collapse
+- **B.** border-spacing
+- **C.** border-style
+- **D.** table-layout
+
+**正确答案**：`A` （border-collapse）
+**来源**：Web Ch3 薄弱章
+**说明**：表格边框合并
+
+---
+
+## 232. [单选] Which CSS property sets the space BETWEEN table cell borders (when not collapsed)?
+
+- **A.** border-spacing
+- **B.** border-collapse
+- **C.** padding
+- **D.** cell-spacing
+
+**正确答案**：`A` （border-spacing）
+**来源**：Web Ch3 薄弱章
+**说明**：表格间距
+
+---
+
+## 233. [单选] By default, where are table captions positioned?
+
+- **A.** Above the table (top)
+- **B.** Below the table
+- **C.** Inside the first row
+- **D.** To the right of the table
+
+**正确答案**：`A` （Above the table (top)）
+**来源**：Web Ch3 薄弱章
+**说明**：caption 默认位置
+
+---
+
+## 234. [单选] Which jQuery method is used to attach one or more event handlers to selected elements?
+
+- **A.** on()
+- **B.** bind()
+- **C.** attach()
+- **D.** listen()
+
+**正确答案**：`A` （on()）
+**来源**：Web Ch5 薄弱章
+**说明**：jQuery 事件绑定
+
+---
+
+## 235. [单选] Which jQuery method sends an HTTP GET request to load data asynchronously from a server?
+
+- **A.** $.get()
+- **B.** $.post()
+- **C.** $.load()
+- **D.** $.ajaxGet()
+
+**正确答案**：`A` （$.get()）
+**来源**：Web Ch5 薄弱章
+**说明**：jQuery AJAX
+
+---
+
+## 236. [单选] Which jQuery method gradually changes the opacity of the selected elements to a given value?
+
+- **A.** fadeTo()
+- **B.** fadeIn()
+- **C.** fadeOut()
+- **D.** fadeToggle()
+
+**正确答案**：`A` （fadeTo()）
+**来源**：Web Ch5 薄弱章
+**说明**：jQuery 特效
+
+---
+
+## 237. [单选] What does the jQuery selector $('.box') select?
+
+- **A.** All elements with class 'box'
+- **B.** The element with id 'box'
+- **C.** The first <box> element
+- **D.** All <box> tags
+
+**正确答案**：`A` （All elements with class 'box'）
+**来源**：Web Ch5 薄弱章
+**说明**：jQuery 选择器
+
+---
+
+## 238. [单选] In a responsive design, which meta viewport value lets the page width match the device width?
+
+- **A.** width=device-width
+- **B.** width=100%
+- **C.** width=screen
+- **D.** width=device
+
+**正确答案**：`A` （width=device-width）
+**来源**：Web Ch6 薄弱章
+**说明**：响应式设计
+
+---
+
+## 239. [单选] What is the main purpose of a CSS media query?
+
+- **A.** Apply styles only when certain device conditions (screen size, orientation) are met
+- **B.** Load a CSS file faster
+- **C.** Compress images for mobile
+- **D.** Hide CSS from search engines
+
+**正确答案**：`A` （Apply styles only when certain device conditions (screen size, orientation) are met）
+**来源**：Web Ch6 薄弱章
+**说明**：响应式设计
+
+---
+
+## 240. [单选] Which CSS unit is relative to the root element's font size?
+
+- **A.** rem
+- **B.** px
+- **C.** %
+- **D.** pt
+
+**正确答案**：`A` （rem）
+**来源**：Web Ch6 薄弱章
+**说明**：响应式单位
+
+---
+
+## 241. [单选] Which CSS unit is relative to the VIEWPORT width?
+
+- **A.** vw
+- **B.** em
+- **C.** rem
+- **D.** px
+
+**正确答案**：`A` （vw）
+**来源**：Web Ch6 薄弱章
+**说明**：响应式单位
+
+---
+
+## 242. [判断] v-show keeps the element in the DOM and simply toggles its display CSS property.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Vue Part2 补盲区
+**说明**：v-show 机制
+
+---
+
+## 243. [判断] The v-model directive is used for two-way data binding on form inputs.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Vue Part1 补盲区
+**说明**：v-model
+
+---
+
+## 244. [判断] The .lazy modifier of v-model syncs the input with the data on every keystroke.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Vue 补盲区
+**说明**：.lazy 是 change 时同步
+
+---
+
+## 245. [判断] The CSS property display:none removes the element from the normal document flow.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch2 补盲区
+**说明**：display none
+
+---
+
+## 246. [判断] The CSS property visibility:hidden still reserves the element's space in the layout.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch2 补盲区
+**说明**：visibility hidden
+
+---
+
+## 247. [判断] In JavaScript, let and const declarations are block-scoped.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch4-2 补盲区
+**说明**：let/const 作用域
+
+---
+
+## 248. [判断] In JavaScript, var declarations are block-scoped like let.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Web Ch4-2 补盲区
+**说明**：var 是函数作用域
+
+---
+
+## 249. [判断] In JavaScript, the === operator compares values without performing type conversion.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch4-2 补盲区
+**说明**：严格相等
+
+---
+
+## 250. [判断] In JavaScript, typeof null returns 'object'.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`A` （True）
+**来源**：Web Ch4-2 补盲区
+**说明**：typeof null 历史遗留
+
+---
+
+## 251. [判断] A CSS rule using a media query must always be placed in an external CSS file.
+
+- **A.** True
+- **B.** False
+
+**正确答案**：`B` （False）
+**来源**：Web Ch6 补盲区
+**说明**：media query 可放任意位置
+
+---
+
+## 252. [配对] Match each Vue lifecycle hook with when it runs.
+
+**左列**：1. created；2. mounted；3. updated；4. unmounted
+**右列**：A. After the component is destroyed；B. After the reactive data is set up；C. When the component is inserted into the DOM；D. After reactive data causes a re-render
+
+**正确配对**：
+
+1. created → B. After the reactive data is set up
+2. mounted → C. When the component is inserted into the DOM
+3. updated → D. After reactive data causes a re-render
+4. unmounted → A. After the component is destroyed
+
+**右列选项**：A. After the component is destroyed；B. After the reactive data is set up；C. When the component is inserted into the DOM；D. After reactive data causes a re-render
+**来源**：Vue 生命周期配对补盲区
+**说明**：Vue 生命周期
+
+---
+
+## 253. [配对] Match each jQuery method with its action.
+
+**左列**：1. append()；2. prepend()；3. fadeIn()；4. fadeOut()
+**右列**：A. Inserts content at the beginning of the selected elements；B. Shows matching elements by fading them to opaque；C. Inserts content at the end of the selected elements；D. Hides matching elements by fading them to transparent
+
+**正确配对**：
+
+1. append() → C. Inserts content at the end of the selected elements
+2. prepend() → A. Inserts content at the beginning of the selected elements
+3. fadeIn() → B. Shows matching elements by fading them to opaque
+4. fadeOut() → D. Hides matching elements by fading them to transparent
+
+**右列选项**：A. Inserts content at the beginning of the selected elements；B. Shows matching elements by fading them to opaque；C. Inserts content at the end of the selected elements；D. Hides matching elements by fading them to transparent
+**来源**：Web Ch5 配对补盲区
+**说明**：jQuery DOM 操作 + 特效
+
+---
+
+## 254. [配对] Match each responsive-design concept with its meaning.
+
+**左列**：1. viewport；2. media query；3. rem；4. vw
+**右列**：A. Unit relative to the root font size；B. The visible area of the web page；C. Unit relative to the viewport width；D. Applies CSS only when conditions match
+
+**正确配对**：
+
+1. viewport → B. The visible area of the web page
+2. media query → D. Applies CSS only when conditions match
+3. rem → A. Unit relative to the root font size
+4. vw → C. Unit relative to the viewport width
+
+**右列选项**：A. Unit relative to the root font size；B. The visible area of the web page；C. Unit relative to the viewport width；D. Applies CSS only when conditions match
+**来源**：Web Ch6 配对补盲区
+**说明**：响应式设计
+
+---
+
+## 255. [简答] Explain how components communicate in Vue.js (props, $emit, and custom events).
+
+
+**参考答案**：
+
+```
+props pass data from parent to child (one-way down). In a child component, declare props to receive the values bound by the parent. To send data back, the child calls this.$emit('eventName', payload) to emit a custom event; the parent listens with v-on:eventName (or @eventName) and runs its handler. So data flows down with props and events flow up with $emit. provide/inject can also share data with deep descendants.
+```
+**来源**：Web 长答预测补盲区
+**说明**：Vue 组件通信
+
+---
+
+## 256. [简答] Explain the difference between v-if and v-show in Vue.js.
+
+
+**参考答案**：
+
+```
+Both control whether an element is displayed. v-if conditionally renders the element: when the condition is false the element is removed from the DOM entirely, so it is re-created when the condition becomes true. v-show always renders the element but toggles its display CSS property (display:none when false), so the DOM node stays. Use v-if when the condition rarely changes, v-show when it toggles frequently.
+```
+**来源**：Web 长答预测补盲区
+**说明**：v-if vs v-show
+
+---
+
+## 257. [简答] Explain the difference between hash mode and history mode in Vue Router, and how SPA routing works.
+
+
+**参考答案**：
+
+```
+A single-page application (SPA) loads one HTML page and updates the view without full page reloads; routing maps URL paths to components on the client side. Hash mode puts the route after '#' (e.g. /#/about); the browser does not send the hash to the server, so no server configuration is needed. History mode uses the HTML5 History API (pushState) so URLs look normal (/about); the server must be configured to fall back to index.html for unknown paths, otherwise refreshing gives 404.
+```
+**来源**：Web 长答预测补盲区
+**说明**：SPA 路由原理
+
+---
+
+## 258. [简答] Explain event bubbling and event capturing and how event delegation works.
+
+
+**参考答案**：
+
+```
+When an event fires on an element it propagates in three phases: capture (from document down to the target), target, then bubbling (from the target back up to document). addEventListener's third argument true (or useCapture) listens in the capture phase; false (default) listens in bubbling. Event delegation attaches one listener to a common parent and uses event.target to identify which child triggered it; this reduces the number of listeners and works for dynamically added children.
+```
+**来源**：Web 长答预测补盲区
+**说明**：事件冒泡/捕获与委托
+
+---
+
+## 259. [简答] Explain debounce and throttling in JavaScript with one example each.
+
+
+**参考答案**：
+
+```
+Debounce delays the handler until the event has stopped firing for a given time; it is used for search suggestions so the request goes out only after typing pauses. Throttling limits the handler to execute at most once per period; it is used for scroll or resize handlers to avoid running on every event. Both reduce unnecessary calls and improve performance; debounce waits for silence, throttling executes regularly.
+```
+**来源**：Web 长答预测补盲区
+**说明**：防抖/节流
+
+---
+
+## 260. [简答] Compare var, let and const in JavaScript.
+
+
+**参考答案**：
+
+```
+var is function-scoped (or global) and hoisted with an initial value of undefined; it can be redeclared and reassigned. let is block-scoped, hoisted but in the temporal dead zone until initialized, and cannot be redeclared but can be reassigned. const is also block-scoped and cannot be reassigned after initialization, but the contents of objects or arrays it holds may still be mutated. Modern code prefers const by default and let when reassignment is needed.
+```
+**来源**：Web 长答预测补盲区
+**说明**：var/let/const 对比
+
+---
+
+## 261. [简答] Explain the CSS box model and the difference between content-box and border-box.
+
+
+**参考答案**：
+
+```
+Every element is a box made of content, padding (space inside the border), border, and margin (space outside the border). With box-sizing: content-box (the default), width and height apply to the content only, so padding and border add to the rendered size. With box-sizing: border-box, width and height include padding and border, making layouts easier to predict. Many developers apply border-box globally.
+```
+**来源**：Web 长答预测补盲区
+**说明**：CSS 盒模型
+
+---
+
+## 262. [简答] Explain the difference between jQuery and plain JavaScript DOM manipulation.
+
+
+**参考答案**：
+
+```
+Plain JavaScript uses the standard DOM API (document.getElementById, querySelector, addEventListener) directly. jQuery is a library that wraps this API with shorter methods such as $('selector').hide(), .on() and .css(), and it handles browser differences and AJAX with concise syntax. jQuery writes less code and has chaining but adds a dependency; modern browsers support most features natively so vanilla JavaScript is often enough.
+```
+**来源**：Web 长答预测补盲区
+**说明**：jQuery vs 原生 JS
+
+---
+
+## 263. [简答] Explain why responsive web design is important and list three techniques used to achieve it.
+
+
+**参考答案**：
+
+```
+Responsive design makes one page adapt to different screen sizes and devices, improving usability and maintenance compared with separate mobile sites. Techniques: (1) the viewport meta tag with width=device-width; (2) media queries that apply CSS only under conditions such as max-width, so layouts stack on small screens; (3) flexible layouts using relative units (%, rem, vw) and flexbox/grid; (4) flexible images with max-width:100%.
+```
+**来源**：Web 长答预测补盲区
+**说明**：响应式设计长答
+
+---
+
+## 264. [简答] Explain the Vue component lifecycle and name four hook methods.
+
+
+**参考答案**：
+
+```
+A Vue component goes through: create the instance and set up reactive data, mount the component into the DOM, update it when reactive data changes, and finally unmount it. Common hooks: beforeCreate/created (after data setup), beforeMount/mounted (after the DOM is inserted), beforeUpdate/updated (after re-render), and beforeUnmount/unmounted (cleanup). Use mounted for DOM or data fetching and unmounted for removing timers or listeners.
+```
+**来源**：Web 长答预测补盲区
+**说明**：Vue 生命周期长答
+
+---
+
+## 265. [简答] Explain how To-Do List functionality is implemented using Vue.js (data, v-for, v-model, and event handling).
+
+
+**参考答案**：
+
+```
+Keep the to-do items in a reactive array in data, e.g. todos: ['Learn Vue', 'Practice CSS']. Use v-for to render one <li> per todo, v-model on an input to bind the new item text, and v-on:click (or @click) on a button to push the new item with todos.push(newItem) or remove one with splice. The UI updates automatically when the array changes, while v-if can hide the list or a message when it is empty.
+```
+**来源**：Web 长答预测补盲区
+**说明**：Vue 实现待办清单
+
+---
+
+## 266. [简答] Explain the difference between HTML and HTML5, and list four new HTML5 features.
+
+
+**参考答案**：
+
+```
+HTML is the markup language for structuring web pages; HTML5 is its modern version. HTML5 adds: (1) semantic elements such as header, nav, section, article and footer; (2) native audio and video elements without plugins; (3) form input types and attributes such as email, date, required and placeholder; (4) the canvas and SVG APIs for graphics; (5) local storage (localStorage/sessionStorage) and better support for web applications. It uses a simpler doctype and parses errors more consistently.
+```
+**来源**：Web 长答预测补盲区
+**说明**：HTML5 新特性
+
+---
+
+## 267. [简答] Explain CSS specificity and how the cascade determines which declaration wins.
+
+
+**参考答案**：
+
+```
+When several rules target the same element, the cascade chooses the winner. Inline styles have the highest priority, followed by ID selectors, class/attribute/pseudo-class selectors, and element selectors; the universal selector adds none. The rule with the higher specificity wins; if specificity ties, the later rule in source order wins. !important overrides normal declarations. Inheritance only fills in properties with no declared value.
+```
+**来源**：Web 长答预测补盲区
+**说明**：CSS 优先级与层叠
+
+---
+
+## 268. [配对] Match each CSS box-model property with its role.
+
+**左列**：1. margin；2. padding；3. border；4. box-sizing
+**右列**：A. Space outside the border；B. Space between content and border；C. Line drawn around the padding；D. Controls whether width includes padding and border
+
+**正确配对**：
+
+1. margin → A. Space outside the border
+2. padding → B. Space between content and border
+3. border → C. Line drawn around the padding
+4. box-sizing → D. Controls whether width includes padding and border
+
+**右列选项**：A. Space outside the border；B. Space between content and border；C. Line drawn around the padding；D. Controls whether width includes padding and border
+**来源**：Web Ch2 配对补盲区
+**说明**：盒模型 + box-sizing
+
+---
+
+## 269. [单选] Which HTML tag creates a drop-down list of predefined options?
+
+- **A.** <select>
+- **B.** <datalist>
+- **C.** <option>
+- **D.** <combobox>
+
+**正确答案**：`A` （<select>）
+**来源**：Web Ch5 薄弱章 回填原草案
+**说明**：表单下拉列表
+
+---
+
+## 270. [单选] Which attribute of <option> defines the value sent to the server when the option is chosen?
+
+- **A.** value
+- **B.** label
+- **C.** text
+- **D.** selected
+
+**正确答案**：`A` （value）
+**来源**：Web Ch5 薄弱章 回填原草案
+**说明**：option 的 value
+
+---
+
 ---
 
 # 补充教师题
@@ -2789,7 +3484,7 @@
 > 以下 129 题为教师题（多题型），非平台真题，供冲刺练习。
 
 
-## 212. [单选] Which tag is used to create the largest heading?
+## 271. [单选] Which tag is used to create the largest heading?
 
 - **A.** <h6>
 - **B.** <head>
@@ -2802,7 +3497,7 @@
 
 ---
 
-## 213. [单选] Which tag is used to insert an image?
+## 272. [单选] Which tag is used to insert an image?
 
 - **A.** <image>
 - **B.** <img>
@@ -2815,7 +3510,7 @@
 
 ---
 
-## 214. [单选] Which tag creates a hyperlink?
+## 273. [单选] Which tag creates a hyperlink?
 
 - **A.** <link>
 - **B.** <a>
@@ -2828,7 +3523,7 @@
 
 ---
 
-## 215. [单选] Which tag is used to create a paragraph?
+## 274. [单选] Which tag is used to create a paragraph?
 
 - **A.** <p>
 - **B.** <para>
@@ -2841,7 +3536,7 @@
 
 ---
 
-## 216. [单选] Which attribute is used to provide alternative text for an image?
+## 275. [单选] Which attribute is used to provide alternative text for an image?
 
 - **A.** title
 - **B.** description
@@ -2854,7 +3549,7 @@
 
 ---
 
-## 217. [单选] Which tag is used to define the title of a webpage shown in the browser tab?
+## 276. [单选] Which tag is used to define the title of a webpage shown in the browser tab?
 
 - **A.** <header>
 - **B.** <title>
@@ -2867,7 +3562,7 @@
 
 ---
 
-## 218. [单选] Which HTML attribute is used to apply inline CSS?
+## 277. [单选] Which HTML attribute is used to apply inline CSS?
 
 - **A.** class
 - **B.** style
@@ -2880,7 +3575,7 @@
 
 ---
 
-## 219. [单选] Which tag is used to insert a line break in an HTML document?
+## 278. [单选] Which tag is used to insert a line break in an HTML document?
 
 - **A.** <lb>
 - **B.** <break>
@@ -2893,7 +3588,7 @@
 
 ---
 
-## 220. [单选] Which tag is used to group flow content in an HTML document?
+## 279. [单选] Which tag is used to group flow content in an HTML document?
 
 - **A.** <div>
 - **B.** <group>
@@ -2906,7 +3601,7 @@
 
 ---
 
-## 221. [单选] Which tag was traditionally used to create an inline frame?
+## 280. [单选] Which tag was traditionally used to create an inline frame?
 
 - **A.** <frame>
 - **B.** <iframe>
@@ -2919,7 +3614,7 @@
 
 ---
 
-## 222. [单选] Which tag is used to define an unordered list?
+## 281. [单选] Which tag is used to define an unordered list?
 
 - **A.** <ol>
 - **B.** <ul>
@@ -2932,7 +3627,7 @@
 
 ---
 
-## 223. [单选] Which tag is used to create an HTML table?
+## 282. [单选] Which tag is used to create an HTML table?
 
 - **A.** <tbl>
 - **B.** <table>
@@ -2945,7 +3640,7 @@
 
 ---
 
-## 224. [单选] Which tag is used to define a table row?
+## 283. [单选] Which tag is used to define a table row?
 
 - **A.** <td>
 - **B.** <th>
@@ -2958,7 +3653,7 @@
 
 ---
 
-## 225. [单选] Which tag is used to define a table cell that contains data?
+## 284. [单选] Which tag is used to define a table cell that contains data?
 
 - **A.** <th>
 - **B.** <td>
@@ -2971,7 +3666,7 @@
 
 ---
 
-## 226. [单选] Which tag is used to define a header cell in a table?
+## 285. [单选] Which tag is used to define a header cell in a table?
 
 - **A.** <td>
 - **B.** <th>
@@ -2984,7 +3679,7 @@
 
 ---
 
-## 227. [单选] Which tag is used to group the body content in an HTML table?
+## 286. [单选] Which tag is used to group the body content in an HTML table?
 
 - **A.** <tbody>
 - **B.** <table-body>
@@ -2997,7 +3692,7 @@
 
 ---
 
-## 228. [单选] Which attribute merges two or more columns in a table cell?
+## 287. [单选] Which attribute merges two or more columns in a table cell?
 
 - **A.** colspan
 - **B.** rowspan
@@ -3010,7 +3705,7 @@
 
 ---
 
-## 229. [单选] Which attribute is used to merge two or more rows in a table cell?
+## 288. [单选] Which attribute is used to merge two or more rows in a table cell?
 
 - **A.** colspan
 - **B.** rowspan
@@ -3023,7 +3718,7 @@
 
 ---
 
-## 230. [单选] Which tag is used to add a caption/title to an HTML table?
+## 289. [单选] Which tag is used to add a caption/title to an HTML table?
 
 - **A.** <title>
 - **B.** <caption>
@@ -3036,7 +3731,7 @@
 
 ---
 
-## 231. [单选] Which tag is used to create an HTML form?
+## 290. [单选] Which tag is used to create an HTML form?
 
 - **A.** <input>
 - **B.** <form>
@@ -3049,7 +3744,7 @@
 
 ---
 
-## 232. [单选] Which attribute in an HTML form specifies where the form data should be sent?
+## 291. [单选] Which attribute in an HTML form specifies where the form data should be sent?
 
 - **A.** action
 - **B.** method
@@ -3062,7 +3757,7 @@
 
 ---
 
-## 233. [单选] Which tag is used to create a single-line text input field?
+## 292. [单选] Which tag is used to create a single-line text input field?
 
 - **A.** <text>
 - **B.** <textfield>
@@ -3075,7 +3770,7 @@
 
 ---
 
-## 234. [单选] Which input type creates a clickable button that submits the form?
+## 293. [单选] Which input type creates a clickable button that submits the form?
 
 - **A.** type="button"
 - **B.** type="reset"
@@ -3088,7 +3783,7 @@
 
 ---
 
-## 235. [单选] Which button type is used to clear all the fields in a form?
+## 294. [单选] Which button type is used to clear all the fields in a form?
 
 - **A.** type="button"
 - **B.** type="clear"
@@ -3101,7 +3796,7 @@
 
 ---
 
-## 236. [单选] Which tag is used to create a dropdown list?
+## 295. [单选] Which tag is used to create a dropdown list?
 
 - **A.** <list>
 - **B.** <select>
@@ -3114,7 +3809,7 @@
 
 ---
 
-## 237. [单选] Which input type is used to hide the characters entered by the user?
+## 296. [单选] Which input type is used to hide the characters entered by the user?
 
 - **A.** text
 - **B.** hidden
@@ -3127,7 +3822,7 @@
 
 ---
 
-## 238. [单选] Which input type allows the user to select a date from a calendar picker?
+## 297. [单选] Which input type allows the user to select a date from a calendar picker?
 
 - **A.** type="calendar"
 - **B.** type="datetime"
@@ -3140,7 +3835,7 @@
 
 ---
 
-## 239. [单选] Which tag is used to create a multi-line text input?
+## 298. [单选] Which tag is used to create a multi-line text input?
 
 - **A.** <input type="text">
 - **B.** <text>
@@ -3153,7 +3848,7 @@
 
 ---
 
-## 240. [单选] Which element is used to group related form elements together with a visible border and caption?
+## 299. [单选] Which element is used to group related form elements together with a visible border and caption?
 
 - **A.** <div>
 - **B.** <fieldset>
@@ -3166,7 +3861,7 @@
 
 ---
 
-## 241. [单选] Which property is used to change the text color?
+## 300. [单选] Which property is used to change the text color?
 
 - **A.** font-color
 - **B.** text-color
@@ -3179,7 +3874,7 @@
 
 ---
 
-## 242. [单选] Which property is used to change the background color?
+## 301. [单选] Which property is used to change the background color?
 
 - **A.** bgcolor
 - **B.** background-color
@@ -3193,7 +3888,7 @@
 
 ---
 
-## 243. [单选] Which selector targets an element by its id?
+## 302. [单选] Which selector targets an element by its id?
 
 - **A.** .idname
 - **B.** #idname
@@ -3206,7 +3901,7 @@
 
 ---
 
-## 244. [单选] How do you select an element with id menu in CSS?
+## 303. [单选] How do you select an element with id menu in CSS?
 
 - **A.** .menu
 - **B.** *menu
@@ -3219,7 +3914,7 @@
 
 ---
 
-## 245. [单选] How do you select all elements with class="box" in CSS?
+## 304. [单选] How do you select all elements with class="box" in CSS?
 
 - **A.** #box
 - **B.** .box
@@ -3232,7 +3927,7 @@
 
 ---
 
-## 246. [单选] Which CSS property controls the space between the border and the content inside an element?
+## 305. [单选] Which CSS property controls the space between the border and the content inside an element?
 
 - **A.** margin
 - **B.** padding
@@ -3245,7 +3940,7 @@
 
 ---
 
-## 247. [单选] Which CSS property is used to make text bold?
+## 306. [单选] Which CSS property is used to make text bold?
 
 - **A.** font-weight
 - **B.** text-bold
@@ -3258,7 +3953,7 @@
 
 ---
 
-## 248. [单选] Which CSS property controls the space outside an element's border?
+## 307. [单选] Which CSS property controls the space outside an element's border?
 
 - **A.** padding
 - **B.** margin
@@ -3271,7 +3966,7 @@
 
 ---
 
-## 249. [单选] Which CSS property is used to change the font of an element?
+## 308. [单选] Which CSS property is used to change the font of an element?
 
 - **A.** font
 - **B.** font-family
@@ -3284,7 +3979,7 @@
 
 ---
 
-## 250. [单选] In CSS, which property is used to control the layout direction (row/column) of flex items?
+## 309. [单选] In CSS, which property is used to control the layout direction (row/column) of flex items?
 
 - **A.** flex-direction
 - **B.** direction
@@ -3297,7 +3992,7 @@
 
 ---
 
-## 251. [单选] Which keyword is used to declare a variable that cannot be reassigned?
+## 310. [单选] Which keyword is used to declare a variable that cannot be reassigned?
 
 - **A.** var
 - **B.** let
@@ -3310,7 +4005,7 @@
 
 ---
 
-## 252. [单选] Which symbol is used for strict equality comparison?
+## 311. [单选] Which symbol is used for strict equality comparison?
 
 - **A.** =
 - **B.** ==
@@ -3323,7 +4018,7 @@
 
 ---
 
-## 253. [单选] Which method writes a message to the browser console?
+## 312. [单选] Which method writes a message to the browser console?
 
 - **A.** document.write()
 - **B.** print()
@@ -3336,7 +4031,7 @@
 
 ---
 
-## 254. [单选] Which keyword is used to define a function in JavaScript?
+## 313. [单选] Which keyword is used to define a function in JavaScript?
 
 - **A.** fun
 - **B.** function
@@ -3349,7 +4044,7 @@
 
 ---
 
-## 255. [单选] Which method is used to select an element by its ID in JavaScript?
+## 314. [单选] Which method is used to select an element by its ID in JavaScript?
 
 - **A.** document.getElementsByClassName()
 - **B.** document.querySelector()
@@ -3362,7 +4057,7 @@
 
 ---
 
-## 256. [单选] What is the correct way to write a single-line comment in JavaScript?
+## 315. [单选] What is the correct way to write a single-line comment in JavaScript?
 
 - **A.** <!-- Comment -->
 - **B.** /* Comment */
@@ -3375,7 +4070,7 @@
 
 ---
 
-## 257. [单选] Which symbol is used as the shortcut/alias for jQuery?
+## 316. [单选] Which symbol is used as the shortcut/alias for jQuery?
 
 - **A.** #
 - **B.** $
@@ -3388,7 +4083,7 @@
 
 ---
 
-## 258. [单选] Which jQuery method is used to hide selected elements?
+## 317. [单选] Which jQuery method is used to hide selected elements?
 
 - **A.** hide()
 - **B.** show()
@@ -3401,7 +4096,7 @@
 
 ---
 
-## 259. [单选] Which jQuery method is used to toggle between hide() and show()?
+## 318. [单选] Which jQuery method is used to toggle between hide() and show()?
 
 - **A.** hideShow()
 - **B.** switch()
@@ -3414,7 +4109,7 @@
 
 ---
 
-## 260. [判断] The <title> element is used to display the main heading of a webpage inside the browser window. (True / False)
+## 319. [判断] The <title> element is used to display the main heading of a webpage inside the browser window. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3425,7 +4120,7 @@
 
 ---
 
-## 261. [判断] By default, HTML tables do not have visible borders unless CSS or the border attribute is applied. (True / False)
+## 320. [判断] By default, HTML tables do not have visible borders unless CSS or the border attribute is applied. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3436,7 +4131,7 @@
 
 ---
 
-## 262. [判断] The placeholder attribute in an <input> element provides a hint and disappears when the user starts typing. (True / False)
+## 321. [判断] The placeholder attribute in an <input> element provides a hint and disappears when the user starts typing. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3447,7 +4142,7 @@
 
 ---
 
-## 263. [判断] The <textarea> element requires a type attribute, just like the <input> element. (True / False)
+## 322. [判断] The <textarea> element requires a type attribute, just like the <input> element. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3458,7 +4153,7 @@
 
 ---
 
-## 264. [判断] The margin property in CSS controls the space inside an element, between the content and the border. (True / False)
+## 323. [判断] The margin property in CSS controls the space inside an element, between the content and the border. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3469,7 +4164,7 @@
 
 ---
 
-## 265. [判断] The required attribute in an <input> field ensures the form can be submitted even if that field is empty. (True / False)
+## 324. [判断] The required attribute in an <input> field ensures the form can be submitted even if that field is empty. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3480,7 +4175,7 @@
 
 ---
 
-## 266. [判断] In CSS, display: none removes the element from the page layout, while visibility: hidden hides it but keeps its space. (True / False)
+## 325. [判断] In CSS, display: none removes the element from the page layout, while visibility: hidden hides it but keeps its space. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3491,7 +4186,7 @@
 
 ---
 
-## 267. [判断] In JavaScript, == compares both value and type strictly, while === only compares values. (True / False)
+## 326. [判断] In JavaScript, == compares both value and type strictly, while === only compares values. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3502,7 +4197,7 @@
 
 ---
 
-## 268. [判断] The JavaScript method event.preventDefault() stops the browser's default action. (True / False)
+## 327. [判断] The JavaScript method event.preventDefault() stops the browser's default action. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3513,7 +4208,7 @@
 
 ---
 
-## 269. [判断] The <br> tag is a block-level element used to create paragraphs. (True / False)
+## 328. [判断] The <br> tag is a block-level element used to create paragraphs. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3524,7 +4219,7 @@
 
 ---
 
-## 270. [判断] In an HTML table, <th> cells are typically displayed as bold and centered by default. (True / False)
+## 329. [判断] In an HTML table, <th> cells are typically displayed as bold and centered by default. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3535,7 +4230,7 @@
 
 ---
 
-## 271. [判断] The <select> tag is used to create a multi-line text area. (True / False)
+## 330. [判断] The <select> tag is used to create a multi-line text area. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3546,7 +4241,7 @@
 
 ---
 
-## 272. [判断] The # symbol is used in CSS to select elements by class name. (True / False)
+## 331. [判断] The # symbol is used in CSS to select elements by class name. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3557,7 +4252,7 @@
 
 ---
 
-## 273. [判断] const and let are modern JavaScript keywords for variable declaration. (True / False)
+## 332. [判断] const and let are modern JavaScript keywords for variable declaration. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3568,7 +4263,7 @@
 
 ---
 
-## 274. [判断] console.log() is used to display a popup alert box to the user. (True / False)
+## 333. [判断] console.log() is used to display a popup alert box to the user. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3579,7 +4274,7 @@
 
 ---
 
-## 275. [判断] In jQuery, the $() function is used to select HTML elements. (True / False)
+## 334. [判断] In jQuery, the $() function is used to select HTML elements. (True / False)
 
 - **A.** True
 - **B.** False
@@ -3590,7 +4285,7 @@
 
 ---
 
-## 276. [填空] The ________ attribute of an <input> element specifies the type of data the user should enter.
+## 335. [填空] The ________ attribute of an <input> element specifies the type of data the user should enter.
 
 
 **正确答案**：type
@@ -3599,7 +4294,7 @@
 
 ---
 
-## 277. [填空] The CSS ________ property is used to set the background color of an element.
+## 336. [填空] The CSS ________ property is used to set the background color of an element.
 
 
 **正确答案**：background-color
@@ -3608,7 +4303,7 @@
 
 ---
 
-## 278. [填空] The ________ attribute in a radio button group ensures only one option can be selected.
+## 337. [填空] The ________ attribute in a radio button group ensures only one option can be selected.
 
 
 **正确答案**：name
@@ -3617,7 +4312,7 @@
 
 ---
 
-## 279. [单选] Which declaration instructs the browser about the version of HTML?
+## 338. [单选] Which declaration instructs the browser about the version of HTML?
 
 - **A.** <html>
 - **B.** <!DOCTYPE html>
@@ -3630,7 +4325,7 @@
 
 ---
 
-## 280. [单选] You need to embed an mp4 file in your HTML document. Which tag will you use?
+## 339. [单选] You need to embed an mp4 file in your HTML document. Which tag will you use?
 
 - **A.** <audio>
 - **B.** <video>
@@ -3643,7 +4338,7 @@
 
 ---
 
-## 281. [单选] Which one of the following tags is used in an HTML document to add inline CSS?
+## 340. [单选] Which one of the following tags is used in an HTML document to add inline CSS?
 
 - **A.** <script>
 - **B.** <style>
@@ -3657,7 +4352,7 @@
 
 ---
 
-## 282. [单选] Which one of the following tags is used to create a menu in HTML?
+## 341. [单选] Which one of the following tags is used to create a menu in HTML?
 
 - **A.** <nav>
 - **B.** <menu>
@@ -3671,7 +4366,7 @@
 
 ---
 
-## 283. [单选] Which tag specifies a base URL or address for all the relative links on a page?
+## 342. [单选] Which tag specifies a base URL or address for all the relative links on a page?
 
 - **A.** <base>
 - **B.** <a>
@@ -3684,7 +4379,7 @@
 
 ---
 
-## 284. [单选] Which one of the following tags is used to define a section in a document?
+## 343. [单选] Which one of the following tags is used to define a section in a document?
 
 - **A.** <aside>
 - **B.** <div>
@@ -3697,7 +4392,7 @@
 
 ---
 
-## 285. [单选] Which tag can be used to insert items in a list?
+## 344. [单选] Which tag can be used to insert items in a list?
 
 - **A.** <ul>
 - **B.** <ol>
@@ -3710,7 +4405,7 @@
 
 ---
 
-## 286. [单选] Which tag displays alternate content on browsers that do not support client-side scripting?
+## 345. [单选] Which tag displays alternate content on browsers that do not support client-side scripting?
 
 - **A.** <script>
 - **B.** <style>
@@ -3723,7 +4418,7 @@
 
 ---
 
-## 287. [单选] Which HTML tag holds the content displayed on the web page?
+## 346. [单选] Which HTML tag holds the content displayed on the web page?
 
 - **A.** <head>
 - **B.** <html>
@@ -3736,7 +4431,7 @@
 
 ---
 
-## 288. [单选] How many ways are there to implement CSS in HTML?
+## 347. [单选] How many ways are there to implement CSS in HTML?
 
 - **A.** 2
 - **B.** 3
@@ -3749,7 +4444,7 @@
 
 ---
 
-## 289. [单选] Which CSS property sets the color of the border and text in a table?
+## 348. [单选] Which CSS property sets the color of the border and text in a table?
 
 - **A.** border-color
 - **B.** color
@@ -3762,7 +4457,7 @@
 
 ---
 
-## 290. [单选] Which tag can be used to implement internal CSS?
+## 349. [单选] Which tag can be used to implement internal CSS?
 
 - **A.** <link>
 - **B.** <style>
@@ -3775,7 +4470,7 @@
 
 ---
 
-## 291. [单选] Which order should we follow for hyperlink states?
+## 350. [单选] Which order should we follow for hyperlink states?
 
 - **A.** a:link → a:visited → a:hover → a:active
 - **B.** a:visited → a:link → a:hover → a:active
@@ -3788,7 +4483,7 @@
 
 ---
 
-## 292. [单选] Which one of the following CSS types has highest priority?
+## 351. [单选] Which one of the following CSS types has highest priority?
 
 - **A.** External CSS
 - **B.** Internal CSS
@@ -3801,7 +4496,7 @@
 
 ---
 
-## 293. [单选] Which CSS property is used to set the appearance of an element on a Web page?
+## 352. [单选] Which CSS property is used to set the appearance of an element on a Web page?
 
 - **A.** display
 - **B.** visibility
@@ -3814,7 +4509,7 @@
 
 ---
 
-## 294. [单选] Which symbol is used for grouping selectors?
+## 353. [单选] Which symbol is used for grouping selectors?
 
 - **A.** #
 - **B.** $
@@ -3827,7 +4522,7 @@
 
 ---
 
-## 295. [单选] Which tag can be used for the table header section?
+## 354. [单选] Which tag can be used for the table header section?
 
 - **A.** <table>
 - **B.** <head>
@@ -3840,7 +4535,7 @@
 
 ---
 
-## 296. [单选] Which tag can divide a web page into sections?
+## 355. [单选] Which tag can divide a web page into sections?
 
 - **A.** <iframe>
 - **B.** <frameset>
@@ -3853,7 +4548,7 @@
 
 ---
 
-## 297. [单选] In a table with 4 rows, we want a single cell spanning all rows. What value do we need for rowspan?
+## 356. [单选] In a table with 4 rows, we want a single cell spanning all rows. What value do we need for rowspan?
 
 - **A.** 4
 - **B.** 5
@@ -3866,7 +4561,7 @@
 
 ---
 
-## 298. [单选] Which attribute implements a class selector in an HTML tag?
+## 357. [单选] Which attribute implements a class selector in an HTML tag?
 
 - **A.** id
 - **B.** name
@@ -3879,7 +4574,7 @@
 
 ---
 
-## 299. [单选] Which CSS property can be used to change the type of the list marker?
+## 358. [单选] Which CSS property can be used to change the type of the list marker?
 
 - **A.** list-style
 - **B.** list-style-type
@@ -3892,7 +4587,7 @@
 
 ---
 
-## 300. [单选] Which property sets table borders to collapse into a single border?
+## 359. [单选] Which property sets table borders to collapse into a single border?
 
 - **A.** text-align
 - **B.** collapse
@@ -3905,7 +4600,7 @@
 
 ---
 
-## 301. [长答题] Create a Student Registration Form using HTML Form concepts with 5 input fields and labels and Submit & Reset buttons.
+## 360. [长答题] Create a Student Registration Form using HTML Form concepts with 5 input fields and labels and Submit & Reset buttons.
 
 
 **参考答案**：
@@ -3927,7 +4622,7 @@
 
 ---
 
-## 302. [长答题] Create a Student Marks Table using HTML Table concepts. Display student records. Use <thead> and <tbody>, add a caption 'Semester 1 Examination Results'.
+## 361. [长答题] Create a Student Marks Table using HTML Table concepts. Display student records. Use <thead> and <tbody>, add a caption 'Semester 1 Examination Results'.
 
 
 **参考答案**：
@@ -3948,7 +4643,7 @@ caption 给出表名，thead 放列标题，tbody 放每位学生的成绩。
 
 ---
 
-## 303. [长答题] What is JavaScript? Create a login screen with username and password and validate with JavaScript.
+## 362. [长答题] What is JavaScript? Create a login screen with username and password and validate with JavaScript.
 
 
 **参考答案**：
@@ -3975,7 +4670,7 @@ document.getElementById('login').onsubmit = function(e) {
 
 ---
 
-## 304. [长答题] What is jQuery? Write jQuery code to show and hide function.
+## 363. [长答题] What is jQuery? Write jQuery code to show and hide function.
 
 
 **参考答案**：
@@ -3994,7 +4689,7 @@ $('#show').on('click', () => $('#note').show());
 
 ---
 
-## 305. [长答题] In jQuery, how many types of selectors are there? Describe all selectors with proper examples.
+## 364. [长答题] In jQuery, how many types of selectors are there? Describe all selectors with proper examples.
 
 
 **参考答案**：
@@ -4012,7 +4707,7 @@ $('nav a')              // nav 内的链接
 
 ---
 
-## 306. [长答题] Describe Vue.js. Write a program to use a click event in Vue.js.
+## 365. [长答题] Describe Vue.js. Write a program to use a click event in Vue.js.
 
 
 **参考答案**：
@@ -4032,7 +4727,7 @@ Vue.createApp({ data() { return { count: 0 }; } }).mount('#app');
 
 ---
 
-## 307. [长答题] Design an Online Food Delivery Form using HTML Form concepts with input fields, labels, a <select> tag, and Submit & Reset buttons.
+## 366. [长答题] Design an Online Food Delivery Form using HTML Form concepts with input fields, labels, a <select> tag, and Submit & Reset buttons.
 
 
 **参考答案**：
@@ -4055,7 +4750,7 @@ Vue.createApp({ data() { return { count: 0 }; } }).mount('#app');
 
 ---
 
-## 308. [长答题] Write jQuery code to implement a toggle effect function.
+## 367. [长答题] Write jQuery code to implement a toggle effect function.
 
 
 **参考答案**：
@@ -4072,7 +4767,7 @@ $('#flip').on('click', () => $('#panel').toggle(200));
 
 ---
 
-## 309. [长答题] What is CSS? How many types of style sheets are there in CSS? Describe all with examples.
+## 368. [长答题] What is CSS? How many types of style sheets are there in CSS? Describe all with examples.
 
 
 **参考答案**：
@@ -4090,7 +4785,7 @@ p { color: green; }
 
 ---
 
-## 310. [长答题] Explain the difference between <thead>, <tbody> and <tfoot> in HTML tables with an example.
+## 369. [长答题] Explain the difference between <thead>, <tbody> and <tfoot> in HTML tables with an example.
 
 
 **参考答案**：
@@ -4108,7 +4803,7 @@ thead 组织表头，tbody 组织数据行，tfoot 组织总计等表尾信息�
 
 ---
 
-## 311. [长答题] What are HTML forms? Explain the purpose of the action and method attributes with an example.
+## 370. [长答题] What are HTML forms? Explain the purpose of the action and method attributes with an example.
 
 
 **参考答案**：
@@ -4124,7 +4819,7 @@ thead 组织表头，tbody 组织数据行，tfoot 组织总计等表尾信息�
 
 ---
 
-## 312. [长答题] List and explain different input types in HTML5 forms with examples.
+## 371. [长答题] List and explain different input types in HTML5 forms with examples.
 
 
 **参考答案**：
@@ -4143,7 +4838,7 @@ type 决定输入控件的行为。text 输入文字，password 遮蔽字符，e
 
 ---
 
-## 313. [长答题] Explain the box model in CSS. How do margin, border and padding differ?
+## 372. [长答题] Explain the box model in CSS. How do margin, border and padding differ?
 
 
 **参考答案**：
@@ -4156,7 +4851,7 @@ type 决定输入控件的行为。text 输入文字，password 遮蔽字符，e
 
 ---
 
-## 314. [长答题] What are CSS selectors? Explain ID, class and element selectors with examples.
+## 373. [长答题] What are CSS selectors? Explain ID, class and element selectors with examples.
 
 
 **参考答案**：
@@ -4172,7 +4867,7 @@ p     { line-height: 1.5; }
 
 ---
 
-## 315. [长答题] Explain the difference between == and === in JavaScript with examples.
+## 374. [长答题] Explain the difference between == and === in JavaScript with examples.
 
 
 **参考答案**：
@@ -4187,7 +4882,7 @@ p     { line-height: 1.5; }
 
 ---
 
-## 316. [长答题] What are JavaScript functions? Write a function that takes two numbers and returns their sum.
+## 375. [长答题] What are JavaScript functions? Write a function that takes two numbers and returns their sum.
 
 
 **参考答案**：
@@ -4202,7 +4897,7 @@ console.log(add(2, 3));  // 5
 
 ---
 
-## 317. [长答题] Explain the difference between var, let and const in JavaScript.
+## 376. [长答题] Explain the difference between var, let and const in JavaScript.
 
 
 **参考答案**：
@@ -4219,7 +4914,7 @@ user.name = 'Wu';
 
 ---
 
-## 318. [长答题] What is the DOM? How can JavaScript access and modify an element by its ID?
+## 377. [长答题] What is the DOM? How can JavaScript access and modify an element by its ID?
 
 
 **参考答案**：
@@ -4236,7 +4931,7 @@ document.getElementById('status').textContent = 'Ready';
 
 ---
 
-## 319. [长答题] Compare and contrast HTML, CSS, JavaScript and jQuery. What role does each play in web development?
+## 378. [长答题] Compare and contrast HTML, CSS, JavaScript and jQuery. What role does each play in web development?
 
 
 **参考答案**：
@@ -4249,7 +4944,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 320. [判断] HTML stands for HyperText Markup Language.
+## 379. [判断] HTML stands for HyperText Markup Language.
 
 - **A.** True
 - **B.** False
@@ -4260,7 +4955,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 321. [判断] The action attribute of a <form> specifies where the form data is sent.
+## 380. [判断] The action attribute of a <form> specifies where the form data is sent.
 
 - **A.** True
 - **B.** False
@@ -4271,7 +4966,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 322. [判断] In CSS, the padding property controls the space between the content and the border.
+## 381. [判断] In CSS, the padding property controls the space between the content and the border.
 
 - **A.** True
 - **B.** False
@@ -4282,7 +4977,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 323. [判断] jQuery is a JavaScript library that simplifies HTML document traversal and manipulation.
+## 382. [判断] jQuery is a JavaScript library that simplifies HTML document traversal and manipulation.
 
 - **A.** True
 - **B.** False
@@ -4293,7 +4988,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 324. [填空] The <________> element is used to insert a line break in an HTML document.
+## 383. [填空] The <________> element is used to insert a line break in an HTML document.
 
 
 **正确答案**：<br> / br
@@ -4302,7 +4997,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 325. [填空] The ________ attribute of the <td> tag is used to make a cell span across multiple columns.
+## 384. [填空] The ________ attribute of the <td> tag is used to make a cell span across multiple columns.
 
 
 **正确答案**：colspan
@@ -4311,7 +5006,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 326. [填空] The <________> element is used to group related form elements together with a visible border and a caption.
+## 385. [填空] The <________> element is used to group related form elements together with a visible border and a caption.
 
 
 **正确答案**：<fieldset> / fieldset
@@ -4320,7 +5015,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 327. [填空] In CSS, the ________ property controls the space between the content of an element and its border.
+## 386. [填空] In CSS, the ________ property controls the space between the content of an element and its border.
 
 
 **正确答案**：padding
@@ -4329,7 +5024,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 328. [填空] The <________> tag is used to create a hyperlink that links one webpage to another.
+## 387. [填空] The <________> tag is used to create a hyperlink that links one webpage to another.
 
 
 **正确答案**：<a> / a
@@ -4338,7 +5033,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 329. [填空] The <________> tag is used to define a table data/cell in a table row.
+## 388. [填空] The <________> tag is used to define a table data/cell in a table row.
 
 
 **正确答案**：<td> / td
@@ -4347,7 +5042,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 330. [填空] HTML stands for ________ ________ ________ ________.
+## 389. [填空] HTML stands for ________ ________ ________ ________.
 
 
 **正确答案**：HyperText Markup Language
@@ -4356,7 +5051,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 331. [填空] The <________> tag is used to define a table row.
+## 390. [填空] The <________> tag is used to define a table row.
 
 
 **正确答案**：<tr> / tr
@@ -4365,7 +5060,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 332. [填空] The ________ attribute merges two or more rows in a table cell.
+## 391. [填空] The ________ attribute merges two or more rows in a table cell.
 
 
 **正确答案**：rowspan
@@ -4374,7 +5069,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 333. [填空] The <________> tag is used to create a dropdown list in a form.
+## 392. [填空] The <________> tag is used to create a dropdown list in a form.
 
 
 **正确答案**：<select> / select
@@ -4383,7 +5078,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 334. [填空] The ________ attribute of a form specifies where the form data is sent.
+## 393. [填空] The ________ attribute of a form specifies where the form data is sent.
 
 
 **正确答案**：action
@@ -4392,7 +5087,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 335. [填空] In JavaScript, the keyword ________ is used to declare a constant variable.
+## 394. [填空] In JavaScript, the keyword ________ is used to declare a constant variable.
 
 
 **正确答案**：const
@@ -4401,7 +5096,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 336. [填空] The method ________ writes a message to the browser console.
+## 395. [填空] The method ________ writes a message to the browser console.
 
 
 **正确答案**：console.log() / console.log
@@ -4410,7 +5105,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 337. [填空] The strict equality operator in JavaScript is ________.
+## 396. [填空] The strict equality operator in JavaScript is ________.
 
 
 **正确答案**：===
@@ -4419,7 +5114,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 338. [填空] The ________ symbol is used as the alias for jQuery.
+## 397. [填空] The ________ symbol is used as the alias for jQuery.
 
 
 **正确答案**：$
@@ -4428,7 +5123,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 339. [填空] The jQuery method ________ is used to hide the selected elements.
+## 398. [填空] The jQuery method ________ is used to hide the selected elements.
 
 
 **正确答案**：hide() / hide
@@ -4437,7 +5132,7 @@ HTML 定义内容与结构，CSS 控制样式和布局，JavaScript 实现交互
 
 ---
 
-## 340. [填空] In CSS, the ________ selector is used to target an element by its ID.
+## 399. [填空] In CSS, the ________ selector is used to target an element by its ID.
 
 
 **正确答案**：# / # (hash / id selector) / id selector
