@@ -279,6 +279,15 @@
   .panel{transition:.18s}
   .panel:hover{box-shadow:var(--shadow-lift)}
 
+  /* 题干下方的操作台（原侧栏面板移入题目卡） */
+  .ops-panel{margin:14px 22px 0;padding:12px 14px;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;box-shadow:none}
+  .ops-panel:hover{box-shadow:none}
+  .ops-panel h3{margin:0 0 8px}
+  .ops-panel .paper-spec{margin-top:0}
+  .ops-panel .tools{display:flex;flex-wrap:wrap;gap:7px}
+  .ops-panel .tools .btn{width:auto}
+  .ops-panel .hint{margin-top:8px}
+
   .cell{transition:.14s}
   .cell:hover{transform:scale(1.08)}
   .cell.cur{box-shadow:0 0 0 2px var(--brand) inset, 0 4px 10px rgba(67,80,201,.22)}
@@ -305,6 +314,7 @@
     .opt{padding:11px 12px}
     .q-foot{padding:12px 14px 15px}
     .feedback{margin:12px 14px 0}
+    .ops-panel{margin:12px 14px 0;padding:11px 12px}
     .search input{width:100%}
     .search{flex:1 1 100%}
     .toolbar{gap:8px}
@@ -402,7 +412,7 @@
   /* 打印：只留题目卡 */
   @media print{
     body{background:#fff}
-    .toolbar,.stats,aside,header .h-actions,.q-foot,.q-actions{display:none !important}
+    .toolbar,.stats,aside,.ops-panel,header .h-actions,.q-foot,.q-actions{display:none !important}
     .layout{display:block}
     .card{box-shadow:none;border:1px solid #ccc}
   }
@@ -458,6 +468,25 @@
             <div class="badges" id="qBadges"></div>
           </div>
         </div>
+
+        <div class="panel ops-panel" id="opsPanel">
+          <h3>操作</h3>
+          <div id="paperSpec" class="paper-spec"></div>
+          <div class="tools">
+            <button class="btn primary" id="jumpUndone" title="一键跳到下一道还没作答的题">⏭ 跳到未刷题</button>
+            <button class="btn" id="btnMode">进入模拟考试</button>
+            <button class="btn" id="shuffle">打乱顺序</button>
+            <button class="btn" id="wrongOnly">只看错题</button>
+            <button class="btn" id="autoToggle">答对自动跳题：开</button>
+            <button class="btn ghost" id="reset">清空本册记录</button>
+          </div>
+          <p class="hint">
+            快捷键：<span class="kbd">1</span>~<span class="kbd">4</span> / <span class="kbd">A</span>~<span class="kbd">D</span> 选答 ·
+            <span class="kbd">←</span> <span class="kbd">→</span> 切题 · <span class="kbd">F</span> 收藏 · <span class="kbd">Enter</span> 下一题
+            <br><span class="kbd">C</span> 复制题目 · <span class="kbd">D</span> 豆包搜题 · <span class="kbd">S</span> DeepSeek
+          </p>
+        </div>
+
         <div class="options" id="opts"></div>
         <div class="feedback" id="fb"></div>
         <div class="q-foot">
@@ -487,23 +516,6 @@
         <div class="tools" style="margin-top:10px">
           <button class="btn danger" id="btnSubmit">交卷并查看成绩</button>
         </div>
-      </div>
-
-      <div class="panel">
-        <h3>操作</h3>
-        <div id="paperSpec" class="paper-spec"></div>
-        <div class="tools">
-          <button class="btn" id="btnMode">进入模拟考试</button>
-          <button class="btn" id="shuffle">打乱顺序</button>
-          <button class="btn" id="wrongOnly">只看错题</button>
-          <button class="btn" id="autoToggle">答对自动跳题：开</button>
-          <button class="btn ghost" id="reset">清空本册记录</button>
-        </div>
-        <p class="hint">
-          快捷键：<span class="kbd">1</span>~<span class="kbd">4</span> / <span class="kbd">A</span>~<span class="kbd">D</span> 选答 ·
-          <span class="kbd">←</span> <span class="kbd">→</span> 切题 · <span class="kbd">F</span> 收藏 · <span class="kbd">Enter</span> 下一题
-          <br><span class="kbd">C</span> 复制题目 · <span class="kbd">D</span> 豆包搜题 · <span class="kbd">S</span> DeepSeek
-        </p>
       </div>
     </aside>
   </div>
@@ -1277,6 +1289,31 @@ $("shuffle").onclick = () => {
 $("wrongOnly").onclick = () => {
   app.filter = app.filter === "wrong" ? "all" : "wrong";
   app.pos = 0; renderAll();
+};
+
+/* 一键跳到下一道未刷题：从当前题往后找（找不到就绕回开头）；
+ * 若当前筛选/搜索把未刷题藏起来了（做错、收藏或搜索不匹配），先自动放宽到「全部」并清空搜索 */
+$("jumpUndone").onclick = () => {
+  const inExam = app.mode === "exam" && app.exam;
+  const ans = inExam ? app.exam.answers : ansMap();
+  const hasUndone = list => list.some(id => !ans[id]);
+  if(!inExam && !hasUndone(currentList()) && (app.filter !== "all" || app.search)){
+    app.filter = "all"; app.search = "";
+    $("search").value = "";
+    renderAll();
+  }
+  const list = currentList();
+  const n = list.length;
+  const start = n ? ((app.pos % n) + n) % n : 0;
+  let target = -1;
+  for(let step = 1; step <= n; step++){
+    const i = (start + step) % n;
+    if(!ans[list[i]]){ target = i; break; }
+  }
+  if(target < 0){ toast("全部刷完啦，没有未刷的题 🎉"); return; }
+  if(target === start){ toast("当前就是最后一道未刷题 💪"); return; }
+  goTo(target);
+  toast("已跳到下一道未刷题（第 " + (target + 1) + " / " + n + " 题）");
 };
 
 $("autoToggle").onclick = () => {
