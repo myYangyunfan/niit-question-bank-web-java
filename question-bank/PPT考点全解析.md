@@ -235,7 +235,7 @@ PPT 讲得很细，但目前 60 题无一道考这里。**下次最可能新增�
 
 ## 五、后补课件：Vue Part 2（2026-12-17 新增）
 
-> 素材：`web/PPT/Chapter 6 - VueJS Introduction- Part 2.pptx`（852 KB，36 页，约 2.08 万字符，无表格、无 Just a Minute）。文件名叫 Part 2，实际内容是 **Chapter 8 VueJs Events + Chapter 9 Conditional Rendering**，是 Vue Part 1 的后半本。
+> 素材：`web/PPT/09-【Web·第3轮】VueJS 事件 · 条件渲染（Ch6-2）.pptx`（852 KB，36 页，约 2.08 万字符，无表格、无 Just a Minute）。文件名叫 Part 2，实际内容是 **Chapter 8 VueJs Events + Chapter 9 Conditional Rendering**，是 Vue Part 1 的后半本。
 
 **为什么重要**：此前 Vue 系列只解析了 Part 1，题库里 Vue 相关仅 7 题（且都是 v-bind/v-on/插值等 Part 1 基础）。本课件覆盖的事件修饰符、按键修饰符、自定义事件、条件/列表渲染、过渡动画此前**全是盲区**。
 

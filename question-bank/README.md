@@ -50,7 +50,7 @@
 - **补充预测题（2026-12-17，四批共 302 道）**：基于 16+1 个 PPT 的「Just a Minute」随堂题 + 盲区 + 定义句深挖，全英文
   - 第一批 72：Java +43（Ch7 集合/泛型/Stream、&&、StringBuilder、exports、接口静态方法、自定义异常）／Web +29（盲区 text-transform/video/br/ol、CSS 选择器、表单、高频标签）
   - 第二批 136：Java +65（Java 特性/JDK-JRE/构造器规则/大小写敏感/var/类型擦除/widening-unboxing/checked-unchecked/throw-throws/AAA/record/sealed/内部类/this-import-overriding）／Web +71（HTML 全称/静态动态/meta SEO/语义标签/CSS 属性/表格结构/form 属性/input 类型/JS 概念/jQuery 效果/Vue 指令）
-  - 第三批 63（Vue Part 2 课件，2026-12-17 追加）：全部 Web +63，来自 `Chapter 6 - VueJS Introduction- Part 2.pptx`（实为 Ch8 Events + Ch9 Conditional Rendering，36 页）——v-on/@ 简写与 DOM 事件类型、事件修饰符(.once/.prevent/.stop/.capture/.self/.passive)、按键修饰符(.enter/.delete/.esc/方向键)、自定义事件($emit/props/v-for)、条件渲染(v-if/v-else/v-show 区别)、列表渲染(v-for/item in items)、过渡与动画(transition 类/自定义类/animate.css/Velocity.js)。此课件为全新盲区，此前 Vue 相关仅 7 题
+  - 第三批 63（Vue Part 2 课件，2026-12-17 追加）：全部 Web +63，来自 `09-【Web·第3轮】VueJS 事件 · 条件渲染（Ch6-2）.pptx`（实为 Ch8 Events + Ch9 Conditional Rendering，36 页）——v-on/@ 简写与 DOM 事件类型、事件修饰符(.once/.prevent/.stop/.capture/.self/.passive)、按键修饰符(.enter/.delete/.esc/方向键)、自定义事件($emit/props/v-for)、条件渲染(v-if/v-else/v-show 区别)、列表渲染(v-for/item in items)、过渡与动画(transition 类/自定义类/animate.css/Velocity.js)。此课件为全新盲区，此前 Vue 相关仅 7 题
   - 第四批（题型对齐考试图，2026-12-17）：按用户提供的 Java/Web 两份试卷结构图改造——**移除全部 27 道多选题**（考卷无此题型），**新增配对题 Match the Following**（Java 18 / Web 18）、Java 描述题 descriptive 12 + 论述题 essay 10、Web 长答题 long 19（教师题转入）。改造脚本 `scripts/align_exam_format.py`，旧数据备份在 `question-bank/_backup/*.before-exam-align.*`
   - 题型分布：单选 / 填空 / 判断 / 配对 / 简答（描述·论述·长答）；已校验：内部 0 重复、与真题 0 高相似（≥75%）、答案字母不越界
   - 预测题非真题，用于冲刺覆盖；源数据见 `predicted-questions.json`
