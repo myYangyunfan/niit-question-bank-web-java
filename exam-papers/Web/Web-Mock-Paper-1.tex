@@ -1,0 +1,462 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm,top=1.7cm,bottom=2cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{array,tabularx,booktabs,multirow}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+\usepackage{fvextra}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{headblue}{HTML}{1F4E79}
+\definecolor{rulegray}{HTML}{8C8C8C}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\renewcommand{\arraystretch}{1.12}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{Web Technology} --- Final Examination (Mock Paper 1)}
+\fancyhead[R]{\small Shihezi University}
+\fancyfoot[C]{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\sectionhead}[1]{%
+  \par\vspace{8pt plus 2pt minus 2pt}%
+  \needspace{5\baselineskip}%
+  \noindent{\large\bfseries #1}\par\vspace{2pt}%
+  \vspace{2pt}\noindent\rule{\linewidth}{0.6pt}\par\vspace{3pt}%
+}
+
+\DefineVerbatimEnvironment{codeblock}{Verbatim}{fontsize=\small,breaklines=true,xleftmargin=1.6em,framesep=2.2mm,frame=leftline,rulecolor=\color{rulegray}}
+
+\begin{document}
+\thispagestyle{fancy}
+\begin{center}
+{\large\bfseries SHIHEZI UNIVERSITY}\\[2pt]
+{\normalsize School of Information Science and Technology \quad\textbullet\quad Software Engineering (NIIT)}\\[8pt]
+{\Large\bfseries Web Technology --- Final Examination}\\[3pt]
+{\large\bfseries Mock Paper 1}\\[3pt]
+{\small 2025--2026 Academic Year, Semester 1 \quad\textbullet\quad Time Allowed: 2 Hours \quad\textbullet\quad Total Marks: 100}
+\end{center}
+\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{@{}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{}}
+Candidate Name: & \dotfill & Student ID: & \dotfill & Class: & \dotfill
+\end{tabularx}
+\vspace{4pt}
+\noindent\rule{\linewidth}{0.8pt}
+
+\section*{Instructions}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.6em,itemsep=1pt,topsep=2pt]
+\item Write your name, student ID and class in the spaces above.
+\item This paper contains five sections (Multiple Choice, Fill in the Blanks, True or False, Match the Following and Long Questions) and 41 questions in total. Answer \textbf{ALL} questions.
+\item All answers must be written in \textbf{English}.
+\item For Section~1 write the letter of the best answer; for Section~2 write the missing word on the blank line; for Section~3 write T or F; for Section~4 write the matching letter in the Answer column.
+\item Marks for each section are shown in the table below. Show brief working or a short code example where a question asks for one.
+\item Calculators, mobile phones and other electronic devices are not allowed.
+\end{enumerate}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}c l c c c@{}}
+\hline
+\textbf{Section} & \textbf{Question Type} & \textbf{No. of Questions} & \textbf{Marks per Question} & \textbf{Total Marks} \\
+\hline
+1 & Multiple Choice Questions & 20 & 2 & 40 \\
+2 & Fill in the Blanks & 5 & 2 & 10 \\
+3 & True or False & 5 & 2 & 10 \\
+4 & Match the Following & 5 & 2 & 10 \\
+5 & Long Questions & 6 & 5 & 30 \\
+\hline
+\multicolumn{4}{@{}r@{}}{\textbf{Total}} & \textbf{100} \\
+\hline
+\end{tabular}
+\end{center}
+{\footnotesize\itshape The paper follows the official blueprint exactly: 20 MCQs (40), 5 fill-in-the-blank items (10), 5 true/false items (10), 5 matching items (10) and 6 long questions (30), total 100 marks.\par}
+\vspace{4pt}
+
+\sectionhead{Section 1. Multiple Choice Questions (20 questions, 2 marks each, 40 marks total)}
+\noindent{\itshape Choose the best answer for each question and write its letter (A, B, C or D) in the space provided.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=1]
+\needspace{5\baselineskip}
+\item Which one of the following tags is used to create a menu in HTML?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}nav\textgreater{} & \textbf{(B)}~\textless{}hr\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}body\textgreater{} & \textbf{(D)}~\textless{}menu\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which input type creates radio buttons where only one option is selected?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~text & \textbf{(B)}~radio \\[1pt]
+\textbf{(C)}~checkbox & \textbf{(D)}~button
+\end{tabularx}
+\needspace{5\baselineskip}
+\item In table we have total 4 rows, we want to merge all rows as single cell what is the value do we need to used in rowspan properties?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~4 & \textbf{(B)}~3 \\[1pt]
+\textbf{(C)}~None & \textbf{(D)}~5
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag is used to create an HTML table?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}tr\textgreater{} & \textbf{(B)}~\textless{}table\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}td\textgreater{} & \textbf{(D)}~\textless{}tbl\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property controls the stacking order of positioned elements?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~opacity & \textbf{(B)}~stack \\[1pt]
+\textbf{(C)}~z-index & \textbf{(D)}~order
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which third-party JavaScript animation library is mentioned as integrable?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Animate.css & \textbf{(B)}~React \\[1pt]
+\textbf{(C)}~jQuery & \textbf{(D)}~Velocity.js
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which jQuery function switches between showing and hiding an element?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~show() & \textbf{(B)}~animate() \\[1pt]
+\textbf{(C)}~hide() & \textbf{(D)}~toggle()
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which Vue system allows registering a reusable custom component globally with app.component()?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Component registration & \textbf{(B)}~Vuex \\[1pt]
+\textbf{(C)}~Vue Router & \textbf{(D)}~Vue CLI
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What kind of language is JavaScript?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~Database query language\\[1pt]
+\textbf{(B)}~Compiled systems language\\[1pt]
+\textbf{(C)}~Markup language\\[1pt]
+\textbf{(D)}~High-level interpreted scripting language
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following CSS properties is used to specify some text in italics by using CSS?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~font-weight & \textbf{(B)}~font-style \\[1pt]
+\textbf{(C)}~text-decoration & \textbf{(D)}~text-transform
+\end{tabularx}
+\needspace{5\baselineskip}
+\item In Vue, you can use \_\_\_\_ instead of the v-on directive.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~the \$ symbol & \textbf{(B)}~the \# symbol \\[1pt]
+\textbf{(C)}~the * symbol & \textbf{(D)}~the @ symbol
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property sets the space between the table content and its cell border?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~margin & \textbf{(B)}~padding \\[1pt]
+\textbf{(C)}~spacing & \textbf{(D)}~border
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag is used to define the title of a webpage shown in the browser tab?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}header\textgreater{} & \textbf{(B)}~\textless{}h1\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}meta\textgreater{} & \textbf{(D)}~\textless{}title\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag provides alternate content for browsers that do NOT support client-side scripting?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}noscript\textgreater{} & \textbf{(B)}~\textless{}meta\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}script\textgreater{} & \textbf{(D)}~\textless{}canvas\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which selector has the HIGHEST priority (specificity) in CSS?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Element selector & \textbf{(B)}~Inline style \\[1pt]
+\textbf{(C)}~ID selector & \textbf{(D)}~Class selector
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following tags is used in an HTML document to add inline CSS?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}script\textgreater{} & \textbf{(B)}~\textless{}style\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}body\textgreater{} & \textbf{(D)}~\textless{}link\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which keyword is used to declare a variable that cannot be reassigned?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~var & \textbf{(B)}~static \\[1pt]
+\textbf{(C)}~let & \textbf{(D)}~const
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag defines the header section (column titles) of a table?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}caption\textgreater{} & \textbf{(B)}~\textless{}tbody\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}tfoot\textgreater{} & \textbf{(D)}~\textless{}thead\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag is used to insert a single line break?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}p\textgreater{} & \textbf{(B)}~\textless{}div\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}br\textgreater{} & \textbf{(D)}~\textless{}hr\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag is used to define a table cell that contains data?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}table\textgreater{} & \textbf{(B)}~\textless{}td\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}tr\textgreater{} & \textbf{(D)}~\textless{}th\textgreater{}
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 2. Fill in the Blanks (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write the missing word or phrase on the blank line.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=21]
+\item In CSS, the \_\_\_\_\_\_\_\_ selector is used to target an element by its ID.
+\item Which tag defines the header section of a table with column titles?\hfill \underline{\hspace{2.9cm}}
+\item Which HTML tag groups related \textless{}option\textgreater{} elements inside a \textless{}select\textgreater{} list?\hfill \underline{\hspace{2.9cm}}
+\item Which HTML5 semantic tag defines introductory content or a group of navigational aids?\hfill \underline{\hspace{2.9cm}}
+\item Which Vue directive is a one-time render: it renders the element only once and ignores later changes?\hfill \underline{\hspace{2.9cm}}
+\end{enumerate}
+\sectionhead{Section 3. True or False (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write \textbf{T} if the statement is true and \textbf{F} if it is false.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=26]
+\item In JavaScript, let and const declarations are block-scoped.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item The \textless{}br\textgreater{} tag is a block-level element used to create paragraphs. (True / False)\hfill \mbox{\underline{\hspace{0.9cm}}}
+\item In jQuery, the \$() function is used to select HTML elements. (True / False)\hfill \mbox{\underline{\hspace{0.9cm}}}
+\item The v-show directive removes the element from the DOM when its condition is false.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item In CSS, the padding property controls the space between the content and the border.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\end{enumerate}
+\sectionhead{Section 4. Match the Following (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Match each item in Column A with the correct option in Column B and write the letter in the answer column.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=31]
+\needspace{12\baselineskip}
+\item Match each Vue lifecycle hook with when it runs.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~created & \underline{\hspace{0.75cm}} & \textbf{A.}~After the component is destroyed \\[2pt]
+(ii)~mounted & \underline{\hspace{0.75cm}} & \textbf{B.}~After the reactive data is set up \\[2pt]
+(iii)~updated & \underline{\hspace{0.75cm}} & \textbf{C.}~When the component is inserted into the DOM \\[2pt]
+(iv)~unmounted & \underline{\hspace{0.75cm}} & \textbf{D.}~After reactive data causes a re-render \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each jQuery method with its action.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~append() & \underline{\hspace{0.75cm}} & \textbf{A.}~Inserts content at the beginning of the selected elements \\[2pt]
+(ii)~prepend() & \underline{\hspace{0.75cm}} & \textbf{B.}~Shows matching elements by fading them to opaque \\[2pt]
+(iii)~fadeIn() & \underline{\hspace{0.75cm}} & \textbf{C.}~Inserts content at the end of the selected elements \\[2pt]
+(iv)~fadeOut() & \underline{\hspace{0.75cm}} & \textbf{D.}~Hides matching elements by fading them to transparent \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each HTML input type with its purpose.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~text & \underline{\hspace{0.75cm}} & \textbf{A.}~Single-line text \\[2pt]
+(ii)~radio & \underline{\hspace{0.75cm}} & \textbf{B.}~Button that submits the form \\[2pt]
+(iii)~checkbox & \underline{\hspace{0.75cm}} & \textbf{C.}~Pick one from a group \\[2pt]
+(iv)~submit & \underline{\hspace{0.75cm}} & \textbf{D.}~Toggle on/off \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each CSS position value with its behaviour.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~static & \underline{\hspace{0.75cm}} & \textbf{A.}~Default value; the element follows the normal document flow \\[2pt]
+(ii)~relative & \underline{\hspace{0.75cm}} & \textbf{B.}~Positioned relative to the nearest positioned ancestor \\[2pt]
+(iii)~absolute & \underline{\hspace{0.75cm}} & \textbf{C.}~Positioned relative to the browser window and stays when the page scrolls \\[2pt]
+(iv)~fixed & \underline{\hspace{0.75cm}} & \textbf{D.}~Offset from its normal position while keeping its original space \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each HTML5 input type with its behaviour.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~type="email" & \underline{\hspace{0.75cm}} & \textbf{A.}~Shows a date picker and validates a date value \\[2pt]
+(ii)~type="number" & \underline{\hspace{0.75cm}} & \textbf{B.}~Accepts an e-mail address and validates its format \\[2pt]
+(iii)~type="date" & \underline{\hspace{0.75cm}} & \textbf{C.}~Accepts numeric input, optionally with min and max limits \\[2pt]
+(iv)~type="file" & \underline{\hspace{0.75cm}} & \textbf{D.}~Lets the user choose a file to upload \\[2pt]
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 5. Long Questions (6 questions, 5 marks each, 30 marks total)}
+\noindent{\itshape Answer in detail. Where code is requested, write complete, correct and well-indented code.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=36]
+\needspace{7\baselineskip}\item Create a Student Marks Table using HTML Table concepts. Display student records. Use \textless{}thead\textgreater{} and \textless{}tbody\textgreater{}, add a caption 'Semester 1 Examination Results'.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Create a horizontal navigation bar using HTML and CSS. Use an unordered list of links, display them in one row, and add a hover effect.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item What is the DOM? How can JavaScript access and modify an element by its ID?\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain the box model in CSS. How do margin, border and padding differ?\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain why responsive web design is important and list three techniques used to achieve it.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain how components communicate in Vue.js (props, \$emit, and custom events).\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\end{enumerate}
+\vspace{10pt}
+\begin{center}\small\itshape --- End of Question Paper ---\end{center}
+\newpage
+\begin{center}
+{\Large\bfseries Answer Key and Marking Guide}\\[3pt]
+{\large Web Technology --- Mock Paper 1}\\
+{\small Total: 100 marks \quad\textbullet\quad For self-marking after a timed 2-hour attempt}
+\end{center}
+\vspace{4pt}
+\noindent{\itshape Score strictly: award the marks only when the answer matches the key or is clearly equivalent in meaning. For code questions any correct working solution earns full marks.}\par\vspace{4pt}
+\sectionhead{Section 1. Multiple Choice Questions (20 $\times$ 2 = 40 marks)}
+\begin{tabularx}{\linewidth}{@{}XXXX@{}}
+1.~\textbf{D} & 2.~\textbf{B} & 3.~\textbf{A} & 4.~\textbf{B} \\[1pt]
+5.~\textbf{C} & 6.~\textbf{D} & 7.~\textbf{D} & 8.~\textbf{A} \\[1pt]
+9.~\textbf{D} & 10.~\textbf{B} & 11.~\textbf{D} & 12.~\textbf{B} \\[1pt]
+13.~\textbf{D} & 14.~\textbf{A} & 15.~\textbf{B} & 16.~\textbf{B} \\[1pt]
+17.~\textbf{D} & 18.~\textbf{D} & 19.~\textbf{C} & 20.~\textbf{B} \\[1pt]
+\end{tabularx}
+\par\vspace{2pt}{\small
+\noindent 1.~\textless{}menu\textgreater{}\par
+\noindent 2.~radio\par
+\noindent 3.~4\par
+\noindent 4.~\textless{}table\textgreater{}\par
+\noindent 5.~z-index\par
+\noindent 6.~Velocity.js\par
+\noindent 7.~toggle()\par
+\noindent 8.~Component registration\par
+\noindent 9.~High-level interpreted scripting language\par
+\noindent 10.~font-style\par
+\noindent 11.~the @ symbol\par
+\noindent 12.~padding\par
+\noindent 13.~\textless{}title\textgreater{}\par
+\noindent 14.~\textless{}noscript\textgreater{}\par
+\noindent 15.~Inline style\par
+\noindent 16.~\textless{}style\textgreater{}\par
+\noindent 17.~const\par
+\noindent 18.~\textless{}thead\textgreater{}\par
+\noindent 19.~\textless{}br\textgreater{}\par
+\noindent 20.~\textless{}td\textgreater{}\par
+}
+\sectionhead{Section 2. Fill in the Blanks (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+21.~\# / \# (hash / id selector) / id selector & 22.~thead \\[2pt]
+23.~optgroup & 24.~header \\[2pt]
+25.~v-once &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 3. True or False (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+26.~\textbf{T} (True) & 27.~\textbf{F} (False) \\[2pt]
+28.~\textbf{T} (True) & 29.~\textbf{F} (False) \\[2pt]
+30.~\textbf{T} (True) &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 4. Match the Following (5 $\times$ 2 = 10 marks)}
+\noindent\textbf{31.} (i)~B, (ii)~C, (iii)~D, (iv)~A\par
+{\small\itshape created $\rightarrow$ After the reactive data is set up; mounted $\rightarrow$ When the component is inserted into the DOM; updated $\rightarrow$ After reactive data causes a re-render; unmounted $\rightarrow$ After the component is destroyed}\par\vspace{2pt}
+\noindent\textbf{32.} (i)~C, (ii)~A, (iii)~B, (iv)~D\par
+{\small\itshape append() $\rightarrow$ Inserts content at the end of the selected elements; prepend() $\rightarrow$ Inserts content at the beginning of the selected elements; fadeIn() $\rightarrow$ Shows matching elements by fading them to opaque; fadeOut() $\rightarrow$ Hides matching elements by fading them to transparent}\par\vspace{2pt}
+\noindent\textbf{33.} (i)~A, (ii)~C, (iii)~D, (iv)~B\par
+{\small\itshape text $\rightarrow$ Single-line text; radio $\rightarrow$ Pick one from a group; checkbox $\rightarrow$ Toggle on/off; submit $\rightarrow$ Button that submits the form}\par\vspace{2pt}
+\noindent\textbf{34.} (i)~A, (ii)~D, (iii)~B, (iv)~C\par
+{\small\itshape static $\rightarrow$ Default value; the element follows the normal document flow; relative $\rightarrow$ Offset from its normal position while keeping its original space; absolute $\rightarrow$ Positioned relative to the nearest positioned ancestor; fixed $\rightarrow$ Positioned relative to the browser window and stays when the page scrolls}\par\vspace{2pt}
+\noindent\textbf{35.} (i)~B, (ii)~C, (iii)~A, (iv)~D\par
+{\small\itshape type="email" $\rightarrow$ Accepts an e-mail address and validates its format; type="number" $\rightarrow$ Accepts numeric input, optionally with min and max limits; type="date" $\rightarrow$ Shows a date picker and validates a date value; type="file" $\rightarrow$ Lets the user choose a file to upload}\par\vspace{2pt}
+\sectionhead{Section 5. Long Questions (6 $\times$ 5 = 30 marks)}
+\needspace{4\baselineskip}
+\noindent\textbf{36.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+The caption gives the table a title, thead holds the column headings and tbody holds each student's marks.
+
+\smallskip
+\begin{codeblock}
+<table>
+  <caption>Semester 1 Examination Results</caption>
+  <thead><tr><th>ID</th><th>Name</th><th>Marks</th></tr></thead>
+  <tbody>
+    <tr><td>01</td><td>Li</td><td>92</td></tr>
+    <tr><td>02</td><td>Wu</td><td>86</td></tr>
+  </tbody>
+</table>
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{37.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+HTML structure: a \textless{}nav\textgreater{} element that contains an unordered list of links.
+
+\smallskip
+\begin{codeblock}
+<nav class="menu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+\end{codeblock}
+
+\smallskip
+CSS: remove the bullets, display the list as a flex row, style each link as a block with padding and colours, and change the background on :hover.
+
+\smallskip
+\begin{codeblock}
+.menu ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.menu li { margin-right: 4px; }
+.menu a  { display: block; padding: 10px 18px; background: #1f4e79;
+           color: #fff; text-decoration: none; border-radius: 4px; }
+.menu a:hover { background: #3a7bbf; }
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{38.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+The DOM (Document Object Model) represents a web page as a tree of nodes. The element is found by its id and its text is replaced through textContent.
+
+\smallskip
+\begin{codeblock}
+<p id="status">Waiting</p>
+<script>
+document.getElementById('status').textContent = 'Ready';
+</script>
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{39.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+The box model goes from the inside out: content, padding, border and margin. With the default content-box, a content box 100px wide with 10px of padding and a 2px border on each side has a border-box width of 100 + 2*10 + 2*2 = 124px; adding 5px of margin on each side makes the total space 134px. margin pushes other elements away, border is the edge drawn around the padding, and padding is the space between the content and the border.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{40.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Responsive design makes one page adapt to different screen sizes and devices, improving usability and maintenance compared with separate mobile sites. Techniques: (1) the viewport meta tag with width=device-width; (2) media queries that apply CSS only under conditions such as max-width, so layouts stack on small screens; (3) flexible layouts using relative units (\%, rem, vw) and flexbox/grid; (4) flexible images with max-width:100\%.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{41.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Props pass data from parent to child (one-way down). In a child component, declare props to receive the values bound by the parent. To send data back, the child calls this.\$emit('eventName', payload) to emit a custom event; the parent listens with v-on:eventName (or @eventName) and runs its handler. So data flows down with props and events flow up with \$emit. provide/inject can also share data with deep descendants.
+\par\endgroup\vspace{5pt}
+\vfill
+\begin{center}\small\itshape --- End of Answer Key ---\end{center}
+\end{document}

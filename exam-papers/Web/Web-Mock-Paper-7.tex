@@ -1,0 +1,452 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm,top=1.7cm,bottom=2cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{array,tabularx,booktabs,multirow}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+\usepackage{fvextra}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{headblue}{HTML}{1F4E79}
+\definecolor{rulegray}{HTML}{8C8C8C}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\renewcommand{\arraystretch}{1.12}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{Web Technology} --- Final Examination (Mock Paper 7)}
+\fancyhead[R]{\small Shihezi University}
+\fancyfoot[C]{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\sectionhead}[1]{%
+  \par\vspace{8pt plus 2pt minus 2pt}%
+  \needspace{5\baselineskip}%
+  \noindent{\large\bfseries #1}\par\vspace{2pt}%
+  \vspace{2pt}\noindent\rule{\linewidth}{0.6pt}\par\vspace{3pt}%
+}
+
+\DefineVerbatimEnvironment{codeblock}{Verbatim}{fontsize=\small,breaklines=true,xleftmargin=1.6em,framesep=2.2mm,frame=leftline,rulecolor=\color{rulegray}}
+
+\begin{document}
+\thispagestyle{fancy}
+\begin{center}
+{\large\bfseries SHIHEZI UNIVERSITY}\\[2pt]
+{\normalsize School of Information Science and Technology \quad\textbullet\quad Software Engineering (NIIT)}\\[8pt]
+{\Large\bfseries Web Technology --- Final Examination}\\[3pt]
+{\large\bfseries Mock Paper 7}\\[3pt]
+{\small 2025--2026 Academic Year, Semester 1 \quad\textbullet\quad Time Allowed: 2 Hours \quad\textbullet\quad Total Marks: 100}
+\end{center}
+\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{@{}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{}}
+Candidate Name: & \dotfill & Student ID: & \dotfill & Class: & \dotfill
+\end{tabularx}
+\vspace{4pt}
+\noindent\rule{\linewidth}{0.8pt}
+
+\section*{Instructions}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.6em,itemsep=1pt,topsep=2pt]
+\item Write your name, student ID and class in the spaces above.
+\item This paper contains five sections (Multiple Choice, Fill in the Blanks, True or False, Match the Following and Long Questions) and 41 questions in total. Answer \textbf{ALL} questions.
+\item All answers must be written in \textbf{English}.
+\item For Section~1 write the letter of the best answer; for Section~2 write the missing word on the blank line; for Section~3 write T or F; for Section~4 write the matching letter in the Answer column.
+\item Marks for each section are shown in the table below. Show brief working or a short code example where a question asks for one.
+\item Calculators, mobile phones and other electronic devices are not allowed.
+\end{enumerate}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}c l c c c@{}}
+\hline
+\textbf{Section} & \textbf{Question Type} & \textbf{No. of Questions} & \textbf{Marks per Question} & \textbf{Total Marks} \\
+\hline
+1 & Multiple Choice Questions & 20 & 2 & 40 \\
+2 & Fill in the Blanks & 5 & 2 & 10 \\
+3 & True or False & 5 & 2 & 10 \\
+4 & Match the Following & 5 & 2 & 10 \\
+5 & Long Questions & 6 & 5 & 30 \\
+\hline
+\multicolumn{4}{@{}r@{}}{\textbf{Total}} & \textbf{100} \\
+\hline
+\end{tabular}
+\end{center}
+{\footnotesize\itshape The paper follows the official blueprint exactly: 20 MCQs (40), 5 fill-in-the-blank items (10), 5 true/false items (10), 5 matching items (10) and 6 long questions (30), total 100 marks.\par}
+\vspace{4pt}
+
+\sectionhead{Section 1. Multiple Choice Questions (20 questions, 2 marks each, 40 marks total)}
+\noindent{\itshape Choose the best answer for each question and write its letter (A, B, C or D) in the space provided.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=1]
+\needspace{5\baselineskip}
+\item Which event modifier is used to call event.stopPropagation() inside a handler?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~.stop & \textbf{(B)}~.passive \\[1pt]
+\textbf{(C)}~.self & \textbf{(D)}~.once
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which Vue directive binds values to HTML attributes?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~v-on & \textbf{(B)}~v-if \\[1pt]
+\textbf{(C)}~v-bind & \textbf{(D)}~v-for
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag is used to group flow content in an HTML document?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}group\textgreater{} & \textbf{(B)}~\textless{}div\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}section\textgreater{} & \textbf{(D)}~\textless{}span\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following tag is used in an HTML document to Add JavaScript?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{} SCRIPT\textgreater{} & \textbf{(B)}~\textless{} LINK\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{} BODY \textgreater{} & \textbf{(D)}~\textless{} STYLE\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item In Vue.js, key modifiers are mainly used when listening for which kind of events?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Drag events & \textbf{(B)}~Keyboard events \\[1pt]
+\textbf{(C)}~Mouse events & \textbf{(D)}~Touch events
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following CSS has highest priority?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~External CSS & \textbf{(B)}~Internal CSS \\[1pt]
+\textbf{(C)}~Inline CSS; & \textbf{(D)}~All of the above
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What is the convenient shorthand for the v-on directive?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\& & \textbf{(B)}~@ \\[1pt]
+\textbf{(C)}~\# & \textbf{(D)}~\$
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following tags can be used to set table title?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{} table\textgreater{} & \textbf{(B)}~\textless{} title\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{} caption\textgreater{} & \textbf{(D)}~\textless{} thead\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following properties is used to set text color?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~color & \textbf{(B)}~All \\[1pt]
+\textbf{(C)}~text-color & \textbf{(D)}~font-color
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which keyword is used to define a function in JavaScript?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~def & \textbf{(B)}~function \\[1pt]
+\textbf{(C)}~none & \textbf{(D)}~fun
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which method writes a message to the browser console?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~print() & \textbf{(B)}~document.write() \\[1pt]
+\textbf{(C)}~alert() & \textbf{(D)}~console.log()
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property specifies whether an element is visible?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~visibility & \textbf{(B)}~display \\[1pt]
+\textbf{(C)}~opacity & \textbf{(D)}~float
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which button type is used to clear all the fields in a form?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~type="reset" & \textbf{(B)}~type="clear" \\[1pt]
+\textbf{(C)}~type="submit" & \textbf{(D)}~type="button"
+\end{tabularx}
+\needspace{5\baselineskip}
+\item How many types of lists are used in HTML?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~3 & \textbf{(B)}~4 \\[1pt]
+\textbf{(C)}~5 & \textbf{(D)}~2
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag defines a section or division in an HTML document?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}div\textgreater{} & \textbf{(B)}~\textless{}br\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}span\textgreater{} & \textbf{(D)}~\textless{}hr\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property sets the space between individual characters?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~word-spacing & \textbf{(B)}~line-height \\[1pt]
+\textbf{(C)}~font-variant & \textbf{(D)}~letter-spacing
+\end{tabularx}
+\needspace{5\baselineskip}
+\item How many ways are there to implement CSS in HTML?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~3 & \textbf{(B)}~2 \\[1pt]
+\textbf{(C)}~None & \textbf{(D)}~1
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which HTML tag creates collapsible content that the user can open and close?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}summary\textgreater{} & \textbf{(B)}~\textless{}dialog\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}details\textgreater{} & \textbf{(D)}~\textless{}section\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which symbol is used as the shortcut/alias for jQuery?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~@ & \textbf{(B)}~\& \\[1pt]
+\textbf{(C)}~\$ & \textbf{(D)}~\#
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What does HTML stand for?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Hyper Transfer Markup Language & \textbf{(B)}~HyperText Marking Language \\[1pt]
+\textbf{(C)}~HyperText Markup Language & \textbf{(D)}~High Text Markup Language
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 2. Fill in the Blanks (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write the missing word or phrase on the blank line.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=21]
+\item Which HTML5 semantic tag defines footer content such as author or copyright?\hfill \underline{\hspace{2.9cm}}
+\item The CSS \_\_\_\_\_\_\_\_ property is used to set the background color of an element.
+\item The \textless{}\_\_\_\_\_\_\_\_\textgreater{} element is used to group related form elements together with a visible border and a caption.
+\item Which CSS property sets the space INSIDE an element's border?\hfill \underline{\hspace{2.9cm}}
+\item Which Vue option is used to declare computed properties?\hfill \underline{\hspace{2.9cm}}
+\end{enumerate}
+\sectionhead{Section 3. True or False (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write \textbf{T} if the statement is true and \textbf{F} if it is false.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=26]
+\item When the condition is false, v-show removes the HTML element from the DOM.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item const and let are modern JavaScript keywords for variable declaration. (True / False)\hfill \mbox{\underline{\hspace{0.9cm}}}
+\item In an HTML table, \textless{}th\textgreater{} cells are typically displayed as bold and centered by default. (True / False)\hfill \mbox{\underline{\hspace{0.9cm}}}
+\item The action attribute of a \textless{}form\textgreater{} specifies where the form data is sent.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item External CSS always has higher priority than inline style.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\end{enumerate}
+\sectionhead{Section 4. Match the Following (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Match each item in Column A with the correct option in Column B and write the letter in the answer column.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=31]
+\needspace{12\baselineskip}
+\item Match each HTML5 element with its purpose.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~\textless{}details\textgreater{} & \underline{\hspace{0.75cm}} & \textbf{A.}~Heading for a \textless{}details\textgreater{} element \\[2pt]
+(ii)~\textless{}summary\textgreater{} & \underline{\hspace{0.75cm}} & \textbf{B.}~Collapsible content block \\[2pt]
+(iii)~\textless{}fieldset\textgreater{} & \underline{\hspace{0.75cm}} & \textbf{C.}~Groups related form controls \\[2pt]
+(iv)~\textless{}legend\textgreater{} & \underline{\hspace{0.75cm}} & \textbf{D.}~Caption for a \textless{}fieldset\textgreater{} \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each CSS box-model property with its role.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~margin & \underline{\hspace{0.75cm}} & \textbf{A.}~Space outside the border \\[2pt]
+(ii)~padding & \underline{\hspace{0.75cm}} & \textbf{B.}~Space between content and border \\[2pt]
+(iii)~border & \underline{\hspace{0.75cm}} & \textbf{C.}~Line drawn around the padding \\[2pt]
+(iv)~box-sizing & \underline{\hspace{0.75cm}} & \textbf{D.}~Controls whether width includes padding and border \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each CSS property or value with its effect.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~display: none & \underline{\hspace{0.75cm}} & \textbf{A.}~Controls the stacking order of positioned elements \\[2pt]
+(ii)~visibility: hidden & \underline{\hspace{0.75cm}} & \textbf{B.}~Removes the element from the layout so it takes no space \\[2pt]
+(iii)~z-index & \underline{\hspace{0.75cm}} & \textbf{C.}~Defines what happens to content that is larger than its box \\[2pt]
+(iv)~overflow & \underline{\hspace{0.75cm}} & \textbf{D.}~Hides the element but keeps its space in the layout \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each CSS display value with its behaviour.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~block & \underline{\hspace{0.75cm}} & \textbf{A.}~Flows inline but accepts width, height and margins \\[2pt]
+(ii)~inline & \underline{\hspace{0.75cm}} & \textbf{B.}~Turns the element into a flexible container for its child items \\[2pt]
+(iii)~inline-block & \underline{\hspace{0.75cm}} & \textbf{C.}~Starts on a new line and fills the available width \\[2pt]
+(iv)~flex & \underline{\hspace{0.75cm}} & \textbf{D.}~Flows inside a line of text and ignores width and height \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each Vue transition class with when it applies.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~v-enter & \underline{\hspace{0.75cm}} & \textbf{A.}~Applied during the whole entering phase \\[2pt]
+(ii)~v-enter-active & \underline{\hspace{0.75cm}} & \textbf{B.}~Starting state before insertion \\[2pt]
+(iii)~v-leave & \underline{\hspace{0.75cm}} & \textbf{C.}~Applied during the whole leaving phase \\[2pt]
+(iv)~v-leave-active & \underline{\hspace{0.75cm}} & \textbf{D.}~Added when leaving is triggered \\[2pt]
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 5. Long Questions (6 questions, 5 marks each, 30 marks total)}
+\noindent{\itshape Answer in detail. Where code is requested, write complete, correct and well-indented code.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=36]
+\needspace{7\baselineskip}\item Explain how to create and remove DOM elements in JavaScript. Write code that adds a new item to a list and deletes an item when it is clicked.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain computed properties vs methods vs watchers in Vue.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain CSS specificity and how the cascade determines which declaration wins.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain the difference between \textless{}thead\textgreater{}, \textless{}tbody\textgreater{} and \textless{}tfoot\textgreater{} in HTML tables with an example.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item What are JavaScript functions? Write a function that takes two numbers and returns their sum.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain what Vue components are and how they are registered and reused.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\end{enumerate}
+\vspace{10pt}
+\begin{center}\small\itshape --- End of Question Paper ---\end{center}
+\newpage
+\begin{center}
+{\Large\bfseries Answer Key and Marking Guide}\\[3pt]
+{\large Web Technology --- Mock Paper 7}\\
+{\small Total: 100 marks \quad\textbullet\quad For self-marking after a timed 2-hour attempt}
+\end{center}
+\vspace{4pt}
+\noindent{\itshape Score strictly: award the marks only when the answer matches the key or is clearly equivalent in meaning. For code questions any correct working solution earns full marks.}\par\vspace{4pt}
+\sectionhead{Section 1. Multiple Choice Questions (20 $\times$ 2 = 40 marks)}
+\begin{tabularx}{\linewidth}{@{}XXXX@{}}
+1.~\textbf{A} & 2.~\textbf{C} & 3.~\textbf{B} & 4.~\textbf{A} \\[1pt]
+5.~\textbf{B} & 6.~\textbf{C} & 7.~\textbf{B} & 8.~\textbf{C} \\[1pt]
+9.~\textbf{A} & 10.~\textbf{B} & 11.~\textbf{D} & 12.~\textbf{A} \\[1pt]
+13.~\textbf{A} & 14.~\textbf{A} & 15.~\textbf{A} & 16.~\textbf{D} \\[1pt]
+17.~\textbf{A} & 18.~\textbf{C} & 19.~\textbf{C} & 20.~\textbf{C} \\[1pt]
+\end{tabularx}
+\par\vspace{2pt}{\small
+\noindent 1.~.stop\par
+\noindent 2.~v-bind\par
+\noindent 3.~\textless{}div\textgreater{}\par
+\noindent 4.~\textless{} SCRIPT\textgreater{}\par
+\noindent 5.~Keyboard events\par
+\noindent 6.~Inline CSS;\par
+\noindent 7.~@\par
+\noindent 8.~\textless{} caption\textgreater{}\par
+\noindent 9.~color\par
+\noindent 10.~function\par
+\noindent 11.~console.log()\par
+\noindent 12.~visibility\par
+\noindent 13.~type="reset"\par
+\noindent 14.~3\par
+\noindent 15.~\textless{}div\textgreater{}\par
+\noindent 16.~letter-spacing\par
+\noindent 17.~3\par
+\noindent 18.~\textless{}details\textgreater{}\par
+\noindent 19.~\$\par
+\noindent 20.~HyperText Markup Language\par
+}
+\sectionhead{Section 2. Fill in the Blanks (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+21.~footer & 22.~background-color \\[2pt]
+23.~\textless{}fieldset\textgreater{} / fieldset & 24.~padding \\[2pt]
+25.~computed &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 3. True or False (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+26.~\textbf{F} (False) & 27.~\textbf{T} (True) \\[2pt]
+28.~\textbf{T} (True) & 29.~\textbf{T} (True) \\[2pt]
+30.~\textbf{F} (False) &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 4. Match the Following (5 $\times$ 2 = 10 marks)}
+\noindent\textbf{31.} (i)~B, (ii)~A, (iii)~C, (iv)~D\par
+{\small\itshape \textless{}details\textgreater{} $\rightarrow$ Collapsible content block; \textless{}summary\textgreater{} $\rightarrow$ Heading for a \textless{}details\textgreater{} element; \textless{}fieldset\textgreater{} $\rightarrow$ Groups related form controls; \textless{}legend\textgreater{} $\rightarrow$ Caption for a \textless{}fieldset\textgreater{}}\par\vspace{2pt}
+\noindent\textbf{32.} (i)~A, (ii)~B, (iii)~C, (iv)~D\par
+{\small\itshape margin $\rightarrow$ Space outside the border; padding $\rightarrow$ Space between content and border; border $\rightarrow$ Line drawn around the padding; box-sizing $\rightarrow$ Controls whether width includes padding and border}\par\vspace{2pt}
+\noindent\textbf{33.} (i)~B, (ii)~D, (iii)~A, (iv)~C\par
+{\small\itshape display: none $\rightarrow$ Removes the element from the layout so it takes no space; visibility: hidden $\rightarrow$ Hides the element but keeps its space in the layout; z-index $\rightarrow$ Controls the stacking order of positioned elements; overflow $\rightarrow$ Defines what happens to content that is larger than its box}\par\vspace{2pt}
+\noindent\textbf{34.} (i)~C, (ii)~D, (iii)~A, (iv)~B\par
+{\small\itshape block $\rightarrow$ Starts on a new line and fills the available width; inline $\rightarrow$ Flows inside a line of text and ignores width and height; inline-block $\rightarrow$ Flows inline but accepts width, height and margins; flex $\rightarrow$ Turns the element into a flexible container for its child items}\par\vspace{2pt}
+\noindent\textbf{35.} (i)~B, (ii)~A, (iii)~D, (iv)~C\par
+{\small\itshape v-enter $\rightarrow$ Starting state before insertion; v-enter-active $\rightarrow$ Applied during the whole entering phase; v-leave $\rightarrow$ Added when leaving is triggered; v-leave-active $\rightarrow$ Applied during the whole leaving phase}\par\vspace{2pt}
+\sectionhead{Section 5. Long Questions (6 $\times$ 5 = 30 marks)}
+\needspace{4\baselineskip}
+\noindent\textbf{36.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+New nodes are created with document.createElement(), filled with textContent and inserted with appendChild() or insertBefore(). A node is removed with element.remove() or parentNode.removeChild(element).
+
+\smallskip
+\begin{codeblock}
+<ul id="list"><li>First item</li></ul>
+<input id="txt" placeholder="New item">
+<button id="add">Add</button>
+<script>
+document.getElementById('add').onclick = function () {
+  const input = document.getElementById('txt');
+  if (input.value.trim() === '') return;
+  const li = document.createElement('li');
+  li.textContent = input.value;
+  li.onclick = function () { this.remove(); };   // click to delete
+  document.getElementById('list').appendChild(li);
+  input.value = '';
+};
+</script>
+\end{codeblock}
+
+\smallskip
+Each click on Add creates an \textless{}li\textgreater{}, gives it text and a click handler and appends it to the \textless{}ul\textgreater{}; clicking an item removes it from the list.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{37.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Computed properties are cached and re-evaluated only when their reactive dependencies change; use them for derived values. Methods run on every call and are not cached; use them for event handlers or actions. Watchers react to changes asynchronously and are useful for side effects such as fetching data when a value changes. computed = derived value, methods = actions, watch = side effects.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{38.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+When several rules target the same element, the cascade chooses the winner. Inline styles have the highest priority, followed by ID selectors, class/attribute/pseudo-class selectors, and element selectors; the universal selector adds none. The rule with the higher specificity wins; if specificity ties, the later rule in source order wins. !important overrides normal declarations. Inheritance only fills in properties with no declared value.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{39.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+thead groups the header rows, tbody groups the data rows and tfoot groups footer rows such as totals; th is a single header cell.
+
+\smallskip
+\begin{codeblock}
+<table>
+  <thead><tr><th>Item</th><th>Qty</th></tr></thead>
+  <tbody><tr><td>Book</td><td>2</td></tr></tbody>
+  <tfoot><tr><th>Total</th><td>2</td></tr></tfoot>
+</table>
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{40.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Functions are reusable blocks of code. Parameters receive the inputs and return passes the result back to the caller. The function below assumes that both parameters are numbers.
+
+\smallskip
+\begin{codeblock}
+function add(a, b) { return a + b; }
+console.log(add(2, 3));  // 5
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{41.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A component is a reusable, self-contained piece of UI with its own template, data and logic. Components can be registered globally with app.component('my-comp', \{...\}) or locally in a parent's components option, then used as a custom tag in a template. Props pass data down, events (\$emit) send data up, and slots let the parent inject content. This makes the UI easier to split, test and reuse.
+\par\endgroup\vspace{5pt}
+\vfill
+\begin{center}\small\itshape --- End of Answer Key ---\end{center}
+\end{document}

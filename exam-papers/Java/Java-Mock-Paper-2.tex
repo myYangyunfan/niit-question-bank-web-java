@@ -1,0 +1,470 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm,top=1.7cm,bottom=2cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{array,tabularx,booktabs,multirow}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+\usepackage{fvextra}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{headblue}{HTML}{1F4E79}
+\definecolor{rulegray}{HTML}{8C8C8C}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\renewcommand{\arraystretch}{1.12}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{Java Programming} --- Final Examination (Mock Paper 2)}
+\fancyhead[R]{\small Shihezi University}
+\fancyfoot[C]{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\sectionhead}[1]{%
+  \par\vspace{8pt plus 2pt minus 2pt}%
+  \needspace{5\baselineskip}%
+  \noindent{\large\bfseries #1}\par\vspace{2pt}%
+  \vspace{2pt}\noindent\rule{\linewidth}{0.6pt}\par\vspace{3pt}%
+}
+
+\DefineVerbatimEnvironment{codeblock}{Verbatim}{fontsize=\small,breaklines=true,xleftmargin=1.6em,framesep=2.2mm,frame=leftline,rulecolor=\color{rulegray}}
+
+\begin{document}
+\thispagestyle{fancy}
+\begin{center}
+{\large\bfseries SHIHEZI UNIVERSITY}\\[2pt]
+{\normalsize School of Information Science and Technology \quad\textbullet\quad Software Engineering (NIIT)}\\[8pt]
+{\Large\bfseries Java Programming --- Final Examination}\\[3pt]
+{\large\bfseries Mock Paper 2}\\[3pt]
+{\small 2025--2026 Academic Year, Semester 1 \quad\textbullet\quad Time Allowed: 2 Hours \quad\textbullet\quad Total Marks: 100}
+\end{center}
+\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{@{}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{}}
+Candidate Name: & \dotfill & Student ID: & \dotfill & Class: & \dotfill
+\end{tabularx}
+\vspace{4pt}
+\noindent\rule{\linewidth}{0.8pt}
+
+\section*{Instructions}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.6em,itemsep=1pt,topsep=2pt]
+\item Write your name, student ID and class in the spaces above.
+\item This paper contains six sections (Multiple Choice, Fill in the Blanks, True or False, Match the Following, Descriptive Questions and Essay Questions) and 46 questions in total. Answer \textbf{ALL} questions.
+\item All answers must be written in \textbf{English}.
+\item For Section~1 write the letter of the best answer; for Section~2 write the missing word on the blank line; for Section~3 write T or F; for Section~4 write the matching letter in the Answer column.
+\item Marks for each section are shown in the table below. Show brief working or a short code example where a question asks for one.
+\item Calculators, mobile phones and other electronic devices are not allowed.
+\end{enumerate}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}c l c c c@{}}
+\hline
+\textbf{Section} & \textbf{Question Type} & \textbf{No. of Questions} & \textbf{Marks per Question} & \textbf{Total Marks} \\
+\hline
+1 & Multiple Choice Questions & 20 & 2 & 40 \\
+2 & Fill in the Blanks & 5 & 2 & 10 \\
+3 & True or False & 6 & 2 & 12 \\
+4 & Match the Following & 6 & 2 & 12 \\
+5 & Descriptive Questions & 5 & 2 & 10 \\
+6 & Essay Questions & 4 & 4 & 16 \\
+\hline
+\multicolumn{4}{@{}r@{}}{\textbf{Total}} & \textbf{100} \\
+\hline
+\end{tabular}
+\end{center}
+{\footnotesize\itshape The official blueprint lists TWENTY MCQs, FIVE fill-in-the-blank items, SIX true/false items, SIX matching items, FIVE descriptive questions and FOUR essay questions. This paper keeps those question counts exactly; to make the total exactly 100 marks the six true/false and six matching items are marked at 2 marks each and the four essay questions at 4 marks each.\par}
+\vspace{4pt}
+
+\sectionhead{Section 1. Multiple Choice Questions (20 questions, 2 marks each, 40 marks total)}
+\noindent{\itshape Choose the best answer for each question and write its letter (A, B, C or D) in the space provided.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=1]
+\needspace{5\baselineskip}
+\item A service method returns "Approved" when the average is at least 50. Which test expectation is most direct for average 78.8?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Delete the test method & \textbf{(B)}~Use only System.out.println() \\[1pt]
+\textbf{(C)}~assertEquals("Approved", decision) & \textbf{(D)}~assertThrows(IOException.class, ...)
+\end{tabularx}
+\needspace{5\baselineskip}
+\item How can a programmer make the evaluation order in an expression explicit?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Remove operators & \textbf{(B)}~Use parentheses \\[1pt]
+\textbf{(C)}~Use only int & \textbf{(D)}~Rename variables
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What is the valid index range for an array with length 4?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~1 to 4 & \textbf{(B)}~0 to 3 \\[1pt]
+\textbf{(C)}~1 to 3 & \textbf{(D)}~0 to 4
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which inner class is declared inside a method body?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Anonymous class & \textbf{(B)}~Member inner class \\[1pt]
+\textbf{(C)}~Static nested class & \textbf{(D)}~Local inner class
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Why is StringBuilder commonly used for repeated text construction?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~It stores only numbers.\\[1pt]
+\textbf{(B)}~It is mutable and supports repeated append operations.\\[1pt]
+\textbf{(C)}~It automatically validates email addresses.\\[1pt]
+\textbf{(D)}~It replaces all arrays.
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which Stream operation keeps only values that match a condition?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~sorted() only & \textbf{(B)}~map() \\[1pt]
+\textbf{(C)}~filter() & \textbf{(D)}~reduce() only
+\end{tabularx}
+\needspace{5\baselineskip}
+\item In int[][] marks = \{\{60, 70\}, \{80, 90\}\}, which value is returned by marks[1][0]?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~90 & \textbf{(B)}~70 \\[1pt]
+\textbf{(C)}~60 & \textbf{(D)}~80
+\end{tabularx}
+\needspace{5\baselineskip}
+\item An Object variable may contain a StudentSummary record. The code must check the type and then read the record values. Which expression is most suitable?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~new instanceof StudentSummary & \textbf{(B)}~StudentSummary instanceof value \\[1pt]
+\textbf{(C)}~value instanceof StudentSummary summary & \textbf{(D)}~value == StudentSummary
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which command is used to compile a Java source file from the command line?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~git & \textbf{(B)}~jshell \\[1pt]
+\textbf{(C)}~java & \textbf{(D)}~javac
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which approach is suitable for safely removing elements while traversing a collection?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~Iterator with remove()\\[1pt]
+\textbf{(B)}~Only print the collection\\[1pt]
+\textbf{(C)}~Direct removal inside every for-each loop\\[1pt]
+\textbf{(D)}~Use no loop
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tool provides the complete set to develop, compile, test and run Java programs?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~JDK & \textbf{(B)}~JVM \\[1pt]
+\textbf{(C)}~JRE & \textbf{(D)}~JShell
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What is a functional interface?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~A class with no methods\\[1pt]
+\textbf{(B)}~An interface with exactly one abstract method\\[1pt]
+\textbf{(C)}~A package declaration\\[1pt]
+\textbf{(D)}~A map with duplicate keys
+\end{tabularx}
+\needspace{5\baselineskip}
+\item At which moment is a constructor called?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~When an instance is created & \textbf{(B)}~When the class is compiled \\[1pt]
+\textbf{(C)}~When the JVM starts & \textbf{(D)}~When the file is saved
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which Stream terminal operation may return Optional when a matching value may not exist?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~println() & \textbf{(B)}~findFirst() \\[1pt]
+\textbf{(C)}~toList() & \textbf{(D)}~forEach()
+\end{tabularx}
+\needspace{5\baselineskip}
+\item A page must show course codes in alphabetical order while preventing duplicates. Which implementation fits best?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~ArrayList & \textbf{(B)}~HashSet \\[1pt]
+\textbf{(C)}~TreeSet & \textbf{(D)}~LinkedList only
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which Java feature manages submitted tasks using a pool or executor?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Path.of() & \textbf{(B)}~StringReader only \\[1pt]
+\textbf{(C)}~ExecutorService & \textbf{(D)}~TreeSet
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following is a valid Java identifier?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~2studentName & \textbf{(B)}~class \\[1pt]
+\textbf{(C)}~student-name & \textbf{(D)}~studentName
+\end{tabularx}
+\needspace{5\baselineskip}
+\item \_\_\_\_\_\_\_\_\_\_\_\_\_\_ means keeping data and the methods that operate on that data together while controlling access to the internal state of an object.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~polymorphism & \textbf{(B)}~Encapsulation \\[1pt]
+\textbf{(C)}~Class & \textbf{(D)}~Inheritance
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which Git command saves a snapshot of staged changes?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~git init & \textbf{(B)}~git compile \\[1pt]
+\textbf{(C)}~git commit & \textbf{(D)}~git push
+\end{tabularx}
+\needspace{5\baselineskip}
+\item A StudentAccount class declares attendancePercentage as private and updates it only through setAttendancePercentage(). What is the strongest reason for this design?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~It prevents any object from being created.\\[1pt]
+\textbf{(B)}~It makes the program shorter.\\[1pt]
+\textbf{(C)}~It allows validation before the value is changed.\\[1pt]
+\textbf{(D)}~It removes the need for constructors.
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 2. Fill in the Blanks (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write the missing word or phrase on the blank line.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=21]
+\item A Java program is written in a \_\_\_\_\_\_\_\_ source file and compiled into a \_\_\_\_\_\_\_\_ file containing bytecode.
+\item \_\_\_\_\_\_\_\_ provides efficient key-based lookup and does not guarantee key ordering.
+\item \_\_\_\_\_\_\_\_ such as collect(), toList(), forEach(), and reduce() produce the final result or action.
+\item Which keyword declares a class that is a blueprint but cannot be instantiated?\hfill \underline{\hspace{2.9cm}}
+\item The \_\_\_\_\_\_\_\_ is a set of interfaces and classes used to store and process groups of objects.
+\end{enumerate}
+\sectionhead{Section 3. True or False (6 questions, 2 marks each, 12 marks total)}
+\noindent{\itshape Write \textbf{T} if the statement is true and \textbf{F} if it is false.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=26]
+\item Pattern matching for switch allows a switch expression or statement to select behavior based on the runtime type of a value.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item Casting is required when a value is converted from a narrower type to a wider type.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item An abstract class can be instantiated directly.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item Generic type information is preserved as exact runtime type information.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item An abstract class can contain fields, constructors, concrete methods, and abstract methods.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item Control flow decides which statements should be executed and which statements should be skipped.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\end{enumerate}
+\sectionhead{Section 4. Match the Following (6 questions, 2 marks each, 12 marks total)}
+\noindent{\itshape Match each item in Column A with the correct option in Column B and write the letter in the answer column.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=32]
+\needspace{12\baselineskip}
+\item Match each module-info directive with its role.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~requires & \underline{\hspace{0.75cm}} & \textbf{A.}~Makes a package public to other modules \\[2pt]
+(ii)~exports & \underline{\hspace{0.75cm}} & \textbf{B.}~Declares a module dependency \\[2pt]
+(iii)~opens & \underline{\hspace{0.75cm}} & \textbf{C.}~Declares a service to consume \\[2pt]
+(iv)~uses & \underline{\hspace{0.75cm}} & \textbf{D.}~Allows reflective access \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each JUnit assertion with what it checks.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~assertEquals(expected, actual) & \underline{\hspace{0.75cm}} & \textbf{A.}~Fails when the condition is false \\[2pt]
+(ii)~assertTrue(condition) & \underline{\hspace{0.75cm}} & \textbf{B.}~Fails unless the code throws the expected exception \\[2pt]
+(iii)~assertNull(object) & \underline{\hspace{0.75cm}} & \textbf{C.}~Fails when the reference is not null \\[2pt]
+(iv)~assertThrows(Exception.class, code) & \underline{\hspace{0.75cm}} & \textbf{D.}~Fails when the two values are not equal \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each exception-handling feature with its role.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~try-with-resources & \underline{\hspace{0.75cm}} & \textbf{A.}~Handles several exception types in one catch block using the \textbar{} operator \\[2pt]
+(ii)~multi-catch & \underline{\hspace{0.75cm}} & \textbf{B.}~Closes AutoCloseable resources automatically at the end of the block \\[2pt]
+(iii)~throws clause & \underline{\hspace{0.75cm}} & \textbf{C.}~Attached to the original exception when closing a resource also fails \\[2pt]
+(iv)~suppressed exception & \underline{\hspace{0.75cm}} & \textbf{D.}~Declares in the method signature the exceptions the method may pass on \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each exception class with its situation.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~NullPointerException & \underline{\hspace{0.75cm}} & \textbf{A.}~Invalid array index \\[2pt]
+(ii)~ArrayIndexOutOfBoundsException & \underline{\hspace{0.75cm}} & \textbf{B.}~Divide by zero \\[2pt]
+(iii)~ClassCastException & \underline{\hspace{0.75cm}} & \textbf{C.}~Accessing null object \\[2pt]
+(iv)~ArithmeticException & \underline{\hspace{0.75cm}} & \textbf{D.}~Incompatible type cast \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each OOP concept with its definition.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~Encapsulation & \underline{\hspace{0.75cm}} & \textbf{A.}~Lets a subclass reuse the members of a parent class \\[2pt]
+(ii)~Inheritance & \underline{\hspace{0.75cm}} & \textbf{B.}~Exposes essential features while hiding implementation details \\[2pt]
+(iii)~Polymorphism & \underline{\hspace{0.75cm}} & \textbf{C.}~Lets the same method call behave differently depending on the object \\[2pt]
+(iv)~Abstraction & \underline{\hspace{0.75cm}} & \textbf{D.}~Binds data and methods together and hides fields behind private access \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each functional interface with its abstract method.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~Predicate & \underline{\hspace{0.75cm}} & \textbf{A.}~T get() \\[2pt]
+(ii)~Consumer & \underline{\hspace{0.75cm}} & \textbf{B.}~void accept(T t) \\[2pt]
+(iii)~Supplier & \underline{\hspace{0.75cm}} & \textbf{C.}~boolean test(T t) \\[2pt]
+(iv)~Function & \underline{\hspace{0.75cm}} & \textbf{D.}~R apply(T t) \\[2pt]
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 5. Descriptive Questions (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Answer briefly in one or two sentences.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=38]
+\needspace{7\baselineskip}\item What is a record in Java?\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\needspace{7\baselineskip}\item What is a default method in an interface?\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\needspace{7\baselineskip}\item Explain the difference between an interface and an abstract class.\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\needspace{7\baselineskip}\item What is the role of the finally block?\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\needspace{7\baselineskip}\item What is a lambda expression? Give its syntax.\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\end{enumerate}
+\sectionhead{Section 6. Essay Questions (4 questions, 4 marks each, 16 marks total)}
+\noindent{\itshape Answer in a short paragraph. A correct code example earns full marks where one is asked for.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=43]
+\needspace{7\baselineskip}\item Describe JVM, JRE, JDK and Their Roles.\hfill \textit{(4 marks)}
+\par\vspace{5.2cm}
+\needspace{7\baselineskip}\item Explain the difference between an Error and an Exception and describe common exception classes.\hfill \textit{(4 marks)}
+\par\vspace{5.2cm}
+\needspace{7\baselineskip}\item Explain using the NIO.2 Path and Files API\hfill \textit{(4 marks)}
+\par\vspace{5.2cm}
+\needspace{7\baselineskip}\item Explain inheritance and polymorphism with a real-world example.\hfill \textit{(4 marks)}
+\par\vspace{5.2cm}
+\end{enumerate}
+\vspace{10pt}
+\begin{center}\small\itshape --- End of Question Paper ---\end{center}
+\newpage
+\begin{center}
+{\Large\bfseries Answer Key and Marking Guide}\\[3pt]
+{\large Java Programming --- Mock Paper 2}\\
+{\small Total: 100 marks \quad\textbullet\quad For self-marking after a timed 2-hour attempt}
+\end{center}
+\vspace{4pt}
+\noindent{\itshape Score strictly: award the marks only when the answer matches the key or is clearly equivalent in meaning. For code questions any correct working solution earns full marks.}\par\vspace{4pt}
+\sectionhead{Section 1. Multiple Choice Questions (20 $\times$ 2 = 40 marks)}
+\begin{tabularx}{\linewidth}{@{}XXXX@{}}
+1.~\textbf{C} & 2.~\textbf{B} & 3.~\textbf{B} & 4.~\textbf{D} \\[1pt]
+5.~\textbf{B} & 6.~\textbf{C} & 7.~\textbf{D} & 8.~\textbf{C} \\[1pt]
+9.~\textbf{D} & 10.~\textbf{A} & 11.~\textbf{A} & 12.~\textbf{B} \\[1pt]
+13.~\textbf{A} & 14.~\textbf{B} & 15.~\textbf{C} & 16.~\textbf{C} \\[1pt]
+17.~\textbf{D} & 18.~\textbf{B} & 19.~\textbf{C} & 20.~\textbf{C} \\[1pt]
+\end{tabularx}
+\par\vspace{2pt}{\small
+\noindent 1.~assertEquals("Approved", decision)\par
+\noindent 2.~Use parentheses\par
+\noindent 3.~0 to 3\par
+\noindent 4.~Local inner class\par
+\noindent 5.~It is mutable and supports repeated append operations.\par
+\noindent 6.~filter()\par
+\noindent 7.~80\par
+\noindent 8.~value instanceof StudentSummary summary\par
+\noindent 9.~javac\par
+\noindent 10.~Iterator with remove()\par
+\noindent 11.~JDK\par
+\noindent 12.~An interface with exactly one abstract method\par
+\noindent 13.~When an instance is created\par
+\noindent 14.~findFirst()\par
+\noindent 15.~TreeSet\par
+\noindent 16.~ExecutorService\par
+\noindent 17.~studentName\par
+\noindent 18.~Encapsulation\par
+\noindent 19.~git commit\par
+\noindent 20.~It allows validation before the value is changed.\par
+}
+\sectionhead{Section 2. Fill in the Blanks (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+21.~.java / .class & 22.~HashMap \\[2pt]
+23.~Terminal operations / Terminal operation & 24.~abstract \\[2pt]
+25.~Java Collection Framework / Collection Framework &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 3. True or False (6 $\times$ 2 = 12 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+26.~\textbf{T} (True) & 27.~\textbf{F} (False) \\[2pt]
+28.~\textbf{F} (False) & 29.~\textbf{F} (False) \\[2pt]
+30.~\textbf{T} (True) & 31.~\textbf{T} (True) \\[2pt]
+\end{tabularx}
+\sectionhead{Section 4. Match the Following (6 $\times$ 2 = 12 marks)}
+\noindent\textbf{32.} (i)~B, (ii)~A, (iii)~D, (iv)~C\par
+{\small\itshape requires $\rightarrow$ Declares a module dependency; exports $\rightarrow$ Makes a package public to other modules; opens $\rightarrow$ Allows reflective access; uses $\rightarrow$ Declares a service to consume}\par\vspace{2pt}
+\noindent\textbf{33.} (i)~D, (ii)~A, (iii)~C, (iv)~B\par
+{\small\itshape assertEquals(expected, actual) $\rightarrow$ Fails when the two values are not equal; assertTrue(condition) $\rightarrow$ Fails when the condition is false; assertNull(object) $\rightarrow$ Fails when the reference is not null; assertThrows(Exception.class, code) $\rightarrow$ Fails unless the code throws the expected exception}\par\vspace{2pt}
+\noindent\textbf{34.} (i)~B, (ii)~A, (iii)~D, (iv)~C\par
+{\small\itshape try-with-resources $\rightarrow$ Closes AutoCloseable resources automatically at the end of the block; multi-catch $\rightarrow$ Handles several exception types in one catch block using the \textbar{} operator; throws clause $\rightarrow$ Declares in the method signature the exceptions the method may pass on; suppressed exception $\rightarrow$ Attached to the original exception when closing a resource also fails}\par\vspace{2pt}
+\noindent\textbf{35.} (i)~C, (ii)~A, (iii)~D, (iv)~B\par
+{\small\itshape NullPointerException $\rightarrow$ Accessing null object; ArrayIndexOutOfBoundsException $\rightarrow$ Invalid array index; ClassCastException $\rightarrow$ Incompatible type cast; ArithmeticException $\rightarrow$ Divide by zero}\par\vspace{2pt}
+\noindent\textbf{36.} (i)~D, (ii)~A, (iii)~C, (iv)~B\par
+{\small\itshape Encapsulation $\rightarrow$ Binds data and methods together and hides fields behind private access; Inheritance $\rightarrow$ Lets a subclass reuse the members of a parent class; Polymorphism $\rightarrow$ Lets the same method call behave differently depending on the object; Abstraction $\rightarrow$ Exposes essential features while hiding implementation details}\par\vspace{2pt}
+\noindent\textbf{37.} (i)~C, (ii)~B, (iii)~A, (iv)~D\par
+{\small\itshape Predicate $\rightarrow$ boolean test(T t); Consumer $\rightarrow$ void accept(T t); Supplier $\rightarrow$ T get(); Function $\rightarrow$ R apply(T t)}\par\vspace{2pt}
+\sectionhead{Section 5. Descriptive Questions (5 $\times$ 2 = 10 marks)}
+\needspace{4\baselineskip}
+\noindent\textbf{38.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A record is a compact immutable class whose components are listed in its header, for example record Point(int x, int y) \{\}; the compiler generates the constructor, accessor methods, equals, hashCode and toString.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{39.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A default method is an interface method with a body declared using the default keyword; it allows interfaces to add new behaviour without breaking existing implementing classes, which may override it.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{40.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+An interface defines a contract of abstract methods (a class can implement many). An abstract class can have both abstract and concrete methods (a class extends only one).
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{41.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A finally block always executes after the try block, whether an exception occurred or not, so it is used to release resources such as files, streams or database connections.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{42.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A lambda expression is a short anonymous function written as (parameters) -\textgreater{} body that implements a functional interface, for example x -\textgreater{} x * x or (a, b) -\textgreater{} a + b.
+\par\endgroup\vspace{5pt}
+\sectionhead{Section 6. Essay Questions (4 $\times$ 4 = 16 marks)}
+\needspace{4\baselineskip}
+\noindent\textbf{43.} \textit{(4 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A Java program is written in a '.java' source file and compiled into a '.class' file containing bytecode. The JVM executes this bytecode on the target system. The JRE provides the JVM and runtime libraries required to run Java applications. The JDK includes the JRE along with development tools such as 'javac', 'java', and 'jshell'. Therefore, a learner or developer should install the JDK, not only the runtime.
+
+\smallskip
+Term \textbar{} Full Form \textbar{} Main Purpose \textbar{} Important Tools / Components \textbar{} When It Is Used \textbar{} --- \textbar{} --- \textbar{} --- \textbar{} --- \textbar{} --- \textbar{} JVM \textbar{} Java Virtual Machine \textbar{} Executes Java bytecode and converts it into instructions that can run on the operating system and hardware. \textbar{} Class loader, bytecode verifier, execution engine, Just-In-Time compiler \textbar{} Used whenever a compiled Java program is executed. \textbar{} JRE \textbar{} Java Runtime Environment \textbar{} Provides the environment required to run Java applications. It includes the JVM and standard runtime libraries. \textbar{} JVM, core libraries, runtime support files \textbar{} Used when a system needs to run Java programs but does not need to compile or develop them. \textbar{} JDK \textbar{} Java Development Kit \textbar{} Provides the complete set of tools required to develop, compile, test, and run Java programs. \textbar{} javac, java, jshell, JRE, development tools, standard libraries \textbar{} Used when writing, compiling, testing, and running Java programs during development. \textbar{}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{44.} \textit{(4 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+An Error indicates a serious system problem that applications should not try to catch, such as OutOfMemoryError. An Exception represents a recoverable condition. Checked exceptions like IOException must be handled at compile time, while runtime exceptions like NullPointerException, ArrayIndexOutOfBoundsException and ClassCastException indicate programming mistakes. Proper handling uses try-catch-finally and avoids catching Error.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{45.} \textit{(4 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+The NIO.2 API provides the Path interface and the Files utility class for modern file and directory operations. A Path represents the location of a file or folder. Files contains static methods for reading, writing, checking, creating, copying, moving, and deleting files.
+
+\smallskip
+API Element \textbar{} Purpose \textbar{} Example Use \textbar{} --- \textbar{} --- \textbar{} --- \textbar{} Path.of() \textbar{} Creates a path object. \textbar{} Path.of("reports", "summary.txt") \textbar{} Files.exists() \textbar{} Checks whether a file or folder exists. \textbar{} Check upload folder. \textbar{} Files.writeString() \textbar{} Writes text to a file. \textbar{} Write report summary. \textbar{} Files.readString() \textbar{} Reads text from a file. \textbar{} Read generated report. \textbar{} Files.createDirectories() \textbar{} Creates required folders. \textbar{} Create reports folder. \textbar{}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{46.} \textit{(4 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Inheritance lets a subclass acquire fields and methods of a superclass using extends. For example, Dog extends Animal and inherits eat(). Polymorphism allows a reference of type Animal to point to a Dog object, and calling speak() invokes Dog's overridden version. This enables code to work with the general type while behaving correctly for each specific subtype, improving extensibility.
+\par\endgroup\vspace{5pt}
+\vfill
+\begin{center}\small\itshape --- End of Answer Key ---\end{center}
+\end{document}

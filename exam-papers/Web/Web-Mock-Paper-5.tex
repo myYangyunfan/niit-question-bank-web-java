@@ -1,0 +1,468 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm,top=1.7cm,bottom=2cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{array,tabularx,booktabs,multirow}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+\usepackage{fvextra}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{headblue}{HTML}{1F4E79}
+\definecolor{rulegray}{HTML}{8C8C8C}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\renewcommand{\arraystretch}{1.12}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{Web Technology} --- Final Examination (Mock Paper 5)}
+\fancyhead[R]{\small Shihezi University}
+\fancyfoot[C]{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\sectionhead}[1]{%
+  \par\vspace{8pt plus 2pt minus 2pt}%
+  \needspace{5\baselineskip}%
+  \noindent{\large\bfseries #1}\par\vspace{2pt}%
+  \vspace{2pt}\noindent\rule{\linewidth}{0.6pt}\par\vspace{3pt}%
+}
+
+\DefineVerbatimEnvironment{codeblock}{Verbatim}{fontsize=\small,breaklines=true,xleftmargin=1.6em,framesep=2.2mm,frame=leftline,rulecolor=\color{rulegray}}
+
+\begin{document}
+\thispagestyle{fancy}
+\begin{center}
+{\large\bfseries SHIHEZI UNIVERSITY}\\[2pt]
+{\normalsize School of Information Science and Technology \quad\textbullet\quad Software Engineering (NIIT)}\\[8pt]
+{\Large\bfseries Web Technology --- Final Examination}\\[3pt]
+{\large\bfseries Mock Paper 5}\\[3pt]
+{\small 2025--2026 Academic Year, Semester 1 \quad\textbullet\quad Time Allowed: 2 Hours \quad\textbullet\quad Total Marks: 100}
+\end{center}
+\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{@{}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{}}
+Candidate Name: & \dotfill & Student ID: & \dotfill & Class: & \dotfill
+\end{tabularx}
+\vspace{4pt}
+\noindent\rule{\linewidth}{0.8pt}
+
+\section*{Instructions}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.6em,itemsep=1pt,topsep=2pt]
+\item Write your name, student ID and class in the spaces above.
+\item This paper contains five sections (Multiple Choice, Fill in the Blanks, True or False, Match the Following and Long Questions) and 41 questions in total. Answer \textbf{ALL} questions.
+\item All answers must be written in \textbf{English}.
+\item For Section~1 write the letter of the best answer; for Section~2 write the missing word on the blank line; for Section~3 write T or F; for Section~4 write the matching letter in the Answer column.
+\item Marks for each section are shown in the table below. Show brief working or a short code example where a question asks for one.
+\item Calculators, mobile phones and other electronic devices are not allowed.
+\end{enumerate}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}c l c c c@{}}
+\hline
+\textbf{Section} & \textbf{Question Type} & \textbf{No. of Questions} & \textbf{Marks per Question} & \textbf{Total Marks} \\
+\hline
+1 & Multiple Choice Questions & 20 & 2 & 40 \\
+2 & Fill in the Blanks & 5 & 2 & 10 \\
+3 & True or False & 5 & 2 & 10 \\
+4 & Match the Following & 5 & 2 & 10 \\
+5 & Long Questions & 6 & 5 & 30 \\
+\hline
+\multicolumn{4}{@{}r@{}}{\textbf{Total}} & \textbf{100} \\
+\hline
+\end{tabular}
+\end{center}
+{\footnotesize\itshape The paper follows the official blueprint exactly: 20 MCQs (40), 5 fill-in-the-blank items (10), 5 true/false items (10), 5 matching items (10) and 6 long questions (30), total 100 marks.\par}
+\vspace{4pt}
+
+\sectionhead{Section 1. Multiple Choice Questions (20 questions, 2 marks each, 40 marks total)}
+\noindent{\itshape Choose the best answer for each question and write its letter (A, B, C or D) in the space provided.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=1]
+\needspace{5\baselineskip}
+\item Which symbol is used for an ID selector in CSS?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~, & \textbf{(B)}~: \\[1pt]
+\textbf{(C)}~. & \textbf{(D)}~\#
+\end{tabularx}
+\needspace{5\baselineskip}
+\item How many heading levels (h1 to hN) are defined in HTML?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~7 & \textbf{(B)}~4 \\[1pt]
+\textbf{(C)}~5 & \textbf{(D)}~6
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property is used to set the appearance of an element on a Web page?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~display & \textbf{(B)}~visibility \\[1pt]
+\textbf{(C)}~Both & \textbf{(D)}~None
+\end{tabularx}
+\needspace{5\baselineskip}
+\item For button/reset/submit, what does the value attribute define?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Text shown on the button & \textbf{(B)}~Default field text \\[1pt]
+\textbf{(C)}~Field name & \textbf{(D)}~Submitted URL
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following attribute to implement class selector in HTML tag?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~id & \textbf{(B)}~name \\[1pt]
+\textbf{(C)}~type & \textbf{(D)}~class
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which JavaScript method returns the first element that matches a CSS selector?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~getElementById() & \textbf{(B)}~getElementsByClassName() \\[1pt]
+\textbf{(C)}~querySelector() & \textbf{(D)}~querySelectorAll()
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which attribute makes a single cell span across multiple columns?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~span & \textbf{(B)}~width \\[1pt]
+\textbf{(C)}~rowspan & \textbf{(D)}~colspan
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which order should we follow for hyperlink states?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~a:link -\textgreater{} a:visited -\textgreater{} a:hover -\textgreater{} a:active\\[1pt]
+\textbf{(B)}~a:active -\textgreater{} a:visited -\textgreater{} a:link -\textgreater{} a:hover\\[1pt]
+\textbf{(C)}~a:visited -\textgreater{} a:link -\textgreater{} a:hover -\textgreater{} a:active\\[1pt]
+\textbf{(D)}~a:hover -\textgreater{} a:active -\textgreater{} a:visited -\textgreater{} a:link
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag can be used for the table header section?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}body\textgreater{} & \textbf{(B)}~\textless{}thead\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}head\textgreater{} & \textbf{(D)}~\textless{}table\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property sets the distance between lines of text?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~letter-spacing & \textbf{(B)}~line-height \\[1pt]
+\textbf{(C)}~word-spacing & \textbf{(D)}~text-indent
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What is the key difference between v-if and v-show?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~They are identical\\[1pt]
+\textbf{(B)}~v-if hides with display:none; v-show removes from the DOM\\[1pt]
+\textbf{(C)}~v-show only works with buttons\\[1pt]
+\textbf{(D)}~v-if removes/adds the element in the DOM; v-show toggles display:none
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What is Vue primarily used for?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Managing databases & \textbf{(B)}~Writing HTML tags only \\[1pt]
+\textbf{(C)}~Compiling Java & \textbf{(D)}~Building UIs as a JS framework
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS unit is relative to the root element's font size?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~px & \textbf{(B)}~pt \\[1pt]
+\textbf{(C)}~rem & \textbf{(D)}~\%
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which HTML tag creates a drop-down list of predefined options?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}combobox\textgreater{} & \textbf{(B)}~\textless{}option\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}datalist\textgreater{} & \textbf{(D)}~\textless{}select\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag is used to specify a base URL for all relative links on a page?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}base\textgreater{} & \textbf{(B)}~\textless{}meta\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}head\textgreater{} & \textbf{(D)}~\textless{}link\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which method is used to select an element by its ID in JavaScript?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~document.querySelector() & \textbf{(B)}~document.getElementsByClassName() \\[1pt]
+\textbf{(C)}~document.findElement() & \textbf{(D)}~document.getElementById()
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which type of web page has fixed content that changes only when the file is edited?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Interactive & \textbf{(B)}~Dynamic \\[1pt]
+\textbf{(C)}~Server-side & \textbf{(D)}~Static
+\end{tabularx}
+\needspace{5\baselineskip}
+\item In the Vue custom-event example, the child component calls the parent component method. Which method does the child use to emit a custom event to the parent?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\$on & \textbf{(B)}~\$refs \\[1pt]
+\textbf{(C)}~props & \textbf{(D)}~\$emit
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which HTML tag creates an ordered list?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}ul\textgreater{} & \textbf{(B)}~\textless{}ol\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}dl\textgreater{} & \textbf{(D)}~\textless{}li\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following tag is used to specifies a base URL or address for all the related links on a page?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{} BASE\textgreater{} & \textbf{(B)}~\textless{} HEAD\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{} A\textgreater{} & \textbf{(D)}~\textless{} BODY\textgreater{}
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 2. Fill in the Blanks (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write the missing word or phrase on the blank line.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=21]
+\item v-show hides an element by setting its display property to \_\_\_\_.
+\item Which JavaScript method adds an event listener to an element?\hfill \underline{\hspace{2.9cm}}
+\item Which CSS property specifies the type of box an element generates (e.g. block, inline, flex)?\hfill \underline{\hspace{2.9cm}}
+\item The method \_\_\_\_\_\_\_\_ writes a message to the browser console.
+\item Which HTML5 semantic tag defines the main content of a document?\hfill \underline{\hspace{2.9cm}}
+\end{enumerate}
+\sectionhead{Section 3. True or False (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write \textbf{T} if the statement is true and \textbf{F} if it is false.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=26]
+\item The \textless{}video\textgreater{} tag can be used to embed an MP4 file in HTML.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item Vue's virtual DOM is a lightweight JavaScript representation of the real DOM kept in memory.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item JavaScript is a compiled language.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item The \textless{}link\textgreater{} tag defines CSS directly inside an HTML document.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item In a table, \textless{}th\textgreater{} defines a header cell while \textless{}td\textgreater{} defines a standard data cell.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\end{enumerate}
+\sectionhead{Section 4. Match the Following (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Match each item in Column A with the correct option in Column B and write the letter in the answer column.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=31]
+\needspace{12\baselineskip}
+\item Match each HTML attribute with its purpose.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~href & \underline{\hspace{0.75cm}} & \textbf{A.}~Tooltip text shown when the mouse hovers over the element \\[2pt]
+(ii)~src & \underline{\hspace{0.75cm}} & \textbf{B.}~Alternative text shown when an image cannot be displayed \\[2pt]
+(iii)~alt & \underline{\hspace{0.75cm}} & \textbf{C.}~Destination URL of a hyperlink \\[2pt]
+(iv)~title & \underline{\hspace{0.75cm}} & \textbf{D.}~URL of an embedded resource such as an image or script \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each Vue directive with its purpose.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~v-if & \underline{\hspace{0.75cm}} & \textbf{A.}~Render a list of items \\[2pt]
+(ii)~v-for & \underline{\hspace{0.75cm}} & \textbf{B.}~Listen to DOM events \\[2pt]
+(iii)~v-bind & \underline{\hspace{0.75cm}} & \textbf{C.}~Conditionally render a block \\[2pt]
+(iv)~v-on & \underline{\hspace{0.75cm}} & \textbf{D.}~Bind an HTML attribute \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each CSS colour or background property with its effect.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~color & \underline{\hspace{0.75cm}} & \textbf{A.}~Sets the colour of the text \\[2pt]
+(ii)~background-color & \underline{\hspace{0.75cm}} & \textbf{B.}~Sets how transparent the whole element is, from 0 to 1 \\[2pt]
+(iii)~background-image & \underline{\hspace{0.75cm}} & \textbf{C.}~Places an image behind the content of the element \\[2pt]
+(iv)~opacity & \underline{\hspace{0.75cm}} & \textbf{D.}~Sets the background colour of the element \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each CSS selector with what it selects.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~\#main & \underline{\hspace{0.75cm}} & \textbf{A.}~All \textless{}p\textgreater{} elements \\[2pt]
+(ii)~.box & \underline{\hspace{0.75cm}} & \textbf{B.}~Element with id main \\[2pt]
+(iii)~p & \underline{\hspace{0.75cm}} & \textbf{C.}~A \textless{}p\textgreater{} that is a direct child of div \\[2pt]
+(iv)~div \textgreater{} p & \underline{\hspace{0.75cm}} & \textbf{D.}~All elements with class box \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each CSS unit with its meaning.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~px & \underline{\hspace{0.75cm}} & \textbf{A.}~Fixed size in screen pixels \\[2pt]
+(ii)~em & \underline{\hspace{0.75cm}} & \textbf{B.}~Relative to the font size of the element itself \\[2pt]
+(iii)~rem & \underline{\hspace{0.75cm}} & \textbf{C.}~One percent of the width of the viewport \\[2pt]
+(iv)~vw & \underline{\hspace{0.75cm}} & \textbf{D.}~Relative to the font size of the root (html) element \\[2pt]
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 5. Long Questions (6 questions, 5 marks each, 30 marks total)}
+\noindent{\itshape Answer in detail. Where code is requested, write complete, correct and well-indented code.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=36]
+\needspace{7\baselineskip}\item Explain Vue's virtual DOM and how it improves rendering performance.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Describe Vue.js. Write a program to use a click event in Vue.js.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain the HTML5 \textless{}video\textgreater{} and \textless{}audio\textgreater{} elements with their common attributes. Write an example of each.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Compare and contrast HTML, CSS, JavaScript and jQuery. What role does each play in web development?\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain event bubbling and event capturing and how event delegation works.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain JavaScript event handlers. Write a function that changes the background colour and the text of a \textless{}div\textgreater{} when a button is clicked.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\end{enumerate}
+\vspace{10pt}
+\begin{center}\small\itshape --- End of Question Paper ---\end{center}
+\newpage
+\begin{center}
+{\Large\bfseries Answer Key and Marking Guide}\\[3pt]
+{\large Web Technology --- Mock Paper 5}\\
+{\small Total: 100 marks \quad\textbullet\quad For self-marking after a timed 2-hour attempt}
+\end{center}
+\vspace{4pt}
+\noindent{\itshape Score strictly: award the marks only when the answer matches the key or is clearly equivalent in meaning. For code questions any correct working solution earns full marks.}\par\vspace{4pt}
+\sectionhead{Section 1. Multiple Choice Questions (20 $\times$ 2 = 40 marks)}
+\begin{tabularx}{\linewidth}{@{}XXXX@{}}
+1.~\textbf{D} & 2.~\textbf{D} & 3.~\textbf{A} & 4.~\textbf{A} \\[1pt]
+5.~\textbf{D} & 6.~\textbf{C} & 7.~\textbf{D} & 8.~\textbf{A} \\[1pt]
+9.~\textbf{B} & 10.~\textbf{B} & 11.~\textbf{D} & 12.~\textbf{D} \\[1pt]
+13.~\textbf{C} & 14.~\textbf{D} & 15.~\textbf{A} & 16.~\textbf{D} \\[1pt]
+17.~\textbf{D} & 18.~\textbf{D} & 19.~\textbf{B} & 20.~\textbf{A} \\[1pt]
+\end{tabularx}
+\par\vspace{2pt}{\small
+\noindent 1.~\#\par
+\noindent 2.~6\par
+\noindent 3.~display\par
+\noindent 4.~Text shown on the button\par
+\noindent 5.~class\par
+\noindent 6.~querySelector()\par
+\noindent 7.~colspan\par
+\noindent 8.~a:link -\textgreater{} a:visited -\textgreater{} a:hover -\textgreater{} a:active\par
+\noindent 9.~\textless{}thead\textgreater{}\par
+\noindent 10.~line-height\par
+\noindent 11.~v-if removes/adds the element in the DOM; v-show toggles display:none\par
+\noindent 12.~Building UIs as a JS framework\par
+\noindent 13.~rem\par
+\noindent 14.~\textless{}select\textgreater{}\par
+\noindent 15.~\textless{}base\textgreater{}\par
+\noindent 16.~document.getElementById()\par
+\noindent 17.~Static\par
+\noindent 18.~\$emit\par
+\noindent 19.~\textless{}ol\textgreater{}\par
+\noindent 20.~\textless{} BASE\textgreater{}\par
+}
+\sectionhead{Section 2. Fill in the Blanks (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+21.~none & 22.~addEventListener / addEventListener() \\[2pt]
+23.~display & 24.~console.log() / console.log \\[2pt]
+25.~main &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 3. True or False (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+26.~\textbf{T} (True) & 27.~\textbf{T} (True) \\[2pt]
+28.~\textbf{F} (False) & 29.~\textbf{F} (False) \\[2pt]
+30.~\textbf{T} (True) &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 4. Match the Following (5 $\times$ 2 = 10 marks)}
+\noindent\textbf{31.} (i)~C, (ii)~D, (iii)~B, (iv)~A\par
+{\small\itshape href $\rightarrow$ Destination URL of a hyperlink; src $\rightarrow$ URL of an embedded resource such as an image or script; alt $\rightarrow$ Alternative text shown when an image cannot be displayed; title $\rightarrow$ Tooltip text shown when the mouse hovers over the element}\par\vspace{2pt}
+\noindent\textbf{32.} (i)~C, (ii)~A, (iii)~D, (iv)~B\par
+{\small\itshape v-if $\rightarrow$ Conditionally render a block; v-for $\rightarrow$ Render a list of items; v-bind $\rightarrow$ Bind an HTML attribute; v-on $\rightarrow$ Listen to DOM events}\par\vspace{2pt}
+\noindent\textbf{33.} (i)~A, (ii)~D, (iii)~C, (iv)~B\par
+{\small\itshape color $\rightarrow$ Sets the colour of the text; background-color $\rightarrow$ Sets the background colour of the element; background-image $\rightarrow$ Places an image behind the content of the element; opacity $\rightarrow$ Sets how transparent the whole element is, from 0 to 1}\par\vspace{2pt}
+\noindent\textbf{34.} (i)~B, (ii)~D, (iii)~A, (iv)~C\par
+{\small\itshape \#main $\rightarrow$ Element with id main; .box $\rightarrow$ All elements with class box; p $\rightarrow$ All \textless{}p\textgreater{} elements; div \textgreater{} p $\rightarrow$ A \textless{}p\textgreater{} that is a direct child of div}\par\vspace{2pt}
+\noindent\textbf{35.} (i)~A, (ii)~B, (iii)~D, (iv)~C\par
+{\small\itshape px $\rightarrow$ Fixed size in screen pixels; em $\rightarrow$ Relative to the font size of the element itself; rem $\rightarrow$ Relative to the font size of the root (html) element; vw $\rightarrow$ One percent of the width of the viewport}\par\vspace{2pt}
+\sectionhead{Section 5. Long Questions (6 $\times$ 5 = 30 marks)}
+\needspace{4\baselineskip}
+\noindent\textbf{36.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+The virtual DOM is a lightweight JavaScript object tree that mirrors the real DOM. When reactive data changes, Vue re-renders the virtual DOM, compares the new tree with the previous one (diffing), and applies only the minimum necessary updates to the real DOM. Because real DOM operations are expensive, this batching and patching keeps updates fast and predictable.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{37.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Vue.js is a progressive JavaScript framework for building user interfaces. When the button is clicked, @click changes the reactive data and the interpolation updates immediately.
+
+\smallskip
+\begin{codeblock}
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<div id="app">
+  <button @click="count++">Clicked {{ count }} times</button>
+</div>
+<script>
+Vue.createApp({ data() { return { count: 0 }; } }).mount('#app');
+</script>
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{38.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+\begin{codeblock}
+<video> embeds a video player and <audio> embeds an audio player; both take a src attribute or nested <source> elements with different formats. Common attributes are controls (show the play/pause buttons), autoplay, loop, muted and poster (an image shown before the video plays). Fallback text between the tags is shown by browsers that do not support the element.
+<video src="intro.mp4" width="320" controls poster="cover.png">
+\end{codeblock}
+
+\smallskip
+Your browser does not support the video tag.
+
+\smallskip
+\begin{codeblock}
+</video>
+<audio src="lecture.mp3" controls loop></audio>
+<video width="320" controls>
+  <source src="intro.mp4" type="video/mp4">
+  <source src="intro.webm" type="video/webm">
+</video>
+\end{codeblock}
+
+\smallskip
+The first video plays intro.mp4 with the player controls visible, the audio element plays lecture.mp3 in a loop, and the last video lets the browser choose the first format it supports.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{39.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+HTML defines the content and structure, CSS controls the visual style and layout, JavaScript implements the interaction logic, and jQuery is a library that simplifies common JavaScript tasks. For example, HTML places a button, CSS sets its colour, JavaScript reacts to the click, and jQuery can toggle a panel with \$('\#panel').toggle().
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{40.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+When an event fires on an element it propagates in three phases: capture (from document down to the target), target, then bubbling (from the target back up to document). addEventListener's third argument true (or useCapture) listens in the capture phase; false (default) listens in bubbling. Event delegation attaches one listener to a common parent and uses event.target to identify which child triggered it; this reduces the number of listeners and works for dynamically added children.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{41.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+An event handler is a JavaScript function that runs when an event occurs on an element, such as a click, a value change, a mouse movement or page load. Handlers can be attached with an HTML attribute (onclick="change()"), with an element property (btn.onclick = change) or, as best practice, with addEventListener('click', change), which allows several handlers on the same event.
+
+\smallskip
+\begin{codeblock}
+<div id="box" style="padding:20px;background:#eee">Original text</div>
+<button id="btn">Change</button>
+<script>
+function change() {
+  const box = document.getElementById('box');
+  box.style.backgroundColor = 'navy';
+  box.style.color = 'white';
+  box.textContent = 'Changed by JavaScript';
+}
+document.getElementById('btn').addEventListener('click', change);
+</script>
+\end{codeblock}
+
+\smallskip
+The function finds the \textless{}div\textgreater{} with document.getElementById, changes its inline CSS through the style object and replaces its text with textContent. addEventListener keeps the HTML and the JavaScript separate and lets more than one handler be registered for the same event.
+\par\endgroup\vspace{5pt}
+\vfill
+\begin{center}\small\itshape --- End of Answer Key ---\end{center}
+\end{document}

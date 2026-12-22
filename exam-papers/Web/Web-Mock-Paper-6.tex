@@ -1,0 +1,475 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm,top=1.7cm,bottom=2cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{array,tabularx,booktabs,multirow}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+\usepackage{fvextra}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{headblue}{HTML}{1F4E79}
+\definecolor{rulegray}{HTML}{8C8C8C}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\renewcommand{\arraystretch}{1.12}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{Web Technology} --- Final Examination (Mock Paper 6)}
+\fancyhead[R]{\small Shihezi University}
+\fancyfoot[C]{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\sectionhead}[1]{%
+  \par\vspace{8pt plus 2pt minus 2pt}%
+  \needspace{5\baselineskip}%
+  \noindent{\large\bfseries #1}\par\vspace{2pt}%
+  \vspace{2pt}\noindent\rule{\linewidth}{0.6pt}\par\vspace{3pt}%
+}
+
+\DefineVerbatimEnvironment{codeblock}{Verbatim}{fontsize=\small,breaklines=true,xleftmargin=1.6em,framesep=2.2mm,frame=leftline,rulecolor=\color{rulegray}}
+
+\begin{document}
+\thispagestyle{fancy}
+\begin{center}
+{\large\bfseries SHIHEZI UNIVERSITY}\\[2pt]
+{\normalsize School of Information Science and Technology \quad\textbullet\quad Software Engineering (NIIT)}\\[8pt]
+{\Large\bfseries Web Technology --- Final Examination}\\[3pt]
+{\large\bfseries Mock Paper 6}\\[3pt]
+{\small 2025--2026 Academic Year, Semester 1 \quad\textbullet\quad Time Allowed: 2 Hours \quad\textbullet\quad Total Marks: 100}
+\end{center}
+\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{@{}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{}}
+Candidate Name: & \dotfill & Student ID: & \dotfill & Class: & \dotfill
+\end{tabularx}
+\vspace{4pt}
+\noindent\rule{\linewidth}{0.8pt}
+
+\section*{Instructions}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.6em,itemsep=1pt,topsep=2pt]
+\item Write your name, student ID and class in the spaces above.
+\item This paper contains five sections (Multiple Choice, Fill in the Blanks, True or False, Match the Following and Long Questions) and 41 questions in total. Answer \textbf{ALL} questions.
+\item All answers must be written in \textbf{English}.
+\item For Section~1 write the letter of the best answer; for Section~2 write the missing word on the blank line; for Section~3 write T or F; for Section~4 write the matching letter in the Answer column.
+\item Marks for each section are shown in the table below. Show brief working or a short code example where a question asks for one.
+\item Calculators, mobile phones and other electronic devices are not allowed.
+\end{enumerate}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}c l c c c@{}}
+\hline
+\textbf{Section} & \textbf{Question Type} & \textbf{No. of Questions} & \textbf{Marks per Question} & \textbf{Total Marks} \\
+\hline
+1 & Multiple Choice Questions & 20 & 2 & 40 \\
+2 & Fill in the Blanks & 5 & 2 & 10 \\
+3 & True or False & 5 & 2 & 10 \\
+4 & Match the Following & 5 & 2 & 10 \\
+5 & Long Questions & 6 & 5 & 30 \\
+\hline
+\multicolumn{4}{@{}r@{}}{\textbf{Total}} & \textbf{100} \\
+\hline
+\end{tabular}
+\end{center}
+{\footnotesize\itshape The paper follows the official blueprint exactly: 20 MCQs (40), 5 fill-in-the-blank items (10), 5 true/false items (10), 5 matching items (10) and 6 long questions (30), total 100 marks.\par}
+\vspace{4pt}
+
+\sectionhead{Section 1. Multiple Choice Questions (20 questions, 2 marks each, 40 marks total)}
+\noindent{\itshape Choose the best answer for each question and write its letter (A, B, C or D) in the space provided.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=1]
+\needspace{5\baselineskip}
+\item Which tag is used to define a header cell in a table?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}th\textgreater{} & \textbf{(B)}~\textless{}td\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}thd\textgreater{} & \textbf{(D)}~\textless{}thead\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which attribute is used to provide alternative text for an image?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~title & \textbf{(B)}~alt \\[1pt]
+\textbf{(C)}~description & \textbf{(D)}~src
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag is used to create a dropdown list?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}list\textgreater{} & \textbf{(B)}~\textless{}option\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}dropdown\textgreater{} & \textbf{(D)}~\textless{}select\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property controls the space outside an element's border?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~padding & \textbf{(B)}~margin \\[1pt]
+\textbf{(C)}~gap & \textbf{(D)}~spacing
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tool designs pages visually by drag and drop without manual coding?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Compiler & \textbf{(B)}~Terminal \\[1pt]
+\textbf{(C)}~Graphic editor & \textbf{(D)}~Text editor
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property sets the space BETWEEN table cell borders (when not collapsed)?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~border-collapse & \textbf{(B)}~border-spacing \\[1pt]
+\textbf{(C)}~padding & \textbf{(D)}~cell-spacing
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which Vue directive is used to update the text content of an element?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~v-on & \textbf{(B)}~v-html \\[1pt]
+\textbf{(C)}~v-text & \textbf{(D)}~v-for
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following symbol is used for grouping of selector?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~, & \textbf{(B)}~\$ \\[1pt]
+\textbf{(C)}~\# & \textbf{(D)}~*
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which attribute of \textless{}option\textgreater{} defines the value sent to the server when the option is chosen?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~label & \textbf{(B)}~text \\[1pt]
+\textbf{(C)}~selected & \textbf{(D)}~value
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which JavaScript method selects an element by its id attribute?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~getElementsByTagName() & \textbf{(B)}~getElementsByName() \\[1pt]
+\textbf{(C)}~getElementById() & \textbf{(D)}~querySelectorAll()
+\end{tabularx}
+\needspace{5\baselineskip}
+\item If a transition is named 'fade', what does the entering class become?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~fade-enter-active & \textbf{(B)}~fade-enter \\[1pt]
+\textbf{(C)}~enter-fade & \textbf{(D)}~v-enter
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag is used to create the largest heading?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}head\textgreater{} & \textbf{(B)}~\textless{}heading\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}h1\textgreater{} & \textbf{(D)}~\textless{}h6\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which input type allows multiple selections?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~submit & \textbf{(B)}~checkbox \\[1pt]
+\textbf{(C)}~radio & \textbf{(D)}~hidden
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property sets the color of the border and text in a table?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~border-color & \textbf{(B)}~background-color \\[1pt]
+\textbf{(C)}~text-color & \textbf{(D)}~color
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which transition class is applied during the leaving phase and removed when the transition is done?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~v-leave & \textbf{(B)}~v-enter-active \\[1pt]
+\textbf{(C)}~v-enter & \textbf{(D)}~v-leave-active
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which one of the following tags can be used to implement internal CSS?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{} link\textgreater{} & \textbf{(B)}~None \\[1pt]
+\textbf{(C)}~\textless{} style\textgreater{} & \textbf{(D)}~\textless{} head\textgreater{}
+\end{tabularx}
+\needspace{5\baselineskip}
+\item How many tags are present for heading in HTML?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~None & \textbf{(B)}~6 \\[1pt]
+\textbf{(C)}~1 & \textbf{(D)}~4
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property specifies the background color or image of an element?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~color & \textbf{(B)}~border \\[1pt]
+\textbf{(C)}~padding & \textbf{(D)}~background
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which CSS property specifies how the background image is sized?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~background-position & \textbf{(B)}~background-size \\[1pt]
+\textbf{(C)}~background-repeat & \textbf{(D)}~background-attachment
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which tag applies styles to inline elements?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~\textless{}div\textgreater{} & \textbf{(B)}~\textless{}br\textgreater{} \\[1pt]
+\textbf{(C)}~\textless{}p\textgreater{} & \textbf{(D)}~\textless{}span\textgreater{}
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 2. Fill in the Blanks (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write the missing word or phrase on the blank line.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=21]
+\item Which HTML tag inserts a hyperlink?\hfill \underline{\hspace{2.9cm}}
+\item Which Vue directive outputs HTML content instead of plain text?\hfill \underline{\hspace{2.9cm}}
+\item Which JavaScript method selects the first element matching a CSS selector?\hfill \underline{\hspace{2.9cm}}
+\item Which Vue directive listens to events?\hfill \underline{\hspace{2.9cm}}
+\item What does HTML stand for?\hfill \underline{\hspace{2.9cm}}
+\end{enumerate}
+\sectionhead{Section 3. True or False (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write \textbf{T} if the statement is true and \textbf{F} if it is false.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=26]
+\item 1vh equals 1\% of the viewport width.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item The required attribute in an \textless{}input\textgreater{} field ensures the form can be submitted even if that field is empty. (True / False)\hfill \mbox{\underline{\hspace{0.9cm}}}
+\item The CSS property display:none removes the element from the normal document flow.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item In JavaScript, the === operator compares values without performing type conversion.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item The \textless{}title\textgreater{} element is used to display the main heading of a webpage inside the browser window. (True / False)\hfill \mbox{\underline{\hspace{0.9cm}}}
+\end{enumerate}
+\sectionhead{Section 4. Match the Following (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Match each item in Column A with the correct option in Column B and write the letter in the answer column.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=31]
+\needspace{12\baselineskip}
+\item Match each jQuery effect with its action.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~hide() & \underline{\hspace{0.75cm}} & \textbf{A.}~Reveals matched elements \\[2pt]
+(ii)~show() & \underline{\hspace{0.75cm}} & \textbf{B.}~Switches visibility \\[2pt]
+(iii)~toggle() & \underline{\hspace{0.75cm}} & \textbf{C.}~Hides matched elements \\[2pt]
+(iv)~fadeIn() & \underline{\hspace{0.75cm}} & \textbf{D.}~Fades in with opacity \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each DOM method with what it returns.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~getElementById() & \underline{\hspace{0.75cm}} & \textbf{A.}~First element matching a CSS selector \\[2pt]
+(ii)~querySelector() & \underline{\hspace{0.75cm}} & \textbf{B.}~A live HTMLCollection \\[2pt]
+(iii)~getElementsByClassName() & \underline{\hspace{0.75cm}} & \textbf{C.}~A static NodeList \\[2pt]
+(iv)~querySelectorAll() & \underline{\hspace{0.75cm}} & \textbf{D.}~The element with the given id \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each responsive-design concept with its meaning.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~viewport & \underline{\hspace{0.75cm}} & \textbf{A.}~Unit relative to the root font size \\[2pt]
+(ii)~media query & \underline{\hspace{0.75cm}} & \textbf{B.}~The visible area of the web page \\[2pt]
+(iii)~rem & \underline{\hspace{0.75cm}} & \textbf{C.}~Unit relative to the viewport width \\[2pt]
+(iv)~vw & \underline{\hspace{0.75cm}} & \textbf{D.}~Applies CSS only when conditions match \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each JavaScript array method with its behaviour.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~push() & \underline{\hspace{0.75cm}} & \textbf{A.}~Returns a copy of part of the array without changing the original \\[2pt]
+(ii)~pop() & \underline{\hspace{0.75cm}} & \textbf{B.}~Adds one or more elements to the end of the array \\[2pt]
+(iii)~slice() & \underline{\hspace{0.75cm}} & \textbf{C.}~Removes and returns the last element of the array \\[2pt]
+(iv)~splice() & \underline{\hspace{0.75cm}} & \textbf{D.}~Adds, removes or replaces elements inside the array in place \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each JavaScript operator with its purpose.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~=== & \underline{\hspace{0.75cm}} & \textbf{A.}~True when the values differ in value or in type \\[2pt]
+(ii)~!== & \underline{\hspace{0.75cm}} & \textbf{B.}~Returns a string naming the type of a value \\[2pt]
+(iii)~typeof & \underline{\hspace{0.75cm}} & \textbf{C.}~Compares value and type without type conversion \\[2pt]
+(iv)~instanceof & \underline{\hspace{0.75cm}} & \textbf{D.}~Checks whether an object was created by a given constructor \\[2pt]
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 5. Long Questions (6 questions, 5 marks each, 30 marks total)}
+\noindent{\itshape Answer in detail. Where code is requested, write complete, correct and well-indented code.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=36]
+\needspace{7\baselineskip}\item Design a course feedback form using HTML: text input, radio buttons, checkboxes, a drop-down list and a textarea, with Submit and Reset buttons.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item List and explain different input types in HTML5 forms with examples.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Compare var, let and const in JavaScript.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Explain the difference between v-if and v-show in Vue.js.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item Design an Online Food Delivery Form using HTML Form concepts with input fields, labels, a \textless{}select\textgreater{} tag, and Submit \& Reset buttons.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\needspace{7\baselineskip}\item What are HTML forms? Explain the purpose of the action and method attributes with an example.\hfill \textit{(5 marks)}
+\par\vspace{5.6cm}
+\end{enumerate}
+\vspace{10pt}
+\begin{center}\small\itshape --- End of Question Paper ---\end{center}
+\newpage
+\begin{center}
+{\Large\bfseries Answer Key and Marking Guide}\\[3pt]
+{\large Web Technology --- Mock Paper 6}\\
+{\small Total: 100 marks \quad\textbullet\quad For self-marking after a timed 2-hour attempt}
+\end{center}
+\vspace{4pt}
+\noindent{\itshape Score strictly: award the marks only when the answer matches the key or is clearly equivalent in meaning. For code questions any correct working solution earns full marks.}\par\vspace{4pt}
+\sectionhead{Section 1. Multiple Choice Questions (20 $\times$ 2 = 40 marks)}
+\begin{tabularx}{\linewidth}{@{}XXXX@{}}
+1.~\textbf{A} & 2.~\textbf{B} & 3.~\textbf{D} & 4.~\textbf{B} \\[1pt]
+5.~\textbf{C} & 6.~\textbf{B} & 7.~\textbf{C} & 8.~\textbf{A} \\[1pt]
+9.~\textbf{D} & 10.~\textbf{C} & 11.~\textbf{B} & 12.~\textbf{C} \\[1pt]
+13.~\textbf{B} & 14.~\textbf{D} & 15.~\textbf{D} & 16.~\textbf{C} \\[1pt]
+17.~\textbf{B} & 18.~\textbf{D} & 19.~\textbf{B} & 20.~\textbf{D} \\[1pt]
+\end{tabularx}
+\par\vspace{2pt}{\small
+\noindent 1.~\textless{}th\textgreater{}\par
+\noindent 2.~alt\par
+\noindent 3.~\textless{}select\textgreater{}\par
+\noindent 4.~margin\par
+\noindent 5.~Graphic editor\par
+\noindent 6.~border-spacing\par
+\noindent 7.~v-text\par
+\noindent 8.~,\par
+\noindent 9.~value\par
+\noindent 10.~getElementById()\par
+\noindent 11.~fade-enter\par
+\noindent 12.~\textless{}h1\textgreater{}\par
+\noindent 13.~checkbox\par
+\noindent 14.~color\par
+\noindent 15.~v-leave-active\par
+\noindent 16.~\textless{} style\textgreater{}\par
+\noindent 17.~6\par
+\noindent 18.~background\par
+\noindent 19.~background-size\par
+\noindent 20.~\textless{}span\textgreater{}\par
+}
+\sectionhead{Section 2. Fill in the Blanks (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+21.~a & 22.~v-html \\[2pt]
+23.~querySelector / querySelector() & 24.~v-on \\[2pt]
+25.~hypertext markup language\textbar{}hyper text markup language &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 3. True or False (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+26.~\textbf{F} (False) & 27.~\textbf{F} (False) \\[2pt]
+28.~\textbf{T} (True) & 29.~\textbf{T} (True) \\[2pt]
+30.~\textbf{F} (False) &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 4. Match the Following (5 $\times$ 2 = 10 marks)}
+\noindent\textbf{31.} (i)~C, (ii)~A, (iii)~B, (iv)~D\par
+{\small\itshape hide() $\rightarrow$ Hides matched elements; show() $\rightarrow$ Reveals matched elements; toggle() $\rightarrow$ Switches visibility; fadeIn() $\rightarrow$ Fades in with opacity}\par\vspace{2pt}
+\noindent\textbf{32.} (i)~D, (ii)~A, (iii)~B, (iv)~C\par
+{\small\itshape getElementById() $\rightarrow$ The element with the given id; querySelector() $\rightarrow$ First element matching a CSS selector; getElementsByClassName() $\rightarrow$ A live HTMLCollection; querySelectorAll() $\rightarrow$ A static NodeList}\par\vspace{2pt}
+\noindent\textbf{33.} (i)~B, (ii)~D, (iii)~A, (iv)~C\par
+{\small\itshape viewport $\rightarrow$ The visible area of the web page; media query $\rightarrow$ Applies CSS only when conditions match; rem $\rightarrow$ Unit relative to the root font size; vw $\rightarrow$ Unit relative to the viewport width}\par\vspace{2pt}
+\noindent\textbf{34.} (i)~B, (ii)~C, (iii)~A, (iv)~D\par
+{\small\itshape push() $\rightarrow$ Adds one or more elements to the end of the array; pop() $\rightarrow$ Removes and returns the last element of the array; slice() $\rightarrow$ Returns a copy of part of the array without changing the original; splice() $\rightarrow$ Adds, removes or replaces elements inside the array in place}\par\vspace{2pt}
+\noindent\textbf{35.} (i)~C, (ii)~A, (iii)~B, (iv)~D\par
+{\small\itshape === $\rightarrow$ Compares value and type without type conversion; !== $\rightarrow$ True when the values differ in value or in type; typeof $\rightarrow$ Returns a string naming the type of a value; instanceof $\rightarrow$ Checks whether an object was created by a given constructor}\par\vspace{2pt}
+\sectionhead{Section 5. Long Questions (6 $\times$ 5 = 30 marks)}
+\needspace{4\baselineskip}
+\noindent\textbf{36.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+\begin{codeblock}
+<form action="submit_feedback.php" method="post">
+  <fieldset>
+    <legend>Course Feedback</legend>
+    <label>Name <input type="text" name="name" required></label>
+    <p>Year:
+      <label><input type="radio" name="year" value="1">1st</label>
+      <label><input type="radio" name="year" value="2">2nd</label>
+      <label><input type="radio" name="year" value="3">3rd</label></p>
+    <p>Topics liked:
+      <label><input type="checkbox" name="topic" value="java">Java</label>
+      <label><input type="checkbox" name="topic" value="web">Web</label></p>
+    <label>Rating
+      <select name="rating">
+        <option value="5">Excellent</option>
+        <option value="3">Good</option>
+        <option value="1">Poor</option>
+      </select></label>
+    <label>Comments <textarea name="comments" rows="4" cols="40"></textarea></label>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </fieldset>
+</form>
+\end{codeblock}
+
+\smallskip
+Radio buttons share the same name="year" so only one can be selected; checkboxes allow several answers; \textless{}select\textgreater{} shows a drop-down list; \textless{}textarea\textgreater{} is a multi-line text box. Every control has a name so its value is sent with the form, and each \textless{}label\textgreater{} provides a caption linked to its control.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{37.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+The type attribute decides how the input control behaves: text for plain text, password masks characters, email checks the address format, number for numeric values, date for picking a date, radio for choosing one option in a group with the same name, checkbox for several options, file for uploading a file, submit to submit the form and reset to reset it.
+
+\smallskip
+\begin{codeblock}
+<input type="email" name="mail" required>
+<input type="number" name="qty" min="1">
+<input type="date" name="day">
+<input type="radio" name="size" value="S">S
+<input type="radio" name="size" value="M">M
+<input type="checkbox" name="gift">Gift
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{38.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+\begin{codeblock}
+var is function-scoped (or global) and hoisted with an initial value of undefined; it can be redeclared and reassigned. let is block-scoped, hoisted but in the temporal dead zone until initialized, and cannot be redeclared but can be reassigned. const is also block-scoped and cannot be reassigned after initialization, but the contents of objects or arrays it holds may still be mutated. Modern code prefers const by default and let when reassignment is needed.
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{39.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Both control whether an element is displayed. v-if conditionally renders the element: when the condition is false the element is removed from the DOM entirely, so it is re-created when the condition becomes true. v-show always renders the element but toggles its display CSS property (display:none when false), so the DOM node stays. Use v-if when the condition rarely changes, v-show when it toggles frequently.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{40.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+The select element lets the customer choose a dish, and the number input requires at least one portion.
+
+\smallskip
+\begin{codeblock}
+<form method="post">
+  <label>Name <input name="customer" required></label>
+  <label>Address <input name="address" required></label>
+  <label>Dish <select name="dish">
+    <option>Rice</option><option>Noodles</option>
+  </select></label>
+  <label>Quantity <input name="qty" type="number" min="1" value="1"></label>
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+</form>
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{41.} \textit{(5 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Forms collect and submit user input. action specifies the URL that receives the data and method specifies the HTTP method. GET usually puts the parameters in the query string, while POST usually sends the data in the request body.
+
+\smallskip
+\begin{codeblock}
+<form action="/search" method="get">
+  <label>Search <input name="q"></label><button>Search</button>
+</form>
+\end{codeblock}
+\par\endgroup\vspace{5pt}
+\vfill
+\begin{center}\small\itshape --- End of Answer Key ---\end{center}
+\end{document}

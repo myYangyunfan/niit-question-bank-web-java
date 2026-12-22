@@ -1,0 +1,487 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm,top=1.7cm,bottom=2cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{array,tabularx,booktabs,multirow}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+\usepackage{fvextra}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{headblue}{HTML}{1F4E79}
+\definecolor{rulegray}{HTML}{8C8C8C}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\renewcommand{\arraystretch}{1.12}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{Java Programming} --- Final Examination (Mock Paper 5)}
+\fancyhead[R]{\small Shihezi University}
+\fancyfoot[C]{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\sectionhead}[1]{%
+  \par\vspace{8pt plus 2pt minus 2pt}%
+  \needspace{5\baselineskip}%
+  \noindent{\large\bfseries #1}\par\vspace{2pt}%
+  \vspace{2pt}\noindent\rule{\linewidth}{0.6pt}\par\vspace{3pt}%
+}
+
+\DefineVerbatimEnvironment{codeblock}{Verbatim}{fontsize=\small,breaklines=true,xleftmargin=1.6em,framesep=2.2mm,frame=leftline,rulecolor=\color{rulegray}}
+
+\begin{document}
+\thispagestyle{fancy}
+\begin{center}
+{\large\bfseries SHIHEZI UNIVERSITY}\\[2pt]
+{\normalsize School of Information Science and Technology \quad\textbullet\quad Software Engineering (NIIT)}\\[8pt]
+{\Large\bfseries Java Programming --- Final Examination}\\[3pt]
+{\large\bfseries Mock Paper 5}\\[3pt]
+{\small 2025--2026 Academic Year, Semester 1 \quad\textbullet\quad Time Allowed: 2 Hours \quad\textbullet\quad Total Marks: 100}
+\end{center}
+\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{@{}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{\hspace{14pt}}l@{\hspace{4pt}}X@{}}
+Candidate Name: & \dotfill & Student ID: & \dotfill & Class: & \dotfill
+\end{tabularx}
+\vspace{4pt}
+\noindent\rule{\linewidth}{0.8pt}
+
+\section*{Instructions}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.6em,itemsep=1pt,topsep=2pt]
+\item Write your name, student ID and class in the spaces above.
+\item This paper contains six sections (Multiple Choice, Fill in the Blanks, True or False, Match the Following, Descriptive Questions and Essay Questions) and 46 questions in total. Answer \textbf{ALL} questions.
+\item All answers must be written in \textbf{English}.
+\item For Section~1 write the letter of the best answer; for Section~2 write the missing word on the blank line; for Section~3 write T or F; for Section~4 write the matching letter in the Answer column.
+\item Marks for each section are shown in the table below. Show brief working or a short code example where a question asks for one.
+\item Calculators, mobile phones and other electronic devices are not allowed.
+\end{enumerate}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}c l c c c@{}}
+\hline
+\textbf{Section} & \textbf{Question Type} & \textbf{No. of Questions} & \textbf{Marks per Question} & \textbf{Total Marks} \\
+\hline
+1 & Multiple Choice Questions & 20 & 2 & 40 \\
+2 & Fill in the Blanks & 5 & 2 & 10 \\
+3 & True or False & 6 & 2 & 12 \\
+4 & Match the Following & 6 & 2 & 12 \\
+5 & Descriptive Questions & 5 & 2 & 10 \\
+6 & Essay Questions & 4 & 4 & 16 \\
+\hline
+\multicolumn{4}{@{}r@{}}{\textbf{Total}} & \textbf{100} \\
+\hline
+\end{tabular}
+\end{center}
+{\footnotesize\itshape The official blueprint lists TWENTY MCQs, FIVE fill-in-the-blank items, SIX true/false items, SIX matching items, FIVE descriptive questions and FOUR essay questions. This paper keeps those question counts exactly; to make the total exactly 100 marks the six true/false and six matching items are marked at 2 marks each and the four essay questions at 4 marks each.\par}
+\vspace{4pt}
+
+\sectionhead{Section 1. Multiple Choice Questions (20 questions, 2 marks each, 40 marks total)}
+\noindent{\itshape Choose the best answer for each question and write its letter (A, B, C or D) in the space provided.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=1]
+\needspace{5\baselineskip}
+\item What is the result of 7 / 2 in Java when both operands are int?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~4 & \textbf{(B)}~3.0 \\[1pt]
+\textbf{(C)}~3 & \textbf{(D)}~3.5
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which Java type can contain abstract methods and default methods?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~local variable & \textbf{(B)}~package statement \\[1pt]
+\textbf{(C)}~int array & \textbf{(D)}~Interface
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What does an import statement allow?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Delete a class & \textbf{(B)}~Make a method private \\[1pt]
+\textbf{(C)}~Start the JVM & \textbf{(D)}~Use a class from another package
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which stream type is most suitable for reading raw binary data?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Byte stream & \textbf{(B)}~for-each loop \\[1pt]
+\textbf{(C)}~Optional & \textbf{(D)}~Character stream only
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which formatter pattern displays a date such as 15-Jul-2026?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~HH:mm & \textbf{(B)}~dd-MMM-yyyy \\[1pt]
+\textbf{(C)}~yyyy/MM/dd & \textbf{(D)}~MM-yyyy-dd
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which class is suitable for reading text line by line from a file?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~ObjectOutputStream only & \textbf{(B)}~Thread \\[1pt]
+\textbf{(C)}~ExecutorService only & \textbf{(D)}~BufferedReader
+\end{tabularx}
+\needspace{5\baselineskip}
+\item A report uses 'average -\textgreater{} average \textgreater{}= 50.0' to decide approval. What role does this lambda play?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~It disables generic checks\\[1pt]
+\textbf{(B)}~It creates a database table\\[1pt]
+\textbf{(C)}~It represents a condition that can be passed and executed\\[1pt]
+\textbf{(D)}~It replaces the Java compiler
+\end{tabularx}
+\needspace{5\baselineskip}
+\item A service method may or may not find a student email address. Which return style clearly shows that the value may be absent?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~void only & \textbf{(B)}~Optional\textless{}String\textgreater{} \\[1pt]
+\textbf{(C)}~boolean only & \textbf{(D)}~int
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which design is best when attendance validation failure needs a domain-specific name?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Ignore invalid values & \textbf{(B)}~Convert the value into a module \\[1pt]
+\textbf{(C)}~Use only public fields & \textbf{(D)}~Create a custom exception
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which stream operation removes duplicate elements?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~unique() & \textbf{(B)}~distinctValues() \\[1pt]
+\textbf{(C)}~dedupe() & \textbf{(D)}~distinct()
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What is the advantage of pattern matching for instanceof?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Creates a typed variable automatically & \textbf{(B)}~Disables type checks \\[1pt]
+\textbf{(C)}~Requires a separate cast & \textbf{(D)}~Works only with int
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What is unboxing?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~Converting operator to operand\\[1pt]
+\textbf{(B)}~Converting bytecode to source code\\[1pt]
+\textbf{(C)}~Converting a wrapper object to primitive value\\[1pt]
+\textbf{(D)}~Converting class to package
+\end{tabularx}
+\needspace{5\baselineskip}
+\item A switch expression processes a sealed request hierarchy containing LoginRequest, PaymentRequest, and ReportRequest. Why is this design safer than checking many unrelated String values?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~The switch automatically creates a database table\\[1pt]
+\textbf{(B)}~Records cannot be used with switch\\[1pt]
+\textbf{(C)}~Strings are always faster than objects\\[1pt]
+\textbf{(D)}~The compiler can reason about the permitted request types
+\end{tabularx}
+\needspace{5\baselineskip}
+\item A portal application must run several independent report tasks without manually creating a Thread for each task. Which feature is the strongest choice?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~ExecutorService & \textbf{(B)}~Only StringBuilder \\[1pt]
+\textbf{(C)}~Only a private field & \textbf{(D)}~Only a package declaration.
+\end{tabularx}
+\needspace{5\baselineskip}
+\item What is the main benefit of try-with-resources?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~It creates enum constants\\[1pt]
+\textbf{(B)}~It replaces unit tests\\[1pt]
+\textbf{(C)}~It automatically closes declared resources\\[1pt]
+\textbf{(D)}~It removes all checked exceptions
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which operator is used to find the remainder after division?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~/ & \textbf{(B)}~\% \\[1pt]
+\textbf{(C)}~\&\& & \textbf{(D)}~+
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which Optional method provides a fallback when the Optional is empty?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~orElse() & \textbf{(B)}~isPresent() \\[1pt]
+\textbf{(C)}~of() & \textbf{(D)}~get()
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which keyword is used to manually raise an exception object?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~extends & \textbf{(B)}~throws \\[1pt]
+\textbf{(C)}~exports & \textbf{(D)}~throw
+\end{tabularx}
+\needspace{5\baselineskip}
+\item Which wrapper class corresponds to the primitive type int?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{\hspace{1.6em}}X@{}}
+\textbf{(A)}~Character & \textbf{(B)}~Boolean \\[1pt]
+\textbf{(C)}~Double & \textbf{(D)}~Integer
+\end{tabularx}
+\needspace{5\baselineskip}
+\item A marks array is sorted using Arrays.sort(marks). Which statement is reliable after sorting in ascending order?
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}X@{}}
+\textbf{(A)}~marks[marks.length] stores the highest mark\\[1pt]
+\textbf{(B)}~marks[marks.length - 1] stores the highest mark\\[1pt]
+\textbf{(C)}~The original order is preserved\\[1pt]
+\textbf{(D)}~marks[0] stores the highest mark
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 2. Fill in the Blanks (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Write the missing word or phrase on the blank line.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=21]
+\item An \_\_\_\_\_\_\_\_ is a special Java type used to define a fixed set of named constants.
+\item A \_\_\_\_\_\_\_\_ is a path of execution inside a program.
+\item \_\_\_\_\_\_\_\_ is a task that can be given to a thread.
+\item A \_\_\_\_\_\_\_\_ is an interface that has exactly one abstract method.
+\item Which Java keyword refers to the enclosing class instance from an inner class?\hfill \underline{\hspace{2.9cm}}
+\end{enumerate}
+\sectionhead{Section 3. True or False (6 questions, 2 marks each, 12 marks total)}
+\noindent{\itshape Write \textbf{T} if the statement is true and \textbf{F} if it is false.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=26]
+\item A class defines the structure from which objects are created. State whether the given statement is true or false.\hfill \mbox{\underline{\hspace{0.9cm}}}
+\item Integer.parseInt("82.5") is the correct way to parse a decimal text value.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item Local classes are declared inside a method.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item A switch statement commonly uses break to stop execution after a matching case is completed.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item A file operation may fail because the file does not exist, the folder is not available, permissions are missing, or the data format is not suitable for processing.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\item A Set collection allows duplicate values to be stored more than once.\hfill \mbox{\textit{(True / False)}\hspace{4mm}\underline{\hspace{0.9cm}}}
+\end{enumerate}
+\sectionhead{Section 4. Match the Following (6 questions, 2 marks each, 12 marks total)}
+\noindent{\itshape Match each item in Column A with the correct option in Column B and write the letter in the answer column.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=32]
+\needspace{12\baselineskip}
+\item Match each java.util.ArrayList method with what it returns or does.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~size() & \underline{\hspace{0.75cm}} & \textbf{A.}~Returns the number of elements in the list \\[2pt]
+(ii)~isEmpty() & \underline{\hspace{0.75cm}} & \textbf{B.}~Returns true when the list holds an equal element \\[2pt]
+(iii)~indexOf(x) & \underline{\hspace{0.75cm}} & \textbf{C.}~Returns true when the list contains no elements \\[2pt]
+(iv)~contains(x) & \underline{\hspace{0.75cm}} & \textbf{D.}~Returns the index of the first occurrence of x, or -1 \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each Java keyword with its purpose.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~class & \underline{\hspace{0.75cm}} & \textbf{A.}~Refers to the current object \\[2pt]
+(ii)~static & \underline{\hspace{0.75cm}} & \textbf{B.}~Declares a blueprint for objects \\[2pt]
+(iii)~final & \underline{\hspace{0.75cm}} & \textbf{C.}~Belongs to the class, not an instance \\[2pt]
+(iv)~this & \underline{\hspace{0.75cm}} & \textbf{D.}~Cannot be changed or re-assigned \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each StringBuilder method with its action.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~append(x) & \underline{\hspace{0.75cm}} & \textbf{A.}~Inserts x at position i \\[2pt]
+(ii)~insert(i, x) & \underline{\hspace{0.75cm}} & \textbf{B.}~Removes the character at index i \\[2pt]
+(iii)~reverse() & \underline{\hspace{0.75cm}} & \textbf{C.}~Adds the text of x to the end of the builder \\[2pt]
+(iv)~deleteCharAt(i) & \underline{\hspace{0.75cm}} & \textbf{D.}~Reverses the characters in the builder \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each part of a record declaration with its role.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~record header & \underline{\hspace{0.75cm}} & \textbf{A.}~Lists the components with their names and types \\[2pt]
+(ii)~compact constructor & \underline{\hspace{0.75cm}} & \textbf{B.}~equals, hashCode and toString created automatically from all components \\[2pt]
+(iii)~accessor method & \underline{\hspace{0.75cm}} & \textbf{C.}~Validates or normalises the components without repeating the parameter list \\[2pt]
+(iv)~generated methods & \underline{\hspace{0.75cm}} & \textbf{D.}~Method named after a component, e.g. x(), that returns its value \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each exception-handling keyword with its role.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~try & \underline{\hspace{0.75cm}} & \textbf{A.}~Always executes regardless of exception \\[2pt]
+(ii)~catch & \underline{\hspace{0.75cm}} & \textbf{B.}~Handles a thrown exception \\[2pt]
+(iii)~finally & \underline{\hspace{0.75cm}} & \textbf{C.}~Creates and throws an exception \\[2pt]
+(iv)~throw & \underline{\hspace{0.75cm}} & \textbf{D.}~Block of code that may throw \\[2pt]
+\end{tabularx}
+\needspace{12\baselineskip}
+\item Match each Java type with its category.
+\par\vspace{1pt}\noindent\hspace*{2.2em}%
+\begin{tabularx}{\dimexpr\linewidth-2.2em\relax}{@{}p{0.31\linewidth} c X@{}}
+\textbf{Column A} & \textbf{Answer} & \textbf{Column B} \\ \hline
+(i)~Record pattern & \underline{\hspace{0.75cm}} & \textbf{A.}~Created and used at the same place \\[2pt]
+(ii)~Sealed class & \underline{\hspace{0.75cm}} & \textbf{B.}~Declared inside a method body \\[2pt]
+(iii)~Local inner class & \underline{\hspace{0.75cm}} & \textbf{C.}~Extracts components of a record \\[2pt]
+(iv)~Anonymous class & \underline{\hspace{0.75cm}} & \textbf{D.}~Limits which classes can extend it \\[2pt]
+\end{tabularx}
+\end{enumerate}
+\sectionhead{Section 5. Descriptive Questions (5 questions, 2 marks each, 10 marks total)}
+\noindent{\itshape Answer briefly in one or two sentences.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=38]
+\needspace{7\baselineskip}\item What does the final keyword do when applied to a variable, method and class?\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\needspace{7\baselineskip}\item Describe the difference between JDK, JRE and JVM.\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\needspace{7\baselineskip}\item What is autoboxing and unboxing?\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\needspace{7\baselineskip}\item What is Optional in Java?\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\needspace{7\baselineskip}\item What is a constructor in Java? State two of its rules.\hfill \textit{(2 marks)}
+\par\vspace{2.3cm}
+\end{enumerate}
+\sectionhead{Section 6. Essay Questions (4 questions, 4 marks each, 16 marks total)}
+\noindent{\itshape Answer in a short paragraph. A correct code example earns full marks where one is asked for.}\par\vspace{4pt}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=43]
+\needspace{7\baselineskip}\item Explain the static keyword in Java. Discuss static fields, static methods, static blocks and static nested classes with examples.\hfill \textit{(4 marks)}
+\par\vspace{5.2cm}
+\needspace{7\baselineskip}\item In applying functional programming, brief about functional interfaces.\hfill \textit{(4 marks)}
+\par\vspace{5.2cm}
+\needspace{7\baselineskip}\item Write about Autoboxing and Unboxing\hfill \textit{(4 marks)}
+\par\vspace{5.2cm}
+\needspace{7\baselineskip}\item Explain generics in Java and the benefit of type safety. Include type erasure.\hfill \textit{(4 marks)}
+\par\vspace{5.2cm}
+\end{enumerate}
+\vspace{10pt}
+\begin{center}\small\itshape --- End of Question Paper ---\end{center}
+\newpage
+\begin{center}
+{\Large\bfseries Answer Key and Marking Guide}\\[3pt]
+{\large Java Programming --- Mock Paper 5}\\
+{\small Total: 100 marks \quad\textbullet\quad For self-marking after a timed 2-hour attempt}
+\end{center}
+\vspace{4pt}
+\noindent{\itshape Score strictly: award the marks only when the answer matches the key or is clearly equivalent in meaning. For code questions any correct working solution earns full marks.}\par\vspace{4pt}
+\sectionhead{Section 1. Multiple Choice Questions (20 $\times$ 2 = 40 marks)}
+\begin{tabularx}{\linewidth}{@{}XXXX@{}}
+1.~\textbf{C} & 2.~\textbf{D} & 3.~\textbf{D} & 4.~\textbf{A} \\[1pt]
+5.~\textbf{B} & 6.~\textbf{D} & 7.~\textbf{C} & 8.~\textbf{B} \\[1pt]
+9.~\textbf{D} & 10.~\textbf{D} & 11.~\textbf{A} & 12.~\textbf{C} \\[1pt]
+13.~\textbf{D} & 14.~\textbf{A} & 15.~\textbf{C} & 16.~\textbf{B} \\[1pt]
+17.~\textbf{A} & 18.~\textbf{D} & 19.~\textbf{D} & 20.~\textbf{B} \\[1pt]
+\end{tabularx}
+\par\vspace{2pt}{\small
+\noindent 1.~3\par
+\noindent 2.~Interface\par
+\noindent 3.~Use a class from another package\par
+\noindent 4.~Byte stream\par
+\noindent 5.~dd-MMM-yyyy\par
+\noindent 6.~BufferedReader\par
+\noindent 7.~It represents a condition that can be passed and executed\par
+\noindent 8.~Optional\textless{}String\textgreater{}\par
+\noindent 9.~Create a custom exception\par
+\noindent 10.~distinct()\par
+\noindent 11.~Creates a typed variable automatically\par
+\noindent 12.~Converting a wrapper object to primitive value\par
+\noindent 13.~The compiler can reason about the permitted request types\par
+\noindent 14.~ExecutorService\par
+\noindent 15.~It automatically closes declared resources\par
+\noindent 16.~\%\par
+\noindent 17.~orElse()\par
+\noindent 18.~throw\par
+\noindent 19.~Integer\par
+\noindent 20.~marks[marks.length - 1] stores the highest mark\par
+}
+\sectionhead{Section 2. Fill in the Blanks (5 $\times$ 2 = 10 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+21.~enum & 22.~Thread \\[2pt]
+23.~Runnable & 24.~functional interface \\[2pt]
+25.~OuterClass.this / OuterClass.this &  \\[2pt]
+\end{tabularx}
+\sectionhead{Section 3. True or False (6 $\times$ 2 = 12 marks)}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+26.~\textbf{F} (False) & 27.~\textbf{F} (False) \\[2pt]
+28.~\textbf{T} (True) & 29.~\textbf{T} (True) \\[2pt]
+30.~\textbf{T} (True) & 31.~\textbf{F} (False) \\[2pt]
+\end{tabularx}
+\sectionhead{Section 4. Match the Following (6 $\times$ 2 = 12 marks)}
+\noindent\textbf{32.} (i)~A, (ii)~C, (iii)~D, (iv)~B\par
+{\small\itshape size() $\rightarrow$ Returns the number of elements in the list; isEmpty() $\rightarrow$ Returns true when the list contains no elements; indexOf(x) $\rightarrow$ Returns the index of the first occurrence of x, or -1; contains(x) $\rightarrow$ Returns true when the list holds an equal element}\par\vspace{2pt}
+\noindent\textbf{33.} (i)~B, (ii)~C, (iii)~D, (iv)~A\par
+{\small\itshape class $\rightarrow$ Declares a blueprint for objects; static $\rightarrow$ Belongs to the class, not an instance; final $\rightarrow$ Cannot be changed or re-assigned; this $\rightarrow$ Refers to the current object}\par\vspace{2pt}
+\noindent\textbf{34.} (i)~C, (ii)~A, (iii)~D, (iv)~B\par
+{\small\itshape append(x) $\rightarrow$ Adds the text of x to the end of the builder; insert(i, x) $\rightarrow$ Inserts x at position i; reverse() $\rightarrow$ Reverses the characters in the builder; deleteCharAt(i) $\rightarrow$ Removes the character at index i}\par\vspace{2pt}
+\noindent\textbf{35.} (i)~A, (ii)~C, (iii)~D, (iv)~B\par
+{\small\itshape record header $\rightarrow$ Lists the components with their names and types; compact constructor $\rightarrow$ Validates or normalises the components without repeating the parameter list; accessor method $\rightarrow$ Method named after a component, e.g. x(), that returns its value; generated methods $\rightarrow$ equals, hashCode and toString created automatically from all components}\par\vspace{2pt}
+\noindent\textbf{36.} (i)~D, (ii)~B, (iii)~A, (iv)~C\par
+{\small\itshape try $\rightarrow$ Block of code that may throw; catch $\rightarrow$ Handles a thrown exception; finally $\rightarrow$ Always executes regardless of exception; throw $\rightarrow$ Creates and throws an exception}\par\vspace{2pt}
+\noindent\textbf{37.} (i)~D, (ii)~A, (iii)~C, (iv)~B\par
+{\small\itshape Record pattern $\rightarrow$ Limits which classes can extend it; Sealed class $\rightarrow$ Created and used at the same place; Local inner class $\rightarrow$ Extracts components of a record; Anonymous class $\rightarrow$ Declared inside a method body}\par\vspace{2pt}
+\sectionhead{Section 5. Descriptive Questions (5 $\times$ 2 = 10 marks)}
+\needspace{4\baselineskip}
+\noindent\textbf{38.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A final variable cannot be reassigned. A final method cannot be overridden. A final class cannot be extended.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{39.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+JDK is the development kit containing the compiler and tools. JRE provides the libraries needed to run Java programs. JVM is the virtual machine that executes compiled bytecode.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{40.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Autoboxing converts a primitive to its wrapper class automatically (int to Integer). Unboxing converts a wrapper back to its primitive (Integer to int).
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{41.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Optional is a container object that may or may not hold a value; it is used as a return type to represent a missing result and avoid NullPointerException, with methods such as isPresent(), orElse() and ifPresent().
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{42.} \textit{(2 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A constructor is a special method used to initialize a newly created object. Rules: it must have the same name as the class, and it has no return type. A default no-arg constructor is provided if none is declared.
+\par\endgroup\vspace{5pt}
+\sectionhead{Section 6. Essay Questions (4 $\times$ 4 = 16 marks)}
+\needspace{4\baselineskip}
+\noindent\textbf{43.} \textit{(4 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A static member belongs to the class itself, not to any particular object, and is created once when the class is loaded.
+
+\smallskip
+Static field: one copy shared by all objects, for example static int count = 0; is incremented in the constructor to count created objects.
+
+\smallskip
+Static method: called through the class name without an object, for example Math.max(3, 5); it can access only static members directly and cannot use this.
+
+\smallskip
+Static block: static \{ ... \} runs once when the class is loaded and is used to initialise static fields.
+
+\smallskip
+Static nested class: declared as static class Inner inside Outer; it can be created without an Outer instance (Outer.Inner x = new Outer.Inner();) and cannot access instance members of the outer class directly.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{44.} \textit{(4 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+A functional interface is an interface that has exactly one abstract method. It can be implemented using a lambda expression. Java provides commonly used functional interfaces in the java.util.function package, such as Predicate, Function, Consumer, and Supplier. These interfaces are useful when behavior must be passed as a value.
+
+\smallskip
+Functional Interface \textbar{} Purpose \textbar{} Portal Example \textbar{} --- \textbar{} --- \textbar{} --- \textbar{} Predicate\textless{}T\textgreater{} \textbar{} Tests a value and returns true or false. \textbar{} Check whether marks are at least 50. \textbar{} Function\textless{}T, R\textgreater{} \textbar{} Converts one type of value into another. \textbar{} Convert Student object into student name. \textbar{} Consumer\textless{}T\textgreater{} \textbar{} Accepts a value and performs an action. \textbar{} Print a report line. \textbar{} Supplier\textless{}T\textgreater{} \textbar{} Supplies a value without input. \textbar{} Generate a default status message. \textbar{}
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{45.} \textit{(4 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+\begin{codeblock}
+- Autoboxing is the automatic conversion of a primitive value into its corresponding wrapper object. Ex: Integer x = 10;
+- Unboxing is the automatic conversion of a wrapper object back into its primitive value. Ex: int y = x;
+\end{codeblock}
+
+\smallskip
+These conversions help Java work smoothly when primitive values and object-based APIs are used together. Autoboxing and unboxing reduce the amount of conversion code required.
+\par\endgroup\vspace{5pt}
+\needspace{4\baselineskip}
+\noindent\textbf{46.} \textit{(4 marks)}\quad\textbf{Model answer:}\par
+\begingroup\leftskip=1.2em\rightskip=0pt plus 1fil
+Generics allow a class or method to operate on a type parameter, e.g. List\textless{}String\textgreater{}. They provide compile-time type checking, removing the need for casts and preventing ClassCastException at runtime. Type erasure means the compiler removes generic type information so the bytecode contains raw types, ensuring backward compatibility. For example, List\textless{}String\textgreater{} and List\textless{}Integer\textgreater{} both become List at runtime.
+\par\endgroup\vspace{5pt}
+\vfill
+\begin{center}\small\itshape --- End of Answer Key ---\end{center}
+\end{document}
