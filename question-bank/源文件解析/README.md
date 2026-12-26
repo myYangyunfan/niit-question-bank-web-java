@@ -3,7 +3,7 @@
 把工作区里每份原始资料（PDF / docx / txt）解析成 Markdown，方便以后直接检索、背诵、复用。
 每份 md 均头注：源文件、页数、题型、题数、是否带答案。
 
-> 解析时间：2026-12-18　｜　共 **10 份 md + 1 份 json**
+> 解析时间：2026-12-18（2026-12-26 补两份 Sample docx）　｜　共 **12 份 md + 1 份 json**
 
 ## 一览表
 
@@ -18,7 +18,10 @@
 | `web/Web_Front_End_Review_Material(2).pdf`（23 页） | 单选 50 / 判断 20 / 填空 20 / 简答 19 | 109 | ✅ 带官方答案 | [Web_Front_End_Review_Material_pdf.md](Web_Front_End_Review_Material_pdf.md) |
 | `web/Web_Front_End_Review_Material.pdf`（19 页，旧版） | 同上 | 109 | ⚠️ 仅 2 处答案 | [Web_Front_End_Review_Material_old_pdf.md](Web_Front_End_Review_Material_old_pdf.md) |
 | `web/web.txt`（227 B） | 重点章节清单（非题目） | — | — | [Web_web_txt.md](Web_web_txt.md) |
+| `java/Sample Java Programming Questions for practice.docx` | 基础编程练习（带完整代码） | 22 | — 代码即答案 | [Java_Sample_Programming_Questions_docx.md](Java_Sample_Programming_Questions_docx.md) |
+| `java/Sample Major Java Programming Questions for practice.docx` | 综合编程项目（带完整代码） | 5 | — 代码即答案 | [Java_Sample_Major_Programming_Questions_docx.md](Java_Sample_Major_Programming_Questions_docx.md) |
 | `java/Java MCQs Review Questions.pdf` 结构化数据 | — | 131 | — | [Java_MCQs_Review_pdf.json](Java_MCQs_Review_pdf.json) |
+| 两份 Sample docx 结构化数据 | — | 27 | — | [Java_Sample_Programming_docx.json](Java_Sample_Programming_docx.json) |
 
 ## 入库关系（解析 → 题库）
 
@@ -33,6 +36,8 @@
 | Java_MCQs_Review_pdf.md | ✅ 已按原文全部并入 | 131 道单选：**逐字命中 115/131**，余 16 题按 PDF 原文补入 Java 预测题（`pred-java-137~152`，`ty=single`，答案按考点推导）；原 PDF 无官方答案。详见「解析备注」第 8 条 |
 | Web_Front_End_Review_Material_old_pdf.md | — | 旧版（无答案），以带答案版为准 |
 | Web_web_txt.md | — | 非题目，是老师给的「长题重点章节」清单 |
+| Java_Sample_Programming_Questions_docx.md | — | 老师 2026-12-22 新增的 22 道基础**编程题**（写 Java 程序，非选择/配对题型，与现有刷题页题型不兼容），未并入题库；代码全部 javac 通过，适合练习编程大题 |
+| Java_Sample_Major_Programming_Questions_docx.md | — | 同上，5 道综合**项目编程题**，未并入题库；代码全部 javac 通过 |
 
 ## 解析备注 / 已知坑
 
@@ -65,3 +70,4 @@
 | `scripts/fix_answer_overrides.py` | 人工更正真题答案（raw 里 answerOverride），目前：Web Q36 rowspan 题 A(4) |
 | `scripts/fix_background_q.py` | 标注 Web 教师 Q032 背景色题更正说明（答案 B） |
 | `scripts/fix_match_answers.py` | 修正预测题 2 道 match 配对题答案错位（Java 异常关键词、Web 文档标签） |
+| `scripts/parse_sample_java_docx.py` | 解析两份 Sample docx → Markdown + JSON（按绿色底纹 `w:shd D9F2D0` 切代码块，并用 `javac` 复编译校验） |

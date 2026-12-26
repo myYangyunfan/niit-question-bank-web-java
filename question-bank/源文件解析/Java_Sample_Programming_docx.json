@@ -1,0 +1,237 @@
+{
+ "source_dir": "java/",
+ "generated_by": "scripts/parse_sample_java_docx.py",
+ "sets": {
+  "practice": {
+   "docx": "java/Sample Java Programming Questions for practice.docx",
+   "markdown": "question-bank/源文件解析/Java_Sample_Programming_Questions_docx.md",
+   "doc_title": "Sample Java Programming Questions for practice",
+   "count": 22,
+   "kind": "基础编程题（写完整程序）",
+   "compile_check": "ok",
+   "items": [
+    {
+     "no": 1,
+     "title": "Sum of Two Fixed Numbers (Simplest)",
+     "problem": "Problem: Find the sum of two numbers hardcoded in the program.",
+     "class_name": "SumTwoNumbers",
+     "lines": 11,
+     "code": "public class SumTwoNumbers {\n    public static void main(String[] args) {\n        int a = 10;\n        int b = 20;\n        int sum = a + b;\n\n        System.out.println(\"First number: \" + a);\n        System.out.println(\"Second number: \" + b);\n        System.out.println(\"Sum = \" + sum);\n    }\n}"
+    },
+    {
+     "no": 2,
+     "title": "Sum of Numbers Entered by the User (Fixed Count)",
+     "problem": "Problem: Ask the user how many numbers they want to add, then read each number and print the sum.",
+     "class_name": "SumOfNumbers",
+     "lines": 22,
+     "code": "import java.util.Scanner;\n\npublic class SumOfNumbers {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"How many numbers do you want to add? \");\n        int count = sc.nextInt();\n\n        int sum = 0;   // accumulator\n\n        for (int i = 1; i <= count; i++) {\n            System.out.print(\"Enter number \" + i + \": \");\n            int num = sc.nextInt();\n            sum += num;   // sum = sum + num\n        }\n\n        System.out.println(\"Sum of the given numbers = \" + sum);\n\n        sc.close();\n    }\n}"
+    },
+    {
+     "no": 3,
+     "title": "Sum of Numbers from an Array (Method-Based)",
+     "problem": "Problem: Given an array of numbers, write a reusable method to return their sum.",
+     "class_name": "SumOfArray",
+     "lines": 23,
+     "code": "public class SumOfArray {\n\n    static int calculateSum(int[] numbers) {         // Method to calculate the sum of an array\n        int sum = 0;\n        for (int i = 0; i < numbers.length; i++) {\n            sum += numbers[i];\n        }\n        return sum;\n    }\n\n    public static void main(String[] args) {\n        int[] data = {5, 10, 15, 20, 25};\n\n        int total = calculateSum(data);\n\n        System.out.print(\"Numbers: \");\n        for (int n : data) {\n            System.out.print(n + \" \");\n        }\n        System.out.println();\n        System.out.println(\"Sum = \" + total);\n    }\n}"
+    },
+    {
+     "no": 4,
+     "title": "Sum Until the User Enters 0 (while loop)",
+     "problem": "Problem: Keep adding numbers entered by the user until they enter 0 to stop.",
+     "class_name": "SumUntilZero",
+     "lines": 21,
+     "code": "import java.util.Scanner;\n\npublic class SumUntilZero {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int sum = 0;\n\n        System.out.println(\"Enter numbers (enter 0 to stop):\");\n\n        while (true) {\n            int num = sc.nextInt();\n            if (num == 0) {\n                break;            // exit the loop\n            }\n            sum += num;\n        }\n\n        System.out.println(\"Total sum = \" + sum);\n        sc.close();\n    }\n}"
+    },
+    {
+     "no": 5,
+     "title": "Even or Odd Checker",
+     "problem": "Problem: Write a Java program to check whether a number entered by the user is even or odd using an if-else statement.",
+     "class_name": "EvenOddChecker",
+     "lines": 16,
+     "code": "import java.util.Scanner;\n\npublic class EvenOddChecker {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter a number: \");\n        int num = sc.nextInt();\n\n        if (num % 2 == 0) {\n            System.out.println(num + \" is even.\");\n        } else {\n            System.out.println(num + \" is odd.\");\n        }\n        sc.close();\n    }\n}"
+    },
+    {
+     "no": 6,
+     "title": "Grade Calculator",
+     "problem": "Problem: Write a program that takes a student's marks and prints the grade using if-else-if:",
+     "class_name": "GradeCalculator",
+     "lines": 24,
+     "code": "import java.util.Scanner;\n\npublic class GradeCalculator {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter marks (0-100): \");\n        int marks = sc.nextInt();\n\n        if (marks < 0 || marks > 100) {\n            System.out.println(\"Invalid marks!\");\n        } else if (marks >= 90) {\n            System.out.println(\"Grade: A\");\n        } else if (marks >= 75) {\n            System.out.println(\"Grade: B\");\n        } else if (marks >= 60) {\n            System.out.println(\"Grade: C\");\n        } else if (marks >= 40) {\n            System.out.println(\"Grade: D\");\n        } else {\n            System.out.println(\"Grade: Fail\");\n        }\n        sc.close();\n    }\n}"
+    },
+    {
+     "no": 7,
+     "title": "Multiplication Table using for Loop",
+     "problem": "Problem: Print the multiplication table of a number using a for loop.",
+     "class_name": "MultiplicationTable",
+     "lines": 14,
+     "code": "import java.util.Scanner;\n\npublic class MultiplicationTable {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter a number: \");\n        int n = sc.nextInt();\n\n        for (int i = 1; i <= 10; i++) {\n            System.out.println(n + \" x \" + i + \" = \" + (n * i));\n        }\n        sc.close();\n    }\n}"
+    },
+    {
+     "no": 8,
+     "title": "Sum of Digits using while Loop",
+     "problem": "Problem: Write a program to find the sum of digits of a number using a while loop.",
+     "class_name": "SumOfDigits",
+     "lines": 17,
+     "code": "import java.util.Scanner;\n\npublic class SumOfDigits {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter a number: \");\n        int num = sc.nextInt();\n        int sum = 0;\n\n        while (num > 0) {\n            sum += num % 10;   // take last digit\n            num /= 10;         // remove last digit\n        }\n        System.out.println(\"Sum of digits = \" + sum);\n        sc.close();\n    }\n}"
+    },
+    {
+     "no": 9,
+     "title": "Menu-Driven Calculator using switch",
+     "problem": "Problem: Create a simple calculator using a switch statement that supports +, -, *, and /.",
+     "class_name": "SimpleCalculator",
+     "lines": 25,
+     "code": "import java.util.Scanner;\n\npublic class SimpleCalculator {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter first number: \");\n        double a = sc.nextDouble();\n        System.out.print(\"Enter second number: \");\n        double b = sc.nextDouble();\n        System.out.print(\"Enter operator (+, -, *, /): \");\n        char op = sc.next().charAt(0);\n\n        switch (op) {\n            case '+': System.out.println(\"Result = \" + (a + b)); break;\n            case '-': System.out.println(\"Result = \" + (a - b)); break;\n            case '*': System.out.println(\"Result = \" + (a * b)); break;\n            case '/':\n                if (b == 0) System.out.println(\"Cannot divide by zero!\");\n                else System.out.println(\"Result = \" + (a / b));\n                break;\n            default: System.out.println(\"Invalid operator!\");\n        }\n        sc.close();\n    }\n}"
+    },
+    {
+     "no": 10,
+     "title": "Print 1 to 10 using do-while",
+     "problem": "Problem: Print numbers from 1 to 10 using a do-while loop. Also explain why do-while always executes at least once.",
+     "class_name": "DoWhileDemo",
+     "lines": 9,
+     "code": "public class DoWhileDemo {\n    public static void main(String[] args) {\n        int i = 1;\n        do {\n            System.out.println(i);\n            i++;\n        } while (i <= 10);\n    }\n}"
+    },
+    {
+     "no": 11,
+     "title": "Max and Min of Two Fixed Numbers",
+     "problem": "Problem: Find the maximum and minimum of two hardcoded numbers.",
+     "class_name": "MaxMinTwoNumbers",
+     "lines": 13,
+     "code": "public class MaxMinTwoNumbers {\n    public static void main(String[] args) {\n        int a = 25;\n        int b = 10;\n\n        int max = (a > b) ? a : b;   // ternary operator\n        int min = (a < b) ? a : b;\n\n        System.out.println(\"Numbers: \" + a + \", \" + b);\n        System.out.println(\"Maximum = \" + max);\n        System.out.println(\"Minimum = \" + min);\n    }\n}"
+    },
+    {
+     "no": 12,
+     "title": "Max and Min of Numbers Entered by the User",
+     "problem": "Problem: Ask the user how many numbers to enter, then find the maximum and minimum using a for loop.",
+     "class_name": "MaxMinOfNumbers",
+     "lines": 33,
+     "code": "import java.util.Scanner;\n\npublic class MaxMinOfNumbers {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"How many numbers? \");\n        int count = sc.nextInt();\n\n        System.out.print(\"Enter number 1: \");\n        int first = sc.nextInt();\n\n        int max = first;// Initialize max and min with the first number\n        int min = first;\n\n        for (int i = 2; i <= count; i++) {\n            System.out.print(\"Enter number \" + i + \": \");\n            int num = sc.nextInt();\n\n            if (num > max) {\n                max = num;   // new maximum found\n            }\n            if (num < min) {\n                min = num;   // new minimum found\n            }\n        }\n\n        System.out.println(\"Maximum = \" + max);\n        System.out.println(\"Minimum = \" + min);\n\n        sc.close();\n    }\n}"
+    },
+    {
+     "no": 13,
+     "title": "Max and Min of an Array Using Methods",
+     "problem": "Problem: Given an array of integers, write reusable methods to return the maximum and minimum.",
+     "class_name": "MaxMinArray",
+     "lines": 35,
+     "code": "public class MaxMinArray {\n\n    static int findMax(int[] numbers) {\n        int max = numbers[0];             // start with first element\n        for (int i = 1; i < numbers.length; i++) {\n            if (numbers[i] > max) {\n                max = numbers[i];\n            }\n        }\n        return max;\n    }\n\n    static int findMin(int[] numbers) {\n        int min = numbers[0];\n        for (int i = 1; i < numbers.length; i++) {\n            if (numbers[i] < min) {\n                min = numbers[i];\n            }\n        }\n        return min;\n    }\n\n    public static void main(String[] args) {\n        int[] data = {34, -12, 89, 5, 67, 0, -45};\n\n        System.out.print(\"Numbers: \");\n        for (int n : data) {\n            System.out.print(n + \" \");\n        }\n        System.out.println();\n\n        System.out.println(\"Maximum = \" + findMax(data));\n        System.out.println(\"Minimum = \" + findMin(data));\n    }\n}"
+    },
+    {
+     "no": 14,
+     "title": "Max and Min Until the User Enters 0 (while loop)",
+     "problem": "Problem: Keep reading numbers until the user enters 0 (stop signal) and report the max and min.",
+     "class_name": "MaxMinUntilZero",
+     "lines": 32,
+     "code": "import java.util.Scanner;\n\npublic class MaxMinUntilZero {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.println(\"Enter numbers (enter 0 to stop):\");\n        int num = sc.nextInt();\n\n        if (num == 0) {\n            System.out.println(\"No numbers entered.\");\n            sc.close();\n            return;\n        }\n\n        int max = num;\n        int min = num;\n\n        while (num != 0) {\n            num = sc.nextInt();\n            if (num == 0) break;       // stop signal, do not compare\n\n            if (num > max) max = num;\n            if (num < min) min = num;\n        }\n\n        System.out.println(\"Maximum = \" + max);\n        System.out.println(\"Minimum = \" + min);\n\n        sc.close();\n    }\n}"
+    },
+    {
+     "no": 15,
+     "title": "Using Math.max() and Math.min() (Built-in Helpers)",
+     "problem": "Problem: Use Java's built-in methods instead of manual comparisons.",
+     "class_name": "MaxMinBuiltIn",
+     "lines": 16,
+     "code": "public class MaxMinBuiltIn {\n    public static void main(String[] args) {\n        int[] data = {34, -12, 89, 5, 67, 0, -45};\n\n        int max = data[0];\n        int min = data[0];\n\n        for (int i = 1; i < data.length; i++) {\n            max = Math.max(max, data[i]);\n            min = Math.min(min, data[i]);\n        }\n\n        System.out.println(\"Maximum = \" + max);\n        System.out.println(\"Minimum = \" + min);\n    }\n}"
+    },
+    {
+     "no": 16,
+     "title": "Class and Object — Student Class",
+     "problem": "Problem: Create a Student class with name and marks. Create an object and display its details.",
+     "class_name": "StudentDemo",
+     "lines": 17,
+     "code": "class Student {\n    String name;\n    int marks;\n\n    void display() {\n        System.out.println(\"Name: \" + name + \", Marks: \" + marks);\n    }\n}\n\npublic class StudentDemo {\n    public static void main(String[] args) {\n        Student s1 = new Student();\n        s1.name = \"Alice\";\n        s1.marks = 85;\n        s1.display();\n    }\n}"
+    },
+    {
+     "no": 17,
+     "title": "Encapsulation using Getters and Setters",
+     "problem": "Problem: Create a BankAccount class with a private balance field and public methods to deposit and withdraw safely.",
+     "class_name": "BankDemo",
+     "lines": 25,
+     "code": "class BankAccount {\n    private double balance;\n\n    public void deposit(double amount) {\n        if (amount > 0) balance += amount;\n    }\n\n    public void withdraw(double amount) {\n        if (amount > 0 && amount <= balance) balance -= amount;\n        else System.out.println(\"Insufficient balance!\");\n    }\n\n    public double getBalance() {\n        return balance;\n    }\n}\n\npublic class BankDemo {\n    public static void main(String[] args) {\n        BankAccount acc = new BankAccount();\n        acc.deposit(1000);\n        acc.withdraw(300);\n        System.out.println(\"Balance: \" + acc.getBalance());\n    }\n}"
+    },
+    {
+     "no": 18,
+     "title": "Constructor — Rectangle Area",
+     "problem": "Problem: Create a Rectangle class with a parameterized constructor that calculates area and perimeter.",
+     "class_name": "RectangleDemo",
+     "lines": 19,
+     "code": "class Rectangle {\n    double length, width;\n\n    Rectangle(double length, double width) {\n        this.length = length;\n        this.width = width;\n    }\n\n    double area() { return length * width; }\n    double perimeter() { return 2 * (length + width); }\n}\n\npublic class RectangleDemo {\n    public static void main(String[] args) {\n        Rectangle r = new Rectangle(5, 3);\n        System.out.println(\"Area: \" + r.area());\n        System.out.println(\"Perimeter: \" + r.perimeter());\n    }\n}"
+    },
+    {
+     "no": 19,
+     "title": "Inheritance — Animal Hierarchy",
+     "problem": "Problem: Create a base class Animal with a method sound(). Create subclasses Dog and Cat that override it.",
+     "class_name": "AnimalDemo",
+     "lines": 25,
+     "code": "class Animal {\n    void sound() { System.out.println(\"Some generic sound\"); }\n}\n\nclass Dog extends Animal {\n    @Override\n    void sound() { System.out.println(\"Dog says: Woof!\"); }\n}\n\nclass Cat extends Animal {\n    @Override\n    void sound() { System.out.println(\"Cat says: Meow!\"); }\n}\n\npublic class AnimalDemo {\n    public static void main(String[] args) {\n        Animal a = new Animal();\n        Animal d = new Dog();\n        Animal c = new Cat();\n\n        a.sound();\n        d.sound();\n        c.sound();\n    }\n}"
+    },
+    {
+     "no": 20,
+     "title": "Polymorphism — Shape Area",
+     "problem": "Problem: Create an abstract class Shape with an abstract method area(). Implement it in Circle and Square.",
+     "class_name": "ShapeDemo",
+     "lines": 24,
+     "code": "abstract class Shape {\n    abstract double area();\n}\n\nclass Circle extends Shape {\n    double radius;\n    Circle(double radius) { this.radius = radius; }\n    double area() { return Math.PI * radius * radius; }\n}\n\nclass Square extends Shape {\n    double side;\n    Square(double side) { this.side = side; }\n    double area() { return side * side; }\n}\n\npublic class ShapeDemo {\n    public static void main(String[] args) {\n        Shape[] shapes = { new Circle(4), new Square(5) };\n        for (Shape s : shapes) {\n            System.out.println(\"Area = \" + s.area());\n        }\n    }\n}"
+    },
+    {
+     "no": 21,
+     "title": "Interface — Vehicle",
+     "problem": "Problem: Define an interface Vehicle with methods start() and stop(). Implement it in a Car class.",
+     "class_name": "InterfaceDemo",
+     "lines": 17,
+     "code": "interface Vehicle {\n    void start();\n    void stop();\n}\n\nclass Car implements Vehicle {\n    public void start() { System.out.println(\"Car started.\"); }\n    public void stop()  { System.out.println(\"Car stopped.\"); }\n}\n\npublic class InterfaceDemo {\n    public static void main(String[] args) {\n        Vehicle v = new Car();\n        v.start();\n        v.stop();\n    }\n}"
+    },
+    {
+     "no": 22,
+     "title": "Static Members — Counter",
+     "problem": "Problem: Create a class Counter that counts how many objects are created using a static variable.",
+     "class_name": "StaticDemo",
+     "lines": 20,
+     "code": "class Counter {\n    static int count = 0;\n\n    Counter() {\n        count++;\n    }\n\n    static void displayCount() {\nSystem.out.println(\"Objects created: \" + count);\n    }\n}\n\npublic class StaticDemo {\n    public static void main(String[] args) {\n        new Counter();\n        new Counter();\n        new Counter();\n        Counter.displayCount();\n    }\n}"
+    }
+   ]
+  },
+  "major": {
+   "docx": "java/Sample Major Java Programming Questions for practice.docx",
+   "markdown": "question-bank/源文件解析/Java_Sample_Major_Programming_Questions_docx.md",
+   "doc_title": "Sample Major Java Programming Questions for Exam Review",
+   "count": 5,
+   "kind": "综合编程项目题（OOP + 异常处理 + 集合框架）",
+   "compile_check": "ok",
+   "items": [
+    {
+     "no": 1,
+     "title": "Online Shopping Cart System",
+     "class_name": "ShoppingApp",
+     "lines": 225,
+     "code": "import java.util.*;\n\n// ---------- Custom Exception ----------\nclass ProductNotFoundException extends Exception {\n    public ProductNotFoundException(String msg) {\n        super(msg);\n    }\n}\n\n// ---------- Abstract Class (Abstraction + Encapsulation) ----------\nabstract class Product {\n    private final String id;\n    private final String name;\n    private final double price;\n\n    public Product(String id, String name, double price) {\n        this.id = id;\n        this.name = name;\n        this.price = price;\n    }\n\n    public String getId()   { return id; }\n    public String getName() { return name; }\n    public double getPrice(){ return price; }\n\n    public abstract String getCategory();   // Polymorphism\n\n    @Override\n    public String toString() {\n        return String.format(\"[%s] %s (ID=%s) - Rs.%.2f\",\n                getCategory(), name, id, price);\n    }\n}\n\n// ---------- Subclasses (Inheritance) ----------\nclass Electronics extends Product {\n    private final int warrantyMonths;\n\n    public Electronics(String id, String name, double price, int warrantyMonths) {\n        super(id, name, price);\n        this.warrantyMonths = warrantyMonths;\n    }\n\n    @Override\n    public String getCategory() { return \"Electronics\"; }\n\n    @Override\n    public String toString() {\n        return super.toString() + \" | Warranty: \" + warrantyMonths + \" months\";\n    }\n}\n\nclass Clothing extends Product {\n    private final String size;\n\n    public Clothing(String id, String name, double price, String size) {\n        super(id, name, price);\n        this.size = size;\n    }\n\n    @Override\n    public String getCategory() { return \"Clothing\"; }\n\n    @Override\n    public String toString() {\n        return super.toString() + \" | Size: \" + size;\n    }\n}\n\n// ---------- Cart (Collections: Map) ----------\nclass Cart {\n    private final Map<String, Integer> items = new HashMap<>();\n\n    public void add(String productId, int qty) {\n        items.merge(productId, qty, Integer::sum);\n    }\n\n    public Map<String, Integer> getItems() { return items; }\n\n    public void clear() { items.clear(); }\n\n    public boolean isEmpty() { return items.isEmpty(); }\n}\n\n// ---------- Shop (Collections: List, Map, Set, Queue) ----------\nclass Shop {\n    private final List<Product> catalog = new ArrayList<>();\n    private final Map<String, Product> index = new HashMap<>();\n    private final Set<String> categories = new TreeSet<>();\n    private final Queue<Product> recentlyViewed = new LinkedList<>();\n    private static final int RECENT_LIMIT = 5;\n\n    // Add product (reject duplicates)\n    public void addProduct(Product p) {\n        if (index.containsKey(p.getId())) {\n            System.out.println(\"Skipped duplicate product ID: \" + p.getId());\n            return;\n        }\n        catalog.add(p);\n        index.put(p.getId(), p);\n        categories.add(p.getCategory());\n        System.out.println(\"Added: \" + p);\n    }\n\n    // View product (adds to recent queue)\n    public void viewProduct(String id) throws ProductNotFoundException {\n        Product p = index.get(id);\n        if (p == null) throw new ProductNotFoundException(\"No product with ID \" + id);\n\n        System.out.println(\"Viewed: \" + p);\n        recentlyViewed.add(p);\n        if (recentlyViewed.size() > RECENT_LIMIT) {\n            recentlyViewed.poll();   // keep only last 5\n        }\n    }\n\n    // Add to cart\n    public void addToCart(Cart cart, String id, int qty) throws ProductNotFoundException {\n        Product p = index.get(id);\n        if (p == null) throw new ProductNotFoundException(\"No product with ID \" + id);\n        if (qty <= 0) throw new IllegalArgumentException(\"Quantity must be > 0\");\n\n        cart.add(id, qty);\n        System.out.println(\"Added to cart: \" + p.getName() + \" x\" + qty);\n    }\n\n    // Checkout\n    public void checkout(Cart cart) {\n        if (cart.isEmpty()) {\n            System.out.println(\"Cart is empty. Nothing to checkout.\");\n            return;\n        }\n        System.out.println(\"\\n------ BILL ------\");\n        double total = 0;\n        for (Map.Entry<String, Integer> e : cart.getItems().entrySet()) {\n            Product p = index.get(e.getKey());\n            double line = p.getPrice() * e.getValue();\n            total += line;\n            System.out.printf(\"%-20s x%-2d  Rs.%8.2f%n\",  p.getName(), e.getValue(), line);\n        }\n        System.out.printf(\"TOTAL: Rs.%.2f%n\", total);\n        System.out.println(\"------------------\");\n        cart.clear();\n    }\n\n    // Display catalog sorted by price\n    public void displayCatalog() {\n        System.out.println(\"\\n--- Catalog (sorted by price) ---\");\n        List<Product> sorted = new ArrayList<>(catalog);\n        sorted.sort(Comparator.comparingDouble(Product::getPrice));\n        for (Product p : sorted) System.out.println(p);\n    }\n\n    // Display unique sorted categories\n    public void displayCategories() {\n        System.out.println(\"\\n--- Categories (unique, sorted) ---\");\n        System.out.println(categories);\n    }\n\n    // Display recently viewed\n    public void displayRecentlyViewed() {\n        System.out.println(\"\\n--- Recently Viewed (last 5) ---\");\n        if (recentlyViewed.isEmpty()) {\n            System.out.println(\"(none)\");\n            return;\n        }\n        for (Product p : recentlyViewed) System.out.println(p.getName());\n    }\n}\n\n// ---------- Main ----------\npublic class ShoppingApp {\n    public static void main(String[] args) {\n        Shop shop = new Shop();\n        Cart cart = new Cart();\n\n        // Add products\n        shop.addProduct(new Electronics(\"E1\", \"Laptop\", 55000, 24));\n        shop.addProduct(new Electronics(\"E2\", \"Phone\", 25000, 12));\n        shop.addProduct(new Clothing(\"C1\", \"T-Shirt\", 499, \"M\"));\n        shop.addProduct(new Clothing(\"C2\", \"Jeans\", 1299, \"32\"));\n        shop.addProduct(new Electronics(\"E1\", \"Duplicate Laptop\", 50000, 12)); // duplicate\n\n        // View products (fills recent queue)\n        try {\n            shop.viewProduct(\"E1\");\n            shop.viewProduct(\"C1\");\n            shop.viewProduct(\"E2\");\n            shop.viewProduct(\"C2\");\n            shop.viewProduct(\"E1\");\n            shop.viewProduct(\"E2\");  // 6th view → oldest drops\n        } catch (ProductNotFoundException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        // Add to cart\n        try {\n            shop.addToCart(cart, \"E1\", 1);\n            shop.addToCart(cart, \"C1\", 3);\n            shop.addToCart(cart, \"E2\", 2);\n        } catch (ProductNotFoundException | IllegalArgumentException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        // Error cases\n        try {\n            shop.addToCart(cart, \"X9\", 1);          // not found\n        } catch (ProductNotFoundException | IllegalArgumentException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n        try {\n            shop.addToCart(cart, \"C2\", 0);          // invalid qty\n        } catch (ProductNotFoundException | IllegalArgumentException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        // Displays\n        shop.displayCatalog();\n        shop.displayCategories();\n        shop.displayRecentlyViewed();\n\n        // Checkout\n        shop.checkout(cart);\n    }\n}"
+    },
+    {
+     "no": 2,
+     "title": "University Student Tracker",
+     "class_name": "StudentTracker",
+     "lines": 59,
+     "code": "import java.util.*;\n\nclass StudentNotFoundException extends Exception {\n    StudentNotFoundException(String m) { super(m); }\n}\n\nclass Student {\n    private final int id;\n    private final String name;\n    private final String degree;\n    private final double cgpa;\n\n    Student(int id, String name, String degree, double cgpa) {\n        this.id = id;\n        this.name = name;\n        this.degree = degree;\n        this.cgpa = cgpa;\n    }\n    public int getId()       { return id; }\n    public String getName()  { return name; }\n    public String getDegree(){ return degree; }\n    public double getCgpa()  { return cgpa; }\n\n    @Override\n    public String toString() {\n        return String.format(\"ID=%d, %-8s | %-18s | CGPA=%.2f\", id, name, degree, cgpa);\n    }\n}\n\npublic class StudentTracker {\n\n    static Student find(Map<Integer, Student> map, int id)\n            throws StudentNotFoundException {\n        Student g = map.get(id);\n        if (g == null) throw new StudentNotFoundException(\"No student with ID \" + id);\n        return g;\n    }\n\n    public static void main(String[] args) {\n        Map<Integer, Student> students = new HashMap<>();\n        students.put(1, new Student (1, \"Alice\",   \"B.Sc Computer Science\", 3.85));\n        students.put(2, new Student (2, \"Bob\",     \"B.A Economics\", 3.42));\n        students.put(3, new Student (3, \"Carol\",   \"B.Eng Mechanical\", 3.91));\n        students.put(4, new Student (4, \"David\",   \"B.Sc Mathematics\", 3.67));\n        students.putIfAbsent(2, new Student (2, \"Duplicate\", \"N/A\", 0.0)); // ignored\n\n        try {\n            System.out.println(\"Found: \" + find(students, 3));\n            System.out.println(\"Found: \" + find(students, 99)); // throws\n        } catch (StudentNotFoundException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        System.out.println(\"\\n--- Students sorted by CGPA (highest first) ---\");\n        students.values().stream()\n                 .sorted(Comparator.comparingDouble(Student::getCgpa).reversed())\n                 .forEach(System.out::println);\n    }\n}"
+    },
+    {
+     "no": 3,
+     "title": "Student Course Enrollment System",
+     "class_name": "CourseEnrollmentSystem",
+     "lines": 152,
+     "code": "import java.util.*;\n\npublic class CourseEnrollmentSystem {\n\n    // Collection Framework usage\n    private final List<String> availableCourses = new ArrayList<>();\n    private final Map<String, Set<String>> enrollments = new HashMap<>();\n    private final Map<String, Queue<String>> waitlists = new HashMap<>();\n    private static final int CAPACITY = 3;\n\n    // 1. Add a course\n    public void addCourse(String course) {\n        if (!availableCourses.contains(course)) {\n            availableCourses.add(course);\n            waitlists.put(course, new LinkedList<>());\n            System.out.println(\"Course added: \" + course);\n        } else {\n            System.out.println(\"Course already exists: \" + course);\n        }\n    }\n\n    // Helper: count enrolled students in a course\n    private int countEnrolled(String course) {\n        int count = 0;\n        for (Set<String> courses : enrollments.values()) {\n            if (courses.contains(course)) count++;\n        }\n        return count;\n    }\n\n    // 2. Enroll a student\n    public void enroll(String student, String course) {\n        if (!availableCourses.contains(course)) {\n            throw new IllegalArgumentException(\"Course does not exist: \" + course);\n        }\n\n        Set<String> studentCourses = enrollments.getOrDefault(student, new TreeSet<>());\n\n        if (studentCourses.contains(course)) {\n            System.out.println(student + \" is already enrolled in \" + course);\n            return;\n        }\n\n        if (countEnrolled(course) >= CAPACITY) {\n            waitlists.get(course).add(student);\n            System.out.println(\"Course full. \" + student + \" added to waitlist for \" + course);\n            return;\n        }\n\n        studentCourses.add(course);\n        enrollments.put(student, studentCourses);\n        System.out.println(student + \" enrolled in \" + course);\n    }\n\n    // 3. Drop a course\n    public void drop(String student, String course) {\n        Set<String> studentCourses = enrollments.get(student);\n\n        if (studentCourses != null && studentCourses.remove(course)) {\n            System.out.println(student + \" dropped \" + course);\n\n            // Promote from waitlist\n            Queue<String> waitlist = waitlists.get(course);\n            if (waitlist != null && !waitlist.isEmpty()) {\n                String promoted = waitlist.poll();\n                enrollments.computeIfAbsent(promoted, k -> new TreeSet<>()).add(course);\n                System.out.println(\"Promoted from waitlist: \" + promoted + \" enrolled in \" + course);\n            }\n\n            if (studentCourses.isEmpty()) {\n                enrollments.remove(student);\n            }\n        } else {\n            System.out.println(student + \" is not enrolled in \" + course);\n        }\n    }\n\n    // 4. Display enrollments\n    public void displayEnrollments() {\n        System.out.println(\"\\n--- Student Enrollments ---\");\n        if (enrollments.isEmpty()) {\n            System.out.println(\"No enrollments yet.\");\n            return;\n        }\n        // TreeMap for sorted student names\n        Map<String, Set<String>> sorted = new TreeMap<>(enrollments);\n        for (Map.Entry<String, Set<String>> entry : sorted.entrySet()) {\n            System.out.println(entry.getKey() + \" -> \" + entry.getValue());\n        }\n    }\n\n    // 5. Display waitlists\n    public void displayWaitlist() {\n        System.out.println(\"\\n--- Waitlists ---\");\n        boolean any = false;\n        for (Map.Entry<String, Queue<String>> entry : waitlists.entrySet()) {\n            if (!entry.getValue().isEmpty()) {\n                System.out.println(entry.getKey() + \" -> \" + entry.getValue());\n                any = true;\n            }\n        }\n        if (!any) System.out.println(\"No waitlists.\");\n    }\n\n    // 6. Display courses sorted\n    public void displayCourses() {\n        System.out.println(\"\\n--- Available Courses (sorted) ---\");\n        Collections.sort(availableCourses);   // Collections utility\n        for (String c : availableCourses) {\n            System.out.println(c + \" (enrolled: \" + countEnrolled(c) + \"/\" + CAPACITY + \")\");\n        }\n    }\n\n    // ---------- Main ----------\n    public static void main(String[] args) {\n        CourseEnrollmentSystem system = new CourseEnrollmentSystem();\n\n        // Add courses\n        system.addCourse(\"Java\");\n        system.addCourse(\"Python\");\n        system.addCourse(\"Data Structures\");\n        system.addCourse(\"Java\"); // duplicate\n\n        // Enroll (capacity = 3)\n        system.enroll(\"Alice\", \"Java\");\n        system.enroll(\"Bob\", \"Java\");\n        system.enroll(\"Charlie\", \"Java\");\n        system.enroll(\"David\", \"Java\");   // goes to waitlist\n        system.enroll(\"Eve\", \"Java\");     // goes to waitlist\n        system.enroll(\"Alice\", \"Java\");   // duplicate\n        system.enroll(\"Alice\", \"Python\");\n        system.enroll(\"Bob\", \"Data Structures\");\n\n        // Non-existent course\n        try {\n            system.enroll(\"Frank\", \"C++\");\n        } catch (IllegalArgumentException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        system.displayEnrollments();\n        system.displayWaitlist();\n        system.displayCourses();\n\n        // Drop to trigger promotion\n        System.out.println(\"\\n>> Dropping Bob from Java\");\n        system.drop(\"Bob\", \"Java\");\n\n        system.displayEnrollments();\n        system.displayWaitlist();\n    }\n}"
+    },
+    {
+     "no": 4,
+     "title": "Library Management System",
+     "class_name": "LibraryApp",
+     "lines": 169,
+     "code": "import java.util.ArrayList;\nimport java.util.HashMap;\nimport java.util.List;\nimport java.util.Map;\n\n// ---------- Custom Exception ----------\nclass ItemNotFoundException extends Exception {\n    public ItemNotFoundException(String message) {\n        super(message);\n    }\n}\n\n// ---------- Abstract Base Class ----------\nabstract class LibraryItem {\n    private String id;\n    private String title;\n    private boolean available;\n\n    public LibraryItem(String id, String title) {\n        this.id = id;\n        this.title = title;\n        this.available = true;\n    }\n\n    public String getId() { return id; }\n    public String getTitle() { return title; }\n    public boolean isAvailable() { return available; }\n    public void setAvailable(boolean available) { this.available = available; }\n\n    // Abstract method – polymorphism\n    public abstract String getItemType();\n}\n\n// ---------- Book Subclass ----------\nclass Book extends LibraryItem {\n    private String author;\n\n    public Book(String id, String title, String author) {\n        super(id, title);\n        this.author = author;\n    }\n\n    @Override\n    public String getItemType() {\n        return \"Book\";\n    }\n\n    @Override\n    public String toString() {\n        return String.format(\"[%s] ID=%s, Title='%s', Author='%s', Available=%b\",\n                getItemType(), getId(), getTitle(), author, isAvailable());\n    }\n}\n\n// ---------- Magazine Subclass ----------\nclass Magazine extends LibraryItem {\n    private int issueNumber;\n\n    public Magazine(String id, String title, int issueNumber) {\n        super(id, title);\n        this.issueNumber = issueNumber;\n    }\n\n    @Override\n    public String getItemType() {\n        return \"Magazine\";\n    }\n\n    @Override\n    public String toString() {\n        return String.format(\"[%s] ID=%s, Title='%s', Issue=%d, Available=%b\",\n                getItemType(), getId(), getTitle(), issueNumber, isAvailable());\n    }\n}\n\n// ---------- Library Class ----------\nclass Library {\n    private final List<LibraryItem> items = new ArrayList<>();\n    private final Map<String, LibraryItem> itemIndex = new HashMap<>();\n\n    public void addItem(LibraryItem item) {\n        if (itemIndex.containsKey(item.getId())) {\n            throw new IllegalArgumentException(\"Duplicate ID: \" + item.getId());\n        }\n        items.add(item);\n        itemIndex.put(item.getId(), item);\n        System.out.println(\"Added: \" + item.getItemType() + \" '\" + item.getTitle() + \"'\");\n    }\n\n    public void issueItem(String id) throws ItemNotFoundException {\n        LibraryItem item = itemIndex.get(id);\n        if (item == null) {\n            throw new ItemNotFoundException(\"No item found with ID: \" + id);\n        }\n        if (!item.isAvailable()) {\n            throw new IllegalStateException(\"Item '\" + item.getTitle() + \"' is already issued.\");\n        }\n        item.setAvailable(false);\n        System.out.println(\"Issued: \" + item.getTitle());\n    }\n\n    public void returnItem(String id) throws ItemNotFoundException {\n        LibraryItem item = itemIndex.get(id);\n        if (item == null) {\n            throw new ItemNotFoundException(\"No item found with ID: \" + id);\n        }\n        item.setAvailable(true);\n        System.out.println(\"Returned: \" + item.getTitle());\n    }\n\n    public void displayAllItems() {\n        System.out.println(\"\\n--- Library Catalog ---\");\n        for (LibraryItem item : items) {\n            System.out.println(item);\n        }\n        System.out.println(\"------------------------\");\n    }\n}\n\n// ---------- Main ----------\npublic class LibraryApp {\n    public static void main(String[] args) {\n        Library library = new Library();\n\n        // Add items\n        library.addItem(new Book(\"B1\", \"Effective Java\", \"Joshua Bloch\"));\n        library.addItem(new Book(\"B2\", \"Clean Code\", \"Robert C. Martin\"));\n        library.addItem(new Magazine(\"M1\", \"National Geographic\", 202));\n        library.addItem(new Magazine(\"M2\", \"TIME\", 15));\n\n        // Duplicate ID check\n        try {\n            library.addItem(new Book(\"B1\", \"Duplicate Book\", \"Someone\"));\n        } catch (IllegalArgumentException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        // Issue an item\n        try {\n            library.issueItem(\"B1\");\n        } catch (ItemNotFoundException | IllegalStateException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        // Try issuing the same item again\n        try {\n            library.issueItem(\"B1\");\n        } catch (ItemNotFoundException | IllegalStateException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        // Try issuing a non-existent item\n        try {\n            library.issueItem(\"X99\");\n        } catch (ItemNotFoundException | IllegalStateException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        // Return the item\n        try {\n            library.returnItem(\"B1\");\n        } catch (ItemNotFoundException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        // Display all\n        library.displayAllItems();\n    }\n}"
+    },
+    {
+     "no": 5,
+     "title": "Employee Payment Management",
+     "class_name": "EmployeePaymentManager",
+     "lines": 56,
+     "code": "import java.util.*;\n\nclass EmployeeNotFoundException extends Exception {\n    EmployeeNotFoundException(String m) { super(m); }\n}\n\nclass Employee {\n    private final int id;\n    private final String name;\n    private final double salary;\n\n    Employee(int id, String name, double salary) {\n        this.id = id;\n        this.name = name;\n        this.salary = salary;\n    }\n    public int getId()       { return id; }\n    public String getName()  { return name; }\n    public double getSalary() { return salary; }\n\n    @Override\n    public String toString() {\n        return String.format(\"ID=%d, Name=%s, Salary=%.2f\", id, name, salary);\n    }\n}\n\npublic class EmployeePaymentManager {\n\n    static Employee find(Map<Integer, Employee> map, int id)\n            throws EmployeeNotFoundException {\n        Employee e = map.get(id);\n        if (e == null) throw new EmployeeNotFoundException(\"No employee with ID \" + id);\n        return e;\n    }\n\n    public static void main(String[] args) {\n        Map<Integer, Employee> employees = new HashMap<>();\n        employees.put(101, new Employee(101, \"Alice\", 55000));\n        employees.put(102, new Employee(102, \"Bob\",   42000));\n        employees.put(103, new Employee(103, \"Carol\", 67000));\n        employees.put(104, new Employee(104, \"David\", 78000));\n        employees.putIfAbsent(101, new Employee(101, \"Duplicate\", 0)); // ignored\n\n        try {\n            System.out.println(\"Found: \" + find(employees, 102));\n            System.out.println(\"Found: \" + find(employees, 999)); // throws\n        } catch (EmployeeNotFoundException e) {\n            System.out.println(\"Error: \" + e.getMessage());\n        }\n\n        System.out.println(\"\\n--- Employees sorted by Payment ---\");\n        employees.values().stream()\n                 .sorted(Comparator.comparingDouble(Employee::getSalary))\n                 .forEach(System.out::println);\n    }\n}"
+    }
+   ]
+  }
+ }
+}

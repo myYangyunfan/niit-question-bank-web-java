@@ -9,6 +9,8 @@
 > - 恢复全部 916 题：`python3 scripts/build_bank_v2.py --with-predicted`（随后 `python3 scripts/add_predictions.py` 同步 MD/JSON）
 > - 预测题库存里没有配对/描述题，页内模拟考已按剩余库存配平：Java 单选 20 + 填空 10 + 判断 10 + 长答 4（100 分）；Web 单选 25 + 填空 5 + 判断 5 + 长答 6（100 分）。
 > - 下方「统计」等章节保留的是**全量历史口径（916 题）**，描述的是含预测题的完整题库。
+>
+> **老师 2026-12-22 新增两份 Sample docx（编程题，共 27 道）**：`java/Sample Java Programming Questions for practice.docx`（22 道基础编程题）与 `java/Sample Major Java Programming Questions for practice.docx`（5 道综合项目题），均带完整代码（已逐段 javac 验证通过）。题型为「写 Java 程序」而非选择/填空/配对，**未并入刷题本**，已单独解析到 [源文件解析/Java_Sample_Programming_Questions_docx.md](源文件解析/Java_Sample_Programming_Questions_docx.md) 与 [源文件解析/Java_Sample_Major_Programming_Questions_docx.md](源文件解析/Java_Sample_Major_Programming_Questions_docx.md)（结构化数据见 [Java_Sample_Programming_docx.json](源文件解析/Java_Sample_Programming_docx.json)），可当编程大题练习用。
 
 ## 一、收录范围
 
