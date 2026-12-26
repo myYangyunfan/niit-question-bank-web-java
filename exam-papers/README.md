@@ -4,6 +4,11 @@
 **本版已剔除全部自编补题**，每题都来自题库原题（真题 / 教师题 / 预测题），方便先把老师给的题刷完。
 被剔除的自编题与题库覆盖情况都写成 JSON 留档（见第 5 节）。
 
+> ⚠️ **与刷题本的口径差异（2026-12-26）**：刷题本 `question-bank/刷题.html` 已另行剔除 487 道 AI 预测题，
+> 只留老师给的题（真题 105 + 教师题 324 = 429 题）；本目录 16 套卷仍按**完整题库快照**（真题 + 教师题 + 预测题，
+> Java 460 / Web 456）组卷 —— 否则题库原题凑不出 8 套 × 100 分（预测题在卷面占 Java 190 / Web 266 道）。
+> 被刷题本剔除的预测题存档在 `question-bank/removed-predicted-questions.json`，组卷脚本会从该 JSON 读回预测题、保持 16 套卷不变。
+
 ## 1. 成品位置
 
 | 科目 | 正卷（tex） | 成品 PDF |
@@ -50,7 +55,8 @@
 | Web | 456 | 424 | 93.0% | 32 | 真题 42 · 教师 116 · 预测 266 |
 
 - 跨卷零重复（qid 与题干双向校验），同卷避免近似题干。
-- 未进卷的 28 + 32 题（多是单选题、判断题的余量）逐题列在 `bank-coverage.json` 的 `unused` 里，可在刷题本按 qid 补刷。
+- 这里的「题库总题」按**完整题库快照**（含预测题）计；刷题本当前只显示真题 + 教师题 429 题。
+- 未进卷的 28 + 32 题（多是单选题、判断题的余量）逐题列在 `bank-coverage.json` 的 `unused` 里；其中预测题 qid 需先 `python3 scripts/build_bank_v2.py --with-predicted` 恢复刷题本，或直接查 `question-bank/removed-predicted-questions.json`。
 - 判断题答案按题库库存倾斜（题库本身 Java 58T/28F、Web 41T/25F）：每卷 T 比 F 多 1–4 个，属有意为之（不然 F 题用不完）。
 
 ## 4. 仿真要素
@@ -70,6 +76,7 @@
 | `extra-questions.json` | **被剔除的自编补题清单**（Java 64 + Web 31 = 95 题）：每题 qid、题型、考点、题面、答案（配对题为 left→right 配对表）。源码以 `scripts/exam_extra_java.py` / `exam_extra_web.py` 为准。 |
 | `bank-coverage.json` | 题库覆盖台账：每科 `bank_total / used_total / coverage_pct / unused_total / unused_by_type`，`unused` 逐题给 qid + 题型 + 题面。 |
 | `_selection.json` | 16 套卷的组卷明细：`mode`、`struct`、每套每题的 qid / 题面 / 选项 / 答案 / 来源 / 考点，内嵌 `bank_coverage`。 |
+| `question-bank/removed-predicted-questions.json` | **从刷题本剔除的 487 道 AI 预测题存档**（Java 205 + Web 282：逐题 qid / 题型 / 题面 / 选项 / 答案 / 来源）；本目录仿真卷仍从该存档读回预测题组卷。 |
 
 自编题统计（已剔除）：
 
@@ -82,13 +89,13 @@
 
 1. 打印 `pdf/` 下对应科目 PDF，严格计时 2 小时闭卷作答。
 2. 做完翻到同一 PDF 后半的 Answer Key 自评：选择题 / 判断题 1 分一题，填空 2 分，配对 2 分，简答 / 论述 / 长答按答案要点给分。
-3. 8 套刷完 = 刷掉题库 93% 左右的题；剩下的 60 题（`bank-coverage.json` 的 `unused`）回 `question-bank/刷题.html` 按 qid 补掉。
+3. 8 套刷完 = 覆盖完整题库 93% 左右的题；剩下的 60 题（`bank-coverage.json` 的 `unused`，含预测题）在 `removed-predicted-questions.json` 里可查，或用 `python3 scripts/build_bank_v2.py --with-predicted` 恢复刷题本后按 qid 补掉。
 4. 错题用 `_selection.json` 查 qid 回刷题本重刷。
 
 ## 7. 重新生成 / 校验
 
 ```bash
-python3 scripts/build_exam_papers.py            # 题库原题版（默认），写 tex + _selection.json + extra-questions.json + bank-coverage.json
+python3 scripts/build_exam_papers.py            # 题库原题版（默认），读 刷题.html + removed-predicted-questions.json 还原完整题库；写 tex + _selection.json + extra-questions.json + bank-coverage.json
 python3 scripts/build_exam_papers.py --with-extra   # 切回含自编补题的完整仿真版
 python3 scripts/compile_exam_papers.py          # 两遍 pdflatex，成品拷贝到 exam-papers/pdf/
 python3 scripts/audit_exam_papers.py            # 结构 / 分值 / 答案 / 题库一致 / 跨卷不重 / 纯英文 / tex-PDF / JSON 台账

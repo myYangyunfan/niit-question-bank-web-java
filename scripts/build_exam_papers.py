@@ -175,12 +175,35 @@ def strip_blank_hint(t):
 
 
 # ---------------------------------------------------------------- 读取题库
+REMOVED_PRED = os.path.join(ROOT, "question-bank", "removed-predicted-questions.json")
+
+
 def load_bank():
     s = open(BANK_HTML, encoding="utf-8").read()
     i = s.index("const DATA =")
     j = s.index("const LETTERS", i)
     blob = s[i:j].strip()[len("const DATA ="):].rstrip().rstrip(";")
-    return json.loads(blob)
+    data = json.loads(blob)
+    # 2026-12-26 起刷题本（刷题.html）已剔除 AI 预测题（pred-*），只留真题 + 教师题；
+    # 16 套仿真卷仍按完整题库（含预测题）组卷：从存档 JSON 读回预测题，按原顺序合并（真题 → 预测 → 教师）。
+    if os.path.exists(REMOVED_PRED):
+        rem = json.load(open(REMOVED_PRED, encoding="utf-8"))
+        for sub in data["subjects"]:
+            have = {str(q.get("qid")) for q in sub["items"]}
+            pred = [dict(q) for q in (rem.get("questions", {}).get(sub["key"]) or [])
+                    if str(q.get("qid")) not in have]
+            if not pred:
+                continue
+            reals = [q for q in sub["items"] if not str(q.get("qid", "")).startswith("tchr-")]
+            tchrs = [q for q in sub["items"] if str(q.get("qid", "")).startswith("tchr-")]
+            merged = reals + pred + tchrs
+            for k, q in enumerate(merged, 1):
+                q["id"] = k
+            sub["items"] = merged
+            sub["count"] = len(merged)
+            sub["answered"] = sum(1 for q in merged if q.get("a") and not q.get("ref"))
+            sub["refCount"] = sum(1 for q in merged if q.get("ref"))
+    return data
 
 
 JAVA_SRC_RULES = [

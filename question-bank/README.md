@@ -2,6 +2,14 @@
 
 整理时间：2026-12-16　｜　来源：`quiz.niit.com.cn`「已结束考试」
 
+> ## 📌 刷题本当前口径（2026-12-26）
+> `刷题.html` 已**剔除全部 487 道 AI 预测题**（`pred-*`：Java 205 + Web 282），只保留「老师给的题」：
+> **真题 105**（Java 60 / Web 45）+ **教师题 324**（Java 195 / Web 129）= **429 题**（Java 255 / Web 174）。
+> 被剔除的预测题逐题完整存档在 [removed-predicted-questions.json](removed-predicted-questions.json)（qid / 题型 / 题面 / 选项 / 答案 / 来源）。
+> - 恢复全部 916 题：`python3 scripts/build_bank_v2.py --with-predicted`（随后 `python3 scripts/add_predictions.py` 同步 MD/JSON）
+> - 预测题库存里没有配对/描述题，页内模拟考已按剩余库存配平：Java 单选 20 + 填空 10 + 判断 10 + 长答 4（100 分）；Web 单选 25 + 填空 5 + 判断 5 + 长答 6（100 分）。
+> - 下方「统计」等章节保留的是**全量历史口径（916 题）**，描述的是含预测题的完整题库。
+
 ## 一、收录范围
 
 「已结束考试」共 22 场，其中 **2026-09 起** 且属于 **Java / Web** 的考试共 7 场，全部收录：
@@ -22,13 +30,14 @@
 
 | 文件 | 内容 |
 | :--- | :--- |
-| [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**题型完全对齐考试题型图**：单选/填空/判断/配对/简答〔描述·论述·长答〕，无多选题；填空题支持多空题逐空判分；模拟考试按图组卷计分；题目卡顶部有**复制题目**、**✦ 豆包搜题**、**◈ DeepSeek** 按钮） |
+| [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**2026-12-26 起当前 429 题 = 真题 105 + 教师题 324，预测题已剔除**；题型覆盖单选/填空/判断/简答〔长答〕，填空题支持多空题逐空判分，模拟考按当前库存配平 100 分；题目卡顶部有**复制题目**、**✦ 豆包搜题**、**◈ DeepSeek** 按钮） |
 | [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 205 预测 + 195 教师 = 460 题） |
 | [web-question-bank.md](web-question-bank.md) | Web 题库（45 真题 + 282 预测 + 129 教师 = 456 题） |
 | [java-question-bank.json](java-question-bank.json) | Java 结构化数据 |
 | [web-question-bank.json](web-question-bank.json) | Web 结构化数据 |
 | [teacher-questions.json](teacher-questions.json) | **324 道教师原题源数据**（docx 176 + 两份 Java 复习 PDF 111 + Java OOP 主观题 16 + Web 复习 PDF 21 题，去重后带标准答案，可编辑后再重建） |
-| [predicted-questions.json](predicted-questions.json) | **487 道英文预测题源数据**（Java 205 + Web 282；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建） |
+| [predicted-questions.json](predicted-questions.json) | **487 道英文预测题源数据**（Java 205 + Web 282；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建；**当前未进入刷题本**） |
+| [removed-predicted-questions.json](removed-predicted-questions.json) | **被剔除的 487 道预测题完整存档**（2026-12-26 从 `刷题.html` 移除；逐题 qid/题型/题面/选项/答案/来源 + 恢复命令） |
 | [PPT考点全解析.md](PPT考点全解析.md) | 17 个课件的考点解析 + 题号映射 |
 | [niit搜题助手/](niit搜题助手/) | Chrome/Edge 扩展（**合并版，推荐**）：点「✦ 豆包搜题」或「◈ DeepSeek」→ 优先复用已打开的对应站点标签页，自动填入题目并发送，不再每道题新开窗口（见 [安装说明](niit搜题助手/安装说明.md)） |
 | [豆包搜题助手/](豆包搜题助手/) | ⚠️ 旧版独立扩展（已被 `niit搜题助手/` 合并版替代）：装好后点「✦ 豆包搜题」→ 豆包页面自动填入题目并发送（见 [安装说明](豆包搜题助手/安装说明.md)） |

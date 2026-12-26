@@ -4,9 +4,13 @@ import html
 import json
 import os
 import re
+import sys
 from collections import OrderedDict
 
 BASE = "/Users/delinger/Desktop/2026 考试/niit/question-bank"
+# 2026-12-26 起：刷题本默认只保留「老师给的题」（真题 + 教师题），AI 生成的预测题（pred-*）不入页。
+# 需要恢复全部 916 题时传 --with-predicted；被剔除的预测题完整存档在 removed-predicted-questions.json。
+INCLUDE_PREDICTED = "--with-predicted" in sys.argv
 RAW = os.path.join(BASE, "raw-questions-2026-12-16.json")
 TEMPLATE_HTML = os.path.join(BASE, "刷题.base.html")
 PREDICTED = os.path.join(BASE, "predicted-questions.json")
@@ -269,7 +273,8 @@ def main():
                             extra[-1]["refwhy"] = q["refWhy"]
             return extra
 
-        arr.extend(merge_extra(PREDICTED, "pred", "预测题"))
+        if INCLUDE_PREDICTED:
+            arr.extend(merge_extra(PREDICTED, "pred", "预测题"))
         arr.extend(merge_extra(TEACHER, "tchr", "教师题"))
         for idx, x in enumerate(arr, 1):   # 重排连续 id
             x["id"] = idx

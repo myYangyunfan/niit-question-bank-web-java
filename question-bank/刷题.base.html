@@ -577,10 +577,12 @@ const DATA = {"subjects": [{"key": "Java", "label": "Java", "desc": "NIIT · 202
 const LETTERS = ["A","B","C","D","E","F"];
 const LS = "niit-quiz-v2";
 
-/* 试卷结构（来自题型图）：[题型, 题数, 子类型] —— 每题分值见 PAPER_MARK */
+/* 试卷结构：[题型, 题数, 子类型] —— 每题分值见 PAPER_MARK
+   2026-12-26 起刷题本剔除预测题，只保留真题 + 教师题；配对/描述题库存为 0，
+   模拟考结构按剩余库存配平（总分仍为 100）：Java 20×2+10×2+10×2+4×5；Web 25×2+5×2+5×2+6×5 */
 const PAPER = {
-  Java: [["single",20], ["blank",5], ["tf",6], ["match",6], ["essay",5,"descriptive"], ["essay",4,"essay"]],
-  Web:  [["single",20], ["blank",5], ["tf",5], ["match",5], ["essay",6,"long"]]
+  Java: [["single",20], ["blank",10], ["tf",10], ["essay",4,"long"]],
+  Web:  [["single",25], ["blank",5], ["tf",5], ["essay",6,"long"]]
 };
 const PAPER_MARK = { single:2, blank:2, tf:2, match:2, descriptive:2, essay:5, long:5 };
 
@@ -1260,7 +1262,7 @@ function renderPaperSpec(){
     const mk = PAPER_MARK[ty === "essay" ? (sub || "essay") : ty] || 2;
     return label + " " + n + "×" + mk;
   });
-  el.innerHTML = "<b>" + esc(subj().key) + " 试卷结构（按题型图）</b><br>" + parts.join(" · ");
+  el.innerHTML = "<b>" + esc(subj().key) + " 模拟考试结构（按当前题库库存配平 · 100 分）</b><br>" + parts.join(" · ");
 }
 
 function renderModeUI(){
