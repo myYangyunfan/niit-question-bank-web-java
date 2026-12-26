@@ -1,0 +1,333 @@
+{
+ "Java": {
+  "bank_total": 460,
+  "used_total": 432,
+  "coverage_pct": 93.9,
+  "unused_total": 28,
+  "unused_by_type": {
+   "blank": 3,
+   "descriptive": 4,
+   "essay": 4,
+   "match": 6,
+   "single": 5,
+   "tf": 6
+  },
+  "unused": [
+   {
+    "qid": "pred-java-095",
+    "ty": "blank",
+    "t": "Which test pattern has three parts: Arrange, Act and ___? (Type one word)"
+   },
+   {
+    "qid": "tchr-java-132",
+    "ty": "blank",
+    "t": "An ________ is an actual instance created from a class."
+   },
+   {
+    "qid": "tchr-java-167",
+    "ty": "blank",
+    "t": "A ________ provides a short way to write behavior for a functional interface."
+   },
+   {
+    "qid": "pred-java-115",
+    "ty": "descriptive",
+    "t": "What is a constructor in Java? State two of its rules."
+   },
+   {
+    "qid": "pred-java-117",
+    "ty": "descriptive",
+    "t": "What is the difference between == and equals() in Java?"
+   },
+   {
+    "qid": "pred-java-122",
+    "ty": "descriptive",
+    "t": "What is the purpose of the static keyword?"
+   },
+   {
+    "qid": "pred-java-126",
+    "ty": "descriptive",
+    "t": "Describe the try-catch-finally structure."
+   },
+   {
+    "qid": "tchr-java-181",
+    "ty": "essay",
+    "t": "Write about basic JVM Memory Areas"
+   },
+   {
+    "qid": "tchr-java-187",
+    "ty": "essay",
+    "t": "Describe Interfaces including default, static and private methods"
+   },
+   {
+    "qid": "tchr-java-189",
+    "ty": "essay",
+    "t": "Explain Sealed classes and its permitted subclasses"
+   },
+   {
+    "qid": "tchr-java-193",
+    "ty": "essay",
+    "t": "In applying functional programming, brief about functional interfaces."
+   },
+   {
+    "qid": "pred-java-102",
+    "ty": "match",
+    "t": "Match each comparison operator/method with its meaning."
+   },
+   {
+    "qid": "pred-java-105",
+    "ty": "match",
+    "t": "Match each String-related class with its trait."
+   },
+   {
+    "qid": "pred-java-107",
+    "ty": "match",
+    "t": "Match each Stream operation with its function."
+   },
+   {
+    "qid": "pred-java-108",
+    "ty": "match",
+    "t": "Match each Optional method with its behavior."
+   },
+   {
+    "qid": "pred-java-110",
+    "ty": "match",
+    "t": "Match each number wrapper with its primitive."
+   },
+   {
+    "qid": "pred-java-112",
+    "ty": "match",
+    "t": "Match each method concept with its definition."
+   },
+   {
+    "qid": "pred-java-061",
+    "ty": "single",
+    "t": "Which statement about HashMap is correct?"
+   },
+   {
+    "qid": "pred-java-066",
+    "ty": "single",
+    "t": "Which statement about checked exceptions is correct?"
+   },
+   {
+    "qid": "pred-java-149",
+    "ty": "single",
+    "t": "Which approach is suitable for safely removing elements while traversing a collection?"
+   },
+   {
+    "qid": "tchr-java-002",
+    "ty": "single",
+    "t": "A student installs Java on a Windows system. When the student runs java -version, the command works correctly. However, when the student runs javac -version, the command is not recognized. What is the most probable reason?"
+   },
+   {
+    "qid": "tchr-java-036",
+    "ty": "single",
+    "t": "Which module directive makes a package available to other modules?"
+   },
+   {
+    "qid": "pred-java-188",
+    "ty": "tf",
+    "t": "In Java, a switch expression can be matched against a pattern such as a type or a record."
+   },
+   {
+    "qid": "pred-java-189",
+    "ty": "tf",
+    "t": "An anonymous inner class is a local class that is declared and instantiated at the same time."
+   },
+   {
+    "qid": "tchr-java-092",
+    "ty": "tf",
+    "t": "An abstract method has no body and must be implemented by a concrete subclass."
+   },
+   {
+    "qid": "tchr-java-102",
+    "ty": "tf",
+    "t": "The throws keyword is used in a method declaration to indicate that the method may propagate an exception to its caller."
+   },
+   {
+    "qid": "tchr-java-103",
+    "ty": "tf",
+    "t": "A try-with-resources statement automatically closes resources that implement AutoCloseable."
+   },
+   {
+    "qid": "tchr-java-107",
+    "ty": "tf",
+    "t": "An Iterator gives more control and can be useful when elements need to be removed safely during traversal."
+   }
+  ]
+ },
+ "Web": {
+  "bank_total": 456,
+  "used_total": 424,
+  "coverage_pct": 93.0,
+  "unused_total": 32,
+  "unused_by_type": {
+   "blank": 3,
+   "long": 6,
+   "match": 2,
+   "single": 11,
+   "tf": 10
+  },
+  "unused": [
+   {
+    "qid": "pred-web-174",
+    "ty": "blank",
+    "t": "Which CSS property sets the positioning method of an element (static, relative, absolute, fixed)? (Type one word)"
+   },
+   {
+    "qid": "tchr-web-065",
+    "ty": "blank",
+    "t": "The ________ attribute of an <input> element specifies the type of data the user should enter."
+   },
+   {
+    "qid": "tchr-web-120",
+    "ty": "blank",
+    "t": "The <________> tag is used to define a table row."
+   },
+   {
+    "qid": "pred-web-215",
+    "ty": "long",
+    "t": "Compare var, let and const in JavaScript."
+   },
+   {
+    "qid": "pred-web-216",
+    "ty": "long",
+    "t": "Explain the CSS box model and the difference between content-box and border-box."
+   },
+   {
+    "qid": "pred-web-261",
+    "ty": "long",
+    "t": "Explain Vue's virtual DOM and how it improves rendering performance."
+   },
+   {
+    "qid": "pred-web-262",
+    "ty": "long",
+    "t": "Explain computed properties vs methods vs watchers in Vue."
+   },
+   {
+    "qid": "tchr-web-100",
+    "ty": "long",
+    "t": "What are HTML forms? Explain the purpose of the action and method attributes with an example."
+   },
+   {
+    "qid": "tchr-web-105",
+    "ty": "long",
+    "t": "What are JavaScript functions? Write a function that takes two numbers and returns their sum."
+   },
+   {
+    "qid": "pred-web-160",
+    "ty": "match",
+    "t": "Match each CSS box-model part with its meaning."
+   },
+   {
+    "qid": "pred-web-207",
+    "ty": "match",
+    "t": "Match each Vue lifecycle hook with when it runs."
+   },
+   {
+    "qid": "57627",
+    "ty": "single",
+    "t": "You need to embed an mp4 file in your HTML document. Which one of the following tags will you use for this purpose?"
+   },
+   {
+    "qid": "pred-web-013",
+    "ty": "single",
+    "t": "Which tag is used to specify a base URL for all relative links on a page?"
+   },
+   {
+    "qid": "pred-web-034",
+    "ty": "single",
+    "t": "Which tag defines CSS directly inside an HTML document?"
+   },
+   {
+    "qid": "pred-web-047",
+    "ty": "single",
+    "t": "Which CSS property places an element to the left or right margin?"
+   },
+   {
+    "qid": "pred-web-052",
+    "ty": "single",
+    "t": "Which tag creates a row in a table?"
+   },
+   {
+    "qid": "pred-web-073",
+    "ty": "single",
+    "t": "What does the '$()' syntax in jQuery represent?"
+   },
+   {
+    "qid": "pred-web-121",
+    "ty": "single",
+    "t": "In a child component definition, which property declares the values bound from the parent?"
+   },
+   {
+    "qid": "pred-web-133",
+    "ty": "single",
+    "t": "Which directive is used to render a list of items based on an array?"
+   },
+   {
+    "qid": "pred-web-239",
+    "ty": "single",
+    "t": "Which Vue option is used to make a component re-render based on a condition?"
+   },
+   {
+    "qid": "tchr-web-017",
+    "ty": "single",
+    "t": "Which attribute merges two or more columns in a table cell?"
+   },
+   {
+    "qid": "tchr-web-028",
+    "ty": "single",
+    "t": "Which tag is used to create a multi-line text input?"
+   },
+   {
+    "qid": "pred-web-018",
+    "ty": "tf",
+    "t": "The <br> tag is an empty tag and does not require a closing tag."
+   },
+   {
+    "qid": "pred-web-122",
+    "ty": "tf",
+    "t": "In the Vue custom-event example, the parent template binds <button-counter v-for=\"(item,index) in languages\">. In this example, v-for loops over the languages array."
+   },
+   {
+    "qid": "pred-web-127",
+    "ty": "tf",
+    "t": "When the condition is false, v-if removes the HTML element from the DOM."
+   },
+   {
+    "qid": "pred-web-137",
+    "ty": "tf",
+    "t": "v-for is used to traverse over an object and display the required data."
+   },
+   {
+    "qid": "pred-web-147",
+    "ty": "tf",
+    "t": "Animation classes in Vue are applied in the same way as transition classes."
+   },
+   {
+    "qid": "pred-web-248",
+    "ty": "tf",
+    "t": "Vue's virtual DOM is a lightweight JavaScript representation of the real DOM kept in memory."
+   },
+   {
+    "qid": "pred-web-280",
+    "ty": "tf",
+    "t": "The <optgroup> tag groups related <option> elements inside a <select> list."
+   },
+   {
+    "qid": "tchr-web-050",
+    "ty": "tf",
+    "t": "By default, HTML tables do not have visible borders unless CSS or the border attribute is applied. (True / False)"
+   },
+   {
+    "qid": "tchr-web-055",
+    "ty": "tf",
+    "t": "In CSS, display: none removes the element from the page layout, while visibility: hidden hides it but keeps its space. (True / False)"
+   },
+   {
+    "qid": "tchr-web-109",
+    "ty": "tf",
+    "t": "HTML stands for HyperText Markup Language."
+   }
+  ]
+ }
+}

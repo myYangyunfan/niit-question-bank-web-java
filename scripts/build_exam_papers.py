@@ -23,49 +23,81 @@ OUT_DIR = os.path.join(ROOT, "exam-papers")
 LETTERS = "ABCDEFGH"
 CJK = re.compile(r"[\u4e00-\u9fff]")
 
-# ---------------------------------------------------------------- 结构（对齐试卷结构图）
-# (题型 key, 标题, 每套题数, 每题分值, 答题说明)
-STRUCT = {
-    "Java": [
-        ("single", "Multiple Choice Questions", 20, 2,
-         r"Choose the best answer for each question and write its letter (A, B, C or D) in the space provided."),
-        ("blank", "Fill in the Blanks", 5, 2,
-         r"Write the missing word or phrase on the blank line."),
-        ("tf", "True or False", 6, 2,
-         r"Write \textbf{T} if the statement is true and \textbf{F} if it is false."),
-        ("match", "Match the Following", 6, 2,
-         r"Match each item in Column A with the correct option in Column B and write the letter in the answer column."),
-        ("descriptive", "Descriptive Questions", 5, 2,
-         r"Answer briefly in one or two sentences."),
-        ("essay", "Essay Questions", 4, 4,
-         r"Answer in a short paragraph. A correct code example earns full marks where one is asked for."),
-    ],
-    "Web": [
-        ("single", "Multiple Choice Questions", 20, 2,
-         r"Choose the best answer for each question and write its letter (A, B, C or D) in the space provided."),
-        ("blank", "Fill in the Blanks", 5, 2,
-         r"Write the missing word or phrase on the blank line."),
-        ("tf", "True or False", 5, 2,
-         r"Write \textbf{T} if the statement is true and \textbf{F} if it is false."),
-        ("match", "Match the Following", 5, 2,
-         r"Match each item in Column A with the correct option in Column B and write the letter in the answer column."),
-        ("long", "Long Questions", 6, 5,
-         r"Answer in detail. Where code is requested, write complete, correct and well-indented code."),
-    ],
+# ---------------------------------------------------------------- 结构
+# 两种模式：
+#   bank-only（默认）: 只用题库原题（真题 / 教师题 / 预测题），零自编题；题量按题库库存重新配平，
+#                      8 套 × 100 分，一套 8 卷可刷掉题库 93%～94% 的题。
+#   with-extra      : 对齐试卷结构图的完整仿真版（含 64 道 Java + 31 道 Web 自编补题）。
+# 每节: (题型 key, 标题, 每套题数, 每题分值, 答题说明)
+BASE_SECTIONS = {
+    "single": ("single", "Multiple Choice Questions",
+               r"Choose the best answer for each question and write its letter (A, B, C or D) in the space provided."),
+    "blank": ("blank", "Fill in the Blanks", r"Write the missing word or phrase on the blank line."),
+    "tf": ("tf", "True or False", r"Write \textbf{T} if the statement is true and \textbf{F} if it is false."),
+    "match": ("match", "Match the Following",
+              r"Match each item in Column A with the correct option in Column B and write the letter in the answer column."),
+    "descriptive": ("descriptive", "Descriptive Questions", r"Answer briefly in one or two sentences."),
+    "essay": ("essay", "Essay Questions",
+              r"Answer in a short paragraph. A correct code example earns full marks where one is asked for."),
+    "long": ("long", "Long Questions",
+             r"Answer in detail. Where code is requested, write complete, correct and well-indented code."),
+}
+
+
+def _struct(groups):
+    """groups: [(ty, count, mark), ...] → 完整节定义列表"""
+    out = []
+    for ty, cnt, mark in groups:
+        k, title, instr = BASE_SECTIONS[ty]
+        out.append((k, title, cnt, mark, instr))
+    return out
+
+
+STRUCTS = {
+    # 题库原题版：配平公式 单×1 + 填×2 + 判×1 + 配对×2 + 简答×8 + 论述×10 = 100
+    "bank-only": {
+        "Java": _struct([("single", 28, 1), ("blank", 10, 2), ("tf", 10, 1),
+                         ("match", 2, 2), ("descriptive", 1, 8), ("essay", 3, 10)]),
+        "Web": _struct([("single", 31, 1), ("blank", 8, 2), ("tf", 7, 1),
+                        ("match", 3, 2), ("long", 4, 10)]),
+    },
+    # 完整仿真版（结构图题量；Java TF/Match 结构图 Total 栏 10 与 6×2 矛盾，保持 6 题并改 2 分→12）
+    "with-extra": {
+        "Java": _struct([("single", 20, 2), ("blank", 5, 2), ("tf", 6, 2),
+                         ("match", 6, 2), ("descriptive", 5, 2), ("essay", 4, 4)]),
+        "Web": _struct([("single", 20, 2), ("blank", 5, 2), ("tf", 5, 2),
+                        ("match", 5, 2), ("long", 6, 5)]),
+    },
 }
 SUBJECT_TITLE = {"Java": "Java Programming", "Web": "Web Technology"}
 NUM_PAPERS = 8
-SEED = 20261222
+SEED = 20261229
+ACTIVE_MODE = "with-extra" if "--with-extra" in sys.argv else "bank-only"
+STRUCT = STRUCTS[ACTIVE_MODE]
 
-# 评分口径说明（Java 结构图里 TF/Match 的 Total 栏印成 10，与 6×2=12 矛盾；本卷保持题量完全一致，并让总分正好 100）
-MARK_NOTE = {
-    "Java": r"The official blueprint lists TWENTY MCQs, FIVE fill-in-the-blank items, SIX true/false items, "
-            r"SIX matching items, FIVE descriptive questions and FOUR essay questions. This paper keeps those "
-            r"question counts exactly; to make the total exactly 100 marks the six true/false and six matching "
-            r"items are marked at 2 marks each and the four essay questions at 4 marks each.",
-    "Web": r"The paper follows the official blueprint exactly: 20 MCQs (40), 5 fill-in-the-blank items (10), "
-           r"5 true/false items (10), 5 matching items (10) and 6 long questions (30), total 100 marks.",
+MARK_NOTES = {
+    "bank-only": {
+        "Java": r"Bank-only edition: every question is taken from the question bank (past-paper, teacher and "
+                r"prediction questions); no self-authored questions are included. To fit eight complete papers "
+                r"of 100 marks to the available bank stock, each paper has 28 MCQs (1 mark each), 10 fill-in-the-blank "
+                r"items (2 each), 10 true/false items (1 each), 2 matching items (2 each), 1 descriptive question "
+                r"(8 marks) and 3 essay questions (10 each).",
+        "Web": r"Bank-only edition: every question is taken from the question bank (past-paper, teacher and "
+               r"prediction questions); no self-authored questions are included. To fit eight complete papers "
+               r"of 100 marks to the available bank stock, each paper has 31 MCQs (1 mark each), 8 fill-in-the-blank "
+               r"items (2 each), 7 true/false items (1 each), 3 matching items (2 each) and 4 long questions "
+               r"(10 marks each).",
+    },
+    "with-extra": {
+        "Java": r"The official blueprint lists TWENTY MCQs, FIVE fill-in-the-blank items, SIX true/false items, "
+                r"SIX matching items, FIVE descriptive questions and FOUR essay questions. This paper keeps those "
+                r"question counts exactly; to make the total exactly 100 marks the six true/false and six matching "
+                r"items are marked at 2 marks each and the four essay questions at 4 marks each.",
+        "Web": r"The paper follows the official blueprint exactly: 20 MCQs (40), 5 fill-in-the-blank items (10), "
+               r"5 true/false items (10), 5 matching items (10) and 6 long questions (30), total 100 marks.",
+    },
 }
+MARK_NOTE = MARK_NOTES[ACTIVE_MODE]
 
 
 # ---------------------------------------------------------------- 文本工具
@@ -203,7 +235,9 @@ def priority(qid):
     return 3
 
 
-def build_pools():
+def build_pools(with_extra=None):
+    if with_extra is None:
+        with_extra = ACTIVE_MODE == "with-extra"
     data = load_bank()
     pools = {}
     stats = {}
@@ -288,37 +322,38 @@ def build_pools():
                 seen[k] = it
             pools[subject][ty2] = list(seen.values())
 
-    # 加入自编题
-    for i, (t, pairs, tag) in enumerate(EJ.JAVA_MATCH):
-        pools["Java"]["match"].append({
-            "qid": "exam-java-m%02d" % (i + 1), "ty": "match", "t": clean(t), "o": [], "a": [],
-            "L": [clean(l) for l, _ in pairs], "R_raw": [(clean(l), clean(r)) for l, r in pairs],
-            "sub": None, "src": ["自编 · 仿真卷补题"], "tag": tag, "origin": "extra",
-        })
-    for i, (t, ans, tag) in enumerate(EJ.JAVA_DESCRIPTIVE):
-        pools["Java"]["descriptive"].append({
-            "qid": "exam-java-d%02d" % (i + 1), "ty": "descriptive", "t": clean(t), "o": [],
-            "a": [clean(ans)], "L": [], "R": [], "sub": "descriptive", "src": ["自编 · 仿真卷补题"],
-            "tag": tag, "origin": "extra",
-        })
-    for i, (t, ans, tag) in enumerate(EJ.JAVA_ESSAY):
-        pools["Java"]["essay"].append({
-            "qid": "exam-java-e%02d" % (i + 1), "ty": "essay", "t": clean(t), "o": [],
-            "a": [clean(ans)], "L": [], "R": [], "sub": "essay", "src": ["自编 · 仿真卷补题"],
-            "tag": tag, "origin": "extra",
-        })
-    for i, (t, pairs, tag) in enumerate(EW.WEB_MATCH):
-        pools["Web"]["match"].append({
-            "qid": "exam-web-m%02d" % (i + 1), "ty": "match", "t": clean(t), "o": [], "a": [],
-            "L": [clean(l) for l, _ in pairs], "R_raw": [(clean(l), clean(r)) for l, r in pairs],
-            "sub": None, "src": ["自编 · 仿真卷补题"], "tag": tag, "origin": "extra",
-        })
-    for i, (t, ans, tag) in enumerate(EW.WEB_LONG):
-        pools["Web"]["long"].append({
-            "qid": "exam-web-l%02d" % (i + 1), "ty": "long", "t": clean(t), "o": [],
-            "a": [clean(ans)], "L": [], "R": [], "sub": "long", "src": ["自编 · 仿真卷补题"],
-            "tag": tag, "origin": "extra",
-        })
+    # 加入自编补题（仅 with-extra 模式；bank-only 模式剔除）
+    if with_extra:
+        for i, (t, pairs, tag) in enumerate(EJ.JAVA_MATCH):
+            pools["Java"]["match"].append({
+                "qid": "exam-java-m%02d" % (i + 1), "ty": "match", "t": clean(t), "o": [], "a": [],
+                "L": [clean(l) for l, _ in pairs], "R_raw": [(clean(l), clean(r)) for l, r in pairs],
+                "sub": None, "src": ["自编 · 仿真卷补题"], "tag": tag, "origin": "extra",
+            })
+        for i, (t, ans, tag) in enumerate(EJ.JAVA_DESCRIPTIVE):
+            pools["Java"]["descriptive"].append({
+                "qid": "exam-java-d%02d" % (i + 1), "ty": "descriptive", "t": clean(t), "o": [],
+                "a": [clean(ans)], "L": [], "R": [], "sub": "descriptive", "src": ["自编 · 仿真卷补题"],
+                "tag": tag, "origin": "extra",
+            })
+        for i, (t, ans, tag) in enumerate(EJ.JAVA_ESSAY):
+            pools["Java"]["essay"].append({
+                "qid": "exam-java-e%02d" % (i + 1), "ty": "essay", "t": clean(t), "o": [],
+                "a": [clean(ans)], "L": [], "R": [], "sub": "essay", "src": ["自编 · 仿真卷补题"],
+                "tag": tag, "origin": "extra",
+            })
+        for i, (t, pairs, tag) in enumerate(EW.WEB_MATCH):
+            pools["Web"]["match"].append({
+                "qid": "exam-web-m%02d" % (i + 1), "ty": "match", "t": clean(t), "o": [], "a": [],
+                "L": [clean(l) for l, _ in pairs], "R_raw": [(clean(l), clean(r)) for l, r in pairs],
+                "sub": None, "src": ["自编 · 仿真卷补题"], "tag": tag, "origin": "extra",
+            })
+        for i, (t, ans, tag) in enumerate(EW.WEB_LONG):
+            pools["Web"]["long"].append({
+                "qid": "exam-web-l%02d" % (i + 1), "ty": "long", "t": clean(t), "o": [],
+                "a": [clean(ans)], "L": [], "R": [], "sub": "long", "src": ["自编 · 仿真卷补题"],
+                "tag": tag, "origin": "extra",
+            })
     stats = {s: {k: len(v) for k, v in pools[s].items()} for s in pools}
     return pools, stats
 
@@ -397,12 +432,25 @@ def build_all(rng):
         tf_t = [q for q in P["tf"] if q["a"][0] == "A"]
         tf_f = [q for q in P["tf"] if q["a"][0] == "B"]
         n_tf = dict((ty, cnt) for ty, _, cnt, _, _ in S)["tf"]
-        if subject == "Java":  # 6 题：3T + 3F
-            qt = [3] * NUM_PAPERS
-            qf = [3] * NUM_PAPERS
-        else:  # 5 题：奇数套 3T+2F，偶数套 2T+3F
-            qt = [3 if p % 2 == 0 else 2 for p in range(NUM_PAPERS)]
-            qf = [n_tf - x for x in qt]
+        # 题库判断题本身 T 多 F 少（Java 58T/28F，Web 41T/25F）：先按每卷各半取基准，再按库存把 F 调满、余量换成 T
+        qf = [n_tf // 2] * NUM_PAPERS
+        qt = [n_tf - x for x in qf]
+        i = 0
+        while sum(qf) > len(tf_f) and any(x > 0 for x in qf):
+            j = i % NUM_PAPERS
+            if qf[j] > 0:
+                qf[j] -= 1
+                qt[j] += 1
+            i += 1
+        i = 0
+        while sum(qf) < min(len(tf_f), n_tf * NUM_PAPERS) and any(x < n_tf for x in qf):
+            j = i % NUM_PAPERS
+            if qf[j] < n_tf:
+                qf[j] += 1
+                qt[j] -= 1
+            i += 1
+        if sum(qt) > len(tf_t):
+            raise RuntimeError("%s 判断题库存不足: 需 T %d 只有 %d" % (subject, sum(qt), len(tf_t)))
         a_t = allocate({"A": tf_t}, {"A": qt}, rng)
         a_f = allocate({"B": tf_f}, {"B": qf}, rng)
         plan["tf"] = [a_t[p] + a_f[p] for p in range(NUM_PAPERS)]
@@ -443,7 +491,7 @@ def build_all(rng):
                 paper["sections"].append({"key": ty, "title": title, "marks": mark, "instr": instr,
                                           "items": rendered})
             papers[subject].append(paper)
-    return papers, stats
+    return papers, stats, pools
 
 
 # ---------------------------------------------------------------- LaTeX 渲染
@@ -688,8 +736,8 @@ Candidate Name: & \dotfill & Student ID: & \dotfill & Class: & \dotfill
     for si, (ty, title, cnt, mark, instr) in enumerate(S, 1):
         sec_items = paper["sections"][si - 1]["items"]
         assert len(sec_items) == cnt
-        out.append("\\sectionhead{Section %d. %s (%d questions, %d marks each, %d marks total)}"
-                   % (si, title, cnt, mark, cnt * mark))
+        out.append("\\sectionhead{Section %d. %s (%d questions, %d %s each, %d marks total)}"
+                   % (si, title, cnt, mark, "mark" if mark == 1 else "marks", cnt * mark))
         out.append("\\noindent{\\itshape %s}\\par\\vspace{4pt}" % instr)
         out.append("\\begin{enumerate}[label=\\textbf{\\arabic*.},leftmargin=2.4em,itemsep=5pt,topsep=2pt,start=%d]" % qno)
         for it in sec_items:
@@ -702,11 +750,11 @@ Candidate Name: & \dotfill & Student ID: & \dotfill & Class: & \dotfill
             elif ty == "match":
                 out.append(match_latex(qno, it))
             elif ty == "descriptive":
-                out.append(open_latex(qno, it, mark, 2.3))
+                out.append(open_latex(qno, it, mark, 2.3 if mark <= 2 else 4.0))
             elif ty == "essay":
-                out.append(open_latex(qno, it, mark, 5.2))
+                out.append(open_latex(qno, it, mark, 5.2 if mark <= 4 else 6.0))
             elif ty == "long":
-                out.append(open_latex(qno, it, mark, 5.6))
+                out.append(open_latex(qno, it, mark, 5.6 if mark <= 5 else 6.2))
             qno += 1
         out.append("\\end{enumerate}")
     out.append("\\vspace{10pt}")
@@ -785,13 +833,89 @@ Candidate Name: & \dotfill & Student ID: & \dotfill & Class: & \dotfill
     return "\n".join(out) + "\n"
 
 
+def extra_questions_payload():
+    """自编补题清单（bank-only 版剔除的题；保留完整题面与答案，便于日后恢复）。"""
+    java, web = [], []
+    for i, (t, pairs, tag) in enumerate(EJ.JAVA_MATCH):
+        java.append({"qid": "exam-java-m%02d" % (i + 1), "ty": "match", "tag": tag,
+                     "t": clean(t), "pairing": [{"left": clean(l), "right": clean(r)} for l, r in pairs]})
+    for i, (t, ans, tag) in enumerate(EJ.JAVA_DESCRIPTIVE):
+        java.append({"qid": "exam-java-d%02d" % (i + 1), "ty": "descriptive", "tag": tag,
+                     "t": clean(t), "a": clean(ans)})
+    for i, (t, ans, tag) in enumerate(EJ.JAVA_ESSAY):
+        java.append({"qid": "exam-java-e%02d" % (i + 1), "ty": "essay", "tag": tag,
+                     "t": clean(t), "a": clean(ans)})
+    for i, (t, pairs, tag) in enumerate(EW.WEB_MATCH):
+        web.append({"qid": "exam-web-m%02d" % (i + 1), "ty": "match", "tag": tag,
+                    "t": clean(t), "pairing": [{"left": clean(l), "right": clean(r)} for l, r in pairs]})
+    for i, (t, ans, tag) in enumerate(EW.WEB_LONG):
+        web.append({"qid": "exam-web-l%02d" % (i + 1), "ty": "long", "tag": tag,
+                    "t": clean(t), "a": clean(ans)})
+
+    def summarize(items):
+        c = Counter(x["ty"] for x in items)
+        return {"total": len(items), "by_type": dict(c)}
+    return {
+        "description": "Self-authored supplementary questions (written only to fill gaps in the question bank). "
+                       "They are EXCLUDED from the current bank-only mock papers; every paper now uses bank "
+                       "questions only (past-paper / teacher / prediction).",
+        "source": ["scripts/exam_extra_java.py", "scripts/exam_extra_web.py"],
+        "status": "excluded_from_bank_only_papers",
+        "excluded_in_edition": "bank-only (2026-12-26)",
+        "restore_with": "python3 scripts/build_exam_papers.py --with-extra && python3 scripts/compile_exam_papers.py",
+        "counts": {"Java": summarize(java), "Web": summarize(web)},
+        "match_answer_rule": "Left item i in the listed order matches right item i in the listed order; "
+                             "the paper shuffles Column B and derives the answer letters accordingly.",
+        "questions": {"Java": java, "Web": web},
+    }
+
+
+def coverage_payload(papers, bank_pools):
+    """题库覆盖情况：每科题库总题数、已进卷题数、逐题未覆盖清单（供查漏）。"""
+    out = {}
+    for subject in ("Java", "Web"):
+        used = {}
+        for paper in papers[subject]:
+            for sec in paper["sections"]:
+                for it in sec["items"]:
+                    used[it["qid"]] = paper["paper"]
+        items = []
+        for ty, lst in bank_pools[subject].items():
+            for it in lst:
+                items.append(it)
+        unused = [it for it in items if it["qid"] not in used]
+        unused.sort(key=lambda x: (x["ty"], x["qid"]))
+        by_ty = Counter(it["ty"] for it in unused)
+        out[subject] = {
+            "bank_total": len(items),
+            "used_total": len(used),
+            "coverage_pct": round(100.0 * len(used) / len(items), 1),
+            "unused_total": len(unused),
+            "unused_by_type": dict(by_ty),
+            "unused": [{"qid": it["qid"], "ty": it["ty"], "t": it["t"]} for it in unused],
+        }
+    return out
+
+
 def main():
     rng = random.Random(SEED)
-    papers, stats = build_all(rng)
-    print("题库池（去重 + 自编后）:")
+    papers, stats, pools = build_all(rng)
+    print("构建模式:", ACTIVE_MODE)
+    print("题库池（%s）:" % ("题库原题" if ACTIVE_MODE == "bank-only" else "题库 + 自编"))
     for s in ("Java", "Web"):
         print(" ", s, stats[s])
-    report = {"seed": SEED, "papers": [], "pool_stats": stats}
+    report = {
+        "mode": ACTIVE_MODE,
+        "edition": "bank-only: 题库原题（真题 / 教师题 / 预测题），零自编题" if ACTIVE_MODE == "bank-only"
+                   else "with-extra: 结构图完整仿真版（含自编补题）",
+        "seed": SEED,
+        "struct": {sub: [{"key": ty, "title": title, "count": cnt, "marks": mark}
+                         for ty, title, cnt, mark, _ in STRUCT[sub]] for sub in ("Java", "Web")},
+        "papers": [],
+        "pool_stats": stats,
+        "extra_questions_file": "extra-questions.json",
+        "coverage_file": "bank-coverage.json",
+    }
     for subject in ("Java", "Web"):
         d = os.path.join(OUT_DIR, subject)
         os.makedirs(d, exist_ok=True)
@@ -801,7 +925,14 @@ def main():
             open(fn, "w", encoding="utf-8").write(tex)
             report["papers"].append(paper)
     os.makedirs(OUT_DIR, exist_ok=True)
+    bank_pools, _ = build_pools(with_extra=False)
+    report["bank_coverage"] = coverage_payload(papers, bank_pools)
     json.dump(report, open(os.path.join(OUT_DIR, "_selection.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    extra = extra_questions_payload()
+    json.dump(extra, open(os.path.join(OUT_DIR, "extra-questions.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    json.dump(report["bank_coverage"], open(os.path.join(OUT_DIR, "bank-coverage.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     # 统计摘要
     for subject in ("Java", "Web"):
@@ -813,7 +944,11 @@ def main():
         c = Counter(qids)
         dup = {k: v for k, v in c.items() if v > 1}
         tags = Counter(it["tag"] for paper in papers[subject] for sec in paper["sections"] for it in sec["items"])
-        print("%s: 共 %d 题，重复 qid %d 个；考点标签 %d 种" % (subject, len(qids), len(dup), len(tags)))
+        cov = report["bank_coverage"][subject]
+        print("%s: 共 %d 题，重复 qid %d 个；考点标签 %d 种；覆盖题库 %d/%d (%.1f%%)，未覆盖 %d 题"
+              % (subject, len(qids), len(dup), len(tags), cov["used_total"], cov["bank_total"],
+                 cov["coverage_pct"], cov["unused_total"]))
+    print("自编剔除:", extra["counts"])
     print("输出目录:", OUT_DIR)
 
 

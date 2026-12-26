@@ -1,0 +1,1498 @@
+{
+ "description": "Self-authored supplementary questions (written only to fill gaps in the question bank). They are EXCLUDED from the current bank-only mock papers; every paper now uses bank questions only (past-paper / teacher / prediction).",
+ "source": [
+  "scripts/exam_extra_java.py",
+  "scripts/exam_extra_web.py"
+ ],
+ "status": "excluded_from_bank_only_papers",
+ "excluded_in_edition": "bank-only (2026-12-26)",
+ "restore_with": "python3 scripts/build_exam_papers.py --with-extra && python3 scripts/compile_exam_papers.py",
+ "counts": {
+  "Java": {
+   "total": 64,
+   "by_type": {
+    "match": 28,
+    "descriptive": 31,
+    "essay": 5
+   }
+  },
+  "Web": {
+   "total": 31,
+   "by_type": {
+    "match": 19,
+    "long": 12
+   }
+  }
+ },
+ "match_answer_rule": "Left item i in the listed order matches right item i in the listed order; the paper shuffles Column B and derives the answer letters accordingly.",
+ "questions": {
+  "Java": [
+   {
+    "qid": "exam-java-m01",
+    "ty": "match",
+    "tag": "basics-vars",
+    "t": "Match each kind of variable with its scope and lifetime.",
+    "pairing": [
+     {
+      "left": "local variable",
+      "right": "Declared inside a method and exists only during that call"
+     },
+     {
+      "left": "instance variable",
+      "right": "One copy per object, created when the object is created"
+     },
+     {
+      "left": "static variable",
+      "right": "One copy shared by the whole class, created when the class is loaded"
+     },
+     {
+      "left": "parameter",
+      "right": "Receives an argument and is visible only inside the method body"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m02",
+    "ty": "match",
+    "tag": "strings",
+    "t": "Match each String method with the result it returns.",
+    "pairing": [
+     {
+      "left": "trim()",
+      "right": "A copy of the string without leading and trailing whitespace"
+     },
+     {
+      "left": "split(\",\")",
+      "right": "An array of substrings cut at each matching delimiter"
+     },
+     {
+      "left": "replace(a, b)",
+      "right": "A copy in which every a is replaced by b"
+     },
+     {
+      "left": "toUpperCase()",
+      "right": "A copy of the string converted to capital letters"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m03",
+    "ty": "match",
+    "tag": "collections-list",
+    "t": "Match each java.util.ArrayList method with what it returns or does.",
+    "pairing": [
+     {
+      "left": "size()",
+      "right": "Returns the number of elements in the list"
+     },
+     {
+      "left": "isEmpty()",
+      "right": "Returns true when the list contains no elements"
+     },
+     {
+      "left": "indexOf(x)",
+      "right": "Returns the index of the first occurrence of x, or -1"
+     },
+     {
+      "left": "contains(x)",
+      "right": "Returns true when the list holds an equal element"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m04",
+    "ty": "match",
+    "tag": "collections-map",
+    "t": "Match each java.util.HashMap method with its behaviour.",
+    "pairing": [
+     {
+      "left": "put(k, v)",
+      "right": "Adds a new key-value pair or updates the value of an existing key"
+     },
+     {
+      "left": "get(k)",
+      "right": "Returns the value for the key, or null if the key is absent"
+     },
+     {
+      "left": "containsKey(k)",
+      "right": "Checks whether the map contains the given key"
+     },
+     {
+      "left": "keySet()",
+      "right": "Returns a Set view of all keys in the map"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m05",
+    "ty": "match",
+    "tag": "testing",
+    "t": "Match each JUnit assertion with what it checks.",
+    "pairing": [
+     {
+      "left": "assertEquals(expected, actual)",
+      "right": "Fails when the two values are not equal"
+     },
+     {
+      "left": "assertTrue(condition)",
+      "right": "Fails when the condition is false"
+     },
+     {
+      "left": "assertNull(object)",
+      "right": "Fails when the reference is not null"
+     },
+     {
+      "left": "assertThrows(Exception.class, code)",
+      "right": "Fails unless the code throws the expected exception"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m06",
+    "ty": "match",
+    "tag": "generics",
+    "t": "Match each generics term with its meaning.",
+    "pairing": [
+     {
+      "left": "<T>",
+      "right": "A type parameter declared by a generic class or method"
+     },
+     {
+      "left": "List<? extends Number>",
+      "right": "Upper-bounded wildcard: Number or any subclass of Number"
+     },
+     {
+      "left": "List<? super Integer>",
+      "right": "Lower-bounded wildcard: Integer or any superclass of Integer"
+     },
+     {
+      "left": "type erasure",
+      "right": "The compiler removes generic type information in the compiled bytecode"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m07",
+    "ty": "match",
+    "tag": "streams",
+    "t": "Match each terminal Stream operation with what it produces.",
+    "pairing": [
+     {
+      "left": "toList()",
+      "right": "A List holding the remaining elements"
+     },
+     {
+      "left": "count()",
+      "right": "The number of remaining elements as a long"
+     },
+     {
+      "left": "findFirst()",
+      "right": "An Optional holding the first remaining element"
+     },
+     {
+      "left": "reduce()",
+      "right": "A single combined value built from all elements"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m08",
+    "ty": "match",
+    "tag": "collections-overview",
+    "t": "Match each collection interface with its characteristic.",
+    "pairing": [
+     {
+      "left": "List",
+      "right": "Ordered collection that allows duplicate elements"
+     },
+     {
+      "left": "Set",
+      "right": "Collection that contains no duplicate elements"
+     },
+     {
+      "left": "Map",
+      "right": "Stores key-value pairs and is not part of the Collection hierarchy"
+     },
+     {
+      "left": "Queue",
+      "right": "Usually orders elements in first-in first-out (FIFO) order"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m09",
+    "ty": "match",
+    "tag": "oop-pillars",
+    "t": "Match each OOP concept with its definition.",
+    "pairing": [
+     {
+      "left": "Encapsulation",
+      "right": "Binds data and methods together and hides fields behind private access"
+     },
+     {
+      "left": "Inheritance",
+      "right": "Lets a subclass reuse the members of a parent class"
+     },
+     {
+      "left": "Polymorphism",
+      "right": "Lets the same method call behave differently depending on the object"
+     },
+     {
+      "left": "Abstraction",
+      "right": "Exposes essential features while hiding implementation details"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m10",
+    "ty": "match",
+    "tag": "jvm",
+    "t": "Match each JVM memory area with what it stores.",
+    "pairing": [
+     {
+      "left": "Stack",
+      "right": "Method call frames, local variables and object references"
+     },
+     {
+      "left": "Heap",
+      "right": "Objects and arrays, managed by the garbage collector"
+     },
+     {
+      "left": "Method area",
+      "right": "Class metadata, static variables and compiled bytecode"
+     },
+     {
+      "left": "PC register",
+      "right": "The address of the instruction the thread will execute next"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m11",
+    "ty": "match",
+    "tag": "optional",
+    "t": "Match each java.util.Optional method with its behaviour.",
+    "pairing": [
+     {
+      "left": "Optional.empty()",
+      "right": "Returns an Optional that holds no value"
+     },
+     {
+      "left": "Optional.of(value)",
+      "right": "Wraps a non-null value and throws NullPointerException for null"
+     },
+     {
+      "left": "orElseThrow()",
+      "right": "Returns the value or throws an exception when the Optional is empty"
+     },
+     {
+      "left": "flatMap(fn)",
+      "right": "Applies a function that itself returns an Optional and flattens the result"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m12",
+    "ty": "match",
+    "tag": "tools",
+    "t": "Match each JDK tool with its function.",
+    "pairing": [
+     {
+      "left": "javac",
+      "right": "Compiles .java source files into .class bytecode files"
+     },
+     {
+      "left": "java",
+      "right": "Launches the JVM and runs a compiled class"
+     },
+     {
+      "left": "javadoc",
+      "right": "Generates HTML documentation from source comments"
+     },
+     {
+      "left": "jar",
+      "right": "Packages classes and resources into an archive file"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m13",
+    "ty": "match",
+    "tag": "threads",
+    "t": "Match each thread state with its meaning.",
+    "pairing": [
+     {
+      "left": "New",
+      "right": "Thread object created but start() has not been called"
+     },
+     {
+      "left": "Runnable",
+      "right": "Thread is ready to run and waiting for the CPU scheduler"
+     },
+     {
+      "left": "Blocked",
+      "right": "Thread is waiting to acquire an object monitor lock"
+     },
+     {
+      "left": "Terminated",
+      "right": "Thread has finished executing run()"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m14",
+    "ty": "match",
+    "tag": "collections-sort",
+    "t": "Match each sorting-related type or method with its role.",
+    "pairing": [
+     {
+      "left": "Comparable<T>",
+      "right": "Interface implemented by the class that defines its natural order"
+     },
+     {
+      "left": "Comparator<T>",
+      "right": "Standalone functional interface that defines an external order"
+     },
+     {
+      "left": "compareTo(T o)",
+      "right": "Compares the current object with the argument o"
+     },
+     {
+      "left": "compare(T a, T b)",
+      "right": "Compares two arguments and returns a negative, zero or positive int"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m15",
+    "ty": "match",
+    "tag": "wrapper",
+    "t": "Match each Integer method with what it returns.",
+    "pairing": [
+     {
+      "left": "Integer.parseInt(s)",
+      "right": "A primitive int parsed from the string s"
+     },
+     {
+      "left": "Integer.valueOf(s)",
+      "right": "An Integer object holding the parsed value"
+     },
+     {
+      "left": "intValue()",
+      "right": "The value of the Integer object as a primitive int"
+     },
+     {
+      "left": "Integer.toString(i)",
+      "right": "A String representation of the int i"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m16",
+    "ty": "match",
+    "tag": "gc",
+    "t": "Match each error or garbage-collection term with its meaning.",
+    "pairing": [
+     {
+      "left": "StackOverflowError",
+      "right": "Thrown when recursion exhausts the call stack"
+     },
+     {
+      "left": "OutOfMemoryError",
+      "right": "Thrown when the JVM cannot allocate more heap memory"
+     },
+     {
+      "left": "Garbage collector",
+      "right": "Automatically frees objects that are no longer reachable"
+     },
+     {
+      "left": "System.gc()",
+      "right": "Suggests that the JVM run garbage collection"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m17",
+    "ty": "match",
+    "tag": "oop-interface",
+    "t": "Match each interface method kind with its description.",
+    "pairing": [
+     {
+      "left": "default method",
+      "right": "Method with a body that implementing classes may override"
+     },
+     {
+      "left": "static method",
+      "right": "Method called through the interface name, not through an object"
+     },
+     {
+      "left": "private method",
+      "right": "Helper method inside an interface used only by its own code"
+     },
+     {
+      "left": "abstract method",
+      "right": "Body-less method that implementing classes must define"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m18",
+    "ty": "match",
+    "tag": "operators",
+    "t": "Match each operator or construct with its meaning.",
+    "pairing": [
+     {
+      "left": "++",
+      "right": "Increments a variable by one"
+     },
+     {
+      "left": "%",
+      "right": "Returns the remainder of an integer division"
+     },
+     {
+      "left": "?:",
+      "right": "Ternary operator that chooses between two values"
+     },
+     {
+      "left": "(int)",
+      "right": "Explicit cast that narrows a value to int"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m19",
+    "ty": "match",
+    "tag": "arrays-input",
+    "t": "Match each array or input helper with its function.",
+    "pairing": [
+     {
+      "left": "Scanner.nextInt()",
+      "right": "Reads an int value from the keyboard input"
+     },
+     {
+      "left": "array.length",
+      "right": "Stores the number of elements in an array"
+     },
+     {
+      "left": "Arrays.toString(a)",
+      "right": "Returns a readable string showing the array contents"
+     },
+     {
+      "left": "Arrays.sort(a)",
+      "right": "Sorts the array into ascending order in place"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m20",
+    "ty": "match",
+    "tag": "strings-builder",
+    "t": "Match each StringBuilder method with its action.",
+    "pairing": [
+     {
+      "left": "append(x)",
+      "right": "Adds the text of x to the end of the builder"
+     },
+     {
+      "left": "insert(i, x)",
+      "right": "Inserts x at position i"
+     },
+     {
+      "left": "reverse()",
+      "right": "Reverses the characters in the builder"
+     },
+     {
+      "left": "deleteCharAt(i)",
+      "right": "Removes the character at index i"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m21",
+    "ty": "match",
+    "tag": "constructors",
+    "t": "Match each constructor-related term with its meaning.",
+    "pairing": [
+     {
+      "left": "default constructor",
+      "right": "No-argument constructor supplied automatically when none is declared"
+     },
+     {
+      "left": "parameterised constructor",
+      "right": "Constructor that receives arguments to initialise fields"
+     },
+     {
+      "left": "this(args)",
+      "right": "Calls another constructor of the same class"
+     },
+     {
+      "left": "super(args)",
+      "right": "Calls a constructor of the parent class"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m22",
+    "ty": "match",
+    "tag": "exceptions-handling",
+    "t": "Match each exception-handling feature with its role.",
+    "pairing": [
+     {
+      "left": "try-with-resources",
+      "right": "Closes AutoCloseable resources automatically at the end of the block"
+     },
+     {
+      "left": "multi-catch",
+      "right": "Handles several exception types in one catch block using the | operator"
+     },
+     {
+      "left": "throws clause",
+      "right": "Declares in the method signature the exceptions the method may pass on"
+     },
+     {
+      "left": "suppressed exception",
+      "right": "Attached to the original exception when closing a resource also fails"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m23",
+    "ty": "match",
+    "tag": "io",
+    "t": "Match each NIO.2 class with its role.",
+    "pairing": [
+     {
+      "left": "Path",
+      "right": "Represents the location of a file or directory"
+     },
+     {
+      "left": "Files",
+      "right": "Utility class with static methods such as readAllLines and exists"
+     },
+     {
+      "left": "Paths",
+      "right": "Factory class whose get() method creates Path objects"
+     },
+     {
+      "left": "File",
+      "right": "Older java.io class that represents file metadata"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m24",
+    "ty": "match",
+    "tag": "packages",
+    "t": "Match each Java package with what it provides.",
+    "pairing": [
+     {
+      "left": "java.util",
+      "right": "Collections, Scanner and other utility classes"
+     },
+     {
+      "left": "java.io",
+      "right": "Stream-based reading and writing of files and data"
+     },
+     {
+      "left": "java.time",
+      "right": "Date and time classes such as LocalDate and Duration"
+     },
+     {
+      "left": "java.util.function",
+      "right": "Functional interfaces such as Function, Consumer and Predicate"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m25",
+    "ty": "match",
+    "tag": "methods-signature",
+    "t": "Match each part of a method declaration with its meaning.",
+    "pairing": [
+     {
+      "left": "access modifier",
+      "right": "Controls which classes are allowed to call the method"
+     },
+     {
+      "left": "return type",
+      "right": "The type of value sent back to the caller, or void"
+     },
+     {
+      "left": "parameter list",
+      "right": "The types and names of the inputs written in parentheses"
+     },
+     {
+      "left": "throws clause",
+      "right": "The checked exceptions the method may pass to its caller"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m26",
+    "ty": "match",
+    "tag": "java-time",
+    "t": "Match each java.time class with its role.",
+    "pairing": [
+     {
+      "left": "LocalDate",
+      "right": "A date without a time, such as 2026-12-22"
+     },
+     {
+      "left": "LocalTime",
+      "right": "A time of day without a date, such as 14:30"
+     },
+     {
+      "left": "LocalDateTime",
+      "right": "Both a date and a time without a time zone"
+     },
+     {
+      "left": "DateTimeFormatter",
+      "right": "Formats and parses dates and times as text"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m27",
+    "ty": "match",
+    "tag": "conversions",
+    "t": "Match each kind of type conversion with its rule.",
+    "pairing": [
+     {
+      "left": "widening conversion",
+      "right": "Automatic conversion to a wider type, e.g. int to double"
+     },
+     {
+      "left": "narrowing conversion",
+      "right": "Explicit cast to a smaller type that may lose information"
+     },
+     {
+      "left": "autoboxing",
+      "right": "Automatic conversion from a primitive to its wrapper object"
+     },
+     {
+      "left": "unboxing",
+      "right": "Automatic conversion from a wrapper object to a primitive"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-m28",
+    "ty": "match",
+    "tag": "record-parts",
+    "t": "Match each part of a record declaration with its role.",
+    "pairing": [
+     {
+      "left": "record header",
+      "right": "Lists the components with their names and types"
+     },
+     {
+      "left": "compact constructor",
+      "right": "Validates or normalises the components without repeating the parameter list"
+     },
+     {
+      "left": "accessor method",
+      "right": "Method named after a component, e.g. x(), that returns its value"
+     },
+     {
+      "left": "generated methods",
+      "right": "equals, hashCode and toString created automatically from all components"
+     }
+    ]
+   },
+   {
+    "qid": "exam-java-d01",
+    "ty": "descriptive",
+    "tag": "jvm",
+    "t": "What is bytecode?",
+    "a": "Bytecode is the platform-independent instruction set produced by the Java compiler (javac) and stored in .class files; it is executed by the JVM on any machine that has a compatible JVM."
+   },
+   {
+    "qid": "exam-java-d02",
+    "ty": "descriptive",
+    "tag": "basics-vars",
+    "t": "What is the difference between a local variable and an instance variable?",
+    "a": "A local variable is declared inside a method or block and exists only while that block executes; an instance variable is declared in a class, every object has its own copy, and it gets a default value."
+   },
+   {
+    "qid": "exam-java-d03",
+    "ty": "descriptive",
+    "tag": "oop-inheritance",
+    "t": "What is the role of the super keyword?",
+    "a": "super refers to the immediate parent class: super.field or super.method() accesses parent members, and super(...) calls the parent constructor as the first statement of a subclass constructor."
+   },
+   {
+    "qid": "exam-java-d04",
+    "ty": "descriptive",
+    "tag": "oop-inheritance",
+    "t": "Define method overriding and state one rule that an overriding method must follow.",
+    "a": "Method overriding is a subclass providing its own implementation of a method inherited from a parent class with the same name, parameter list and return type; the overriding method cannot reduce the visibility of the parent method."
+   },
+   {
+    "qid": "exam-java-d05",
+    "ty": "descriptive",
+    "tag": "oop-abstract",
+    "t": "What is an abstract class?",
+    "a": "A class declared with abstract cannot be instantiated and may declare abstract methods that have no body; every concrete subclass must implement those methods."
+   },
+   {
+    "qid": "exam-java-d06",
+    "ty": "descriptive",
+    "tag": "wrapper",
+    "t": "What is a wrapper class? Give one example.",
+    "a": "A wrapper class wraps a primitive value inside an object, for example Integer wraps int and Double wraps double; this allows primitives to be used with collections and generics."
+   },
+   {
+    "qid": "exam-java-d07",
+    "ty": "descriptive",
+    "tag": "oop-object",
+    "t": "What does the toString() method do?",
+    "a": "toString() returns a String representation of an object; the default version prints the class name and hash code, so classes normally override it to return readable field values."
+   },
+   {
+    "qid": "exam-java-d08",
+    "ty": "descriptive",
+    "tag": "basics-types",
+    "t": "What is casting in Java?",
+    "a": "Casting converts a value from one type to another: widening (int to double) happens automatically, while narrowing (double to int) needs an explicit cast and may lose information."
+   },
+   {
+    "qid": "exam-java-d09",
+    "ty": "descriptive",
+    "tag": "control-flow",
+    "t": "What is the difference between break and continue?",
+    "a": "break exits the nearest loop or switch immediately, while continue skips the remaining statements of the current iteration and starts the next iteration of the loop."
+   },
+   {
+    "qid": "exam-java-d10",
+    "ty": "descriptive",
+    "tag": "modern-java",
+    "t": "What is an enum in Java?",
+    "a": "An enum is a special type that defines a fixed set of named constants, for example enum Day { MON, TUE, WED }; the constants are type-safe objects and cannot be reassigned to other values."
+   },
+   {
+    "qid": "exam-java-d11",
+    "ty": "descriptive",
+    "tag": "modern-java",
+    "t": "What is a record in Java?",
+    "a": "A record is a compact immutable class whose components are listed in its header, for example record Point(int x, int y) {}; the compiler generates the constructor, accessor methods, equals, hashCode and toString."
+   },
+   {
+    "qid": "exam-java-d12",
+    "ty": "descriptive",
+    "tag": "modern-java",
+    "t": "What is a sealed class?",
+    "a": "A sealed class uses the permits clause to restrict which classes may extend it; every permitted subclass must be declared final, sealed or non-sealed."
+   },
+   {
+    "qid": "exam-java-d13",
+    "ty": "descriptive",
+    "tag": "functional",
+    "t": "Define a functional interface and name one example from the JDK.",
+    "a": "A functional interface is an interface with exactly one abstract method; examples from the JDK are Runnable, Comparator and Predicate, and it can be implemented by a lambda expression."
+   },
+   {
+    "qid": "exam-java-d14",
+    "ty": "descriptive",
+    "tag": "lambda",
+    "t": "What is a lambda expression? Give its syntax.",
+    "a": "A lambda expression is a short anonymous function written as (parameters) -> body that implements a functional interface, for example x -> x * x or (a, b) -> a + b."
+   },
+   {
+    "qid": "exam-java-d15",
+    "ty": "descriptive",
+    "tag": "exceptions-handling",
+    "t": "What is the difference between throw and throws?",
+    "a": "throw is a statement that raises an exception object inside a method body, while throws is written in the method signature to declare that the method may pass on the listed exceptions."
+   },
+   {
+    "qid": "exam-java-d16",
+    "ty": "descriptive",
+    "tag": "exceptions-handling",
+    "t": "What is the role of the finally block?",
+    "a": "A finally block always executes after the try block, whether an exception occurred or not, so it is used to release resources such as files, streams or database connections."
+   },
+   {
+    "qid": "exam-java-d17",
+    "ty": "descriptive",
+    "tag": "optional",
+    "t": "What is Optional in Java?",
+    "a": "Optional is a container object that may or may not hold a value; it is used as a return type to represent a missing result and avoid NullPointerException, with methods such as isPresent(), orElse() and ifPresent()."
+   },
+   {
+    "qid": "exam-java-d18",
+    "ty": "descriptive",
+    "tag": "exceptions",
+    "t": "What is a checked exception?",
+    "a": "A checked exception is an exception that the compiler forces the programmer to deal with, such as IOException; it must be caught in a try-catch block or declared with throws."
+   },
+   {
+    "qid": "exam-java-d19",
+    "ty": "descriptive",
+    "tag": "strings",
+    "t": "Why is StringBuilder preferred over String in loops?",
+    "a": "String is immutable, so every concatenation creates a new object; StringBuilder is mutable, so append() modifies the same buffer and avoids the cost of repeated object creation."
+   },
+   {
+    "qid": "exam-java-d20",
+    "ty": "descriptive",
+    "tag": "wrapper",
+    "t": "What are autoboxing and unboxing?",
+    "a": "Autoboxing is the automatic conversion of a primitive into its wrapper object (int to Integer); unboxing is the automatic conversion of a wrapper object back into a primitive."
+   },
+   {
+    "qid": "exam-java-d21",
+    "ty": "descriptive",
+    "tag": "modern-java",
+    "t": "What does the var keyword do in Java?",
+    "a": "var lets the compiler infer the static type of a local variable from its initializer, for example var n = 10; declares an int; it can only be used for local variables and the variable is still statically typed."
+   },
+   {
+    "qid": "exam-java-d22",
+    "ty": "descriptive",
+    "tag": "oop-interface",
+    "t": "What is a default method in an interface?",
+    "a": "A default method is an interface method with a body declared using the default keyword; it allows interfaces to add new behaviour without breaking existing implementing classes, which may override it."
+   },
+   {
+    "qid": "exam-java-d23",
+    "ty": "descriptive",
+    "tag": "collections-list",
+    "t": "What is the difference between an array and an ArrayList?",
+    "a": "An array has a fixed size, is created with new, and its length is read through the length field; ArrayList has a dynamic size and provides methods such as add(), get(), remove() and size()."
+   },
+   {
+    "qid": "exam-java-d24",
+    "ty": "descriptive",
+    "tag": "collections-sort",
+    "t": "What is the purpose of a Comparator?",
+    "a": "Comparator is a functional interface with the method compare(a, b) that defines an ordering for objects from outside the class, so it can be passed to sort() or Collections.sort() to sort by a chosen field."
+   },
+   {
+    "qid": "exam-java-d25",
+    "ty": "descriptive",
+    "tag": "static",
+    "t": "What is a static block?",
+    "a": "A static block, written static { ... } inside a class, executes once when the class is first loaded by the JVM and is used to initialise static fields that need more than a simple assignment."
+   },
+   {
+    "qid": "exam-java-d26",
+    "ty": "descriptive",
+    "tag": "strings-family",
+    "t": "What is the difference between StringBuffer and StringBuilder?",
+    "a": "Both are mutable character sequences; StringBuffer is synchronized and therefore thread-safe but slower, while StringBuilder is faster and not thread-safe, so it is preferred in single-threaded code."
+   },
+   {
+    "qid": "exam-java-d27",
+    "ty": "descriptive",
+    "tag": "oop-overload",
+    "t": "What is the difference between method overloading and method overriding?",
+    "a": "Overloading means several methods in the same class share a name but differ in parameter lists (compile-time polymorphism); overriding means a subclass redefines a parent method with the same signature (runtime polymorphism)."
+   },
+   {
+    "qid": "exam-java-d28",
+    "ty": "descriptive",
+    "tag": "oop-this",
+    "t": "What is the purpose of the this keyword?",
+    "a": "this refers to the current object: it accesses instance fields when they are shadowed by parameters, calls another constructor of the same class with this(...), and passes the current object to other methods."
+   },
+   {
+    "qid": "exam-java-d29",
+    "ty": "descriptive",
+    "tag": "testing",
+    "t": "What is JUnit?",
+    "a": "JUnit is a Java framework for unit testing: each test method is annotated with @Test, checks the expected result with assertions such as assertEquals(expected, actual), and follows the Arrange-Act-Assert pattern."
+   },
+   {
+    "qid": "exam-java-d30",
+    "ty": "descriptive",
+    "tag": "generics",
+    "t": "What is a generic type?",
+    "a": "A generic type takes a type parameter, for example ArrayList<String> or class Box<T>; the compiler then checks the type at compile time and removes the need for explicit casts, which catches errors earlier."
+   },
+   {
+    "qid": "exam-java-d31",
+    "ty": "descriptive",
+    "tag": "exceptions-handling",
+    "t": "What is exception propagation?",
+    "a": "When a method does not catch an exception, the exception is passed up to its caller; the JVM searches up the call stack for a matching catch block, and if none exists the program terminates with a stack trace."
+   },
+   {
+    "qid": "exam-java-e01",
+    "ty": "essay",
+    "tag": "static",
+    "t": "Explain the static keyword in Java. Discuss static fields, static methods, static blocks and static nested classes with examples.",
+    "a": "A static member belongs to the class itself, not to any particular object, and is created once when the class is loaded.\n\nStatic field: one copy shared by all objects, for example static int count = 0; is incremented in the constructor to count created objects.\n\nStatic method: called through the class name without an object, for example Math.max(3, 5); it can access only static members directly and cannot use this.\n\nStatic block: static { ... } runs once when the class is loaded and is used to initialise static fields.\n\nStatic nested class: declared as static class Inner inside Outer; it can be created without an Outer instance (Outer.Inner x = new Outer.Inner();) and cannot access instance members of the outer class directly."
+   },
+   {
+    "qid": "exam-java-e02",
+    "ty": "essay",
+    "tag": "constructors",
+    "t": "Explain constructor overloading and constructor chaining using this() and super(). Why do constructors have no return type?",
+    "a": "A constructor has the same name as its class and initialises a new object. It has no return type because it never returns a value and cannot be called like a method: it runs only when an object is created with new, and the new expression produces the reference.\n\nConstructor overloading: a class may declare several constructors with different parameter lists, for example Student() and Student(String name, int age); the compiler chooses the matching constructor from the arguments.\n\nConstructor chaining: this(...) calls another constructor of the same class and super(...) calls a constructor of the parent class; both must be the first statement of the constructor. For example public Student() { this(\"Unknown\", 0); } reuses the parameterised constructor and avoids duplicated initialisation code. Every subclass constructor calls a parent constructor first, implicitly with super() when it is not written.\n\nIf no constructor is declared, Java supplies a default no-argument constructor; once any constructor is written, this default is not generated automatically."
+   },
+   {
+    "qid": "exam-java-e03",
+    "ty": "essay",
+    "tag": "exceptions",
+    "t": "Explain how a user-defined exception is created and how exceptions propagate through the call stack. Illustrate with a short code example.",
+    "a": "A user-defined exception is a class that extends Exception (checked) or RuntimeException (unchecked).\n\nclass InsufficientBalanceException extends Exception {\n  InsufficientBalanceException(String message) { super(message); }\n}\n\nIt is raised with an explicit throw statement inside a method and handled with a matching catch block:\n\ntry { withdraw(500); }\ncatch (InsufficientBalanceException e) { System.out.println(e.getMessage()); }\n\nPropagation: when a method throws an exception and does not catch it, the exception leaves the method and the JVM looks for a matching catch block in the caller, then in the caller's caller, and so on up the call stack. Each finally block on the way still runs before control leaves that method. If no method in the chain catches the exception, the JVM prints the stack trace and the program terminates abnormally. This is why a method that throws a checked exception must either catch it or declare it with throws."
+   },
+   {
+    "qid": "exam-java-e04",
+    "ty": "essay",
+    "tag": "wrapper",
+    "t": "Explain wrapper classes, autoboxing and unboxing in Java. Explain why Integer a = 127; Integer b = 127; a == b is true but Integer c = 1000; Integer d = 1000; c == d is false.",
+    "a": "Every primitive type has a wrapper class: int-Integer, double-Double, char-Character, boolean-Boolean. Wrapper objects are needed where objects are required, such as generics and collections (ArrayList<Integer>), and they provide useful methods like Integer.parseInt() and Double.toString().\n\nAutoboxing: automatic conversion of a primitive to its wrapper, for example Integer x = 5; the compiler inserts Integer.valueOf(5). Unboxing: automatic conversion back, for example int y = x; the compiler inserts x.intValue().\n\nCaching: the Integer class caches the objects for values -128 to 127. Therefore Integer a = 127; Integer b = 127; makes both variables refer to the same cached object, so a == b is true. The value 1000 is outside the cache, so each autoboxing creates a new Integer object and c == d is false because == compares references. Wrapper values must be compared with equals(), which compares the numeric values."
+   },
+   {
+    "qid": "exam-java-e05",
+    "ty": "essay",
+    "tag": "exceptions-handling",
+    "t": "Explain try-with-resources and how it improves on try-catch-finally for closing resources. Give a short example.",
+    "a": "try-with-resources declares one or more resources in parentheses after try; each resource must implement AutoCloseable, for example BufferedReader, Scanner or FileInputStream. The JVM closes each resource automatically when the try block ends, whether it finishes normally or because of an exception, in the reverse order of declaration.\n\ntry (BufferedReader br = new BufferedReader(new FileReader(\"data.txt\"))) {\n  System.out.println(br.readLine());\n} catch (IOException e) {\n  System.out.println(e.getMessage());\n}\n\nCompared with try-catch-finally, no finally block can be forgotten and no null check is needed before calling close(). If closing the resource also throws an exception, it is attached to the original exception as a suppressed exception instead of hiding it, so the real cause is not lost."
+   }
+  ],
+  "Web": [
+   {
+    "qid": "exam-web-m01",
+    "ty": "match",
+    "tag": "css-units",
+    "t": "Match each CSS unit with its meaning.",
+    "pairing": [
+     {
+      "left": "px",
+      "right": "Fixed size in screen pixels"
+     },
+     {
+      "left": "em",
+      "right": "Relative to the font size of the element itself"
+     },
+     {
+      "left": "rem",
+      "right": "Relative to the font size of the root (html) element"
+     },
+     {
+      "left": "vw",
+      "right": "One percent of the width of the viewport"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m02",
+    "ty": "match",
+    "tag": "css-position",
+    "t": "Match each CSS position value with its behaviour.",
+    "pairing": [
+     {
+      "left": "static",
+      "right": "Default value; the element follows the normal document flow"
+     },
+     {
+      "left": "relative",
+      "right": "Offset from its normal position while keeping its original space"
+     },
+     {
+      "left": "absolute",
+      "right": "Positioned relative to the nearest positioned ancestor"
+     },
+     {
+      "left": "fixed",
+      "right": "Positioned relative to the browser window and stays when the page scrolls"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m03",
+    "ty": "match",
+    "tag": "semantic-html",
+    "t": "Match each HTML5 semantic tag with its purpose.",
+    "pairing": [
+     {
+      "left": "<header>",
+      "right": "Introductory content or navigation at the top of a page or section"
+     },
+     {
+      "left": "<nav>",
+      "right": "A block of navigation links"
+     },
+     {
+      "left": "<section>",
+      "right": "A thematic grouping of content, usually with a heading"
+     },
+     {
+      "left": "<footer>",
+      "right": "Closing content such as author, copyright or contact information"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m04",
+    "ty": "match",
+    "tag": "forms-inputs",
+    "t": "Match each HTML5 input type with its behaviour.",
+    "pairing": [
+     {
+      "left": "type=\"email\"",
+      "right": "Accepts an e-mail address and validates its format"
+     },
+     {
+      "left": "type=\"number\"",
+      "right": "Accepts numeric input, optionally with min and max limits"
+     },
+     {
+      "left": "type=\"date\"",
+      "right": "Shows a date picker and validates a date value"
+     },
+     {
+      "left": "type=\"file\"",
+      "right": "Lets the user choose a file to upload"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m05",
+    "ty": "match",
+    "tag": "js-arrays",
+    "t": "Match each JavaScript array method with its behaviour.",
+    "pairing": [
+     {
+      "left": "push()",
+      "right": "Adds one or more elements to the end of the array"
+     },
+     {
+      "left": "pop()",
+      "right": "Removes and returns the last element of the array"
+     },
+     {
+      "left": "slice()",
+      "right": "Returns a copy of part of the array without changing the original"
+     },
+     {
+      "left": "splice()",
+      "right": "Adds, removes or replaces elements inside the array in place"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m06",
+    "ty": "match",
+    "tag": "js-operators",
+    "t": "Match each JavaScript operator with its purpose.",
+    "pairing": [
+     {
+      "left": "===",
+      "right": "Compares value and type without type conversion"
+     },
+     {
+      "left": "!==",
+      "right": "True when the values differ in value or in type"
+     },
+     {
+      "left": "typeof",
+      "right": "Returns a string naming the type of a value"
+     },
+     {
+      "left": "instanceof",
+      "right": "Checks whether an object was created by a given constructor"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m07",
+    "ty": "match",
+    "tag": "jquery-effects",
+    "t": "Match each jQuery effect method with what it does.",
+    "pairing": [
+     {
+      "left": "slideUp()",
+      "right": "Hides a visible element by sliding it upwards"
+     },
+     {
+      "left": "fadeToggle()",
+      "right": "Fades an element out or in depending on its current state"
+     },
+     {
+      "left": "animate()",
+      "right": "Animates CSS properties given in a property map"
+     },
+     {
+      "left": "stop()",
+      "right": "Stops the animation that is currently running on the element"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m08",
+    "ty": "match",
+    "tag": "vue-options",
+    "t": "Match each Vue instance option with its role.",
+    "pairing": [
+     {
+      "left": "data",
+      "right": "Function that returns the reactive initial state"
+     },
+     {
+      "left": "methods",
+      "right": "Functions that can be called from the template and event handlers"
+     },
+     {
+      "left": "computed",
+      "right": "Cached derived value that recomputes only when its dependencies change"
+     },
+     {
+      "left": "watch",
+      "right": "Function that runs when a watched property changes"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m09",
+    "ty": "match",
+    "tag": "css-display",
+    "t": "Match each CSS property or value with its effect.",
+    "pairing": [
+     {
+      "left": "display: none",
+      "right": "Removes the element from the layout so it takes no space"
+     },
+     {
+      "left": "visibility: hidden",
+      "right": "Hides the element but keeps its space in the layout"
+     },
+     {
+      "left": "z-index",
+      "right": "Controls the stacking order of positioned elements"
+     },
+     {
+      "left": "overflow",
+      "right": "Defines what happens to content that is larger than its box"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m10",
+    "ty": "match",
+    "tag": "tables-structure",
+    "t": "Match each table element with its role.",
+    "pairing": [
+     {
+      "left": "<caption>",
+      "right": "Displays a title above the table"
+     },
+     {
+      "left": "<thead>",
+      "right": "Groups the header rows of the table"
+     },
+     {
+      "left": "<tbody>",
+      "right": "Groups the main data rows of the table"
+     },
+     {
+      "left": "<tfoot>",
+      "right": "Groups the footer rows such as totals"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m11",
+    "ty": "match",
+    "tag": "dom-manip",
+    "t": "Match each DOM method or property with its purpose.",
+    "pairing": [
+     {
+      "left": "document.createElement()",
+      "right": "Creates a new element node that is not yet in the document"
+     },
+     {
+      "left": "appendChild()",
+      "right": "Adds a node as the last child of a parent element"
+     },
+     {
+      "left": "element.remove()",
+      "right": "Deletes the element from the document tree"
+     },
+     {
+      "left": "textContent",
+      "right": "Reads or replaces the text inside an element"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m12",
+    "ty": "match",
+    "tag": "js-events",
+    "t": "Match each event handler attribute with when it fires.",
+    "pairing": [
+     {
+      "left": "onclick",
+      "right": "When the user clicks the element"
+     },
+     {
+      "left": "onchange",
+      "right": "When the value of a form field has changed and the field loses focus"
+     },
+     {
+      "left": "onsubmit",
+      "right": "When a form is submitted"
+     },
+     {
+      "left": "onload",
+      "right": "When the page or an image has finished loading"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m13",
+    "ty": "match",
+    "tag": "css-display-values",
+    "t": "Match each CSS display value with its behaviour.",
+    "pairing": [
+     {
+      "left": "block",
+      "right": "Starts on a new line and fills the available width"
+     },
+     {
+      "left": "inline",
+      "right": "Flows inside a line of text and ignores width and height"
+     },
+     {
+      "left": "inline-block",
+      "right": "Flows inline but accepts width, height and margins"
+     },
+     {
+      "left": "flex",
+      "right": "Turns the element into a flexible container for its child items"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m14",
+    "ty": "match",
+    "tag": "css-combinators",
+    "t": "Match each CSS selector with the elements it targets.",
+    "pairing": [
+     {
+      "left": "div p",
+      "right": "All p elements inside a div at any depth"
+     },
+     {
+      "left": "div > p",
+      "right": "Only the p elements that are direct children of a div"
+     },
+     {
+      "left": "h1 + p",
+      "right": "The p element placed immediately after an h1"
+     },
+     {
+      "left": "h1 ~ p",
+      "right": "All p elements that come after an h1 inside the same parent"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m15",
+    "ty": "match",
+    "tag": "html-attributes",
+    "t": "Match each HTML attribute with its purpose.",
+    "pairing": [
+     {
+      "left": "href",
+      "right": "Destination URL of a hyperlink"
+     },
+     {
+      "left": "src",
+      "right": "URL of an embedded resource such as an image or script"
+     },
+     {
+      "left": "alt",
+      "right": "Alternative text shown when an image cannot be displayed"
+     },
+     {
+      "left": "title",
+      "right": "Tooltip text shown when the mouse hovers over the element"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m16",
+    "ty": "match",
+    "tag": "forms-http",
+    "t": "Match each form or HTTP term with its meaning.",
+    "pairing": [
+     {
+      "left": "GET",
+      "right": "Appends the form data to the URL; suitable for small non-sensitive data"
+     },
+     {
+      "left": "POST",
+      "right": "Sends the data in the request body so it does not appear in the URL"
+     },
+     {
+      "left": "name",
+      "right": "Key that identifies the field in the submitted data"
+     },
+     {
+      "left": "value",
+      "right": "Initial value of a control and the value that is submitted"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m17",
+    "ty": "match",
+    "tag": "vue-router",
+    "t": "Match each Vue Router term with its meaning.",
+    "pairing": [
+     {
+      "left": "<router-link>",
+      "right": "Creates a navigation link without reloading the page"
+     },
+     {
+      "left": "<router-view>",
+      "right": "Displays the component matched by the current route"
+     },
+     {
+      "left": "hash mode",
+      "right": "Uses a # in the URL, for example #/home"
+     },
+     {
+      "left": "history mode",
+      "right": "Uses clean URLs without #, for example /home"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m18",
+    "ty": "match",
+    "tag": "css-color",
+    "t": "Match each CSS colour or background property with its effect.",
+    "pairing": [
+     {
+      "left": "color",
+      "right": "Sets the colour of the text"
+     },
+     {
+      "left": "background-color",
+      "right": "Sets the background colour of the element"
+     },
+     {
+      "left": "background-image",
+      "right": "Places an image behind the content of the element"
+     },
+     {
+      "left": "opacity",
+      "right": "Sets how transparent the whole element is, from 0 to 1"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-m19",
+    "ty": "match",
+    "tag": "html5-media",
+    "t": "Match each HTML5 media or embed element with its purpose.",
+    "pairing": [
+     {
+      "left": "<video>",
+      "right": "Embeds a video player with controls, autoplay and poster attributes"
+     },
+     {
+      "left": "<audio>",
+      "right": "Embeds a player for sound files such as MP3"
+     },
+     {
+      "left": "<iframe>",
+      "right": "Embeds another HTML page inside the current page"
+     },
+     {
+      "left": "<source>",
+      "right": "Provides an alternative media file for <video> or <audio>"
+     }
+    ]
+   },
+   {
+    "qid": "exam-web-l01",
+    "ty": "long",
+    "tag": "css-nav",
+    "t": "Create a horizontal navigation bar using HTML and CSS. Use an unordered list of links, display them in one row, and add a hover effect.",
+    "a": "HTML structure: a <nav> element that contains an unordered list of links.\n| <nav class=\"menu\">\n|   <ul>\n|     <li><a href=\"index.html\">Home</a></li>\n|     <li><a href=\"about.html\">About</a></li>\n|     <li><a href=\"courses.html\">Courses</a></li>\n|     <li><a href=\"contact.html\">Contact</a></li>\n|   </ul>\n| </nav>\nCSS: remove the bullets, display the list as a flex row, style each link as a block with padding and colours, and change the background on :hover.\n| .menu ul { list-style: none; margin: 0; padding: 0; display: flex; }\n| .menu li { margin-right: 4px; }\n| .menu a  { display: block; padding: 10px 18px; background: #1f4e79;\n|            color: #fff; text-decoration: none; border-radius: 4px; }\n| .menu a:hover { background: #3a7bbf; }"
+   },
+   {
+    "qid": "exam-web-l02",
+    "ty": "long",
+    "tag": "tables-merge",
+    "t": "Write the HTML code for a table that merges cells. Use colspan to span two columns and rowspan to span two rows, and add a caption.",
+    "a": "colspan merges cells across columns and rowspan merges cells down rows. In the table below the \"Marks\" header spans the Java and Web columns, and each student name occupies one cell in the first column.\n| <table border=\"1\">\n|   <caption>Semester 1 Results</caption>\n|   <thead>\n|     <tr><th rowspan=\"2\">Name</th><th colspan=\"2\">Marks</th></tr>\n|     <tr><th>Java</th><th>Web</th></tr>\n|   </thead>\n|   <tbody>\n|     <tr><td>Li</td><td>92</td><td>88</td></tr>\n|     <tr><td>Wu</td><td>78</td><td>85</td></tr>\n|   </tbody>\n| </table>\ncolspan=\"2\" makes the Marks cell cover two columns and rowspan=\"2\" makes Name cover two rows. The number of cells in each row must still add up to the number of columns of the table."
+   },
+   {
+    "qid": "exam-web-l03",
+    "ty": "long",
+    "tag": "forms-controls",
+    "t": "Design a course feedback form using HTML: text input, radio buttons, checkboxes, a drop-down list and a textarea, with Submit and Reset buttons.",
+    "a": "| <form action=\"submit_feedback.php\" method=\"post\">\n|   <fieldset>\n|     <legend>Course Feedback</legend>\n|     <label>Name <input type=\"text\" name=\"name\" required></label>\n|     <p>Year:\n|       <label><input type=\"radio\" name=\"year\" value=\"1\">1st</label>\n|       <label><input type=\"radio\" name=\"year\" value=\"2\">2nd</label>\n|       <label><input type=\"radio\" name=\"year\" value=\"3\">3rd</label></p>\n|     <p>Topics liked:\n|       <label><input type=\"checkbox\" name=\"topic\" value=\"java\">Java</label>\n|       <label><input type=\"checkbox\" name=\"topic\" value=\"web\">Web</label></p>\n|     <label>Rating\n|       <select name=\"rating\">\n|         <option value=\"5\">Excellent</option>\n|         <option value=\"3\">Good</option>\n|         <option value=\"1\">Poor</option>\n|       </select></label>\n|     <label>Comments <textarea name=\"comments\" rows=\"4\" cols=\"40\"></textarea></label>\n|     <button type=\"submit\">Submit</button>\n|     <button type=\"reset\">Reset</button>\n|   </fieldset>\n| </form>\nRadio buttons share the same name=\"year\" so only one can be selected; checkboxes allow several answers; <select> shows a drop-down list; <textarea> is a multi-line text box. Every control has a name so its value is sent with the form, and each <label> provides a caption linked to its control."
+   },
+   {
+    "qid": "exam-web-l04",
+    "ty": "long",
+    "tag": "js-events",
+    "t": "Explain JavaScript event handlers. Write a function that changes the background colour and the text of a <div> when a button is clicked.",
+    "a": "An event handler is a JavaScript function that runs when an event occurs on an element, such as a click, a value change, a mouse movement or page load. Handlers can be attached with an HTML attribute (onclick=\"change()\"), with an element property (btn.onclick = change) or, as best practice, with addEventListener('click', change), which allows several handlers on the same event.\n| <div id=\"box\" style=\"padding:20px;background:#eee\">Original text</div>\n| <button id=\"btn\">Change</button>\n| <script>\n| function change() {\n|   const box = document.getElementById('box');\n|   box.style.backgroundColor = 'navy';\n|   box.style.color = 'white';\n|   box.textContent = 'Changed by JavaScript';\n| }\n| document.getElementById('btn').addEventListener('click', change);\n| </script>\nThe function finds the <div> with document.getElementById, changes its inline CSS through the style object and replaces its text with textContent. addEventListener keeps the HTML and the JavaScript separate and lets more than one handler be registered for the same event."
+   },
+   {
+    "qid": "exam-web-l05",
+    "ty": "long",
+    "tag": "jquery-effects",
+    "t": "Explain jQuery effect methods. Write code that shows and hides a FAQ answer with a slide or fade effect when a button is clicked.",
+    "a": "jQuery provides ready-made effect methods: show() and hide() display or hide an element, toggle() switches between them, fadeIn() and fadeOut() animate the opacity, slideDown(), slideUp() and slideToggle() animate the height, and animate({properties}, speed) animates any CSS values.\n| <button id=\"toggle\">Show / Hide FAQ</button>\n| <div id=\"faq\" style=\"display:none\">\n|   <h3>What is jQuery?</h3>\n|   <p>jQuery is a JavaScript library that simplifies DOM and events.</p>\n| </div>\n| <script src=\"https://code.jquery.com/jquery-3.7.1.min.js\"></script>\n| <script>\n| $(document).ready(function () {\n|   $('#toggle').click(function () {\n|     $('#faq').slideToggle(400);   // or fadeToggle(400)\n|   });\n| });\n| </script>\n$(document).ready() waits until the DOM is loaded, $('#toggle').click(...) binds the handler to the button, and slideToggle(400) shows or hides the panel in 400 milliseconds. fadeOut(400) on a close button would hide the answer with a fade instead."
+   },
+   {
+    "qid": "exam-web-l06",
+    "ty": "long",
+    "tag": "vue-binding",
+    "t": "Explain two-way data binding with v-model in Vue.js. Write a small Vue application with name and e-mail inputs that show the typed values live.",
+    "a": "v-model creates two-way data binding between a form control and a data property: typing updates the property, and changing the property in code updates the control. It is shorthand for a one-way v-bind plus an input event listener.\n| <div id=\"app\">\n|   <label>Name <input v-model=\"name\"></label>\n|   <label>Email <input type=\"email\" v-model=\"email\"></label>\n|   <p>Live preview: {{ name }} &lt;{{ email }}&gt;</p>\n|   <p v-if=\"name.trim()\">Hello, {{ name }}!</p>\n| </div>\n| <script src=\"https://unpkg.com/vue@3/dist/vue.global.js\"></script>\n| <script>\n| Vue.createApp({\n|   data() { return { name: '', email: '' }; }\n| }).mount('#app');\n| </script>\nEach keystroke in the first input updates name, so the {{ name }} interpolation and the v-if paragraph re-render immediately; the e-mail input is bound to email in the same way."
+   },
+   {
+    "qid": "exam-web-l07",
+    "ty": "long",
+    "tag": "vue-render",
+    "t": "Explain list rendering with v-for and conditional rendering with v-if / v-else-if / v-else in Vue.js. Write an example that lists students and shows whether each one passed (mark at least 60).",
+    "a": "v-for renders an element once for every item of an array; v-for=\"s in students\" repeats the element, and :key=\"s.id\" gives each item a stable identity so Vue can reuse DOM nodes efficiently. v-if inserts or removes an element depending on a condition, while v-else-if and v-else add further branches. A <template v-for> wrapper is used when one item produces several root elements.\n| <div id=\"app\">\n|   <ul>\n|     <li v-for=\"s in students\" :key=\"s.id\">\n|       {{ s.name }} - {{ s.mark }}\n|       <span v-if=\"s.mark >= 60\" style=\"color:green\">Passed</span>\n|       <span v-else-if=\"s.mark >= 50\" style=\"color:orange\">Re-sit</span>\n|       <span v-else style=\"color:red\">Failed</span>\n|     </li>\n|   </ul>\n| </div>\n| <script>\n| Vue.createApp({\n|   data() { return { students: [\n|     { id: 1, name: 'Li', mark: 92 },\n|     { id: 2, name: 'Wu', mark: 55 },\n|     { id: 3, name: 'Zhao', mark: 41 } ] }; }\n| }).mount('#app');\n| </script>\nVue creates one <li> per student, and inside each one only the branch whose condition is true is rendered."
+   },
+   {
+    "qid": "exam-web-l08",
+    "ty": "long",
+    "tag": "dom-manip",
+    "t": "Explain how to create and remove DOM elements in JavaScript. Write code that adds a new item to a list and deletes an item when it is clicked.",
+    "a": "New nodes are created with document.createElement(), filled with textContent and inserted with appendChild() or insertBefore(). A node is removed with element.remove() or parentNode.removeChild(element).\n| <ul id=\"list\"><li>First item</li></ul>\n| <input id=\"txt\" placeholder=\"New item\">\n| <button id=\"add\">Add</button>\n| <script>\n| document.getElementById('add').onclick = function () {\n|   const input = document.getElementById('txt');\n|   if (input.value.trim() === '') return;\n|   const li = document.createElement('li');\n|   li.textContent = input.value;\n|   li.onclick = function () { this.remove(); };   // click to delete\n|   document.getElementById('list').appendChild(li);\n|   input.value = '';\n| };\n| </script>\nEach click on Add creates an <li>, gives it text and a click handler and appends it to the <ul>; clicking an item removes it from the list."
+   },
+   {
+    "qid": "exam-web-l09",
+    "ty": "long",
+    "tag": "css-display",
+    "t": "Explain the difference between display: none and visibility: hidden. Also describe the CSS display values block, inline and inline-block with a short example.",
+    "a": "display: none removes the element from the layout, so it takes no space and the following elements move up; visibility: hidden hides the element but keeps its space, leaving a gap.\n| <p id=\"a\">display: none</p>\n| <p id=\"b\">visibility: hidden</p>\n| <p>Visible paragraph</p>\n| <style>\n| #a { display: none; }\n| #b { visibility: hidden; }\n| </style>\nThe display property also selects the type of box: block starts on a new line and fills the available width (div, p, h1); inline flows inside a line of text and ignores width, height and vertical margins (span, a); inline-block flows inline but accepts width, height and margins, which is useful for buttons and cards."
+   },
+   {
+    "qid": "exam-web-l10",
+    "ty": "long",
+    "tag": "semantic-html",
+    "t": "Explain HTML5 semantic elements. Write a page skeleton that uses <header>, <nav>, <main>, <section>, <article> and <footer>, and state the benefits of semantic markup.",
+    "a": "| <!DOCTYPE html>\n| <html lang=\"en\">\n| <head>\n|   <meta charset=\"UTF-8\">\n|   <title>Course Page</title>\n| </head>\n| <body>\n|   <header><h1>Java Programming</h1></header>\n|   <nav><a href=\"#\">Home</a> | <a href=\"#\">Courses</a></nav>\n|   <main>\n|     <section>\n|       <h2>Week 1</h2>\n|       <article><p>Introduction to Java.</p></article>\n|     </section>\n|   </main>\n|   <footer><p>&copy; 2026 Shihezi University</p></footer>\n| </body>\n| </html>\n<header> holds introductory content, <nav> holds navigation links, <main> is the main content, <section> groups related content, <article> is a self-contained piece of content and <footer> holds closing information. The benefit is meaning rather than appearance: screen readers and search engines understand the structure, code is easier to read and maintain, and the elements can be styled exactly like <div>."
+   },
+   {
+    "qid": "exam-web-l11",
+    "ty": "long",
+    "tag": "css-text",
+    "t": "Explain the CSS text properties text-align, text-decoration, text-transform, font-size and line-height. Give a short rule that uses them.",
+    "a": "text-align sets the horizontal alignment of text (left, right, center or justify). text-decoration adds or removes lines such as underline, overline or line-through. text-transform changes letter case: uppercase, lowercase or capitalize. font-size sets the size of the letters (for example 18px or 1.2rem). line-height sets the distance between lines of text, so 1.5 means one and a half times the font size and makes paragraphs easier to read.\n| h2 {\n|   text-align: center;\n|   text-decoration: underline;\n|   text-transform: uppercase;\n|   font-size: 20px;\n|   line-height: 1.5;\n| }\nThe rule centres the heading, underlines it, displays it in capitals, makes it 20px high and sets comfortable line spacing."
+   },
+   {
+    "qid": "exam-web-l12",
+    "ty": "long",
+    "tag": "html5-media",
+    "t": "Explain the HTML5 <video> and <audio> elements with their common attributes. Write an example of each.",
+    "a": "<video> embeds a video player and <audio> embeds an audio player; both take a src attribute or nested <source> elements with different formats. Common attributes are controls (show the play/pause buttons), autoplay, loop, muted and poster (an image shown before the video plays). Fallback text between the tags is shown by browsers that do not support the element.\n| <video src=\"intro.mp4\" width=\"320\" controls poster=\"cover.png\">\n|   Your browser does not support the video tag.\n| </video>\n| <audio src=\"lecture.mp3\" controls loop></audio>\n| <video width=\"320\" controls>\n|   <source src=\"intro.mp4\" type=\"video/mp4\">\n|   <source src=\"intro.webm\" type=\"video/webm\">\n| </video>\nThe first video plays intro.mp4 with the player controls visible, the audio element plays lecture.mp3 in a loop, and the last video lets the browser choose the first format it supports."
+   }
+  ]
+ }
+}

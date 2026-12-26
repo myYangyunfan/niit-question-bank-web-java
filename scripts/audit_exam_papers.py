@@ -40,11 +40,14 @@ def bank_index():
 
 def main():
     sel = json.load(open(os.path.join(BASE, "_selection.json"), encoding="utf-8"))
+    mode = sel.get("mode", "with-extra")
+    B.STRUCT = B.STRUCTS[mode]
     bank = bank_index()
     papers = sel["papers"]
     by_key = {}
     for p in papers:
         by_key[(p["subject"], p["paper"])] = p
+    print("审计模式: %s（%s）" % (mode, sel.get("edition", "")))
 
     # 1. 结构 / 分值 / 题量
     for p in papers:
@@ -95,6 +98,49 @@ def main():
             for j in range(i + 1, len(items)):
                 if B.similar(items[i]["t"], items[j]["t"], 0.72):
                     warn("%s P%d 卷内近似重复：%s / %s" % (p["subject"], p["paper"], items[i]["qid"], items[j]["qid"]))
+
+    # 2.5 bank-only 模式：绝不允许出现自编题；核对剔除清单与覆盖率 JSON
+    if mode == "bank-only":
+        for p in papers:
+            for sec in p["sections"]:
+                for it in sec["items"]:
+                    if it.get("origin") != "bank" or str(it["qid"]).startswith("exam-"):
+                        err("%s P%d %s 非题库原题（bank-only 应剔除自编题）" % (p["subject"], p["paper"], it["qid"]))
+        efn = os.path.join(BASE, "extra-questions.json")
+        if not os.path.exists(efn):
+            err("缺少 extra-questions.json（自编题剔除清单）")
+        else:
+            ej = json.load(open(efn, encoding="utf-8"))
+            for sub, n_expect in (("Java", len(EJ.JAVA_MATCH) + len(EJ.JAVA_DESCRIPTIVE) + len(EJ.JAVA_ESSAY)),
+                                  ("Web", len(EW.WEB_MATCH) + len(EW.WEB_LONG))):
+                got = len(ej.get("questions", {}).get(sub, []))
+                if got != n_expect:
+                    err("extra-questions.json %s 自编题数 %d != %d" % (sub, got, n_expect))
+        cfn = os.path.join(BASE, "bank-coverage.json")
+        if not os.path.exists(cfn):
+            err("缺少 bank-coverage.json（题库覆盖记录）")
+        else:
+            cov = json.load(open(cfn, encoding="utf-8"))
+            for sub in ("Java", "Web"):
+                c = cov.get(sub) or {}
+                if not c:
+                    err("bank-coverage.json 缺 %s" % sub)
+                    continue
+                if c["used_total"] + c["unused_total"] != c["bank_total"]:
+                    err("bank-coverage.json %s 计数不平：%d + %d != %d"
+                        % (sub, c["used_total"], c["unused_total"], c["bank_total"]))
+                used_q = set()
+                for p in papers:
+                    if p["subject"] != sub:
+                        continue
+                    for sec in p["sections"]:
+                        for it in sec["items"]:
+                            used_q.add(it["qid"])
+                if c["used_total"] != len(used_q):
+                    err("bank-coverage.json %s 已用数 %d != 卷面实际 %d" % (sub, c["used_total"], len(used_q)))
+                un = [x["qid"] for x in c.get("unused", [])]
+                if len(un) != len(set(un)) or used_q & set(un):
+                    err("bank-coverage.json %s 未覆盖清单有重复或与已用题冲突" % sub)
 
     # 3. 逐题答案合法性与题库一致性
     override_q = set(EW.WEB_OVERRIDES) | set(EJ.JAVA_OVERRIDES)
@@ -175,13 +221,19 @@ def main():
                     if bt != it["a"][0] and bt[:1].upper() + bt[1:] != it["a"][0]:
                         err("%s 主答答案文本与题库不一致" % qid)
 
-    # 4. TF 平衡
+    # 4. TF 平衡（题库 T/F 本身倾斜：Java 58T/28F、Web 41T/25F；bank-only 版为保证 F 题全被覆盖，
+    #    单卷允许 T 多于 F，最多差 4；差 2~4 记入提示，不报错）
+    skew = []
     for p in papers:
         tf = [it for sec in p["sections"] if sec["key"] == "tf" for it in sec["items"]]
         t = sum(1 for x in tf if x["a"][0] == "A")
         f = len(tf) - t
-        if abs(t - f) > 1:
+        if abs(t - f) > 4:
             err("%s P%d TF 不平衡 T=%d F=%d" % (p["subject"], p["paper"], t, f))
+        elif abs(t - f) > 1:
+            skew.append("%s P%d(T%d/F%d)" % (p["subject"], p["paper"], t, f))
+    if skew:
+        warn("TF 答案按题库库存倾斜（T 偏多）：" + " ".join(skew))
 
     # 5. tex 检查
     for p in papers:
