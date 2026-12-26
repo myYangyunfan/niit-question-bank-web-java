@@ -33,10 +33,11 @@
 | 文件 | 内容 |
 | :--- | :--- |
 | [刷题.html](刷题.html) | 离线刷题网页（单文件，双击即用，含判分/考试/错题/统计；**2026-12-26 起当前 429 题 = 真题 105 + 教师题 324，预测题已剔除**；题型覆盖单选/填空/判断/简答〔长答〕，填空题支持多空题逐空判分，模拟考按当前库存配平 100 分；题目卡顶部有**复制题目**、**✦ 豆包搜题**、**◈ DeepSeek** 按钮） |
-| [java-question-bank.md](java-question-bank.md) | Java 题库（60 真题 + 205 预测 + 195 教师 = 460 题） |
-| [web-question-bank.md](web-question-bank.md) | Web 题库（45 真题 + 282 预测 + 129 教师 = 456 题） |
-| [java-question-bank.json](java-question-bank.json) | Java 结构化数据 |
-| [web-question-bank.json](web-question-bank.json) | Web 结构化数据 |
+| [current-question-bank.json](current-question-bank.json) | **当前 429 题题库的 JSON 归档**（与 `刷题.html` 的 DATA 逐题一致；`counts` 统计各科/来源/题型；`python3 scripts/export_current_bank.py` 可重新导出） |
+| [java-question-bank.md](java-question-bank.md) | Java 题库全量（60 真题 + 205 预测 + 195 教师 = 460 题，历史全量口径） |
+| [web-question-bank.md](web-question-bank.md) | Web 题库全量（45 真题 + 282 预测 + 129 教师 = 456 题，历史全量口径） |
+| [java-question-bank.json](java-question-bank.json) | Java 全量结构化数据（460 题，含预测题，历史全量口径） |
+| [web-question-bank.json](web-question-bank.json) | Web 全量结构化数据（456 题，含预测题，历史全量口径） |
 | [teacher-questions.json](teacher-questions.json) | **324 道教师原题源数据**（docx 176 + 两份 Java 复习 PDF 111 + Java OOP 主观题 16 + Web 复习 PDF 21 题，去重后带标准答案，可编辑后再重建） |
 | [predicted-questions.json](predicted-questions.json) | **487 道英文预测题源数据**（Java 205 + Web 282；按 PPT 考点/盲区/定义句生成，题型已对齐考试图，可编辑后再重建；**当前未进入刷题本**） |
 | [removed-predicted-questions.json](removed-predicted-questions.json) | **被剔除的 487 道预测题完整存档**（2026-12-26 从 `刷题.html` 移除；逐题 qid/题型/题面/选项/答案/来源 + 恢复命令） |
